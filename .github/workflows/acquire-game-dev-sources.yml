@@ -1,0 +1,79 @@
+name: Acquire game development source snapshots
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/acquire-game-dev-sources.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: game-dev-source-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import pinned tracked files without executing upstream code
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp="$(mktemp -d)"
+          trap 'rm -rf "$temp"' EXIT
+          mkdir -p extracted
+          manifest=extracted/GAME-DEV-SOURCES.PROVENANCE.tsv
+          if [ -f "$manifest" ]; then
+            echo "Acquisition manifest already exists; refusing to overwrite."
+            exit 0
+          fi
+          printf 'repository\tbranch\tcommit\tupstream_tree\timported_tree\tlicense\ttracked_blobs\tLFS_pointer_files\tstatus\n' > "$manifest"
+          acquire() {
+            local repo="$1" branch="$2" sha="$3" expected="$4" name="$5" license="$6" count="$7" licensefile="$8"
+            local dest="extracted/$name" source="$temp/$name" actual status pointers imported
+            test ! -e "$dest"
+            if git cat-file -e "HEAD:$dest" 2>/dev/null; then
+              echo "Refusing to overwrite $dest"; exit 1
+            fi
+            git -c core.hooksPath=/dev/null clone --depth 1 --no-tags --no-checkout --branch "$branch" "https://github.com/$repo.git" "$source"
+            if [ "$(git -C "$source" rev-parse HEAD)" != "$sha" ]; then
+              git -C "$source" fetch --depth 1 origin "$sha"
+            fi
+            test "$(git -C "$source" rev-parse "$sha^{tree}")" = "$expected"
+            git -C "$source" cat-file -e "$sha:$licensefile"
+            actual="$(git -C "$source" ls-tree -r "$sha" | awk '$2=="blob"{n++}END{print n+0}')"
+            test "$actual" = "$count"
+            git -C "$source" ls-tree -r -l "$sha" | awk '$2=="blob" && $4>=100000000{bad=1}END{exit bad}'
+            git fetch --no-tags --depth=1 "$source" "$sha"
+            git read-tree --prefix="$dest/" "$sha"
+            status=EXACT_TRACKED_TREE
+            if [ "$name" = KTX-Software ]; then
+              # Restricted source redistribution: omit Ericsson decoder.
+              # Preserve original .gitmodules and place the pinned CTS tree in a separate collection.
+              git update-index --force-remove -- "$dest/external/etcdec/etcdec.cxx" "$dest/tests/cts"
+              status=RESTRICTED_DECODER_OMITTED_CTS_SEPARATE
+              actual=$((actual-1))
+            fi
+            imported="$(git rev-parse "$(git write-tree):$dest")"
+            if [ "$status" = EXACT_TRACKED_TREE ]; then
+              test "$imported" = "$expected"
+            fi
+            pointers="$( (git grep --cached -l -F 'version https://git-lfs.github.com/spec/v1' -- "$dest" || true) | wc -l | tr -d ' ')"
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$repo" "$branch" "$sha" "$expected" "$imported" "$license" "$actual" "$pointers" "$status" >> "$manifest"
+            echo "Imported $name: $actual blobs, $status, $pointers LFS pointer candidates"
+          }
+          acquire 'KhronosGroup/glTF-Validator' 'main' '40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200' '1e5baab5062eafda00e24c889a08799374eebcce' 'glTF-Validator' 'Apache-2.0' '924' 'LICENSE'
+          acquire 'zeux/meshoptimizer' 'master' '67a14bf4845963b35b67f857234ab3baf62260d9' 'e916bb0da5695414b7553e364386e842ddb2feaf' 'meshoptimizer' 'MIT' '118' 'LICENSE.md'
+          acquire 'playcanvas/editor-mcp-server' 'main' '3770e9f50aa257fe77bd349af27c6d6c1d690e0e' 'ddf6be1e7c119b8f7dba7dec18d8390721d22a7a' 'editor-mcp-server' 'MIT' '53' 'LICENSE'
+          acquire 'dexie/Dexie.js' 'master' 'c293506814563ee55b5b2f5075370f271c7af87e' '1aee8134d4f86e790a208a185299917fefbe3efb' 'Dexie.js' 'Apache-2.0' '817' 'LICENSE'
+          acquire 'Mugen87/yuka' 'master' '10591304811222d6856020d5de129b39ef43b58d' 'eca5edb1c13125061fa52caa9011aa390e20bc19' 'yuka' 'MIT' '366' 'LICENSE'
+          acquire 'playcanvas/awesome-playcanvas' 'main' '322e82e0caa779d3313d30dd83df72aa92962d75' 'dd35f5eb164704384ef2dc0a44d38a1678c1e1ae' 'awesome-playcanvas' 'CC0-1.0' '9' 'LICENSE'
+          acquire 'KhronosGroup/KTX-Software' 'main' 'cd2be4328fff94c2322aae7ab9fa41858b09808a' 'a711ffccc0e6173efb11c4d604b7e291664c0cea' 'KTX-Software' 'Mixed-mostly-Apache-2.0' '2012' 'LICENSE.md'
+          acquire 'KhronosGroup/KTX-Software-CTS' 'main' '1815a621e92186114042aa38798b5162b7ed2520' 'bda882c338d578f46549d390207f1a7abceb5038' 'KTX-Software-CTS' 'Apache-2.0' '28470' 'LICENSE'
+          git add -- "$manifest"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Acquire game development source snapshots with provenance"
+          git -c core.hooksPath=/dev/null push origin HEAD:main
+          cat "$manifest"
