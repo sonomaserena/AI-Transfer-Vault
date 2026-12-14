@@ -1,0 +1,80 @@
+name: Acquire reverse engineering sources
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/acquire-reverse-engineering.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: reverse-engineering-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire licensed source snapshots without executing upstream code
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p reverse-engineering/upstream
+          manifest=reverse-engineering/ACQUISITION.tsv
+          printf 'repository\tcommit\tlicense\tstatus\ttracked_files\n' > "$manifest"
+          printf 'wpank/ai\t-\tUNVERIFIED\tINDEX_ONLY\t0\n' >> "$manifest"
+          temp="$(mktemp -d)"
+          trap 'rm -rf "$temp"' EXIT
+          repos=(
+            emiluzelac/universal-reverse-engineering
+            garyblankenship/SKILL.md
+            magnus919/agent-skills
+            sinedied/agent-skills
+            tentenco/skills
+            karthicktvmurugan/reverse-requirements-engineering
+          )
+          for repo in "${repos[@]}"; do
+            src="$temp/$repo"
+            dest="reverse-engineering/upstream/$repo"
+            if [ -e "$dest" ]; then
+              printf '%s\t-\tMIT\tEXISTING_NOT_OVERWRITTEN\t-\n' "$repo" >> "$manifest"
+              continue
+            fi
+            mkdir -p "$(dirname "$src")"
+            if ! git -c core.hooksPath=/dev/null clone --depth 1 --no-tags --no-checkout "https://github.com/$repo.git" "$src"; then
+              printf '%s\t-\tMIT\tCLONE_FAILED\t0\n' "$repo" >> "$manifest"
+              continue
+            fi
+            sha="$(git -C "$src" rev-parse HEAD)"
+            if ! git -C "$src" ls-tree --name-only HEAD | grep -Ei '^licen[sc]e(\.[[:alnum:]]+)?$' >/dev/null; then
+              printf '%s\t%s\tUNVERIFIED\tLICENSE_MISSING\t0\n' "$repo" "$sha" >> "$manifest"
+              continue
+            fi
+            license_path="$(git -C "$src" ls-tree --name-only HEAD | grep -Ei '^licen[sc]e(\.[[:alnum:]]+)?$' | head -1)"
+            if ! git -C "$src" show "HEAD:$license_path" | grep -Fi 'Permission is hereby granted' >/dev/null; then
+              printf '%s\t%s\tUNVERIFIED\tLICENSE_REVIEW_NEEDED\t0\n' "$repo" "$sha" >> "$manifest"
+              continue
+            fi
+            mkdir -p "$dest"
+            if ! git -C "$src" archive --format=tar HEAD | tar -xf - -C "$dest"; then
+              rm -rf "$dest"
+              printf '%s\t%s\tMIT\tARCHIVE_FAILED\t0\n' "$repo" "$sha" >> "$manifest"
+              continue
+            fi
+            if find "$dest" -type f -size +95M -print -quit | grep -q .; then
+              rm -rf "$dest"
+              printf '%s\t%s\tMIT\tOVERSIZED_FILE\t0\n' "$repo" "$sha" >> "$manifest"
+              continue
+            fi
+            count="$(find "$dest" \( -type f -o -type l \) | wc -l | tr -d ' ')"
+            printf '%s\t%s\tMIT\tSNAPSHOT\t%s\n' "$repo" "$sha" "$count" >> "$manifest"
+          done
+          cat "$manifest"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --force -- reverse-engineering/upstream reverse-engineering/ACQUISITION.tsv
+          if ! git diff --cached --quiet; then
+            git commit -m "Acquire licensed reverse engineering source snapshots"
+            git push origin HEAD:main
+          fi
