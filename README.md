@@ -12,6 +12,41 @@ ChatGPT • Claude • Codex • Claude Code
 
 ---
 
+## Resource library — start here
+
+The vault preserves transfer packages and makes their reusable capabilities discoverable. The catalog organizes resources by what they can enable, with broad project tags as secondary navigation. Existing archive and extraction paths are preserved.
+
+| Find | Open |
+|---|---|
+| What is here, what it does and why it matters | [Collection directory](catalog/COLLECTIONS.md) |
+| Practical and unexpected cross-project uses | [Opportunity playbook](catalog/OPPORTUNITIES.md) |
+| Every discovered SKILL.md path, including fixtures | [Skill discovery index](catalog/SKILLS.md) |
+| Source paths, counts, provenance and refresh rules | [Inventory & maintenance](catalog/INVENTORY.md) |
+| Structured data for AI collaborators | [Machine-readable registry](catalog/registry.json) |
+| Existing specialized reverse-engineering references | [Reverse engineering index](reverse-engineering/README.md) |
+
+**Catalog baseline:** December 13, 2026 · 9,335 tracked blobs · 292 skill-file paths · six extracted ZIP packages, six acquired reverse-engineering snapshots, two audio repositories, plus index-only external references. Counts exclude the newly added catalog. Descriptions and opportunities have different evidence levels; installation and execution are not part of cataloging.
+
+### Repository layout
+
+```text
+AI-Transfer-Vault/
+├── README.md                    # Start here and transfer protocol
+├── catalog/                     # Curated capability intelligence
+│   ├── COLLECTIONS.md           # What each collection enables
+│   ├── OPPORTUNITIES.md          # Practical applications and workflows
+│   ├── SKILLS.md                # All discovered skill entrypoints
+│   ├── INVENTORY.md             # Coverage, source paths, refresh rules
+│   └── registry.json            # Machine-readable discovery records
+├── *.zip                        # Original incoming archive snapshots
+├── extracted/                   # Checksummed archives and direct audio sources
+├── reverse-engineering/          # Source collection, provenance and index
+│   └── upstream/                 # Preserved upstream snapshots
+└── .github/                      # Existing extraction/acquisition automation
+```
+
+For a new transfer, follow the workflow below. For an existing resource, begin with the catalog. The public vault contains no confidential project context in its catalog; use a private workspace for specific implementation decisions.
+
 ## Overview
 
 AI Transfer Vault is a reusable staging repository for materials that are too large, too numerous, or too interconnected to attach conveniently to an AI conversation.
