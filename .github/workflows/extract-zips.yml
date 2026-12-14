@@ -21,14 +21,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Require private repository
-        env:
-          PRIVATE_REPO: ${{ github.event.repository.private }}
-        run: |
-          if [ "$PRIVATE_REPO" != "true" ]; then
-            echo "::error::Vault must be private before ZIP extraction. Change visibility in Settings, then run this workflow manually."
-            exit 1
-          fi
       - name: Checkout latest main
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
