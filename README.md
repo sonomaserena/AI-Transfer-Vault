@@ -1,12 +1,12 @@
 <div align="center">
 
-# ◈ AI TRANSFER VAULT
+# A Common Place
 
-**A cross-platform workspace for exchanging large files and project resources with AI collaborators.**
+*Things collected along the way.*
 
-`FILE STAGING` · `AUTOMATIC ZIP EXTRACTION` · `PROJECT HANDOFFS`
+A growing collection of resources, ideas, tools and methods worth keeping, exploring and putting to use.
 
-ChatGPT • Claude • Codex • Claude Code
+[Explore the collection](catalog/COLLECTIONS.md) · [Discover possibilities](catalog/OPPORTUNITIES.md) · [Browse the skills](catalog/SKILLS.md)
 
 </div>
 
@@ -14,7 +14,7 @@ ChatGPT • Claude • Codex • Claude Code
 
 ## Resource library — start here
 
-The vault preserves transfer packages and makes their reusable capabilities discoverable. The catalog organizes resources by what they can enable, with broad project tags as secondary navigation. Existing archive and extraction paths are preserved.
+A Common Place brings together resources from different disciplines and makes their reusable capabilities discoverable. The catalog organizes resources by what they can enable, with broad project tags as secondary navigation. Existing archive and extraction paths are preserved.
 
 | Find | Open |
 |---|---|
@@ -25,12 +25,12 @@ The vault preserves transfer packages and makes their reusable capabilities disc
 | Structured data for AI collaborators | [Machine-readable registry](catalog/registry.json) |
 | Existing specialized reverse-engineering references | [Reverse engineering index](reverse-engineering/README.md) |
 
-**Catalog baseline:** December 13, 2026 · 9,335 tracked blobs · 292 skill-file paths · six extracted ZIP packages, six acquired reverse-engineering snapshots, two audio repositories, plus index-only external references. Counts exclude the newly added catalog. Descriptions and opportunities have different evidence levels; installation and execution are not part of cataloging.
+**Initial catalog baseline (historical snapshot, not a live count):** December 13, 2026 · 9,335 tracked blobs · 292 skill-file paths · six extracted ZIP packages, six acquired reverse-engineering snapshots, two audio repositories, plus index-only external references. Counts exclude the newly added catalog. Descriptions and opportunities have different evidence levels; installation and execution are not part of cataloging.
 
 ### Repository layout
 
 ```text
-AI-Transfer-Vault/
+a-common-place/
 ├── README.md                    # Start here and transfer protocol
 ├── catalog/                     # Curated capability intelligence
 │   ├── COLLECTIONS.md           # What each collection enables
@@ -45,13 +45,13 @@ AI-Transfer-Vault/
 └── .github/                      # Existing extraction/acquisition automation
 ```
 
-For a new transfer, follow the workflow below. For an existing resource, begin with the catalog. The public vault contains no confidential project context in its catalog; use a private workspace for specific implementation decisions.
+For a new transfer, follow the workflow below. For an existing resource, begin with the catalog. This is a public collection; keep confidential project context and specific private implementation decisions in a separate workspace.
 
 ## Overview
 
-AI Transfer Vault is a reusable staging repository for materials that are too large, too numerous, or too interconnected to attach conveniently to an AI conversation.
+A Common Place began as a way to exchange large files between AI environments. It has since grown into a resource library for discovering useful methods, studying existing systems and finding connections across disciplines.
 
-It preserves directory structures and provides AI collaborators with a consistent location for reading source materials, reviewing documentation, and transferring context between platforms.
+Its original transfer function remains available for materials that are too large, numerous or interconnected to attach conveniently to an AI conversation. Source structures and provenance are preserved, and the catalog provides a starting point for exploration.
 
 ## Transfer workflow
 
@@ -66,7 +66,7 @@ It preserves directory structures and provides AI collaborators with a consisten
 ## Suggested directory structure
 
 ```text
-AI-Transfer-Vault/
+a-common-place/
 ├── README.md
 ├── transfer-001-project-name/
 │   ├── MANIFEST.md
@@ -92,9 +92,9 @@ This is an optional organizational convention; transfer directories can retain t
 
 ## Automatic ZIP extraction
 
-Upload a ZIP to the repository root or a transfer folder and commit it directly to `main`. The [Extract transfer ZIPs](https://github.com/sonomaserena/AI-Transfer-Vault/actions/workflows/extract-zips.yml) GitHub Actions workflow processes tracked ZIPs outside `extracted/` and `.github/`.
+Upload a ZIP to the repository root or a transfer folder and commit it directly to `main`. The [Extract transfer ZIPs](../../actions/workflows/extract-zips.yml) GitHub Actions workflow processes tracked ZIPs outside `extracted/` and `.github/`.
 
-**Public vault:** This repository is intended for public-safe transfer materials. GitHub-hosted standard Actions runners are free for public repositories. Anyone can access uploaded archives and extracted contents; never upload confidential files or credentials. Private repositories can also run the workflow, subject to their Actions allowance.
+**Public collection:** This repository is intended for public-safe transfer materials. GitHub-hosted standard Actions runners are free for public repositories. Anyone can access uploaded archives and extracted contents; never upload confidential files or credentials. Private repositories can also run the workflow, subject to their Actions allowance.
 
 For archives that were uploaded before automation was installed, open Actions → Extract transfer ZIPs → Run workflow, select `main`, and run it. Automatic push triggers handle future ZIP uploads.
 
@@ -121,7 +121,7 @@ Copy this instruction into the receiving AI conversation, supplying the relevant
 
 ```text
 Access the repository:
-https://github.com/sonomaserena/AI-Transfer-Vault
+https://github.com/sonomaserena/a-common-place
 
 Transfer directory: [directory path]
 
@@ -151,8 +151,8 @@ the repository without authorization.
 
 <div align="center">
 
-**One staging point. Multiple AI environments. Structured handoffs.**
+*Collected with curiosity.*
 
-Maintained by Serena Sonoma · Personal AI infrastructure
+Maintained by Serena Sonoma
 
 </div>
