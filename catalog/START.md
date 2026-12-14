@@ -18,6 +18,7 @@ This is the compact entrypoint for ChatGPT, Claude, Codex, Claude Code and other
 | Search natural-language goals and synonyms | [intent routes](index/intents.json) |
 | Find complementary or overlapping resources | [relationship atlas](RELATIONSHIPS.md) |
 | Explore practical and creative applications | [discovery desk](DISCOVERY.md) |
+| Generic quality remediation | [Qualification discovery](QUALIFICATION.md) |
 | Source metadata and all skill paths | [registry](registry.json) |
 | Names, phonetics and sound symbolism | [Phonesthetic intelligence](PHONESTHETIC.md) |
 | Refresh after acquisition | [maintenance protocol](MAINTENANCE.md) |
