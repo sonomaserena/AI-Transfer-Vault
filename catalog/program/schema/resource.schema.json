@@ -1,0 +1,93 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/sonomaserena/a-common-place/catalog/program/schema/resource.schema.json",
+ "title": "A Common Place resource record",
+ "description": "Canonical L1 record for one acquired or referenced resource. Version 1.0.0, adopted at M0 for use from M1. Unknown facts are null or an empty list with the field still present; they are never guessed. See catalog/program/SCHEMA.md for field meaning and the source-of-truth contract.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["schema_version", "id", "legacy_ids", "name", "type", "status", "summary", "capabilities", "domains", "discover_when", "location", "source", "license", "verification", "limitations", "dependencies", "related"],
+ "properties": {
+  "schema_version": {"const": "1.0.0"},
+  "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$", "description": "Stable slug. Never reused, never changed when paths move."},
+  "legacy_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^(collection|skill):"}, "description": "Every earlier catalog ID that referred to this resource, so old intents and relationships still resolve."},
+  "name": {"type": "string", "minLength": 1},
+  "type": {"enum": ["software", "library", "tool", "skill", "skill-collection", "dataset", "reference", "test-suite", "methodology", "curated-list", "index-only"]},
+  "status": {"enum": ["active", "index-only", "superseded", "excluded"], "description": "active: a local snapshot exists. index-only: external reference with no local copy. superseded: replaced by another record (see related). excluded: deliberately not a discovery target; exclusion_reason required."},
+  "exclusion_reason": {"type": ["string", "null"]},
+  "summary": {"type": "string", "minLength": 20, "maxLength": 300, "not": {"anyOf": [{"pattern": "^(?i:see source)"}, {"pattern": "^[^ ]+$"}, {"pattern": "(?i:not reviewed|placeholder|TBD|TODO)"}]}, "description": "One or two sentences sufficient for a first relevance decision. Must not be a path or a placeholder."},
+  "capabilities": {"type": "array", "items": {"type": "string", "minLength": 3}, "description": "Specific things the resource does, as verb phrases or noun phrases from the controlled vocabulary once M3 publishes it."},
+  "domains": {"type": "array", "items": {"type": "string"}},
+  "discover_when": {"type": "array", "items": {"type": "string"}, "description": "Plain-language goals a person might state when this resource is the answer."},
+  "inputs": {"type": "array", "items": {"type": "string"}},
+  "outputs": {"type": "array", "items": {"type": "string"}},
+  "environments": {"type": "array", "items": {"type": "string"}, "description": "Where it runs or is used: browser, desktop, CLI, Python, Node, Godot, agent host and so on."},
+  "location": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["root", "entrypoint"],
+   "properties": {
+    "root": {"type": ["string", "null"], "description": "Repository path of the snapshot; null for index-only."},
+    "entrypoint": {"type": "string", "description": "First file an agent should read. Must resolve in the Git tree."},
+    "key_paths": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["path", "why"], "properties": {"path": {"type": "string"}, "why": {"type": "string"}}}}
+   }
+  },
+  "source": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["upstream", "commit", "tree", "acquired_via", "provenance_record"],
+   "properties": {
+    "upstream": {"type": ["string", "null"]},
+    "commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{40}$"},
+    "tree": {"type": ["string", "null"], "pattern": "^[0-9a-f]{40}$"},
+    "archive_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "acquired_via": {"type": "string", "description": "Workflow file, archive upload or manual acquisition, with the commit that added it."},
+    "provenance_record": {"type": ["string", "null"], "description": "Path of the immutable provenance file (PROVENANCE.tsv row, MANIFEST.json, PROVENANCE.md)."},
+    "modifications": {"type": "array", "items": {"type": "string"}, "description": "Anything omitted or altered at acquisition, such as a removed restricted file."}
+   }
+  },
+  "license": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["spdx", "evidence", "reuse_notes"],
+   "properties": {
+    "spdx": {"type": ["string", "null"], "description": "SPDX expression, or null when not established."},
+    "evidence": {"type": ["string", "null"], "description": "Path of the license file read."},
+    "reuse_notes": {"type": "array", "items": {"type": "string"}}
+   }
+  },
+  "verification": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["level", "basis", "reviewed_commit"],
+   "properties": {
+    "level": {"enum": ["unreviewed", "path-only", "upstream-documented", "source-reviewed", "tested", "owner-confirmed"]},
+    "basis": {"type": "array", "items": {"type": "string"}, "description": "Paths actually read to support the record."},
+    "reviewed_commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{40}$", "description": "Repository commit at which the record was last checked against source."},
+    "reviewer": {"type": ["string", "null"], "description": "Environment or person, e.g. 'Claude Code session' or 'owner'. One model playing several roles is one reviewer."},
+    "tests": {"type": "array", "items": {"type": "string"}, "description": "Paths of recorded test evidence. Required before level 'tested'."}
+   }
+  },
+  "limitations": {"type": "array", "items": {"type": "string"}},
+  "dependencies": {"type": "array", "items": {"type": "string"}, "description": "Runtimes, engines or services required to use it. Empty list means none known, not none."},
+  "related": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["type", "target", "evidence"],
+    "properties": {
+     "type": {"enum": ["complements", "depends_on", "integrates_with", "alternative_to", "extends", "enables", "optimizes", "shares_domain", "potential_synergy", "incompatible_with", "part_of", "feeds", "transfer", "overlaps"]},
+     "target": {"type": "string"},
+     "evidence": {"type": "string"},
+     "relationship_id": {"type": ["string", "null"], "pattern": "^REL-[0-9]{3}$"}
+    }
+   }
+  },
+  "extensions": {"type": "object", "description": "Type-specific fields under a namespaced key, e.g. {\"skill\": {...}}. Ignored by generic tools."}
+ },
+ "allOf": [
+  {"if": {"properties": {"status": {"const": "excluded"}}}, "then": {"required": ["exclusion_reason"], "properties": {"exclusion_reason": {"type": "string", "minLength": 10}}}},
+  {"if": {"properties": {"status": {"const": "active"}}}, "then": {"properties": {"location": {"properties": {"root": {"type": "string"}}}}}},
+  {"if": {"properties": {"verification": {"properties": {"level": {"const": "tested"}}}}}, "then": {"properties": {"verification": {"required": ["tests"], "properties": {"tests": {"minItems": 1}}}}}}
+ ]
+}

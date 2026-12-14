@@ -22,8 +22,11 @@ This is the compact entrypoint for ChatGPT, Claude, Codex, Claude Code and other
 | Source metadata and all skill paths | [registry](registry.json) |
 | Names, phonetics and sound symbolism | [Phonesthetic intelligence](PHONESTHETIC.md) |
 | Refresh after acquisition | [maintenance protocol](MAINTENANCE.md) |
+| Maintain the catalog or continue the infrastructure program | [Program](program/README.md) |
 
 The 17 collection shards and 8 topic shards are derived from the existing registry, including coarse legacy tags. They are navigation aids, not new source reviews. The initial 22 relationship hypotheses and 10 intent routes are curated and intentionally incomplete. The inventory covers the audited snapshot, not future deposits.
+
+**Known gap (December 14, 2026):** nine acquired repositories have no catalog records yet: Material Maker, glTF-Validator, meshoptimizer, PlayCanvas Editor MCP Server, Dexie.js, Yuka, Awesome PlayCanvas, KTX-Software and KTX-Software-CTS, all under `extracted/`. Read their READMEs directly and see the [coverage report](program/BASELINE.md#the-ten-uncovered-units).
 
 ## Portable invocation
 

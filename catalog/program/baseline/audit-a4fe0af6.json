@@ -1,0 +1,681 @@
+{
+ "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+ "repository": {
+  "tracked_blobs": 47827,
+  "tracked_bytes": 909359919,
+  "source_blobs": 47779,
+  "source_bytes": 908588344,
+  "catalog_blobs": 40,
+  "acquisition_units": [
+   {
+    "unit": "Anthropic Skill Creator.zip",
+    "kind": "original-archive",
+    "files": 1,
+    "bytes": 75808,
+    "collections": [
+     "anthropic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "OpenAI Skill Creator.zip",
+    "kind": "original-archive",
+    "files": 1,
+    "bytes": 20990,
+    "collections": [
+     "openai"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "Skill_Seekers.zip",
+    "kind": "original-archive",
+    "files": 1,
+    "bytes": 14717044,
+    "collections": [
+     "seekers"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/Anthropic Skill Creator--e49fbc02df75",
+    "kind": "source-snapshot",
+    "files": 19,
+    "bytes": 228445,
+    "collections": [
+     "anthropic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/Dexie.js",
+    "kind": "source-snapshot",
+    "files": 817,
+    "bytes": 4523499,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/GAME-DEV-SOURCES.PROVENANCE.tsv",
+    "kind": "provenance-record",
+    "files": 1,
+    "bytes": 1620,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/KTX-Software",
+    "kind": "source-snapshot",
+    "files": 2011,
+    "bytes": 323517490,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/KTX-Software-CTS",
+    "kind": "source-snapshot",
+    "files": 28470,
+    "bytes": 220346360,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/OpenAI Skill Creator--09762c38e93c",
+    "kind": "source-snapshot",
+    "files": 8,
+    "bytes": 58118,
+    "collections": [
+     "openai"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/Skill_Seekers--e21ed126025f",
+    "kind": "source-snapshot",
+    "files": 3155,
+    "bytes": 40212407,
+    "collections": [
+     "seekers"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/awesome-playcanvas",
+    "kind": "source-snapshot",
+    "files": 9,
+    "bytes": 233326,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/editor-mcp-server",
+    "kind": "source-snapshot",
+    "files": 53,
+    "bytes": 679889,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/foleykit",
+    "kind": "source-snapshot",
+    "files": 44,
+    "bytes": 362621,
+    "collections": [
+     "foley"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/glTF-Validator",
+    "kind": "source-snapshot",
+    "files": 924,
+    "bytes": 1372827,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/material-maker",
+    "kind": "source-snapshot",
+    "files": 2948,
+    "bytes": 128180084,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/material-maker.PROVENANCE.md",
+    "kind": "provenance-record",
+    "files": 1,
+    "bytes": 741,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/meshoptimizer",
+    "kind": "source-snapshot",
+    "files": 118,
+    "bytes": 2556776,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/meta-skill-y--83bb653d4bcf",
+    "kind": "source-snapshot",
+    "files": 626,
+    "bytes": 11615067,
+    "collections": [
+     "yao"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/avrymapl/cv-root-generator",
+    "kind": "source-snapshot",
+    "files": 10,
+    "bytes": 76045,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/bootphon/phonemizer",
+    "kind": "source-snapshot",
+    "files": 75,
+    "bytes": 957045,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/dmort27/epitran",
+    "kind": "source-snapshot",
+    "files": 446,
+    "bytes": 516347,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/dmort27/panphon",
+    "kind": "source-snapshot",
+    "files": 56,
+    "bytes": 621746,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/glacierphonk/naming",
+    "kind": "source-snapshot",
+    "files": 28,
+    "bytes": 207349,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/lexibank/johanssonsoundsymbolic",
+    "kind": "source-snapshot",
+    "files": 275,
+    "bytes": 27822958,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/modelcontextprotocol/python-sdk",
+    "kind": "source-snapshot",
+    "files": 1747,
+    "bytes": 15739735,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/onomaverse/datasets",
+    "kind": "source-snapshot",
+    "files": 20,
+    "bytes": 58108,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/phonesthetic/phoible/dev",
+    "kind": "source-snapshot",
+    "files": 66,
+    "bytes": 8595856,
+    "collections": [
+     "phonesthetic"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/reverse-engineering",
+    "kind": "derived-extraction-of-upstream-fixture",
+    "files": 7,
+    "bytes": 1618,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "extracted/skill-creator-pro--1e8a0f3b9915",
+    "kind": "source-snapshot",
+    "files": 25,
+    "bytes": 139581,
+    "collections": [
+     "pro"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/sound-conservatory",
+    "kind": "source-snapshot",
+    "files": 13,
+    "bytes": 38453,
+    "collections": [
+     "bird"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/superpowers--13500a9df3ae",
+    "kind": "source-snapshot",
+    "files": 240,
+    "bytes": 1811284,
+    "collections": [
+     "superpowers"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "extracted/yuka",
+    "kind": "source-snapshot",
+    "files": 366,
+    "bytes": 48289017,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "meta-skill-y.zip",
+    "kind": "original-archive",
+    "files": 1,
+    "bytes": 4401767,
+    "collections": [
+     "yao"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "reverse-engineering/ACQUISITION.tsv",
+    "kind": "provenance-record",
+    "files": 1,
+    "bytes": 604,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "reverse-engineering/README.md",
+    "kind": "provenance-record",
+    "files": 1,
+    "bytes": 3332,
+    "collections": [],
+    "covered": false
+   },
+   {
+    "unit": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+    "kind": "source-snapshot",
+    "files": 22,
+    "bytes": 532202,
+    "collections": [
+     "specialized",
+     "universal",
+     "wpank"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "reverse-engineering/upstream/garyblankenship/SKILL.md",
+    "kind": "source-snapshot",
+    "files": 9,
+    "bytes": 49786,
+    "collections": [
+     "learn",
+     "specialized",
+     "wpank"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering",
+    "kind": "source-snapshot",
+    "files": 26,
+    "bytes": 126576,
+    "collections": [
+     "requirements",
+     "specialized",
+     "wpank"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "reverse-engineering/upstream/magnus919/agent-skills",
+    "kind": "source-snapshot",
+    "files": 4981,
+    "bytes": 47902310,
+    "collections": [
+     "magnus",
+     "specialized",
+     "wpank"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "reverse-engineering/upstream/sinedied/agent-skills",
+    "kind": "source-snapshot",
+    "files": 31,
+    "bytes": 135384,
+    "collections": [
+     "sinedied",
+     "specialized",
+     "wpank"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "reverse-engineering/upstream/tentenco/skills",
+    "kind": "source-snapshot",
+    "files": 124,
+    "bytes": 1058434,
+    "collections": [
+     "specialized",
+     "tenten",
+     "wpank"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "skill-creator-pro.zip",
+    "kind": "original-archive",
+    "files": 1,
+    "bytes": 64105,
+    "collections": [
+     "pro"
+    ],
+    "covered": true
+   },
+   {
+    "unit": "superpowers.zip",
+    "kind": "original-archive",
+    "files": 1,
+    "bytes": 735590,
+    "collections": [
+     "superpowers"
+    ],
+    "covered": true
+   }
+  ],
+  "acquisition_units_total": 43,
+  "acquisition_units_uncovered": [
+   "extracted/Dexie.js",
+   "extracted/KTX-Software",
+   "extracted/KTX-Software-CTS",
+   "extracted/awesome-playcanvas",
+   "extracted/editor-mcp-server",
+   "extracted/glTF-Validator",
+   "extracted/material-maker",
+   "extracted/meshoptimizer",
+   "extracted/reverse-engineering",
+   "extracted/yuka"
+  ],
+  "unit_kinds": {
+   "derived-extraction-of-upstream-fixture": 1,
+   "original-archive": 6,
+   "provenance-record": 4,
+   "source-snapshot": 32
+  },
+  "archives": [
+   {
+    "archive": "Anthropic Skill Creator.zip",
+    "extracted_to": [
+     "extracted/Anthropic Skill Creator--e49fbc02df75"
+    ],
+    "inside_acquired_snapshot": false
+   },
+   {
+    "archive": "OpenAI Skill Creator.zip",
+    "extracted_to": [
+     "extracted/OpenAI Skill Creator--09762c38e93c"
+    ],
+    "inside_acquired_snapshot": false
+   },
+   {
+    "archive": "Skill_Seekers.zip",
+    "extracted_to": [
+     "extracted/Skill_Seekers--e21ed126025f"
+    ],
+    "inside_acquired_snapshot": false
+   },
+   {
+    "archive": "extracted/phonesthetic/phoible/dev/data/phoible.csv.zip",
+    "extracted_to": [],
+    "inside_acquired_snapshot": true
+   },
+   {
+    "archive": "meta-skill-y.zip",
+    "extracted_to": [
+     "extracted/meta-skill-y--83bb653d4bcf"
+    ],
+    "inside_acquired_snapshot": false
+   },
+   {
+    "archive": "reverse-engineering/upstream/magnus919/agent-skills/raleigh/tests/fixtures/gtfs.zip",
+    "extracted_to": [
+     "extracted/reverse-engineering/upstream/magnus919/agent-skills/raleigh/tests/fixtures/gtfs--86437ea791c4"
+    ],
+    "inside_acquired_snapshot": true
+   },
+   {
+    "archive": "skill-creator-pro.zip",
+    "extracted_to": [
+     "extracted/skill-creator-pro--1e8a0f3b9915"
+    ],
+    "inside_acquired_snapshot": false
+   },
+   {
+    "archive": "superpowers.zip",
+    "extracted_to": [
+     "extracted/superpowers--13500a9df3ae"
+    ],
+    "inside_acquired_snapshot": false
+   }
+  ]
+ },
+ "registry": {
+  "collections": 17,
+  "collection_fields": [
+   "availability",
+   "capability",
+   "entrypoint",
+   "first_step",
+   "id",
+   "path",
+   "proposed_use",
+   "tags",
+   "title"
+  ],
+  "collections_without_license_field": [
+   "anthropic",
+   "bird",
+   "foley",
+   "learn",
+   "magnus",
+   "openai",
+   "phonesthetic",
+   "pro",
+   "requirements",
+   "seekers",
+   "sinedied",
+   "specialized",
+   "superpowers",
+   "tenten",
+   "universal",
+   "wpank",
+   "yao"
+  ],
+  "skill_records": 294,
+  "skill_records_with_id_field": 0,
+  "skill_kinds": {
+   "candidate": 258,
+   "example": 8,
+   "fixture": 27,
+   "template": 1
+  },
+  "description_basis": {
+   "SKILL.md front matter": 2,
+   "methodology summary": 15,
+   "path only": 57,
+   "skill excerpt": 8,
+   "upstream README excerpt": 212
+  },
+  "generic_descriptions": 57,
+  "path_only_candidates": 21,
+  "specialist_only_tag": 152,
+  "tag_strings": {
+   "agent-systems": 28,
+   "agent-systems, engineering": 3,
+   "agent-systems, operations": 2,
+   "audio-media": 2,
+   "creative-design": 10,
+   "creative-design, engineering": 1,
+   "creative-design, knowledge-analysis": 1,
+   "creative-design, operations": 2,
+   "engineering": 28,
+   "knowledge-analysis": 15,
+   "knowledge-analysis, agent-systems": 3,
+   "knowledge-analysis, engineering": 5,
+   "knowledge-analysis, operations": 2,
+   "operations": 19,
+   "operations, engineering": 2,
+   "specialist": 152,
+   "writing-publishing": 17,
+   "writing-publishing, agent-systems": 2
+  },
+  "duplicate_skill_paths": [],
+  "missing_indexed_paths": [],
+  "skill_md_files": 294,
+  "unindexed_skill_md": 0,
+  "unindexed_skill_md_by_unit": {}
+ },
+ "manifest_claims": {
+  "audited_source_commit": "3ba0ae19381bbfe74e620d398f70f587bec46189",
+  "coverage": {
+   "tracked_blobs": 9340,
+   "skill_paths": 292,
+   "collection_records": 17,
+   "relationship_hypotheses": 22,
+   "intent_routes": 10,
+   "indexed_skill_records": 294
+  }
+ },
+ "shards": {
+  "issues": [],
+  "collection_shards": 17,
+  "topic_shards": 8
+ },
+ "relationships": {
+  "nodes": 24,
+  "edges": 22,
+  "edge_types": {
+   "complements": 11,
+   "feeds": 7,
+   "overlaps": 1,
+   "transfer": 3
+  },
+  "edge_status": {
+   "proposed relationship; not integration-tested": 22
+  },
+  "nodes_not_in_registry": [],
+  "nodes_with_missing_path": [],
+  "dangling_edges": []
+ },
+ "intents": {
+  "routes": 10,
+  "invalid_references": [],
+  "collections_reachable_from_routes": [
+   "anthropic",
+   "bird",
+   "foley",
+   "learn",
+   "magnus",
+   "openai",
+   "phonesthetic",
+   "pro",
+   "requirements",
+   "seekers",
+   "sinedied",
+   "superpowers",
+   "tenten",
+   "universal",
+   "yao"
+  ],
+  "collections_unreachable_from_routes": [
+   "specialized",
+   "wpank"
+  ]
+ },
+ "onboarding": {
+  "path_bytes": {
+   "AGENTS.md": 1250,
+   "catalog/START.md": 2626,
+   "catalog/index/manifest.json": 9705
+  },
+  "total_bytes": 13581,
+  "upstream_agent_instruction_files": [
+   "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/AGENTS.md",
+   "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/CLAUDE.md",
+   "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/AGENTS.md",
+   "extracted/phonesthetic/bootphon/phonemizer/CLAUDE.md",
+   "extracted/phonesthetic/modelcontextprotocol/python-sdk/AGENTS.md",
+   "extracted/phonesthetic/modelcontextprotocol/python-sdk/CLAUDE.md",
+   "extracted/superpowers--13500a9df3ae/contents/superpowers/AGENTS.md",
+   "extracted/superpowers--13500a9df3ae/contents/superpowers/GEMINI.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/AGENTS.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/AGENTS.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/forward-deployed-engineering/AGENTS.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/harness-engineering/templates/AGENTS.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/llms.txt",
+   "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle/AGENTS.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/production-excellence/AGENTS.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/tailscale/AGENTS.md",
+   "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/AGENTS.md",
+   "reverse-engineering/upstream/sinedied/agent-skills/AGENTS.md"
+  ]
+ },
+ "freshness": {
+  "available": true,
+  "changed_source_files_since_audit": 35725,
+  "changed_source_by_unit": {
+   "extracted/Dexie.js": 817,
+   "extracted/GAME-DEV-SOURCES.PROVENANCE.tsv": 1,
+   "extracted/KTX-Software": 2011,
+   "extracted/KTX-Software-CTS": 28470,
+   "extracted/awesome-playcanvas": 9,
+   "extracted/editor-mcp-server": 53,
+   "extracted/glTF-Validator": 924,
+   "extracted/material-maker": 2948,
+   "extracted/material-maker.PROVENANCE.md": 1,
+   "extracted/meshoptimizer": 118,
+   "extracted/reverse-engineering": 7,
+   "extracted/yuka": 366
+  },
+  "note": "check_index.py prints every one of these paths; this report counts them by unit."
+ }
+}

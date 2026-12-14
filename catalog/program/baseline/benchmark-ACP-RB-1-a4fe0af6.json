@@ -1,0 +1,1654 @@
+{
+ "benchmark": "ACP-RB-1",
+ "catalog_revision": "a4fe0af652258558596dece77593f7d1940475d2",
+ "method": "deterministic lexical baseline; see EVALUATION.md",
+ "context_bytes": {
+  "A_loads": 157344,
+  "B_loads": 36253,
+  "C_loads": 196223,
+  "note": "Bytes an agent must read to run the arm by hand; roughly bytes/4 tokens for English and JSON. Estimate, not a token count."
+ },
+ "aggregate": {
+  "all_scored": {
+   "A": {
+    "recall@10": 0.4044,
+    "precision@5": 0.1517,
+    "r_precision": 0.3153,
+    "rr": 0.4564,
+    "queries": 29,
+    "zero_recall": 14
+   },
+   "B": {
+    "recall@10": 0.3374,
+    "precision@5": 0.1379,
+    "r_precision": 0.2771,
+    "rr": 0.3563,
+    "queries": 29,
+    "zero_recall": 18
+   },
+   "C": {
+    "recall@10": 0.4401,
+    "precision@5": 0.1586,
+    "r_precision": 0.3231,
+    "rr": 0.4384,
+    "queries": 29,
+    "zero_recall": 13
+   }
+  },
+  "gold_fully_cataloged": {
+   "A": {
+    "recall@10": 0.8958,
+    "precision@5": 0.3167,
+    "r_precision": 0.6806,
+    "rr": 0.85,
+    "queries": 12,
+    "zero_recall": 0
+   },
+   "B": {
+    "recall@10": 0.75,
+    "precision@5": 0.2833,
+    "r_precision": 0.6042,
+    "rr": 0.6944,
+    "queries": 12,
+    "zero_recall": 3
+   },
+   "C": {
+    "recall@10": 0.9583,
+    "precision@5": 0.3167,
+    "r_precision": 0.6875,
+    "rr": 0.7989,
+    "queries": 12,
+    "zero_recall": 0
+   }
+  },
+  "gold_partly_or_not_cataloged": {
+   "A": {
+    "recall@10": 0.0574,
+    "precision@5": 0.0353,
+    "r_precision": 0.0574,
+    "rr": 0.1785,
+    "queries": 17,
+    "zero_recall": 14
+   },
+   "B": {
+    "recall@10": 0.0462,
+    "precision@5": 0.0353,
+    "r_precision": 0.0462,
+    "rr": 0.1176,
+    "queries": 17,
+    "zero_recall": 15
+   },
+   "C": {
+    "recall@10": 0.0742,
+    "precision@5": 0.0471,
+    "r_precision": 0.0658,
+    "rr": 0.1838,
+    "queries": 17,
+    "zero_recall": 13
+   }
+  },
+  "ambiguous": {
+   "A": {
+    "recall@10": 0.4375,
+    "precision@5": 0.2,
+    "r_precision": 0.375,
+    "rr": 0.55,
+    "queries": 4,
+    "zero_recall": 1
+   },
+   "B": {
+    "recall@10": 0.75,
+    "precision@5": 0.35,
+    "r_precision": 0.6875,
+    "rr": 0.75,
+    "queries": 4,
+    "zero_recall": 1
+   },
+   "C": {
+    "recall@10": 0.75,
+    "precision@5": 0.35,
+    "r_precision": 0.6875,
+    "rr": 0.75,
+    "queries": 4,
+    "zero_recall": 1
+   }
+  },
+  "capability": {
+   "A": {
+    "recall@10": 0.4,
+    "precision@5": 0.16,
+    "r_precision": 0.3167,
+    "rr": 0.4,
+    "queries": 10,
+    "zero_recall": 6
+   },
+   "B": {
+    "recall@10": 0.2,
+    "precision@5": 0.1,
+    "r_precision": 0.2,
+    "rr": 0.2,
+    "queries": 10,
+    "zero_recall": 8
+   },
+   "C": {
+    "recall@10": 0.35,
+    "precision@5": 0.14,
+    "r_precision": 0.3,
+    "rr": 0.3111,
+    "queries": 10,
+    "zero_recall": 6
+   }
+  },
+  "cross": {
+   "A": {
+    "recall@10": 0.1952,
+    "precision@5": 0.12,
+    "r_precision": 0.1952,
+    "rr": 0.6069,
+    "queries": 5,
+    "zero_recall": 2
+   },
+   "B": {
+    "recall@10": 0.1571,
+    "precision@5": 0.12,
+    "r_precision": 0.1571,
+    "rr": 0.4,
+    "queries": 5,
+    "zero_recall": 3
+   },
+   "C": {
+    "recall@10": 0.2524,
+    "precision@5": 0.16,
+    "r_precision": 0.2238,
+    "rr": 0.625,
+    "queries": 5,
+    "zero_recall": 1
+   }
+  },
+  "exact": {
+   "A": {
+    "recall@10": 0.6,
+    "precision@5": 0.16,
+    "r_precision": 0.4,
+    "rr": 0.5,
+    "queries": 5,
+    "zero_recall": 2
+   },
+   "B": {
+    "recall@10": 0.4,
+    "precision@5": 0.08,
+    "r_precision": 0.2,
+    "rr": 0.2667,
+    "queries": 5,
+    "zero_recall": 3
+   },
+   "C": {
+    "recall@10": 0.6,
+    "precision@5": 0.08,
+    "r_precision": 0.2,
+    "rr": 0.2952,
+    "queries": 5,
+    "zero_recall": 2
+   }
+  },
+  "fresh": {
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "queries": 3,
+    "zero_recall": 3
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "queries": 3,
+    "zero_recall": 3
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "queries": 3,
+    "zero_recall": 3
+   }
+  },
+  "relationship": {
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.3,
+    "r_precision": 0.75,
+    "rr": 0.75,
+    "queries": 2,
+    "zero_recall": 0
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.3,
+    "r_precision": 0.75,
+    "rr": 1.0,
+    "queries": 2,
+    "zero_recall": 0
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.3,
+    "r_precision": 0.75,
+    "rr": 1.0,
+    "queries": 2,
+    "zero_recall": 0
+   }
+  }
+ },
+ "per_query": [
+  {
+   "id": "Q01",
+   "category": "exact",
+   "query": "Material Maker",
+   "routes_matched": [],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 1,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 1,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q02",
+   "category": "exact",
+   "query": "Foleykit sound recipes",
+   "routes_matched": [
+    "INT-07",
+    "INT-10"
+   ],
+   "gold_cataloged": "1/1",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 3,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/phonesthetic",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 5,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 6,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q03",
+   "category": "exact",
+   "query": "Superpowers writing-plans",
+   "routes_matched": [
+    "INT-01",
+    "INT-05"
+   ],
+   "gold_cataloged": "1/1",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 0.0,
+    "rr": 0.5,
+    "returned": 49,
+    "top5": [
+     "extracted/superpowers--13500a9df3ae/contents/superpowers",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/diagnosing-superpowers/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-superpowers/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/executing-plans/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 0.0,
+    "rr": 0.3333,
+    "returned": 8,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 0.0,
+    "rr": 0.3333,
+    "returned": 52,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q04",
+   "category": "exact",
+   "query": "Dexie",
+   "routes_matched": [],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   }
+  },
+  {
+   "id": "Q05",
+   "category": "exact",
+   "query": "Skill Seekers",
+   "routes_matched": [
+    "INT-03"
+   ],
+   "gold_cataloged": "1/1",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 44,
+    "top5": [
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "reverse-engineering/upstream/magnus919/agent-skills/agent-skills/SKILL.md",
+     "reverse-engineering/upstream/garyblankenship/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 6,
+    "top5": [
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.1429,
+    "returned": 44,
+    "top5": [
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q06",
+   "category": "capability",
+   "query": "generate seamless procedural textures and materials with a node graph",
+   "routes_matched": [
+    "INT-04",
+    "INT-07"
+   ],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 17,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/pydanticai/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/langgraph/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-node-lifecycle/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md",
+     "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 7,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 23,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q07",
+   "category": "capability",
+   "query": "check whether a glTF or GLB 3D model file is valid",
+   "routes_matched": [
+    "INT-08"
+   ],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 59,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/unsloth/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/pydanticai/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 3,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator"
+    ]
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 61,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/unsloth/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q08",
+   "category": "capability",
+   "query": "compress textures for the GPU in a portable container format",
+   "routes_matched": [],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 14,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/bmad/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/llama-cpp/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/remote-systems-administration/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 14,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/bmad/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/llama-cpp/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/remote-systems-administration/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q09",
+   "category": "capability",
+   "query": "optimize triangle meshes so they render faster and download smaller",
+   "routes_matched": [],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 17,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/mermaid-diagrams/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 17,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/mermaid-diagrams/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q10",
+   "category": "capability",
+   "query": "save app data offline in the browser with IndexedDB",
+   "routes_matched": [],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 29,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/tabpfn/SKILL.md",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 29,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/tabpfn/SKILL.md",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q11",
+   "category": "capability",
+   "query": "steering behaviors and pathfinding for non-player characters",
+   "routes_matched": [
+    "INT-06"
+   ],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 12,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/tmdb/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/ascii-city-engine/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md",
+     "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 4,
+    "top5": [
+     "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+     "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+     "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering",
+     "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 15,
+    "top5": [
+     "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+     "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+     "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering",
+     "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/tmdb/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q12",
+   "category": "capability",
+   "query": "convert written words into IPA pronunciations",
+   "routes_matched": [
+    "INT-10"
+   ],
+   "gold_cataloged": "1/1",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 13,
+    "top5": [
+     "extracted/phonesthetic",
+     "reverse-engineering/upstream/magnus919/agent-skills/anydoc/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 2,
+    "top5": [
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 14,
+    "top5": [
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/anydoc/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q13",
+   "category": "capability",
+   "query": "turn a documentation site or manual into a reusable skill",
+   "routes_matched": [
+    "INT-01",
+    "INT-03"
+   ],
+   "gold_cataloged": "2/2",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 0.5,
+    "rr": 1.0,
+    "returned": 72,
+    "top5": [
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/data-cleaning/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 8,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y"
+    ]
+   },
+   "C": {
+    "recall@10": 0.5,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.1111,
+    "returned": 73,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y"
+    ]
+   }
+  },
+  {
+   "id": "Q14",
+   "category": "capability",
+   "query": "recover a specification from an existing codebase",
+   "routes_matched": [
+    "INT-06",
+    "INT-02"
+   ],
+   "gold_cataloged": "3/3",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "r_precision": 0.6667,
+    "rr": 1.0,
+    "returned": 30,
+    "top5": [
+     "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+     "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+     "reverse-engineering/upstream/sinedied/agent-skills",
+     "reverse-engineering",
+     "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 9,
+    "top5": [
+     "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+     "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+     "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering",
+     "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 34,
+    "top5": [
+     "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+     "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+     "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering",
+     "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers"
+    ]
+   }
+  },
+  {
+   "id": "Q15",
+   "category": "capability",
+   "query": "find the root cause of a bug before fixing it",
+   "routes_matched": [],
+   "gold_cataloged": "2/2",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 14,
+    "top5": [
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 14,
+    "top5": [
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q16",
+   "category": "ambiguous",
+   "query": "help me come up with a good name",
+   "routes_matched": [
+    "INT-10"
+   ],
+   "gold_cataloged": "1/1",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 13,
+    "top5": [
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md",
+     "extracted/phonesthetic",
+     "reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 2,
+    "top5": [
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 13,
+    "top5": [
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q17",
+   "category": "ambiguous",
+   "query": "what does a forest at dawn sound like",
+   "routes_matched": [
+    "INT-07",
+    "INT-10"
+   ],
+   "gold_cataloged": "2/2",
+   "A": {
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "r_precision": 0.5,
+    "rr": 1.0,
+    "returned": 4,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/phonesthetic",
+     "reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 5,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 7,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q18",
+   "category": "ambiguous",
+   "query": "make my AI instructions work better",
+   "routes_matched": [
+    "INT-03",
+    "INT-02",
+    "INT-08"
+   ],
+   "gold_cataloged": "4/4",
+   "A": {
+    "recall@10": 0.25,
+    "precision@5": 0.2,
+    "r_precision": 0.0,
+    "rr": 0.2,
+    "returned": 55,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/marketing/sns-ops-ai-team/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/ai-operating-economics/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/c4-diagramming/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "r_precision": 0.75,
+    "rr": 1.0,
+    "returned": 12,
+    "top5": [
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "r_precision": 0.75,
+    "rr": 1.0,
+    "returned": 62,
+    "top5": [
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q19",
+   "category": "ambiguous",
+   "query": "characters that seem to think for themselves",
+   "routes_matched": [],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 1,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ascii-city-engine/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 1,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ascii-city-engine/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q20",
+   "category": "cross",
+   "query": "build an interactive 3D environment for the web",
+   "routes_matched": [
+    "INT-04",
+    "INT-09"
+   ],
+   "gold_cataloged": "1/7",
+   "A": {
+    "recall@10": 0.1429,
+    "precision@5": 0.2,
+    "r_precision": 0.1429,
+    "rr": 1.0,
+    "returned": 48,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/web-accessibility/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/frontend-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/vite/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 7,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.1429,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.125,
+    "returned": 54,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q21",
+   "category": "cross",
+   "query": "what tools do we have for optimizing browser performance",
+   "routes_matched": [],
+   "gold_cataloged": "1/3",
+   "A": {
+    "recall@10": 0.3333,
+    "precision@5": 0.2,
+    "r_precision": 0.3333,
+    "rr": 1.0,
+    "returned": 27,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/hugo-theme/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/constrained-optimization/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.3333,
+    "precision@5": 0.2,
+    "r_precision": 0.3333,
+    "rr": 1.0,
+    "returned": 27,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/hugo-theme/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/constrained-optimization/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q22",
+   "category": "cross",
+   "query": "design an immersive procedurally generated fantasy world",
+   "routes_matched": [
+    "INT-07"
+   ],
+   "gold_cataloged": "2/7",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0345,
+    "returned": 66,
+    "top5": [
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/simple-note-cleanup/generated-skill/SKILL.md",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/team-frontend-review/generated-skill/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.2857,
+    "precision@5": 0.4,
+    "r_precision": 0.2857,
+    "rr": 1.0,
+    "returned": 3,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.2857,
+    "precision@5": 0.4,
+    "r_precision": 0.2857,
+    "rr": 1.0,
+    "returned": 68,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q23",
+   "category": "cross",
+   "query": "an autonomous virtual creature that moves, perceives and makes sounds",
+   "routes_matched": [
+    "INT-07",
+    "INT-10"
+   ],
+   "gold_cataloged": "1/2",
+   "A": {
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "r_precision": 0.5,
+    "rr": 1.0,
+    "returned": 12,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/phonesthetic",
+     "reverse-engineering/upstream/magnus919/agent-skills/c4-diagramming/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "r_precision": 0.5,
+    "rr": 1.0,
+    "returned": 5,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "r_precision": 0.5,
+    "rr": 1.0,
+    "returned": 15,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "extracted/phonesthetic",
+     "extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q24",
+   "category": "cross",
+   "query": "keep a player's game state saved locally between browser sessions",
+   "routes_matched": [
+    "INT-07"
+   ],
+   "gold_cataloged": "0/2",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 29,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/cryptpad/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/tmdb/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/dispatching-parallel-agents/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 3,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 32,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/cryptpad/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q25",
+   "category": "relationship",
+   "query": "turn a spoken brain dump into an implementation plan",
+   "routes_matched": [
+    "INT-01"
+   ],
+   "gold_cataloged": "2/2",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 0.5,
+    "rr": 0.5,
+    "returned": 40,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md",
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers",
+     "reverse-engineering/upstream/magnus919/agent-skills/cncf-landscape/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 0.5,
+    "rr": 1.0,
+    "returned": 3,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "r_precision": 0.5,
+    "rr": 1.0,
+    "returned": 41,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md",
+     "extracted/superpowers--13500a9df3ae/contents/superpowers"
+    ]
+   }
+  },
+  {
+   "id": "Q26",
+   "category": "relationship",
+   "query": "build a knowledge graph or ontology of concepts",
+   "routes_matched": [
+    "INT-04",
+    "INT-02",
+    "INT-09"
+   ],
+   "gold_cataloged": "1/1",
+   "A": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 72,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/llamaindex/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/pydanticai/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/langgraph/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/autogen/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 9,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "r_precision": 1.0,
+    "rr": 1.0,
+    "returned": 76,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+     "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q27",
+   "category": "fresh",
+   "query": "let an AI agent edit a PlayCanvas scene",
+   "routes_matched": [
+    "INT-03",
+    "INT-05",
+    "INT-08"
+   ],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 78,
+    "top5": [
+     "reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md",
+     "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/agent-friendly-tui/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/epub/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/ai-governance/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 12,
+    "top5": [
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 86,
+    "top5": [
+     "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+     "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+     "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q28",
+   "category": "fresh",
+   "query": "conformance tests for texture compression command line tools",
+   "routes_matched": [],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 38,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/web-accessibility/SKILL.md",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+     "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 0,
+    "top5": []
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 38,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/web-accessibility/SKILL.md",
+     "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+     "reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+     "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q29",
+   "category": "fresh",
+   "query": "curated list of PlayCanvas tutorials, games and extensions",
+   "routes_matched": [
+    "INT-07"
+   ],
+   "gold_cataloged": "0/1",
+   "A": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 11,
+    "top5": [
+     "reverse-engineering/upstream/magnus919/agent-skills/crm/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/resilience-and-recovery/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/slack/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/postgres/SKILL.md"
+    ]
+   },
+   "B": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 3,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+    ]
+   },
+   "C": {
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "r_precision": 0.0,
+    "rr": 0.0,
+    "returned": 14,
+    "top5": [
+     "extracted/foleykit",
+     "extracted/sound-conservatory/BirdScape",
+     "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/crm/SKILL.md",
+     "reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "Q30",
+   "category": "gap",
+   "query": "compose an original music score and export it as MIDI",
+   "routes_matched": [],
+   "gold_cataloged": "0/0",
+   "A": null,
+   "B": null,
+   "C": null
+  },
+  {
+   "id": "Q31",
+   "category": "gap",
+   "query": "train a speech-to-text recognition model",
+   "routes_matched": [
+    "INT-08"
+   ],
+   "gold_cataloged": "0/0",
+   "A": null,
+   "B": null,
+   "C": null
+  },
+  {
+   "id": "Q32",
+   "category": "gap",
+   "query": "rig a 3D character skeleton and author its animations",
+   "routes_matched": [],
+   "gold_cataloged": "0/0",
+   "A": null,
+   "B": null,
+   "C": null
+  }
+ ]
+}
