@@ -4,7 +4,7 @@
 
 **A cross-platform workspace for exchanging large files and project resources with AI collaborators.**
 
-`FILE STAGING` · `CONTEXT TRANSFER` · `PROJECT HANDOFFS`
+`FILE STAGING` · `AUTOMATIC ZIP EXTRACTION` · `PROJECT HANDOFFS`
 
 ChatGPT • Claude • Codex • Claude Code
 
@@ -22,8 +22,8 @@ It preserves directory structures and provides AI collaborators with a consisten
 
 | Stage | Action | Outcome |
 | :--- | :--- | :--- |
-| **01 — Prepare** | Extract archives and remove sensitive credentials. | Readable source materials |
-| **02 — Deposit** | Upload files into a dedicated transfer directory. | Organized transfer package |
+| **01 — Prepare** | Remove sensitive credentials; keep ZIP archives intact if using automation. | Readable source materials |
+| **02 — Deposit** | Upload files or a ZIP; Actions extracts ZIPs automatically. | Organized transfer package |
 | **03 — Connect** | Share the repository URL and directory path with an authorized AI. | Scoped access |
 | **04 — Review** | Inventory files, inspect contents, and report coverage. | Verified handoff |
 | **05 — Close** | Preserve needed outputs and clean up active transfer files. | Ready for the next transfer |
@@ -52,7 +52,33 @@ This is an optional organizational convention; transfer directories can retain t
 | Source code and skill specifications | Repository navigation and analysis |
 | HTML and documentation | Source review |
 | PDFs, DOCX, images and audio | May require compatible tools or separate processing |
-| ZIP and other archives | Extract before upload whenever possible |
+| ZIP archives | Automatically extracted on main in private repositories |
+| Other archive formats | Extract manually before uploading |
+
+## Automatic ZIP extraction
+
+Upload a ZIP to the repository root or a transfer folder and commit it directly to `main`. The [Extract transfer ZIPs](https://github.com/sonomaserena/AI-Transfer-Vault/actions/workflows/extract-zips.yml) GitHub Actions workflow processes tracked ZIPs outside `extracted/` and `.github/`.
+
+**Privacy prerequisite:** The vault must be private. Change repository visibility in Settings → General → Danger Zone before uploading confidential material. If an archive was already committed while the repository was public, assume it may have been accessible to others.
+
+For archives that were uploaded before automation was installed, or after a visibility change, open Actions → Extract transfer ZIPs → Run workflow, select `main`, and run it. Automatic push triggers handle future ZIP uploads.
+
+```text
+Skill_Seekers.zip
+extracted/
+└── Skill_Seekers--<12-character SHA-256 prefix>/
+    ├── MANIFEST.json
+    └── contents/
+        └── [original archive hierarchy]
+```
+
+- Original ZIPs remain in the repository; extraction does not delete or overwrite them.
+- Identical previously processed archives are skipped; changed archives receive a new checksum-based destination.
+- Each manifest records the source path, full SHA-256, file count, expanded size, and per-file hashes.
+- Unsafe paths, duplicate or case-conflicting entries, symlinks, special files, encrypted members and oversized archives are rejected. The limits are 20,000 entries, 1 GiB expanded per archive, and 95 MiB per file.
+- Archive contents are never executed. Git stores regular file bytes without applying archive-supplied Git filters. Empty directories and executable permission bits are not preserved.
+- A successful run commits extracted files back to main. If a run fails, inspect its Actions log and rerun after resolving the issue.
+- Standard GitHub Actions usage limits apply, and the workflow needs contents-write permission.
 
 ## AI handoff protocol
 
@@ -60,7 +86,7 @@ Copy this instruction into the receiving AI conversation, supplying the relevant
 
 ```text
 Access the repository:
-https://github.com/sonomaserena/AI-Transfer-Vault.
+https://github.com/sonomaserena/AI-Transfer-Vault
 
 Transfer directory: [directory path]
 
