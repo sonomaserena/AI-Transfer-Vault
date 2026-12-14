@@ -25,6 +25,7 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
+          fetch-depth: 0
       - name: Extract and stage exact file bytes
         shell: bash
         run: |
@@ -54,4 +55,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -c core.hooksPath=/dev/null commit -m "vault: extract uploaded ZIP archives"
-          git push origin HEAD:main
+          # Concurrent uploads or documentation changes may advance main.
+          # Retry with a normal rebase; never force-push.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git fetch origin main
+            git -c core.hooksPath=/dev/null rebase origin/main
+          done
+          echo "::error::Could not publish extracted files after three attempts."
+          exit 1
