@@ -1,0 +1,128 @@
+{
+  "archive_path": "skill-creator-pro.zip",
+  "archive_sha256": "1e8a0f3b9915788ca68adffeedc7407d6078cb97c12ee7c98bcf9cd900fd8889",
+  "file_count": 24,
+  "expanded_bytes": 135129,
+  "files": [
+    {
+      "path": "skill-creator-pro/SKILL.md",
+      "bytes": 18923,
+      "sha256": "7ed9f7282214cce06e5d5a3830cc7bd4267bbb0895d9ce069007e2c92aac4db4"
+    },
+    {
+      "path": "skill-creator-pro/LICENSE",
+      "bytes": 1062,
+      "sha256": "aefb4f67360e06750e087a1a34905f8d6b98d05ea8a09382e00cc1051703536e"
+    },
+    {
+      "path": "skill-creator-pro/CONTRIBUTING.md",
+      "bytes": 2848,
+      "sha256": "c13fe02ee714e3f286981feb2752cacce0d3e826431f8e15e8dc571fc7b54a26"
+    },
+    {
+      "path": "skill-creator-pro/.gitignore",
+      "bytes": 42,
+      "sha256": "faa910a675792fd72c83627577b3f9ec50a80f2bd39bf9a52a73b1db908ae9c6"
+    },
+    {
+      "path": "skill-creator-pro/README.md",
+      "bytes": 7218,
+      "sha256": "fcad6402b78faad055a7f68b4c5c8c94c14bc6d74b80224523da51360f04fa62"
+    },
+    {
+      "path": "skill-creator-pro/CHANGELOG.md",
+      "bytes": 2817,
+      "sha256": "fab19c692d1c1867e3fd1b7ad429102a994a4b17c33df64a01c920efeb537a63"
+    },
+    {
+      "path": "skill-creator-pro/references/top-skills-playbook.md",
+      "bytes": 10015,
+      "sha256": "86cc5b2d1f3fbed8bd0022ca42db207a75659f4128d7f75540baef07a9c97dda"
+    },
+    {
+      "path": "skill-creator-pro/references/description-optimization.md",
+      "bytes": 4676,
+      "sha256": "3d4b97319b99fe0145130e10539ae5851dd492ccb6065c756501d302193c7ce2"
+    },
+    {
+      "path": "skill-creator-pro/references/shipping-a-skill-library.md",
+      "bytes": 8670,
+      "sha256": "94dee2944d4bce4f786589c951b3ae3f0889df9739c0bdd20c5491bf722f1887"
+    },
+    {
+      "path": "skill-creator-pro/references/lint-rules.md",
+      "bytes": 6550,
+      "sha256": "05f9aff5a87dbdfbf94110370c19c6e80c5c70f4a0186d93d2de050c25618323"
+    },
+    {
+      "path": "skill-creator-pro/references/frontmatter-spec.md",
+      "bytes": 4510,
+      "sha256": "a19e2c4f60415cce3dc7d8f0eb0353663a8dfdf88b62f7f528b0fce32f296c2e"
+    },
+    {
+      "path": "skill-creator-pro/references/tdd-for-skills.md",
+      "bytes": 4399,
+      "sha256": "42ff1f436f324261115ceb05b6a65005a16fc9603f2fb07ff01f319fc4ee8035"
+    },
+    {
+      "path": "skill-creator-pro/references/prd-to-skill.md",
+      "bytes": 6162,
+      "sha256": "19314b4c2dab5652c74fdfa4777c0158e4f6abf55919c77f8a43c7789f72deda"
+    },
+    {
+      "path": "skill-creator-pro/references/router-and-workflows.md",
+      "bytes": 6013,
+      "sha256": "9d32a06d49134176227b7a672e0f9d03c3495b189e96369675c7f7266e1baa4d"
+    },
+    {
+      "path": "skill-creator-pro/references/evals-and-benchmark.md",
+      "bytes": 5803,
+      "sha256": "31ce4b9971f9649681115a66d15aa6bcf9eae067ecff833e8c7e136a3dab7194"
+    },
+    {
+      "path": "skill-creator-pro/.cursor-plugin/plugin.json",
+      "bytes": 241,
+      "sha256": "6beb543f715fd2cb89ef8421cfbccd22f6874bfc032a25bd21f7d0edfcbec470"
+    },
+    {
+      "path": "skill-creator-pro/scripts/init_skill.py",
+      "bytes": 12435,
+      "sha256": "56f51e0d897beb49b8be0d7bbbfc445ce29b6efcb4ee028a417d5a58cd44df30"
+    },
+    {
+      "path": "skill-creator-pro/scripts/lint_skill.py",
+      "bytes": 19255,
+      "sha256": "b3f6dc05749fda1749940c864d48b9dafaf7714e2a69eee8e8cfb81ab6c7a449"
+    },
+    {
+      "path": "skill-creator-pro/scripts/bump_version.py",
+      "bytes": 7479,
+      "sha256": "5190a0a794a5ec039ae2f4a03bdb6925837df228e2d9b223540d85e266cd4e62"
+    },
+    {
+      "path": "skill-creator-pro/.claude-plugin/marketplace.json",
+      "bytes": 414,
+      "sha256": "f19740fea3ddc493e178c9fae53246bd91972e91c212f5f6231df2c84d9b3493"
+    },
+    {
+      "path": "skill-creator-pro/.claude-plugin/plugin.json",
+      "bytes": 487,
+      "sha256": "02a803c5c60d2a35e52c7b229b48b38008a520fecb31313c7c73e43c0898915d"
+    },
+    {
+      "path": "skill-creator-pro/templates/SKILL_ROUTER_TEMPLATE.md",
+      "bytes": 2375,
+      "sha256": "22d077edfca7a123614349ec52c4ac7e42d630889578f2f0ffd9e95815863ea6"
+    },
+    {
+      "path": "skill-creator-pro/templates/WORKFLOW_TEMPLATE.md",
+      "bytes": 1437,
+      "sha256": "9a4456bc9a77c13fa9b5b2a46e835c6973668693614fc1bf9b30c3bd3f19f60c"
+    },
+    {
+      "path": "skill-creator-pro/.codex-plugin/plugin.json",
+      "bytes": 1298,
+      "sha256": "73df17445c4c26b079dedcd71d58056eb8e81be00312f60efda18f9f740e4771"
+    }
+  ]
+}
