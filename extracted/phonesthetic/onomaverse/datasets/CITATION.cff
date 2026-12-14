@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite them and link back to onomaverse.com."
+title: "Onomaverse Names Datasets"
+abstract: "Open datasets of relative given-name and surname frequencies, multilingual transliterations, gender inference, name-equivalence graph, and name days across 103 countries and 94 languages."
+authors:
+  - name: "The Onomaverse Team"
+version: "v2026.10"
+date-released: "2026-10-18"
+doi: "10.5281/zenodo.20797446"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20797446"
+    description: "Concept DOI — always resolves to the latest version"
+license: CC-BY-4.0
+url: "https://onomaverse.com/datasets"
+repository-code: "https://github.com/onomaverse/datasets"
+keywords:
+  - names
+  - onomastics
+  - name frequency
+  - transliteration
+  - gender inference
+  - genealogy

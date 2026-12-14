@@ -1,0 +1,36 @@
+{
+  "title": "Onomaverse Names Datasets",
+  "upload_type": "dataset",
+  "description": "<p>Open datasets of relative given-name and surname frequencies, multilingual transliterations, gender inference, a name-equivalence graph, and name-day calendars across 103 countries and 94 languages.</p><p>Frequencies are published as shares and ranks, never as head counts: the underlying records are coverage-limited estimates, not a census.</p><p>Full documentation and per-dataset pages: <a href=\"https://onomaverse.com/datasets\">https://onomaverse.com/datasets</a></p><p>Licensed CC BY 4.0. A link back to <a href=\"https://onomaverse.com/datasets\">https://onomaverse.com/datasets</a> satisfies the attribution requirement.</p>",
+  "access_right": "open",
+  "license": {
+    "id": "CC-BY-4.0"
+  },
+  "creators": [
+    {
+      "name": "The Onomaverse Team"
+    }
+  ],
+  "keywords": [
+    "names",
+    "onomastics",
+    "name frequency",
+    "transliteration",
+    "gender inference",
+    "name equivalence",
+    "name days",
+    "genealogy"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "identifier": "https://onomaverse.com/datasets"
+    },
+    {
+      "relation": "isPartOf",
+      "scheme": "url",
+      "identifier": "https://onomaverse.com"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# Target Concepts for Root Generation
+# One concept ID per line
+# Format: CONCEPT_ID  # optional comment
+
+# Example target basic roots for kawaba:
+
+    2-100  # person
+    2-930  # 3rd person
+        
+    4-110  # body
+    4-740  # live
+    4-750  # die
+
+    9-110  # do
+    9-260  # break
+    
+    10-110 # move
+    10-480 # come
+    
+    11-110 # have
+    11-180 # thing
+      
+    12-10  # after 
+    12-30  # down 
+    12-40  # before 
+    12-50  # inside 
+    12-80  # up 
+    12-110 # place
+    12-360 # side
+    12-430 # near
+    12-440 # far
+    12-550 # big
+    12-920 # like
+     
+    13-140 # all
+    13-150 # many
+    13-160 # more
+    13-170 # few
+    13-181 # some
+    
+    14-110 # time
+    
+    15-410 # hear
+    15-510 # see
+    15-710 # touch
+    15-720 # feel
+    
+    16-620 # want
+    16-660 # true
+    16-710 # good
+    16-720 # bad
+    
+    17-130 # think
+    17-170 # know
+    17-420 # cause
+    17-450 # need
+    17-480 # try
+    
+    18-260 # word
