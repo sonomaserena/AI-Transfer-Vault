@@ -1,0 +1,65 @@
+name: Extract transfer ZIPs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.[zZ][iI][pP]'
+      - '.github/workflows/extract-zips.yml'
+      - '.github/scripts/extract_zips.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vault-zip-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Require private repository
+        env:
+          PRIVATE_REPO: ${{ github.event.repository.private }}
+        run: |
+          if [ "$PRIVATE_REPO" != "true" ]; then
+            echo "::error::Vault must be private before ZIP extraction. Change visibility in Settings, then run this workflow manually."
+            exit 1
+          fi
+      - name: Checkout latest main
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Extract and stage exact file bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/extract_zips.py
+          # Write raw blobs to the index without interpreting archived
+          # .gitattributes, LFS rules, or ignore files.
+          python3 - <<'PY'
+          import subprocess
+          paths = subprocess.check_output(
+              ["git", "ls-files", "--others", "-z", "--", "extracted/"]
+          ).split(b"\0")
+          records = []
+          for path in filter(None, paths):
+              sha = subprocess.check_output(
+                  [b"git", b"hash-object", b"-w", b"--no-filters", b"--", path]
+              ).strip()
+              records.append(b"100644 " + sha + b"\t" + path + b"\0")
+          if records:
+              subprocess.run(["git", "update-index", "-z", "--index-info"],
+                             input=b"".join(records), check=True)
+          PY
+          if git diff --cached --quiet; then
+            echo "No new files to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -c core.hooksPath=/dev/null commit -m "vault: extract uploaded ZIP archives"
+          git push origin HEAD:main
