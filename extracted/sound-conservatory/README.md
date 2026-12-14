@@ -7,7 +7,7 @@ Source: Master Sound Source Directory, 2026-12-13. Contains all 60 primary sourc
 | ID | Source | Transfer status |
 | --- | --- | --- |
 | AUD-001 | [Birdwatch](<https://github.com/kgkgzrtk/birdwatch>) | Indexed; acquisition pending review |
-| AUD-002 | [BirdScape](<https://github.com/weecology/BirdScape>) | Indexed; acquisition pending review |
+| AUD-002 | [BirdScape](<https://github.com/weecology/BirdScape>) | [Imported snapshot](BirdScape); 11 matching blobs, MIT license retained |
 | AUD-003 | [Free SFX Library](<https://github.com/Robj1925/free-sfx-library>) | External; reported upstream repository size 1.6 GB; selective review |
 | AUD-004 | [FoleyKit](<https://github.com/rudqlsdla/foleykit>) | Existing verified snapshot: [foleykit](../foleykit) |
 | AUD-005 | [PlinkFX](<https://github.com/maximilianfeix/plinkfx>) | Indexed; acquisition pending review |
