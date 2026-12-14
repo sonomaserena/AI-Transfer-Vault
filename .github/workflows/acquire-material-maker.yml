@@ -1,0 +1,57 @@
+name: Acquire Material Maker snapshot
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/acquire-material-maker.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: material-maker-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import pinned upstream Git tree without executing source
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=8ab66fa760e241a125cfcacf54a204778d349f51
+          expected=bc7fd96ed56bfacbf1baa01e5d7df0cf02b5cfec
+          dest=extracted/material-maker
+          manifest=extracted/material-maker.PROVENANCE.md
+          if git cat-file -e "HEAD:$dest" 2>/dev/null; then
+            test "$(git rev-parse "HEAD:$dest")" = "$expected"
+            test -f "$manifest"
+            echo "Exact snapshot already present."
+            exit 0
+          fi
+          test ! -e "$dest"
+          test ! -e "$manifest"
+          temp="$(mktemp -d)"
+          trap 'rm -rf "$temp"' EXIT
+          git -c core.hooksPath=/dev/null clone --depth 1 --no-tags --no-checkout --branch master https://github.com/RodZill4/material-maker.git "$temp/source"
+          if [ "$(git -C "$temp/source" rev-parse HEAD)" != "$src" ]; then
+            git -C "$temp/source" fetch --depth 1 origin "$src"
+          fi
+          test "$(git -C "$temp/source" rev-parse "$src^{tree}")" = "$expected"
+          git -C "$temp/source" show "$src:LICENSE.md" | grep -Fi 'Permission is hereby granted' >/dev/null
+          git -C "$temp/source" ls-tree -r -l "$src" | awk '$2 == "commit" || ($2 == "blob" && $4 >= 100000000) { bad=1 } END { exit bad }'
+          count="$(git -C "$temp/source" ls-tree -r --name-only "$src" | wc -l | tr -d ' ')"
+          test "$count" = 2948
+          git fetch --no-tags --depth=1 "$temp/source" "$src"
+          git read-tree --prefix="$dest/" "$src"
+          staged="$(git write-tree)"
+          test "$(git rev-parse "$staged:$dest")" = "$expected"
+          printf '%s\n' '# Material Maker — source provenance' '' '- Upstream: https://github.com/RodZill4/material-maker' '- Branch: master' "- Commit: $src" "- Exact Git tree: $expected" "- Tracked files: $count" '- License: MIT (upstream LICENSE.md preserved; bundled components may have separate terms)' '- Scope: complete pinned tracked source snapshot, including hidden files, documentation, examples, bundled binaries and tests; excludes upstream Git history, releases, and untracked files.' '- Verification: imported subtree Git hash equals the upstream tree hash. No upstream code was executed.' '' 'Catalog tags: procedural materials, texture synthesis, node graphs, shaders, PBR, game art, 3D, visual tooling.' > "$manifest"
+          git add -- "$manifest"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Acquire complete Material Maker source snapshot"
+          test "$(git rev-parse "HEAD:$dest")" = "$expected"
+          git push origin HEAD:main
+          echo "Verified exact tree $expected ($count tracked files)."
