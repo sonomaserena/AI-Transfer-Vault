@@ -1,0 +1,38 @@
+{
+  "archive_path": "reverse-engineering/upstream/magnus919/agent-skills/raleigh/tests/fixtures/gtfs.zip",
+  "archive_sha256": "86437ea791c4d92ab777785fc68c7639f4db02b5526f08bc212f5bc43aa924da",
+  "file_count": 6,
+  "expanded_bytes": 497,
+  "files": [
+    {
+      "path": "agency.txt",
+      "bytes": 102,
+      "sha256": "5b305c903d5d0de00dccaae9039561493e01b425f2bdce1788b060e4bf1f31cb"
+    },
+    {
+      "path": "calendar.txt",
+      "bytes": 125,
+      "sha256": "caf7a1eacdf1ab19929cb2022a8c19b7421192aab29c383fb4ba1c6944912339"
+    },
+    {
+      "path": "routes.txt",
+      "bytes": 72,
+      "sha256": "fda8dcf76c17276613e0dbd166d61fc47beda3e2975e07e8d6395f91442663ca"
+    },
+    {
+      "path": "stop_times.txt",
+      "bytes": 84,
+      "sha256": "e1a3a72445a9738589bf308424ada4dd0a274823896d66168ea460414722a830"
+    },
+    {
+      "path": "stops.txt",
+      "bytes": 60,
+      "sha256": "7093e0068fe92928512df1d241f473968109fce2ca2d38067d64c251a2d2c1f3"
+    },
+    {
+      "path": "trips.txt",
+      "bytes": 54,
+      "sha256": "85dd5965b537bc95dbe80b92448e068a3a090a27ee48dfe33a7e8af8d3ee94e5"
+    }
+  ]
+}
