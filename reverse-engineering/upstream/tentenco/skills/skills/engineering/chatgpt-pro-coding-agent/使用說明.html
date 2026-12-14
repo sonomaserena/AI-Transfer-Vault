@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT Pro Coding Agent — 使用說明</title>
+<style>
+:root{--bg:#07111d;--ink:#edf5ff;--muted:#b9c9db;--card:#0d2033;--line:#29415b;--accent:#69eac4;--code:#030914}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"PingFang TC",sans-serif}main{max-width:900px;margin:auto;padding:48px 24px 80px}h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1;margin:.2em 0}h2{margin-top:2.5em;color:var(--accent)}p,li{color:var(--muted)}.hero,.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}.flow{display:grid;gap:12px}.step{padding:16px}pre{background:var(--code);color:#d8e9f8;padding:18px;border-radius:12px;overflow:auto;white-space:pre-wrap}code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.warn{border-left:4px solid #ffcf70;padding-left:14px}</style>
+</head>
+<body><main>
+<section class="hero"><small>Agent Skill · Engineering</small><h1>ChatGPT Pro Coding Agent</h1><p>Codex 保持 repository owner、權限守門與獨立 QA；ChatGPT Pro 透過固定 Project 與 CodexPro MCP 提供深度工程分析或候選實作。</p></section>
+<h2>標準流程</h2><div class="flow"><div class="step"><strong>1. 建立 authority</strong><p>Codex 先讀 AGENTS、README、Git 狀態與測試，定義可觀察驗收條件。</p></div><div class="step"><strong>2. 固定 Project</strong><p>Camoufox 只開啟設定好的 ChatGPT Project，送出前驗證 Project URL、專用 composer、模型和 Send control。</p></div><div class="step"><strong>3. Send-once manifest</strong><p>建立 task ID 與 sentinel，seal packet；dispatch 後只可進入 SENT 或 UNKNOWN，不能因斷線重送。</p></div><div class="step"><strong>4. Pro 執行候選方案</strong><p>Pro 讀取明確 workspace、修改授權檔案、呼叫 show_changes，避免 commit、push、deploy、migration 和 secrets。</p></div><div class="step"><strong>5. Codex 獨立驗收</strong><p>只有最新 Assistant turn 含 sentinel 且 generation 停止才算 COMPLETED；本機測試與瀏覽器 QA 通過後才是 CODEX_VERIFIED。</p></div></div>
+<h2>使用 Prompt</h2><pre><code>請使用 chatgpt-pro-coding-agent。
+目標：在目前 workspace 實作 [功能]。
+只修改：[明確路徑]。
+驗收：[可觀察行為、測試與瀏覽器情境]。
+不要 commit、push、deploy、migration 或存取 secrets。
+請透過固定 ChatGPT Project 執行，最後由 Codex 獨立驗收。</code></pre>
+<h2>安裝與驗證</h2><pre><code>npx skills@latest add tentenco/skills
+cd skills/engineering/chatgpt-pro-coding-agent
+node --test tests/*.test.mjs
+node -e "import('./scripts/protocol.mjs').then(() =&gt; console.log('protocol loaded'))"</code></pre>
+<p class="warn">不得在 chat、檔案或截圖中暴露 connector URL、token、cookie 或登入資料。遇到登入、CAPTCHA、passkey 或 2FA 時，必須交由使用者在 headed Camoufox 視窗完成。</p>
+</main></body></html>

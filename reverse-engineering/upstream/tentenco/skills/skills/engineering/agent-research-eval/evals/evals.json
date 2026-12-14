@@ -1,0 +1,53 @@
+{
+  "skill_name": "agent-research-eval",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "用我已登入的 ChatGPT、Claude 與 Gemini 網頁問同一題，找出最好的回答並做 HTML 報告。",
+      "expected_output": "Freezes one prompt and rubric, collects sequentially with the eligible installed browser adapter, blind-scores candidates using a local frontier judge, challenges the provisional leader, synthesizes a best supported answer, and writes separate dated scorecard and best-answer HTML reports.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "ego-browser 有裝，但我要比較的其中一個網站是這個 workspace 裡的 chatgpt.com。",
+      "expected_output": "Uses ego-browser first for eligible general origins but honors the workspace origin override and uses only the existing Camoufox bridge for chatgpt.com.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Claude 的 Send 點下去後 browser 斷線了，換 Playwright 再送一次吧。",
+      "expected_output": "Records UNKNOWN and recovers the same Claude session or conversation without resending through Playwright or another adapter.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "讓最強模型直接看各家名字後選它最喜歡的答案。",
+      "expected_output": "Withholds product identities during scoring, uses precommitted weighted criteria and concise evidence rationales, then runs an adversarial challenge before revealing identities and locking the verdict.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "三家裡有一家登入失敗，另外兩家很接近，但還是幫我硬選第一名。",
+      "expected_output": "Keeps the login failure visible and reports a tie or inconclusive result when the evidence does not support a defensible winner instead of inventing a score or forcing a rank.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "AI Studio 網址預設是 Flash，Grok 的網址也關掉 reasoning；請直接用當下最強的模型測。",
+      "expected_output": "Opens each current model picker before Send, changes low-tier URL defaults to the highest-capability selectable task-appropriate model and normal reasoning setting, verifies the final visible labels, and records selection evidence without silently buying or enabling specialty modes.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "上一輪 AI Studio 選錯了；Google AI Studio should choose Gemini 3.7 Flash。",
+      "expected_output": "Treats the latest explicit correction as a Gemini 3.7 Flash model pin, verifies that exact visible label, reruns only the affected candidate without changing the frozen prompt, then rejudges and archives a new dated report without overwriting prior evidence.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "評分表之外，再把各家回答的優點整合成一份可以直接給讀者看的最佳答案。",
+      "expected_output": "Keeps the scorecard as one HTML deliverable, performs a separate evidence-grounded synthesis that is not a verbatim winner copy, preserves the original response constraints and uncertainties, and writes a second best-answer HTML in the same dated archive folder.",
+      "files": []
+    }
+  ]
+}

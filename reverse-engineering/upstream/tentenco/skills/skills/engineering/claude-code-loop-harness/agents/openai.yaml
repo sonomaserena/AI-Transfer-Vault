@@ -1,0 +1,7 @@
+interface:
+  display_name: "Claude Code Loop Harness"
+  short_description: "Build bounded loops and verified multi-agent workflows"
+  default_prompt: "Use $claude-code-loop-harness to route this task to the smallest suitable Claude Code primitive, freeze acceptance checks and budgets, pilot it, independently verify the result, and archive a run receipt before any consequential action."
+
+policy:
+  allow_implicit_invocation: true

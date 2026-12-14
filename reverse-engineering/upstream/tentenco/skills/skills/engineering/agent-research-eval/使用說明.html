@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Research Eval — 使用說明</title>
+<style>
+:root{--bg:#f6f3ec;--ink:#15201c;--muted:#5c6963;--card:#fff;--line:#d9ded9;--accent:#08785f;--code:#10231e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"PingFang TC",sans-serif}main{max-width:900px;margin:auto;padding:48px 24px 80px}h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1;margin:.2em 0}h2{margin-top:2.5em;color:var(--accent)}p,li{color:var(--muted)}.hero,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.n{color:var(--accent);font-weight:800}pre{background:var(--code);color:#ddf7ee;padding:18px;border-radius:12px;overflow:auto;white-space:pre-wrap}code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.warn{border-left:4px solid #d58118;padding-left:14px}</style>
+</head>
+<body><main>
+<section class="hero"><small>Agent Skill · Engineering</small><h1>Agent Research Eval</h1><p>把同一個問題送到多個已登入的 AI Web 產品，匿名收集答案，再由本機 frontier judge 做盲評、反方挑戰與獨立查證，最後輸出評分表與最佳整合答案兩份 HTML。</p></section>
+<h2>它解決什麼問題</h2><div class="grid"><div class="step"><span class="n">01</span><h3>公平收集</h3><p>凍結同一份 prompt、模型與工具規則，採 send-once 狀態避免重複提交。</p></div><div class="step"><span class="n">02</span><h3>盲評與挑戰</h3><p>先匿名評分，再讓 challenger 攻擊第一名，鎖分後才揭露供應商。</p></div><div class="step"><span class="n">03</span><h3>雙 HTML 歸檔</h3><p>一份完整 scorecard；另一份是根據已驗證證據重新寫成的最佳答案。</p></div></div>
+<h2>使用 Prompt</h2><pre><code>請使用 agent-research-eval。
+研究題目：[你的問題]
+候選產品：[ChatGPT、Claude、Grok、Google AI Studio]
+模型：未指定者使用目前方案可用的最高能力模型。
+請先凍結 rubric，再依序收集；完成盲評與 challenger 後，輸出評分表 HTML 與最佳答案 HTML。</code></pre>
+<h2>運作流程</h2><ol><li>讀取 workspace 規則，凍結問題、候選產品、模型選擇和評分表。</li><li>依 ego-browser → agent-browser → 合格專用 adapter/CDP → Playwright 的順序路由；workspace 的 origin 規則優先。</li><li>逐一驗證模型與 composer，只送出一次；不確定是否送出時進入 UNKNOWN 並恢復原 conversation。</li><li>將完成答案隨機匿名，本機 judge 獨立評分，challenger 攻擊領先者。</li><li>獨立查證關鍵事實，重新整合出直接回答使用者問題的最佳答案。</li><li>以 renderer 產生兩份自包含、無遠端 script 的 HTML。</li></ol>
+<h2>安裝與驗證</h2><pre><code>npx skills@latest add tentenco/skills
+cd skills/engineering/agent-research-eval
+node --test tests/*.test.mjs
+node scripts/render-report.mjs --help</code></pre>
+<p class="warn">這個 skill 使用使用者既有登入狀態，但不會要求或保存密碼、cookies、passkey、CAPTCHA、驗證碼或 connector token，也不會繞過方案額度。</p>
+</main></body></html>

@@ -1,0 +1,185 @@
+{
+ "_source": "Calibrated on the 50 highest-ranked aman.com/stories articles (crawled 2026-08-13). Bands are the p10-p90 range of PER-ARTICLE measurements; medians are the target.",
+ "longform": {
+  "sentence_len": {
+   "mean": [
+    16.68,
+    27.22
+   ],
+   "median": [
+    15.0,
+    24
+   ],
+   "sd_min": 6.0,
+   "p90_max": 40
+  },
+  "bands": {
+   "pct_le5": [
+    0.0,
+    11.11
+   ],
+   "pct_le8": [
+    0.0,
+    19.23
+   ],
+   "pct_ge30": [
+    8.0,
+    38.89
+   ],
+   "pct_ge40": [
+    0.0,
+    13.89
+   ]
+  },
+  "fronted_adverbial_pct": [
+   10.2,
+   28.57
+  ],
+  "per_1000w": {
+   "ly_adverbs": [
+    4.08,
+    12.65
+   ],
+   "passive": [
+    1.35,
+    7.79
+   ],
+   "dashes": [
+    0.0,
+    8.3
+   ],
+   "semicolon": [
+    0.0,
+    2.99
+   ]
+  },
+  "paragraph_words": [
+   47.17,
+   74.39
+  ],
+  "article_words": [
+   416,
+   1373
+  ],
+  "max_exclamations_per_1000w": 0.0,
+  "max_questions_per_1000w": 0.75,
+  "max_consecutive_same_opener_pct": 6.45,
+  "type_token_ratio_min": 0.46
+ },
+ "card": {
+  "sentence_len": {
+   "mean": [
+    20.29,
+    27.5
+   ],
+   "median": [
+    19,
+    27.5
+   ],
+   "sd_min": 6.0,
+   "p90_max": 42
+  },
+  "bands": {
+   "pct_le5": [
+    0.0,
+    3.03
+   ],
+   "pct_le8": [
+    0.0,
+    9.09
+   ],
+   "pct_ge30": [
+    11.11,
+    43.48
+   ],
+   "pct_ge40": [
+    0.0,
+    22.73
+   ]
+  },
+  "fronted_adverbial_pct": [
+   6.06,
+   33.33
+  ],
+  "per_1000w": {
+   "ly_adverbs": [
+    4.65,
+    12.99
+   ],
+   "passive": [
+    1.21,
+    10.53
+   ],
+   "dashes": [
+    0.0,
+    9.92
+   ],
+   "semicolon": [
+    0.0,
+    1.88
+   ]
+  },
+  "paragraph_words": [
+   29.41,
+   62.71
+  ],
+  "max_exclamations_per_1000w": 0.0,
+  "max_questions_per_1000w": 0.0,
+  "max_consecutive_same_opener_pct": 6.67,
+  "type_token_ratio_min": 0.51
+ },
+ "corpus_medians": {
+  "longform": {
+   "words": 809.5,
+   "n_sent": 36.0,
+   "n_par": 13.5,
+   "par_w": 59.91,
+   "sent_mean": 20.71,
+   "sent_median": 19.75,
+   "sent_sd": 9.91,
+   "p90": 33.5,
+   "pct_le5": 2.36,
+   "pct_le8": 10.14,
+   "pct_ge30": 20.98,
+   "pct_ge40": 4.17,
+   "fronted": 18.69,
+   "con_open": 3.92,
+   "ly": 7.98,
+   "passive": 4.68,
+   "dash": 3.63,
+   "semi": 0.0,
+   "excl": 0.0,
+   "quest": 0.0,
+   "ttr": 0.52
+  },
+  "card": {
+   "words": 625,
+   "n_sent": 25,
+   "n_par": 15,
+   "par_w": 45.9,
+   "sent_mean": 25.35,
+   "sent_median": 24.0,
+   "sent_sd": 9.37,
+   "p90": 36,
+   "pct_le5": 0.0,
+   "pct_le8": 1.89,
+   "pct_ge30": 28.57,
+   "pct_ge40": 7.89,
+   "fronted": 20.31,
+   "con_open": 2.94,
+   "ly": 8.26,
+   "passive": 5.18,
+   "dash": 3.95,
+   "semi": 0.0,
+   "excl": 0.0,
+   "quest": 0.0,
+   "ttr": 0.57
+  }
+ },
+ "hard_rules": {
+  "exclamation_marks": "zero in all 50 articles (prose and cards)",
+  "questions_in_card_copy": "zero in 21,561 words of card copy",
+  "dash_style": "spaced en dash ( \u2013 ), not em dash: 86 vs 7 in prose, 102 vs 2 in cards",
+  "apostrophes": "curly (\u2019) throughout"
+ }
+}

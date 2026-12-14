@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Research Eval"
+  short_description: "Judge AI answers and build scorecard plus best-answer HTML"
+  default_prompt: "Use $agent-research-eval to ask this question across my configured AI web products, run a local frontier-model evaluation, synthesize the best supported answer, and archive separate scorecard and best-answer HTML reports."
+
+policy:
+  allow_implicit_invocation: true

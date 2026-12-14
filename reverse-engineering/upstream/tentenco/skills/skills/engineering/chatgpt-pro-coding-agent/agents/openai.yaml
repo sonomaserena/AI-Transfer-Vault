@@ -1,0 +1,7 @@
+interface:
+  display_name: "ChatGPT Pro Coding Agent"
+  short_description: "Verified Pro coding through Camoufox and MCP"
+  default_prompt: "Use $chatgpt-pro-coding-agent to delegate this coding task through the fixed ChatGPT Project and independently verify the result."
+
+policy:
+  allow_implicit_invocation: true

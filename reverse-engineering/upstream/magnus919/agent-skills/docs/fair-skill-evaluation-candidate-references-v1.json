@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "cases": {
+    "embedded-loan-recovery": {
+      "references/embedded-business-agent.md": "f114c4c0c8cd19d4d46a16c5e6c3b73399042596214dce83633f5d3d3925e9fb"
+    },
+    "non-chat-proposal": {
+      "references/application-proposals.md": "9b113c94594d8af0822cd648f39898ad379c59ee12433c394f2c0e0c526ed867"
+    },
+    "policy-translation-fidelity": {
+      "references/executable-business-policy.md": "124aae33a4ec0392578b4b6ddebcda313bd0f341862edcbe82a9455556aabb77"
+    },
+    "stakeholder-map": {
+      "references/stakeholder-mapping.md": "acb3879ad1a72295d2f4adab66568c3da4dcdd1975e4eb7eb31a0d8e88f82371",
+      "references/power-dynamics.md": "acb0f6cd87decf412de04fde7c3ab2b035fa091c5e0b1a52f5f509860652f8c5",
+      "references/conflict-resolution.md": "62f4e9b531abc9fe20b85c7b363cb3c354fa4e9916635a3f487d0386c51d190d"
+    },
+    "fire-report-arcgis-first": {
+      "references/fire-reports-reference.md": "c17f075d19b86a8c76c9e3bb844d637ef3a45737857777d7e1edc9f37d4bb1b6"
+    },
+    "selective-judge-confident-unsupported": {
+      "references/decision-qualification-probes.md": "872229d45409080f1c7cd5b1afdd4a1cd73bbc2f78ea0a201d3e77954aa01e38",
+      "references/evaluation-and-calibration.md": "9d5b6a078d99f37237603dc00b2e38497fc8fce910661aba00b735818e0d8270",
+      "references/selective-judgment.md": "8f13b75f562084c44f9d7b733ee4416ea749f955912add7e206847881b86eac8"
+    }
+  }
+}

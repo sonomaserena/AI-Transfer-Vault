@@ -1,0 +1,1755 @@
+{
+  "name": "magnus-agent-skills",
+  "owner": {
+    "name": "Magnus Hedemark"
+  },
+  "description": "AI agent skills — reusable workflows, protocols, and knowledge packs for agentic systems.",
+  "plugins": [
+    {
+      "name": "actuarial-risk-modeling",
+      "source": "./",
+      "skills": [
+        "./actuarial-risk-modeling"
+      ],
+      "strict": false,
+      "description": "Use when analyzing, selecting, validating, or communicating models for insurance, actuarial, financial-risk, or other consequential uncertain outcomes. Covers regression, generalized linear models, frequency-severity, panel and longitudinal data, survival, time series, credibility, reserving, tail risk, calibration, and model governance. Do not use for generic software forecasting, ordinary SaaS financial models, or credentialed actuarial, investment, legal, or regulatory advice without the relevant specialist review."
+    },
+    {
+      "name": "adr-authoring",
+      "source": "./",
+      "skills": [
+        "./adr-authoring"
+      ],
+      "strict": false,
+      "description": "Write, review, and maintain architecture decision records with clear context, alternatives, consequences, confirmation links, and lifecycle governance. Use when a consequential technical decision or its enforceable architectural constraint must remain understandable. Do not use for system-wide evolutionary architecture design, general observability, or operating a named test or CI tool."
+    },
+    {
+      "name": "agent-council",
+      "source": "./",
+      "skills": [
+        "./agent-council"
+      ],
+      "strict": false,
+      "description": "Run a structured multi-agent debate by spawning a panel of expert agents on any question, with convergence-aware iteration and typed synthesis output via the `agent-council` CLI. Use when a decision has genuine tradeoffs, high stakes, or hidden assumptions worth adversarial collaboration, or when confidence diagnostics matter more than a single recommendation. Compatible with any AI agent harness that supports agentskills.io skills (Claude Code, Cursor, Hermes Agent, OpenHands, etc.). Do not use for simple factual lookups, tasks with a clear correct answer, routine single-perspective work, or code execution and tool orchestration beyond debate."
+    },
+    {
+      "name": "agent-evals-and-observability",
+      "source": "./",
+      "skills": [
+        "./agent-evals-and-observability"
+      ],
+      "strict": false,
+      "description": "Design, run, review, or release framework- and vendor-neutral evaluations and observability for AI agents. Use when defining agent evals, datasets, graders, trajectory review, monitor independence, oversight quality, regression analysis, release gates, production traces, or privacy-aware telemetry. Covers task and trajectory contracts, statistical comparisons, and incident-to-case learning; route framework implementation to pydanticai or langgraph when needed. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "agent-production-operations",
+      "source": "./",
+      "skills": [
+        "./agent-production-operations"
+      ],
+      "strict": false,
+      "description": "Operate an evaluated agent with tools and authority in production through a runtime control plane covering versioning, staged rollout, fallback, cost and latency budgets, tool health, human escalation, disablement, and trace-to-eval feedback. Do not use for building agents, designing evals, or general release, SRE, security, or platform engineering — those methods stay with their specialist skills."
+    },
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "skills": [
+        "./agent-skills"
+      ],
+      "strict": false,
+      "description": "Use this skill when creating, reviewing, or editing Agent Skills-format skills, or when implementing skill discovery and loading in an agent client. It covers directory structure, SKILL.md metadata, progressive disclosure, evals, and repository conventions. Do not use this skill for general software work that does not involve the Agent Skills format or lifecycle."
+    },
+    {
+      "name": "agile",
+      "source": "./",
+      "skills": [
+        "./agile"
+      ],
+      "strict": false,
+      "description": "Guide Agile software delivery, coaching, team adoption, and recovery. Apply the Agile Manifesto and principles to charter teams, choose Scrum or another delivery approach such as Lean, Kanban, Shape Up, or Extreme Programming, slice and order work, plan iterations and releases, forecast with evidence, facilitate reviews and retrospectives, and improve engineering feedback loops. Use for Agile transformations, stuck teams, and cross-team delivery friction, AI-assisted delivery, and human-led product pods. Do not use for dedicated Kanban system design, Shape Up pitches, BMad agent workflows, or project governance alone."
+    },
+    {
+      "name": "ai-governance",
+      "source": "./",
+      "skills": [
+        "./ai-governance"
+      ],
+      "strict": false,
+      "description": "Design and operate AI governance: principles, decision rights, risk tiers, lifecycle gates, fairness, transparency, privacy, security, compliance mapping, maturity and board reporting across SaaS, API, self-hosted and agentic systems. Use to admit, update or retire Agent Skills, MCP servers and A2A capabilities; approve an agent for production actions; or decide earned-autonomy promotion, reduction or revocation. Cover GxP, ALCOA+, data integrity, electronic records, assurance and QMS interfaces for life sciences. Do not use for legal interpretation (legal-strategy), data-platform mechanics (data-architect/data-engineering), security implementation (secure-software-engineering), skill package inspection (agent-skills), or executing runtime changes (agent-production-operations)."
+    },
+    {
+      "name": "ai-operating-economics",
+      "source": "./",
+      "skills": [
+        "./ai-operating-economics"
+      ],
+      "strict": false,
+      "description": "Use when deciding whether an AI-enabled workflow should be adopted, scaled, constrained, redesigned, or retired, and the decision must connect business outcomes, worker or user effects, quality guardrails, full operating cost, telemetry, uncertainty, and accountable governance. Do not use for a standalone financial model, infrastructure cost calculation, agent evaluation design, runtime operations, or general AI governance; route those details to the neighboring specialist skills."
+    },
+    {
+      "name": "amazon-memo",
+      "source": "./",
+      "skills": [
+        "./amazon-memo"
+      ],
+      "strict": false,
+      "description": "Create, adapt, or revise Amazon-style narrative decision memos, six-pagers, PR/FAQs, and short decision briefs, including reading meetings and async review. Use for choosing the right memo form, evidence-led reasoning, and revising mechanical AI prose for human readers. Do not use for general copywriting, document rendering, or replacing incident reports and technical design records."
+    },
+    {
+      "name": "analog-occultism",
+      "source": "./",
+      "skills": [
+        "./analog-occultism"
+      ],
+      "strict": false,
+      "description": "Use this skill to create subject-neutral images and videos in an analog occultism / industrial CRT noir aesthetic: near-monochrome archival technical atmosphere, severe low-key lighting, tactile signal degradation, industrial geometry, and quiet unresolved tension. Use for portraits, products, environments, interfaces, diagrams, abstract forms, stills, and motion. Do not use for colorful cyberpunk, vaporwave, glossy advertising, conventional horror, or clean digital renders."
+    },
+    {
+      "name": "anydoc",
+      "source": "./",
+      "skills": [
+        "./anydoc"
+      ],
+      "strict": false,
+      "description": "Convert Word (.doc/.docx/.docm), PowerPoint (.ppt/.pps/.pot/.pptx/.pptm/.ppsx/.ppsm), Excel (.xls/.xlsx/.xlsm/.xlsb), OpenDocument (.odt/.ods/.odp), RTF, EPUB, CSV, and PDF documents to clean GitHub-Flavored Markdown locally with the Any Doc CLI (npx -y @firecrawl/anydoc@0.2.4): headings, GFM tables, slide structure, and footnotes in one pass. Use when a task needs the contents of an office document, spreadsheet, presentation, ebook, or PDF you cannot read directly. Do not use for generating, editing, or validating documents (use documents), for ebook packaging (use epub). For scanned or image-only PDFs, use hosted OCR only when the user explicitly authorizes whole-document upload; otherwise route to local OCR tooling."
+    },
+    {
+      "name": "api-design-and-evolution",
+      "source": "./",
+      "skills": [
+        "./api-design-and-evolution"
+      ],
+      "strict": false,
+      "description": "Design, govern, document, review, and evolve consumer-facing APIs and event interfaces. Use when choosing REST/HTTP, GraphQL, RPC, events, webhooks, or streaming; writing OpenAPI or AsyncAPI contracts; assessing an API landscape, ownership, duplication, lifecycle, discoverability, retirement, gateways, service meshes, north-south or east-west traffic, routing, policy, observability, or failure boundaries; defining schemas, pagination, mutations, errors, idempotency, or compatibility; or planning versioning, deprecation, and migration. Do not use for product discovery, platform operations, full security assessment, ADR authoring, or delivery gates; route those to the neighboring specialist skills."
+    },
+    {
+      "name": "artifact-pyramids",
+      "source": "./",
+      "skills": [
+        "./artifact-pyramids"
+      ],
+      "strict": false,
+      "description": "Organize durable agent research outputs as summaries, analysis, and evidence dossiers. Use when producing multi-layer research artifacts or coordinating research handoffs. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "ascii-city-engine",
+      "source": "./",
+      "skills": [
+        "./ascii-city-engine"
+      ],
+      "strict": false,
+      "description": "Build portable, first-person colored ASCII city engines and small GIS-derived city packs. Use when designing terrain-following walking, raycast character rendering, city-provider schemas, or reproducible public-GIS ingestion. Do not use for conventional 3D/WebGL games, multi-level interiors, general GIS analysis, or committing full-resolution GIS archives."
+    },
+    {
+      "name": "autogen",
+      "source": "./",
+      "skills": [
+        "./autogen"
+      ],
+      "strict": false,
+      "description": "Build conversational multi-agent systems with Microsoft AutoGen. AssistantAgent, UserProxyAgent, GroupChat, code execution, nested chats, cancellation tokens, tool integration, and MCP support. Use when building conversation-driven multi-agent systems or comparing agent frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "backend-engineering",
+      "source": "./",
+      "skills": [
+        "./backend-engineering"
+      ],
+      "strict": false,
+      "description": "Design and implement backend services and APIs — REST, gRPC, GraphQL, event-driven handlers, transaction boundaries, outbox/inbox delivery, migration coexistence, database access, integration, error handling, and service-level testing. Use for application/domain/infrastructure implementation decisions. Language and framework agnostic. Do not use for frontend, data engineering, platform provisioning, API contract ownership, service decomposition strategy, or cross-system migration planning."
+    },
+    {
+      "name": "binary-analysis",
+      "source": "./",
+      "skills": [
+        "./binary-analysis"
+      ],
+      "strict": false,
+      "description": "Plan static inspection of unknown binary files with a deterministic CLI whose Ghidra operations are currently unimplemented and fail closed. Use when you need to inspect a PE, ELF, or Mach-O file — triage suspicious binaries, map imported APIs, decompile functions, trace call paths, or produce structured evidence reports. Do not use for runtime analysis (debugging, dynamic tracing, sandbox execution), for modifying or patching binaries, or for binaries you already know everything about. The skill owns planning, hypothesis formation, and evidence synthesis; the CLI owns all deterministic operations."
+    },
+    {
+      "name": "bmad",
+      "source": "./",
+      "skills": [
+        "./bmad"
+      ],
+      "strict": false,
+      "description": "Use this skill to run BMad (Breakthrough Method of Agile AI-Driven Development) as a harness-agnostic control-plane protocol that turns human intent into bounded, inspectable, resumable agent work. Compress intent into a five-field contract (Why, Capabilities, Constraints, Non-goals, Success signal); classify work as direct/bounded/initiative and route to the smallest safe path; carry decisions in durable artifacts; review as triage; route failure to the layer where ambiguity entered; and gate autonomy on observable acceptance with machine-readable status (draft/ready-for-dev/in-progress/in-review/done/blocked). Use when a change request, feature, delegated build, or multi-agent epic needs intent capture, bounded implementation, review, and resumability in any agent harness. Do not use for validating whether a problem is real (product-discovery), shaping bets before planning (product-shaping), formal spec/gate pipelines (spec-driven-development), or the issue-to-PR delivery flow (neckbeard)."
+    },
+    {
+      "name": "brand-designer",
+      "source": "./",
+      "skills": [
+        "./brand-designer"
+      ],
+      "strict": false,
+      "description": "Create comprehensive brand identity documentation for any brand. Guides you through documenting strategy, visual identity (logo, color, typography, imagery), voice and tone, customer-centered messaging handoffs, application guidelines, governance, and asset inventory. Produces markdown specs, compiled brand books, and brand-compliant images via reference-image-aware generation. Use when you need to capture a brand's identity in structured, durable form — for vault storage, agency handoff, or press kit distribution. Do not use for market positioning decisions or conversion experiments; use go-to-market. Route interaction behavior to product-design-and-ux."
+    },
+    {
+      "name": "c4-diagramming",
+      "source": "./",
+      "skills": [
+        "./c4-diagramming"
+      ],
+      "strict": false,
+      "description": "Create and review C4 software-architecture diagrams using Mermaid or Structurizr. Use when teams need a communication-ready system context, container, component, or code-level view, including audience, narrative, hierarchy, labels, legends, accessibility, and uncertainty. Do not use for Mermaid syntax/rendering work without C4 modeling, architecture decisions, or full accessibility conformance reviews."
+    },
+    {
+      "name": "camera-hacking",
+      "source": "./",
+      "skills": [
+        "./camera-hacking"
+      ],
+      "strict": false,
+      "description": "Investigate, reverse-engineer, develop, and validate digital-camera modifications and interoperability, including custom firmware, hidden settings, camera control protocols, feature unlocks, and model-specific recovery. Use for feasibility research, offline analysis, controlled experiments, and explicitly authorized installation on photographic, cinema, and action cameras across manufacturers, especially Fujifilm X and Ricoh GR. Do not use for ordinary photography advice, routine vendor firmware updates, media editing, or unauthorized camera access."
+    },
+    {
+      "name": "capacity-and-cost-engineering",
+      "source": "./",
+      "skills": [
+        "./capacity-and-cost-engineering"
+      ],
+      "strict": false,
+      "description": "Model technical capacity, unit cost, and budget constraints connected to demand, performance, and reliability decisions. Use when projecting capacity from growth forecasts, sizing for peak events, designing cost-aware scaling policies, defining budget thresholds or quota/rate-limit enforcement, running or planning load/soak tests as capacity evidence, resolving SLO-cost tradeoffs, or modeling multi-tenant demand distributions, hot-tenant skew, pooled or siloed headroom, fairness evidence, and tenant-variable unit cost. Do NOT use for financial P&L statements, fundraising scenarios, or SaaS metrics (route to financial-modeling); for infrastructure implementation or cloud-resource provisioning (route to platform-engineering); or for generic cloud-cost tips and universal utilization targets — this skill does not prescribe fixed savings rates or one-size-fits-all thresholds."
+    },
+    {
+      "name": "chief-of-staff-methodology",
+      "source": "./",
+      "skills": [
+        "./chief-of-staff-methodology"
+      ],
+      "strict": false,
+      "description": "Prepare accountable executive decisions, decision support, briefings, information triage, calendar choices, and institutional memory. Use for chief of staff or CoS, executive operations, founder operations, operating rhythm, strategic attention, executive office, board materials, organizational sensing, team health, leadership transitions, gatekeeping, decision memos, executive briefing, strategic time, attention allocation, calendar triage, or meeting audits for a solo operator or organization. Do not use for generic personal assistance, employee surveillance, inferred commitments, automatic task mutation, meeting facilitation, org structure design, or business operating-process design; route to the owning specialist."
+    },
+    {
+      "name": "cli-builder",
+      "source": "./",
+      "skills": [
+        "./cli-builder"
+      ],
+      "strict": false,
+      "description": "Build or refactor agent-facing CLI tools with non-interactive commands, stable --help and --json contracts, idempotent operations, and --dry-run previews. Use for CLI design, agent-friction refactors, output/exit-code debugging, or automation safety. Do not use for GUI/TUI design, conversational tools, MCP server design, or general API architecture; use api-design-and-evolution for the latter."
+    },
+    {
+      "name": "cncf-landscape",
+      "source": "./",
+      "skills": [
+        "./cncf-landscape"
+      ],
+      "strict": false,
+      "description": "Use this skill when discovering and comparing cloud-native technologies from the CNCF Landscape for an architecture or engineering decision. Query the live public Landscape API, filter candidates by capability, category, maturity, license, and repository signals, then produce an evidence-backed shortlist with trade-offs, unknowns, and validation steps. Do not use it as a substitute for project documentation, production-readiness testing, legal review, or general architecture methodology."
+    },
+    {
+      "name": "code-review",
+      "source": "./",
+      "skills": [
+        "./code-review"
+      ],
+      "strict": false,
+      "description": "Review a code change for correctness, security, maintainability, and test adequacy, and reach a defensible verdict. Use when reviewing a pull request, diff, patch, or AI-generated change; when scoping an oversized review into reviewable units; when writing or triaging review comments; when assigning reviewers or setting review policy; or when investigating why a defect escaped review. Covers change sizing and attention budgets, risk-tiered checklists, severity-labeled comments, verdict and residual-risk records, review metrics that resist gaming, and the measured limits of checklists and AI reviewers. Do not use for implementing the requested change, root-cause debugging of a failing test or incident (use systematic-debugging), security assessment of a whole system (use security-audit-methodology), designing new code securely (use secure-software-engineering), architecture review across systems (use software-architecture), or reverse-engineering an unfamiliar codebase (use software-architecture-analysis)."
+    },
+    {
+      "name": "color-management",
+      "source": "./",
+      "skills": [
+        "./color-management"
+      ],
+      "strict": false,
+      "description": "Manage color workflows with ICC profiles, working spaces, gamut mapping, and color science. Use when inspecting ICC profiles, converting between color spaces, checking gamut clipping, validating well-behaved working spaces, or troubleshooting color workflow issues with ImageMagick, ArgyllCMS, Exiftool, or LittleCMS. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "community-guides",
+      "source": "./",
+      "skills": [
+        "./community-guides"
+      ],
+      "strict": false,
+      "description": "Create, adapt, or revise practical community guides with locally grounded activities, participant worksheets, facilitator instructions, and maintenance plans. Use for neighborhood preparedness, mutual support, shared projects, and community learning programs. Do not use for travel guides, promotional brochures, standalone policies, simple document formatting, or live incident response."
+    },
+    {
+      "name": "conditional-customer-success",
+      "source": "./",
+      "skills": [
+        "./conditional-customer-success"
+      ],
+      "strict": false,
+      "description": "Guide recurring human-relationship practices — success plans, health evidence, renewal and expansion signals, QBRs, handoffs, escalation, and closed-loop Voice of Customer. Do not use this skill for products without accounts, renewals, QBRs, or a customer-success team, including some internal tools, pure transactional products without recurring relationships, and public services without account-based engagement. Load only when the product context includes a recurring human relationship; decline or route away otherwise."
+    },
+    {
+      "name": "confluence-cli",
+      "source": "./",
+      "skills": [
+        "./confluence-cli"
+      ],
+      "strict": false,
+      "description": "Interact with Atlassian Confluence from the terminal: list spaces, browse pages, view page content, search with CQL, and create pages. Use when the user mentions Confluence, a space key (e.g. DEV), or asks about documentation, wiki pages, space content, or knowledge base articles. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "constrained-optimization",
+      "source": "./",
+      "skills": [
+        "./constrained-optimization"
+      ],
+      "strict": false,
+      "description": "Define, compare, and audit constrained optimization decisions with explicit variables, units, hard and soft constraints, feasibility, Pareto tradeoffs, and honest solver evidence. Do not use for statistical modeling or ML fitting, which belong to data-scientist or ml-engineering, or for operating a named solver."
+    },
+    {
+      "name": "copy-editor",
+      "source": "./",
+      "skills": [
+        "./copy-editor"
+      ],
+      "strict": false,
+      "description": "Edit manuscripts, articles, reports, fiction, technical and scholarly text, and digital content for correctness, consistency, clarity, completeness, and faithful meaning. Use for grammar, usage, house style, style sheets, author queries, references, and coordinated copyediting passes. Do not use for developmental rewriting, translation, independent fact-checking, final-layout proofreading alone, or editorial production management."
+    },
+    {
+      "name": "crewai",
+      "source": "./",
+      "skills": [
+        "./crewai"
+      ],
+      "strict": false,
+      "description": "Build role-based multi-agent systems with CrewAI. Agents with Role/Goal/Backstory, task design, crew composition (sequential or hierarchical), tool integration, callbacks, and production deployment. Use when orchestrating multi-agent teams or comparing agent frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "crm",
+      "source": "./",
+      "skills": [
+        "./crm"
+      ],
+      "strict": false,
+      "description": "Operate HubSpot CRM from a terminal or agent: list and search contact records, view deal pipeline stages, and — with explicit confirmation — move deals between stages, backed by a bundled crm-cli script that is read-only by default and gates every stage change behind a --dry-run/--yes confirmation. Use when an agent needs to answer questions about contacts or deals, produce pipeline views, or apply a confirmed stage change. Do not use for building HubSpot apps or workflow automations (that is HubSpot app development), marketing/sequence automation, or other CRMs like Salesforce (that is their own tooling)."
+    },
+    {
+      "name": "crowdsec",
+      "source": "./",
+      "skills": [
+        "./crowdsec"
+      ],
+      "strict": false,
+      "description": "Deploy, configure, and operate CrowdSec Security Engine, cscli, remediation components, acquisition pipelines, and AppSec WAF. Use for Linux or Docker installation, detection-to-blocking design, incident review, and safe changes. Do not use for generic firewall, Kubernetes, or reverse-proxy design; route those to the named platform skill and use this skill for CrowdSec integration."
+    },
+    {
+      "name": "cryptpad",
+      "source": "./",
+      "skills": [
+        "./cryptpad"
+      ],
+      "strict": false,
+      "description": "Use CryptPad encrypted collaboration for integration, automation, and diagnosis with its browser integration API, instance discovery, document import/export, and session-key lifecycle. Use for CryptPad API feasibility, embedded editors, sharing, persistence, or self-hosted instance troubleshooting. Do not use for EncryptPad/OpenPGP, generic office-file conversion, or designing an unrelated collaboration service."
+    },
+    {
+      "name": "cyberpunk",
+      "source": "./",
+      "skills": [
+        "./cyberpunk"
+      ],
+      "strict": false,
+      "description": "Create or analyze settings, scenes, world operations, and image direction in the literary cyberpunk mode of William Gibson's Sprawl fiction: dense, accreted urban systems; uneven high technology; corporate power; mediated culture; and human-scale survival inside global networks. Use for Gibson-informed creative work, setting design, or visual briefs, not for generic neon cyberpunk, faithful continuation of named canon, or imitation of Gibson's prose."
+    },
+    {
+      "name": "daily-life-discovery",
+      "source": "./",
+      "skills": [
+        "./daily-life-discovery"
+      ],
+      "strict": false,
+      "description": "Guide a consent-based conversation that helps a person discover how an AI agent could improve their day-to-day life: routines, friction, attention, decisions, relationships, learning, and small experiments. Use when someone asks for a daily check-in, wants the agent to learn how they work, says \"grill me,\" wants a conversational journal, or asks what an AI could help with. Do not use for therapy, diagnosis, crisis support, covert monitoring, or product requirements interviews."
+    },
+    {
+      "name": "data-architect",
+      "source": "./",
+      "skills": [
+        "./data-architect"
+      ],
+      "strict": false,
+      "description": "Use this skill to assess, design, and evolve data architectures, including data platforms, data products, data mesh adoption, event-driven data flows, governance, modeling, and migration decisions. Load it when teams need workload-grounded tradeoffs, ownership and quality agreements, or a current-to-target data architecture. Do not use it for pipeline or platform operations, implementation details, interface contract semantics, SQL tuning, or statistical modeling; route those to data-engineering, platform-engineering, api-design-and-evolution, postgres, or data-scientist."
+    },
+    {
+      "name": "data-cleaning",
+      "source": "./",
+      "skills": [
+        "./data-cleaning"
+      ],
+      "strict": false,
+      "description": "Clean, profile, validate, reshape, and document messy tabular, text, JSON, and relational data through an evidence-first, reproducible workflow. Use when preparing data for analysis, reporting, modeling, ingestion, migration, or matching, including AI-suggested repair, entity-match review, score calibration limits, and reversible repair ledgers. Do not use for statistical modeling, dashboard design, or operating a named data platform; route those tasks to data-scientist, data-engineering, or the relevant tool skill."
+    },
+    {
+      "name": "data-engineering",
+      "source": "./",
+      "skills": [
+        "./data-engineering"
+      ],
+      "strict": false,
+      "description": "Design and operate data infrastructure — database operations (vector, relational, graph, time-series), ETL/ELT pipeline design (dbt patterns, incremental loading), SQL analytical patterns, data quality monitoring, schema migration, and storage infrastructure management, including model-assisted transformation contracts, deterministic acceptance, bounded retries, and sink reconciliation. Do not use for statistical analysis or ML model development."
+    },
+    {
+      "name": "data-scientist",
+      "source": "./",
+      "skills": [
+        "./data-scientist"
+      ],
+      "strict": false,
+      "description": "Use for PhD-level expertise in data science, statistics, and machine learning: rigorous statistical analysis, experimental design, causal inference, advanced modeling, research methodology, or data science project leadership. Load when the user asks about statistical methods, experimental design, model selection, A/B testing, hypothesis testing, power analysis, regression, causality, Bayesian analysis, or research methodology. For insurance, actuarial, claims, reserving, solvency, credibility, tail-risk, or financial-risk statistical modeling, use `actuarial-risk-modeling`; for deterministic operating and SaaS financial models, use `financial-modeling`. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "de-spin",
+      "source": "./",
+      "skills": [
+        "./de-spin"
+      ],
+      "strict": false,
+      "description": "Use when someone asks what is true, false, misleading, unsupported, unknown, or genuinely complicated in a persuasive message, article, pitch, advertisement, policy claim, or viral post. Analyze propaganda, spin, selective framing, urgency, social proof, deceptive marketing, and AI-generated persuasion by tracing claims to evidence and separating literal truth from implied conclusions. Do not use to read deception from demeanor, adjudicate intent, or replace broad domain research."
+    },
+    {
+      "name": "digital-twin",
+      "source": "./",
+      "skills": [
+        "./digital-twin"
+      ],
+      "strict": false,
+      "description": "Design, build, evaluate, govern, monitor, evolve, and retire digital twins and federated twin universes for software systems, engineering processes, agentic software factories, infrastructure, and cyber-physical operations. Use when a task involves digital-twin architecture, digital thread, simulation, predictive maintenance, twin health, agent authority, or dark-factory design. Do not use for ordinary observability dashboards, static dependency graphs, generic AI governance, or operating one named infrastructure tool without a twin-specific representation and feedback loop."
+    },
+    {
+      "name": "docker-compose",
+      "source": "./",
+      "skills": [
+        "./docker-compose"
+      ],
+      "strict": false,
+      "description": "Use Docker Compose to define, run, debug, and harden multi-container applications. Load for compose.yaml design, networking, volumes, secrets, profiles, overrides, watch mode, lifecycle operations, or troubleshooting. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "documents",
+      "source": "./",
+      "skills": [
+        "./documents"
+      ],
+      "strict": false,
+      "description": "Generate, inspect, validate, and fix PDF, Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) documents: turn structured content into render-ready artifacts, verify structural and output quality before delivery, and repair broken files. Use when a task involves creating, editing, converting, or validating office documents and PDFs. Do not use for ebook packaging (use epub), for images, video, or other media production, for API or code documentation, or for data pipelines (use data-engineering)."
+    },
+    {
+      "name": "dsm5",
+      "source": "./",
+      "skills": [
+        "./dsm5"
+      ],
+      "strict": false,
+      "description": "Assess and explain questions about mental health and neurocognitive conditions against DSM-5-TR diagnostic criteria, and guide evidence-based conversations for clinicians, patients, and family members. Use when someone asks about symptoms, possible conditions, differential diagnoses, diagnostic criteria, prevalence, specifiers, or wants to understand or explain a mental health or neurological condition in plain language. Do not use for formal diagnosis, treatment decisions, crisis intervention, legal or insurance determinations, or any situation that requires a licensed clinician's judgment."
+    },
+    {
+      "name": "dspy",
+      "source": "./",
+      "skills": [
+        "./dspy"
+      ],
+      "strict": false,
+      "description": "Optimize and build programmatic prompt systems with Stanford DSPy. Signatures, modules (Predict, ChainOfThought, ReAct), optimizer/teleprompter selection, compilation, caching, evaluation. Use when doing programmatic prompt optimization or building compiled prompt programs. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "electronics",
+      "source": "./",
+      "skills": [
+        "./electronics"
+      ],
+      "strict": false,
+      "description": "Design, review, prototype, measure, and troubleshoot electronic circuits using component evidence, worst-case calculations, interface contracts, and staged bench verification. Use for component selection, analog or digital building blocks, power and protection, sensor conditioning, schematic-to-wiring review, instrumented diagnosis, and I2C electrical integration. Do not use as a substitute for exact device documentation, ESP32 firmware operations, FPGA RTL development, named CAD-tool operation, or regulated design certification."
+    },
+    {
+      "name": "email",
+      "source": "./",
+      "skills": [
+        "./email"
+      ],
+      "strict": false,
+      "description": "Send and diagnose transactional email through Twilio SendGrid from a terminal or agent: send messages, check deliverability (bounces and spam reports), and verify Signed Event Webhook signatures (ECDSA P-256) — with a bundled email-cli script that is read-only by default and gates every send behind a --dry-run/--yes confirmation. Use when an agent needs to send a transactional email, triage bounces or spam complaints, or confirm an inbound SendGrid webhook is authentic. Do not use for marketing or bulk email campaigns (that is SendGrid Marketing Campaigns), building email template systems, or other email providers (that is their own tooling)."
+    },
+    {
+      "name": "enterprise-architecture",
+      "source": "./",
+      "skills": [
+        "./enterprise-architecture"
+      ],
+      "strict": false,
+      "description": "Design and evolve enterprise architectures by connecting business capabilities, value streams, applications, information, technology, operating models, and transition choices. Use when mapping an enterprise portfolio, comparing current and target states, sequencing transition architectures, or defining federated architecture decision rights and stakeholder communication. Do not use for system or solution design, API or data-platform design, organizational or talent design, product roadmaps, technology adoption, or corporate strategy; route those to the named specialist skills."
+    },
+    {
+      "name": "epub",
+      "source": "./",
+      "skills": [
+        "./epub"
+      ],
+      "strict": false,
+      "description": "Read, write, and edit EPUB2/EPUB3 ebooks as an EPUB file format expert. Extract text, metadata, structure, and knowledge from EPUB files for enrichment or memory. Create valid EPUBs from scratch. Validate against the EPUB specification. Use when the user mentions epub, ebook, EPUB file, ebook format, read epub, write epub, create ebook, extract from epub, epub to text, or ebook structure. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "esp32-development",
+      "source": "./",
+      "skills": [
+        "./esp32-development"
+      ],
+      "strict": false,
+      "description": "Build, configure, flash, test, debug, and recover firmware for ESP32-family boards, including ESP-Mosaico kit bring-up, ESP-IDF C/C++, Arduino/PlatformIO, MicroPython, CircuitPython, ESPHome, Zephyr, Rust, and NuttX. Use when identifying an ESP32 board, choosing a framework, wiring GPIO or peripheral buses, integrating sensors or actuators, diagnosing serial/boot/power/network failures, planning OTA and production security, or automating hardware tests and fault injection. Do not use as a substitute for the exact board schematic, SoC datasheet, or attached component datasheet."
+    },
+    {
+      "name": "ffmpeg",
+      "source": "./",
+      "skills": [
+        "./ffmpeg"
+      ],
+      "strict": false,
+      "description": "Use this skill for local FFmpeg/FFprobe media inspection, remuxing, transcoding, filtering, evidence-bounded video review, transcript-assisted editorial plans, edit decision lists, podcast/audio cleanup, rendering, and output acceptance. It emphasizes explicit stream selection, source preservation, build-aware commands, bounded evidence, and verified new outputs. Do not use it for libav API programming, opaque whole-video understanding, automatic publishing, rights clearance, DRM circumvention, professional broadcast/color certification, or HyperFrames-authored compositions; route those tasks to their owning capabilities."
+    },
+    {
+      "name": "financial-modeling",
+      "source": "./",
+      "skills": [
+        "./financial-modeling"
+      ],
+      "strict": false,
+      "description": "Build and review assumptions-led financial models, unit economics, pricing, fundraising scenarios, and SaaS operating metrics. Use when calculating CAC, LTV, payback, runway, ARR, churn, NDR, Rule of 40, or sales efficiency; when modeling revenue, costs, cash flow, outcome-linked partnerships, revenue-share fees, pricing, cap tables, or financing. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "fireflies",
+      "source": "./",
+      "skills": [
+        "./fireflies"
+      ],
+      "strict": false,
+      "description": "Query Fireflies.ai meeting transcripts, meeting notes, summaries, contacts, channels, AI meeting analytics, AskFred, audio uploads, and webhook signatures through its GraphQL API. Use when a user mentions Fireflies, Fireflies.ai, meeting transcripts or notes stored in Fireflies, AskFred, or Fireflies webhooks. Do not use for local audio transcription, calendar management, or meetings that are not Fireflies data."
+    },
+    {
+      "name": "flaresolverr",
+      "source": "./",
+      "skills": [
+        "./flaresolverr"
+      ],
+      "strict": false,
+      "description": "Use the minimal FlareSolverr wrapper for a one-off health check or browser-backed GET/POST when ordinary retrieval is blocked by Cloudflare or DDoS-GUARD. Choose flaresolverr-cli instead for named session lifecycle, cookie-only returns, dry-run planning, or the full operational command surface. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "flaresolverr-cli",
+      "source": "./",
+      "skills": [
+        "./flaresolverr-cli"
+      ],
+      "strict": false,
+      "description": "Use a small FlareSolverr JSON CLI for browser-backed GET and POST requests, readiness checks, and session lifecycle management when a site requires Cloudflare or DDoS-GUARD challenge handling. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "forgejo-cli",
+      "source": "./",
+      "skills": [
+        "./forgejo-cli"
+      ],
+      "strict": false,
+      "description": "Use when managing a Forgejo or Gitea server from the terminal: issues, pull requests, repositories, file contents, labels, milestones, releases, webhooks, user settings, or any /api/v1 endpoint through a safe generic API command. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "forward-deployed-engineering",
+      "source": "./",
+      "skills": [
+        "./forward-deployed-engineering"
+      ],
+      "strict": false,
+      "description": "Guide embedded technical engagements from ambiguous stakeholder need through discovery, framing, hypothesis, build, evaluation, deployment, adoption, measurement, and generalization while preserving evidence, decision rights, and field learning. Use when one accountable technical lead must carry continuity across customer or stakeholder discovery, implementation, production fit, adoption, and measurable outcomes. Do not use for a bounded repository change, product investment governance, ongoing reliability or platform ownership, an isolated specialist task, or advisory work that ends before implementation and adoption."
+    },
+    {
+      "name": "fpga-development",
+      "source": "./",
+      "skills": [
+        "./fpga-development"
+      ],
+      "strict": false,
+      "description": "Design, review, simulate, and verify FPGA logic using explicit RTL contracts, clock and reset models, CDC analysis, timing constraints, and reproducible implementation evidence. Use for synthesizable HDL, fixed-point arithmetic, handshakes, testbenches, resource tradeoffs, timing closure, and FPGA release or bring-up planning. Do not use for ordinary MCU firmware, generic circuit design, a substitute vendor-tool manual, or unsupported claims of hardware or timing signoff."
+    },
+    {
+      "name": "frontend-engineering",
+      "source": "./",
+      "skills": [
+        "./frontend-engineering"
+      ],
+      "strict": false,
+      "description": "Build and maintain web frontends — component architecture, state management, API integration, responsive layout, client-side performance, and frontend testing patterns. Framework agnostic, focused on web frontend implementation. Do not use for backend service implementation, data engineering, or platform infrastructure work."
+    },
+    {
+      "name": "gap-analysis",
+      "source": "./",
+      "skills": [
+        "./gap-analysis"
+      ],
+      "strict": false,
+      "description": "Analyze gaps by comparing a defined current state with a justified target state, characterizing causes and uncertainty, prioritizing actionable interventions, and producing traceable matrices, roadmaps, and decision records. Use for capability, process, compliance, readiness, maturity, operating-model, or research-evidence gaps. Do not use for a vague list of problems, a standalone root-cause analysis, a generic SWOT, or legal or audit certification advice without a governing standard and qualified owner."
+    },
+    {
+      "name": "genius-life",
+      "source": "./",
+      "skills": [
+        "./genius-life"
+      ],
+      "strict": false,
+      "description": "Guide a person in cultivating creativity in their own work and life: open conversational sessions on creative blocks, habits, environment, motivation, and resilience, or structured development of a concrete project or fledgling idea through a five-phase practice. Do not use for therapy or clinical support, general life coaching, product or stakeholder discovery, or as a study guide for a book."
+    },
+    {
+      "name": "ghost",
+      "source": "./",
+      "skills": [
+        "./ghost"
+      ],
+      "strict": false,
+      "description": "Manage Ghost CMS content over the Admin API — browse posts, pages, and tags, draft and publish content, schedule posts, and inspect site info from the terminal. Do not use this skill for Ghost server installation or site administration (installing, nginx, SSL, systemd, updates); those belong to the official npm ghost-cli tooling."
+    },
+    {
+      "name": "github-runner",
+      "source": "./",
+      "skills": [
+        "./github-runner"
+      ],
+      "strict": false,
+      "description": "Deploy, manage, and troubleshoot self-hosted GitHub Actions runners. Covers systemd service, Docker containers, Kubernetes (Actions Runner Controller), and the Scale Set Client. Use when setting up a CI runner, debugging registration failures, designing autoscaling, or hardening runner security. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "go-to-market",
+      "source": "./",
+      "skills": [
+        "./go-to-market"
+      ],
+      "strict": false,
+      "description": "Plan and evaluate go-to-market strategy using positioning, acquisition, growth economics, market-entry, competitive-response, and governed agent-assisted acquisition experiments. Use for ICP, customer-centered messaging, website narrative, outcome-linked operating partnerships, channel, CAC/LTV, beachhead, or automated-GTM strategy decisions. Do not use for campaign execution, CRM mutations, legal interpretation, product strategy, or visual brand design."
+    },
+    {
+      "name": "grafana",
+      "source": "./",
+      "skills": [
+        "./grafana"
+      ],
+      "strict": false,
+      "description": "Operate, configure, provision, secure, and troubleshoot Grafana OSS, Enterprise, and Cloud, including dashboards, folders, data sources, annotations, alert rules, contact points, notification policies, silences, mute timings, service accounts, RBAC, plugins, APIs, and as-code workflows. Use for Grafana product work and Grafana-side integrations. Do not use for defining SLOs or paging policy, operating Prometheus/Loki/Tempo/InfluxDB backends, generic Docker/Kubernetes/Terraform/reverse-proxy work, plugin development, or authorized security assessments; use the corresponding specialist skill."
+    },
+    {
+      "name": "gutenberg",
+      "source": "./",
+      "skills": [
+        "./gutenberg"
+      ],
+      "strict": false,
+      "description": "Search, download, and extract public-domain books from Project Gutenberg. Look up books by ID or keyword via gutendex, download plain-text and EPUB editions, strip licensing boilerplate, extract clean text from EPUB for illustrated works, and classify fiction vs non-fiction. Ships a portable CLI script with zero external dependencies. Use when the user says \"gutenberg\", \"public domain\", \"download a book\", \"classic literature\", \"free ebook\", \"gutenberg.org\", or names any public-domain title or author. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "harness-engineering",
+      "source": "./",
+      "skills": [
+        "./harness-engineering"
+      ],
+      "strict": false,
+      "description": "Design, build, diagnose, and evolve agent harnesses: instructions, tools, execution environments, durable state, context management, verification, recovery, bounded autonomous loops, and software factories that repeatedly turn incoming work into accepted deliverables. Use for director/worker production systems, factory steering, unreliable coding agents, cross-session drift, premature completion, harness audits, or changes to the runtime around a model, including bounded typed-decision routing. Do not use for prompt rewriting alone, model training, general application architecture, or operating an already evaluated agent in production; route those concerns to their specialist skills."
+    },
+    {
+      "name": "haystack",
+      "source": "./",
+      "skills": [
+        "./haystack"
+      ],
+      "strict": false,
+      "description": "Build production search and NLP pipelines with Haystack. Pipeline DAG composition, document stores, retrievers, PromptBuilder (Jinja2), generators, evaluation, Hayhooks deployment. Use when building search pipelines or comparing NLP application frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "houseplants",
+      "source": "./",
+      "skills": [
+        "./houseplants"
+      ],
+      "strict": false,
+      "description": "Maintain, identify, select, propagate, and troubleshoot indoor houseplants, including tropical foliage, orchids, succulents, indoor herbs, and terrariums. Use for watering, light and grow lights, potting mixes, pests, rescue, flowering, and collection care. Do not use for outdoor landscape design, commercial crop production, or diagnosis and treatment of human or animal poisoning."
+    },
+    {
+      "name": "hugo-theme",
+      "source": "./",
+      "skills": [
+        "./hugo-theme"
+      ],
+      "strict": false,
+      "description": "Build, customize, and debug advanced Hugo CMS themes — template architecture, asset pipeline (CSS/JS/image processing), shortcodes and render hooks, page bundles, cover images, Hugo Modules, performance, SEO, and CI/CD. Use when working on a Hugo theme or site template layer. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "implementation-planning",
+      "source": "./",
+      "skills": [
+        "./implementation-planning"
+      ],
+      "strict": false,
+      "description": "Plan the implementation of an approved requirement or specification: produce an executable, dependency-aware delivery plan covering work breakdown, dependency mapping, critical path, ownership, parallelism and sequencing, rollout strategy, rollback and recovery paths, and verification against the original requirement. Supports cross-team, cross-repository, migration, and staged-rollout scenarios. Do not use for pre-approval discovery or needs-finding, authoring a specification from scratch, coding or implementation, the neckbeard issue-to-PR delivery flow itself, or any work whose prerequisite decision has not been approved — planning unapproved work is an explicit stop condition."
+    },
+    {
+      "name": "incident-learning",
+      "source": "./",
+      "skills": [
+        "./incident-learning"
+      ],
+      "strict": false,
+      "description": "Convert operational incident and near-miss evidence into durable product, engineering, test, evaluation, and governance improvements with verified closure. Separate observed facts from causal hypotheses and unresolved uncertainty; map follow-up work across code, tests, skills, operations, product, and governance; track ownership, verification, and closure for every finding. Do not use to assign blame or produce a generic postmortem template; do not close learning because tickets were created — require evidence the intended change occurred."
+    },
+    {
+      "name": "infographic",
+      "source": "./",
+      "skills": [
+        "./infographic"
+      ],
+      "strict": false,
+      "description": "Design, create, or improve an infographic, visual explainer, illustrated guide, comparison poster, process graphic, or data story for any audience. Use for turning evidence and ideas into a clear, polished visual explanation, including choosing information structure, visual encoding, and a distinct aesthetic. Do not use for standalone decorative artwork, complete brand identity systems, statistical analysis alone, or ordinary document formatting."
+    },
+    {
+      "name": "jellyfin",
+      "source": "./",
+      "skills": [
+        "./jellyfin"
+      ],
+      "strict": false,
+      "description": "Query your Jellyfin media server from the terminal — recently added media, search, item details, series navigation, next-up episodes, library browsing, server info, and user login. Use when the user asks about Jellyfin, media servers, movies, TV shows, next episodes, or their media library. Do not use this skill for server installation, library management, playback control, or Emby/Plex servers."
+    },
+    {
+      "name": "jira",
+      "source": "./",
+      "skills": [
+        "./jira"
+      ],
+      "strict": false,
+      "description": "Interact with Atlassian Jira from the terminal: search issues with JQL, view details, create issues, add comments, count matches with fast approximate-count, list projects, discover valid transitions, and change status. Includes a full JQL language reference (functions, operators, history predicates, date expressions, saved filters, performance tuning) plus REST auth/pagination guidance. Use when the user mentions Jira, a ticket key (e.g. PROJ-123), asks about issues, bugs, tasks, projects, or sprint work, or needs to write, debug, or optimize JQL queries. Do not use for GitHub or GitLab issue tracking, Jira site administration, or generic ticketing systems."
+    },
+    {
+      "name": "job-interview-coaching",
+      "source": "./",
+      "skills": [
+        "./job-interview-coaching"
+      ],
+      "strict": false,
+      "description": "Use this skill to coach candidates and interviewers for job interviews: prepare truthful examples, critique interview transcripts, run interactive mock interviews and targeted practice, design structured questions and evidence-based scorecards, and improve candidate experience. Adapt to profession, seniority, and interview format. Do not use for journalism, user research, workflow discovery, general resume writing, clinical interviewing, or autonomous hiring decisions."
+    },
+    {
+      "name": "kanban-guru",
+      "source": "./",
+      "skills": [
+        "./kanban-guru"
+      ],
+      "strict": false,
+      "description": "Diagnose Kanban flow problems and design board operating models. Load this when your team is struggling with throughput, cycle times are unpredictable, multiple stakeholders compete for the same engineers, or you're wondering if Kanban is right for you. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "kubernetes",
+      "source": "./",
+      "skills": [
+        "./kubernetes"
+      ],
+      "strict": false,
+      "description": "Operate, troubleshoot, secure, upgrade, and automate Kubernetes clusters and workloads safely across upstream Kubernetes, k3s, RKE2, MicroK8s, k0s, Talos, OpenShift/OKD, kind, Minikube, Rancher-managed clusters, EKS, AKS, and GKE. Use when a task involves kubectl, Kubernetes APIs, Pods, Deployments, StatefulSets, Services, Ingress or Gateway API, CRDs, RBAC, NetworkPolicy, storage, scheduling, autoscaling, cluster lifecycle, or the bundled agent-first k8s-cli. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "langchain",
+      "source": "./",
+      "skills": [
+        "./langchain"
+      ],
+      "strict": false,
+      "description": "Build LLM applications with LangChain. Use when working with LangChain or comparing LLM application frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "langgraph",
+      "source": "./",
+      "skills": [
+        "./langgraph"
+      ],
+      "strict": false,
+      "description": "Build multi-agent AI systems with LangGraph — the low-level orchestration framework for stateful, graph-based agent workflows. Covers supervisor, swarm, and hierarchical multi-agent patterns; subgraph composition; state management (checkpointers/stores); persistence; evals; and production debugging. Reach for this when designing agent architectures that need cycles, conditional branching, parallel execution, or human-in-the-loop patterns. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "lastfm",
+      "source": "./",
+      "skills": [
+        "./lastfm"
+      ],
+      "strict": false,
+      "description": "Interact with the Last.fm music data API: lookup user listening history, get artist/album/track metadata, discover similar music via collaborative filtering, explore global and per-country charts, search by artist/album/track, manage tags, and scrobble listening events. Use when the user asks about music data, listening statistics, music recommendations, similar artists, charts, or wants to scrobble or love tracks. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "legal-strategy",
+      "source": "./",
+      "skills": [
+        "./legal-strategy"
+      ],
+      "strict": false,
+      "description": "Analyze legal and regulatory risk, IP, contracts, privacy, governance, and employment questions as structured issue-spotting for counsel. Do not use this methodology as legal advice or for technical security implementation, CRM, or delivery execution."
+    },
+    {
+      "name": "life-coach",
+      "source": "./",
+      "skills": [
+        "./life-coach"
+      ],
+      "strict": false,
+      "description": "Guide a bounded, user-led coaching process for personal goals, decisions, transitions, habits, recurring nonclinical patterns, accountability, and progress review. Use when a person explicitly asks to be coached, wants reflective challenge, or wants help examining ambivalence while retaining ownership. Do not use for therapy, crisis support, diagnosis, direct factual or action requests, product or stakeholder discovery, or medical, legal, financial, addiction, domestic-violence, or other specialist advice."
+    },
+    {
+      "name": "linear",
+      "source": "./",
+      "skills": [
+        "./linear"
+      ],
+      "strict": false,
+      "description": "Manage Linear teams, projects, cycles, issues, comments, workflow state, and documents from a terminal through Linear's public GraphQL API. Use when a user asks to list, search, inspect, create, update, move, or comment on Linear work, or to find Linear documents. Do not use to embed a live agent inside Linear or to build an MCP integration."
+    },
+    {
+      "name": "litellm",
+      "source": "./",
+      "skills": [
+        "./litellm"
+      ],
+      "strict": false,
+      "description": "Operate, configure, secure, and troubleshoot the LiteLLM AI gateway (proxy) and Python SDK: run the proxy (litellm --config), route to 100+ providers through one OpenAI-compatible API, configure model lists and routing/reliability, virtual keys, teams, budgets, rate limits, caching, guardrails, observability, and spend, and diagnose request failures. Use when deploying or running a LiteLLM proxy or gateway (config.yaml, ghcr.io/berriai/litellm), wiring the Python SDK or OpenAI SDK through it, or hardening a public-facing deployment. Do not use for operating a single inference engine (vllm, llama-cpp), for engine-selection methodology (ml-engineering), or for building applications on top of an LLM API (backend/frontend engineering)."
+    },
+    {
+      "name": "llama-cpp",
+      "source": "./",
+      "skills": [
+        "./llama-cpp"
+      ],
+      "strict": false,
+      "description": "Operate, configure, benchmark, and troubleshoot llama.cpp across CPU, Metal, CUDA, HIP/ROCm, Vulkan, SYCL, and hybrid or multi-GPU systems. Use when installing or building llama.cpp, selecting or inspecting GGUF models, running llama-cli or bounded llama-completion, serving an OpenAI-compatible API with llama-server, tuning memory and performance, or diagnosing backend, context, template, and API failures. Do not use for model training or fine-tuning, general inference-framework selection, llama-cpp-python or other bindings, LlamaIndex, Ollama, or LM Studio operation."
+    },
+    {
+      "name": "llamaindex",
+      "source": "./",
+      "skills": [
+        "./llamaindex"
+      ],
+      "strict": false,
+      "description": "Build LLM applications with the LlamaIndex framework. Use when working with LlamaIndex or comparing RAG and agent orchestration frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "magnus-mode",
+      "source": "./",
+      "skills": [
+        "./magnus-mode"
+      ],
+      "strict": false,
+      "description": "Assess and route technology-project work when the user explicitly invokes Magnus Mode. Use it to find the next evidenced step across discovery, planning, delivery, or operations. Do not auto-invoke it for ordinary coding, single-skill requests, or unrelated catalog work."
+    },
+    {
+      "name": "managing-editor",
+      "source": "./",
+      "skills": [
+        "./managing-editor"
+      ],
+      "strict": false,
+      "description": "Use this skill to plan, assign, coordinate, edit, verify, produce, and improve editorial work across newsrooms, magazines, books, journals, digital content, and organizational publishing, especially when coordinating contributors or delegating bounded work to subagents. Do not use it for a single copyedit or a specialized research, legal, design, or publishing-platform task; use the relevant discipline or tool skill and involve the accountable editor."
+    },
+    {
+      "name": "meetings",
+      "source": "./",
+      "skills": [
+        "./meetings"
+      ],
+      "strict": false,
+      "description": "Plan, organize, facilitate, and document meetings and relationship-sensitive one-on-ones, including invitees, decision processes, proactive accessibility, private preference memory, agreed actions, and follow-through. Use for the meeting lifecycle or deciding whether to meet; do not substitute for formal performance procedures, specialist incident response, therapy, or memo writing."
+    },
+    {
+      "name": "mermaid-diagrams",
+      "source": "./",
+      "skills": [
+        "./mermaid-diagrams"
+      ],
+      "strict": false,
+      "description": "Author, render, troubleshoot, and review Mermaid diagrams for documentation, architecture, processes, and technical communication. Use when a versionable diagram must communicate a defined audience job across a real renderer, including narrative, hierarchy, labels, legends, accessibility fallback, and uncertainty. Do not use for C4 level/model ownership, architecture decisions, or full accessibility conformance."
+    },
+    {
+      "name": "meshcore",
+      "source": "./",
+      "skills": [
+        "./meshcore"
+      ],
+      "strict": false,
+      "description": "Set up, operate, troubleshoot, and develop for MeshCore LoRa networks. Covers Companion, Repeater, Room Server and sensor firmware, on-air and host protocols, release compatibility, KeyMind Cascade repeater firmware and LoRa OTA, openHop Repeater host software and Modem firmware, meshcore-packet-capture, MQTT observers, and CoreScope. Do not use for Meshtastic, generic LoRa or electronics work, or unrelated MQTT administration."
+    },
+    {
+      "name": "migration-engineering",
+      "source": "./",
+      "skills": [
+        "./migration-engineering"
+      ],
+      "strict": false,
+      "description": "Plan and execute safe cross-system migrations, including service extraction from monoliths. Use when moving data, schemas, interfaces, infrastructure, or service ownership through compatibility windows, dual-running, reconciliation, cutover, recovery, or deprecation. Do not use for deciding whether decomposition is justified, designing a target architecture, or implementing one named technology; route those to the relevant architecture or specialist skill."
+    },
+    {
+      "name": "ml-engineering",
+      "source": "./",
+      "skills": [
+        "./ml-engineering"
+      ],
+      "strict": false,
+      "description": "Plan and execute production ML engineering work — classifier versus generative model selection, zero-shot baselines, coding specialization, model training and fine-tuning (LoRA/QLoRA), evaluation and eval-set design, quantization decisions, inference deployment, lineage, feature parity, drift response, and regression triage, experimental weight inspection and targeted editing, grounded in practical engineering patterns for production ML systems. Do not use for statistical modeling and experimental design (that's the data scientist) or for operating a specific inference engine (that's a tool skill such as llama-cpp or vllm)."
+    },
+    {
+      "name": "mobile-development",
+      "source": "./",
+      "skills": [
+        "./mobile-development"
+      ],
+      "strict": false,
+      "description": "Build, test, sign, and ship mobile apps across iOS, Android, Flutter, and React Native — project scaffolding, builds and code signing, device and emulator testing, store submission (App Store and Play Store), app lifecycle and backgrounding, offline and sync, and mobile-specific testing. Use when the task involves creating, building, testing, or shipping a mobile app for iOS or Android, or reasoning about mobile behavior such as background execution, push notifications, offline storage, and data sync. Do not use for web frontend work (that is frontend-engineering), backend services and APIs (that is backend-engineering), or desktop and web platform targets outside the iOS and Android scope."
+    },
+    {
+      "name": "mosquitto",
+      "source": "./",
+      "skills": [
+        "./mosquitto"
+      ],
+      "strict": false,
+      "description": "Operate Eclipse Mosquitto MQTT brokers. Use for installation, mosquitto.conf, MQTT 3.1.1 or 5 delivery, TLS and WebSocket listeners, password files and ACLs, Dynamic Security, bridges, persistence, backups, upgrades, performance tuning, and broker or client troubleshooting with mosquitto_pub and mosquitto_sub. Do not use for operating other brokers, generic IoT application architecture, or client SDK implementation without a Mosquitto behavior to investigate."
+    },
+    {
+      "name": "multi-agent-coordination",
+      "source": "./",
+      "skills": [
+        "./multi-agent-coordination"
+      ],
+      "strict": false,
+      "description": "Design, diagnose, and evaluate coordination across multiple AI agents and heterogeneous harnesses: decomposition, topology, ownership, communication, distributed context, shared memory, integration, recovery, and collective failure patterns. Use for persistent agent teams, fleets, swarms, agent handoffs, coordination loops, or extracting portable lessons from OpenRig, HERDR and Block/Buzz. Do not use for a single agent's runtime, a named tool's installation or command manual, debate alone, or operating an evaluated production agent; route those to harness-engineering, the tool's documentation, agent-council, or agent-production-operations."
+    },
+    {
+      "name": "multi-tenant-saas-architecture",
+      "source": "./",
+      "skills": [
+        "./multi-tenant-saas-architecture"
+      ],
+      "strict": false,
+      "description": "Design and review end-to-end multi-tenant SaaS architectures: tenant and subscription semantics, control and application planes, pooled or isolated tenancy, onboarding, entitlements, metering, billing handoffs, lifecycle, partitioning, and tenant-aware operations. Use when a subscription product needs a coherent tenant model and architecture decision across these seams. Do not use for threat modeling or isolation controls, API contract semantics, data-platform design, backend implementation, migration execution, privacy compliance artifacts, capacity evidence, financial modeling, or infrastructure operations; route those to the named specialist owners."
+    },
+    {
+      "name": "neckbeard",
+      "source": "./",
+      "skills": [
+        "./neckbeard"
+      ],
+      "strict": false,
+      "description": "Use when asked to fix, build, refactor, review, verify, or release software and the work is non-trivial — including delivering a change request through planning, gates, implementation, review, verified PR, and authorized release; continuing work started elsewhere with no packet via evidence-based position assessment; or operating tracked work items in Linear, Jira, or Notion via their tooling skills. neckbeard routes the change through framing, discovery, design, implementation, review, verification, and learning — choosing the smallest *safe* intervention, proving it at the real delivery boundary, and leaving an inspectable evidence ledger. For issue-to-PR work, conditionally loads a 9-phase journey with gates and lifecycle integration. Composes specialist catalog skills rather than replacing them. Not a persona or LOC-minimizer. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "notion",
+      "source": "./",
+      "skills": [
+        "./notion"
+      ],
+      "strict": false,
+      "description": "Operate Notion from a terminal or agent: retrieve pages, query databases, search pages and databases, and update page properties — with a bundled notion-cli script that is read-only by default and gates every create or update behind a --dry-run/--yes confirmation. Use when an agent needs to read Notion content, answer questions from a team wiki or database, or make a confirmed edit. Do not use for building Notion integrations or block-level page composition beyond property updates (that is Notion API application development), or for other knowledge bases (that is their own tooling)."
+    },
+    {
+      "name": "nous-branding",
+      "source": "./",
+      "skills": [
+        "./nous-branding"
+      ],
+      "strict": false,
+      "description": "Generate images and content consistent with the Nous Research brand identity. Use when creating visuals in the Nous / Theia / Hermes ecosystem: a \"cyber-classical\" style blending neo-classical statuary, cyberpunk/industrial grunge, and retro anime illustration. Covers official brand color palette, typography (Inter/IBM Plex Sans, JetBrains Mono, heavy distressed display faces), the Nous Girl mascot, texture system, and image prompt construction. Ships reference images for palette, mascot, and brand collage that can be used as img2img inputs. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "ontology-engineering",
+      "source": "./",
+      "skills": [
+        "./ontology-engineering"
+      ],
+      "strict": false,
+      "description": "Design, align, test and evolve ontologies, concept schemes and semantic mappings. Use for competency questions, disputed definitions, identity and role modeling, taxonomy or thesaurus design, ontology reuse, SKOS alignment, OWL inference, SHACL constraints, semantic interoperability and historical meaning changes. Do not use for graph storage operations, general platform selection, retrieval tuning or Semantic Spacetime analysis alone. Route those to data-engineering, data-architect, rag-design or semantic-spacetime."
+    },
+    {
+      "name": "open-knowledge-format",
+      "source": "./",
+      "skills": [
+        "./open-knowledge-format"
+      ],
+      "strict": false,
+      "description": "Define knowledge bundles with Google's Open Knowledge Format (OKF) v0.1. Use when the user mentions OKF, Open Knowledge Format, Google's knowledge format, LLM wiki bundles, agent knowledge packs, creating OKF bundles, validating OKF documents, or converting knowledge into the OKF standard. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "openlibrary",
+      "source": "./",
+      "skills": [
+        "./openlibrary"
+      ],
+      "strict": false,
+      "description": "Query the Open Library catalog from the terminal: search books and authors, look up works, editions, and ISBNs, enumerate every edition of a work, read community ratings, and resolve cover-image URLs. Fully keyless public API. Includes the OL…M/W/A key-graph reference, ISBN 302-redirect resolution, search query syntax, covers-host rules, and worked pipelines. Do not use for library-IT administration (Koha/MARC/ILS migration), commercial book-data feeds, or managing your reading account on Open Library itself."
+    },
+    {
+      "name": "opensource-contributions",
+      "source": "./",
+      "skills": [
+        "./opensource-contributions"
+      ],
+      "strict": false,
+      "description": "Make good open source contributions — check CONTRIBUTING.md first, follow project norms, be a good citizen. Covers bug reports, feature requests, and pull requests with a defensible default posture when the project hasn't documented expectations. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "operational-design",
+      "source": "./",
+      "skills": [
+        "./operational-design"
+      ],
+      "strict": false,
+      "description": "Design and improve operational processes, controls, metrics, vendors, and scaling models through bounded pilots and evidence. Do not use for engineering delivery, financial modeling, technology evaluation, or legal advice. design, operational metrics, compliance and audit, vendor management, and team topology. Covers value stream mapping, BPMN, bottleneck analysis, scaling from 10 to 100 to 1000 people, KPI design, balanced scorecard, SOC 2, ISO 27001, GDPR readiness, RFP processes, SLA design, vendor scorecards, team topologies, Conway's Law, and Dunbar's Number. Do not use for engineering delivery, financial modeling, or technology evaluation."
+    },
+    {
+      "name": "org-design",
+      "source": "./",
+      "skills": [
+        "./org-design"
+      ],
+      "strict": false,
+      "description": "Design organizational topology, talent, rewards, culture, and health decisions with explicit decision rights and validation. Do not use for legal advice, project delivery planning, financial modeling, or technology implementation. reporting structures), talent strategy (make-vs-buy, skill taxonomies, succession planning), compensation frameworks (market benchmarking, equity design, leveling), culture architecture (values codification, rituals, psychological safety), organizational health metrics (eNPS, retention risk, engagement surveys), DEI strategy (inclusive design, equitable systems, belonging)."
+    },
+    {
+      "name": "pace-plan",
+      "source": "./",
+      "skills": [
+        "./pace-plan"
+      ],
+      "strict": false,
+      "description": "Build, coordinate, operate, troubleshoot, exercise, and improve an authorized Primary, Alternate, Contingency, and Emergency communications plan. Use for resilient emergency-communications paths and their ownership, triggers, check-ins, tests, and corrective actions. Do not use for generic incident status messaging, frequency or channel planning, radio programming, or unauthorized transmission and activation."
+    },
+    {
+      "name": "peertube",
+      "source": "./",
+      "skills": [
+        "./peertube"
+      ],
+      "strict": false,
+      "description": "Browse PeerTube federated video from the terminal — instance stats, latest videos, video detail, comment threads, channels, accounts, instance-local search, and OAuth2 login with per-instance token persistence. Set PEERTUBE_SERVER to any instance; point it at sepiasearch.org for fediverse-wide search. Use when the user mentions PeerTube, federated video, SepiaSearch, or browsing a specific PeerTube instance. Do not use this skill for YouTube/Vimeo uploads, video editing, or installing and administering a PeerTube server."
+    },
+    {
+      "name": "performance-optimization",
+      "source": "./",
+      "skills": [
+        "./performance-optimization"
+      ],
+      "strict": false,
+      "description": "Optimize software performance through user-journey baselines, profiling, representative benchmarks, controlled experiments, and field verification. Use when asked to make an application, service, workflow, or hot path faster or more efficient, or to build the measurement loop first. Do not use for a reliability incident, capacity forecast, generic product A/B test, or operating a named telemetry or load-testing tool without an optimization objective."
+    },
+    {
+      "name": "platform-engineering",
+      "source": "./",
+      "skills": [
+        "./platform-engineering"
+      ],
+      "strict": false,
+      "description": "Use this skill when building or operating internal developer platforms: infrastructure as code, CI/CD, container orchestration, service networking, secrets, and observability, or when shaping platform products, self-service interfaces, adoption evidence, and policy guardrails. Do not use it to define release process, promotion, rollout, or rollback policy; use release-engineering for that delivery model. Route named-tool configuration and troubleshooting to the corresponding operational skill, such as kubernetes or traefik for ingress-controller configuration."
+    },
+    {
+      "name": "playwright",
+      "source": "./",
+      "skills": [
+        "./playwright"
+      ],
+      "strict": false,
+      "description": "Operate Playwright for browser automation end to end: author and debug E2E test suites (robust locators, network interception and mocking, parallel workers, accessibility snapshot checks), wire them into CI, and drive headless browsing and scraping with an extract -> validate -> save loop. Use when writing, running, fixing, or scraping with Playwright, when a Playwright CI failure or JSON report needs triage, or when the bundled pwrun script should analyze a run. Do not use for QA strategy or test framework selection (route to qa-methodology), for frontend component or architecture design (route to frontend-engineering), or for Cloudflare/DDoS-GUARD challenge bypass (use flaresolverr)."
+    },
+    {
+      "name": "postgres",
+      "source": "./",
+      "skills": [
+        "./postgres"
+      ],
+      "strict": false,
+      "description": "Operate PostgreSQL instances safely: configuration review, index and query-plan analysis, vacuum and bloat management, WAL archiving and point-in-time recovery, replication and failover, extensions, major-version upgrades, and evidence-based diagnostics with the bundled read-only pgdiag script. Use when running or inspecting a PostgreSQL server, diagnosing performance or backup health, or planning an upgrade or failover. Do not use for application-level data access patterns (that's backend-engineering) or schema design (that's data-architect/data-engineering)."
+    },
+    {
+      "name": "privacy-engineering",
+      "source": "./",
+      "skills": [
+        "./privacy-engineering"
+      ],
+      "strict": false,
+      "description": "Translate privacy principles and legal requirements into data-flow, lifecycle, acceptance, and verification artifacts. Map data classification, purpose, processing, access, retention, deletion, residency, and consent; define verifiable privacy acceptance criteria; and produce data-lifecycle records, retention/deletion verification plans, and privacy change reviews. Use when engineering privacy into a system, feature, or data flow — not for legal advice, jurisdiction-specific regulatory interpretation, or replacing security engineering or incident response."
+    },
+    {
+      "name": "product-adoption",
+      "source": "./",
+      "skills": [
+        "./product-adoption"
+      ],
+      "strict": false,
+      "description": "Diagnose and design product adoption for onboarding, activation, behavior change, feature discovery, rollout, and sustained use after launch. Covers consumer, B2B, internal-tool, and public-service contexts with evidence-based decision points and cohort segmentation. Does not own acquisition campaigns or marketing conversion (routes to go-to-market), product-analytics instrumentation (routes to product-analytics-and-measurement), or customer-success account management and health scoring (routes to conditional-customer-success). Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "product-analytics-and-measurement",
+      "source": "./",
+      "skills": [
+        "./product-analytics-and-measurement"
+      ],
+      "strict": false,
+      "description": "Define observable, governed evidence for product outcomes through metric trees, event/tracking plans, instrumentation QA, and measurement governance. Use when defining product metrics, designing tracking plans, building event taxonomies, running product funnels or cohort analysis, setting up dashboard contracts, or auditing instrumentation quality. Do NOT use for statistical inference or experiment design (route to data-scientist), data pipeline implementation (route to data-engineering), data architecture decisions (route to data-architect), observability or infrastructure monitoring (route to site-reliability-engineering), or general business intelligence and dashboard building (route to BI tooling)."
+    },
+    {
+      "name": "product-design-and-ux",
+      "source": "./",
+      "skills": [
+        "./product-design-and-ux"
+      ],
+      "strict": false,
+      "description": "Define user-facing product behavior from validated evidence and approved scope. Use for information architecture, task flows, state and recovery models, interface contracts, usability-study plans, interaction-pattern tradeoffs, AI recommendations and generated outputs, uncertainty, human control, feedback, or engineering UX handoffs. Use after product discovery and product decisions; route WCAG/ARIA conformance work to web-accessibility and formal software specifications to spec-driven-development. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "product-discovery",
+      "source": "./",
+      "skills": [
+        "./product-discovery"
+      ],
+      "strict": false,
+      "description": "Discover external customer problems and product requirements from human stakeholders. Assess customer evidence before investing, or map who to talk to, ask questions that surface hidden assumptions, detect gaps in real time, resolve conflicts, and translate conversations into structured SDD specs. Phase 0 upstream of Spec-Driven Development. Also grill a PRD, interrogate a proposal, poke holes in a spec, or interview its author about an existing draft, one consequential question at a time. Do not use for personal-life discovery (daily-life-discovery), general research without product requirements (research-methodology), or implementation planning."
+    },
+    {
+      "name": "product-experimentation",
+      "source": "./",
+      "skills": [
+        "./product-experimentation"
+      ],
+      "strict": false,
+      "description": "Run end-to-end product experiments from assumption to decision: translate assumptions into testable hypotheses and experiment briefs, select the right method among qualitative interviews, prototypes, concierge tests, fake doors, feature flags, and A/B tests, and produce readouts that update the roadmap and decision record. Do not use when a qualitative or prototype test is the clearly right answer without statistical measurement; do not prescribe A/B testing by default; do not treat statistical significance as the only decision criterion or hide ethical and guardrail considerations."
+    },
+    {
+      "name": "product-lifecycle",
+      "source": "./",
+      "skills": [
+        "./product-lifecycle"
+      ],
+      "strict": false,
+      "description": "Route a product through its full lifecycle — discovery, strategy, portfolio choice, roadmap, UX and requirements, experimentation, delivery handoff, adoption, success, and lifecycle review — by composing existing specialist product skills with phase-entry evidence, handoff artifacts, and escalation rules. Use when evaluating a new product idea, managing a product through its lifecycle, or connecting product phases that currently operate in isolation. Do not use for a single product task that is already owned by a specialist skill (load that skill directly); do not use for software delivery lifecycle work (route to neckbeard); do not use to duplicate product discovery, strategy, UX, experimentation, analytics, release, or delivery methods."
+    },
+    {
+      "name": "product-lifecycle-learning",
+      "source": "./",
+      "skills": [
+        "./product-lifecycle-learning"
+      ],
+      "strict": false,
+      "description": "Compare intended product outcomes against observed results to close the launch-to-learning loop: collect post-launch evidence, distinguish expected from observed from uncertain from inferred claims, update assumptions, assess feature health, and choose among continue/improve/harvest/pivot/pause/retire — including retirement lifecycles with deprecation, migration, customer treatment, and retained reusable learning. Do not use for incident postmortems or root-cause analysis (routes to incident-learning or site-reliability-engineering); do not use for analytics instrumentation or metric dashboard design (routes to product-analytics-and-measurement); do not use arbitrary thresholds as universal retirement rules — decisions require human judgment and context."
+    },
+    {
+      "name": "product-methodology",
+      "source": "./",
+      "skills": [
+        "./product-methodology"
+      ],
+      "strict": false,
+      "description": "Translate validated product evidence into tactical backlog decisions, prioritization, specifications, and stakeholder communications. Do not use this skill for CPO-level vision, positioning, or market strategy; use `product-strategy` for strategic direction."
+    },
+    {
+      "name": "product-operations-and-governance",
+      "source": "./",
+      "skills": [
+        "./product-operations-and-governance"
+      ],
+      "strict": false,
+      "description": "Define and run product governance — recurring decision rights, intake, portfolio cadences, evidence standards, and cross-functional operating contracts. Covers six review cadences (intake, portfolio, roadmap, experiment, launch, lifecycle) with named accountable owners, minimum evidence standards per decision type, and escalation paths. Supports lightweight and high-assurance operating modes with configurable governance patterns. Use when designing a product governance model, resolving contested decisions, establishing evidence standards, recording exceptions and escalations, or building cross-functional operating contracts. Do NOT use for executive governance (capital allocation, org structure — route to chief-of-staff-methodology or strategy-frameworks), for technical delivery gates (CI/CD, release approval — route to release-engineering or spec-driven-development), or to impose a universal org chart."
+    },
+    {
+      "name": "product-roadmapping-and-portfolio",
+      "source": "./",
+      "skills": [
+        "./product-roadmapping-and-portfolio"
+      ],
+      "strict": false,
+      "description": "Build and maintain outcome-based product roadmaps and portfolio views that sequence strategic bets by evidence, not dates. Covers Now/Next/Later views, strategic-bet management, capacity allocation, dependency and confidence mapping, scenario planning, continue/pause/kill/revisit criteria, stakeholder narratives, and roadmap review cadences. Use when building or reviewing a product roadmap, managing a portfolio of bets, or communicating strategic sequencing to stakeholders. Do NOT use for tactical prioritization mechanics (RICE, MoSCoW, Kano, OST — route to product-methodology or product-strategy), for project scheduling or Gantt charts, or for delivery-flow management (route to kanban-guru)."
+    },
+    {
+      "name": "product-shaping",
+      "source": "./",
+      "skills": [
+        "./product-shaping"
+      ],
+      "strict": false,
+      "description": "Use this skill to shape product or engineering work before committing time to it: set appetites instead of estimates, narrow raw ideas into bounded problems, sketch solutions at the right level of abstraction, de-risk rabbit holes, write pitches, bet with capped downside (circuit breaker), and govern builds with discovered scopes and scope hammering. Adapted from Basecamp's Shape Up and extended for human+AI-agent teams. Use when a raw idea, feature request, or \"redesign X\" grab-bag needs to become a bounded project before anyone builds; when planning how much work an idea is worth; or when delegated agent builds need budgets, kill criteria, and non-convergence rules. Do not use for discovering whether a problem is real (use product-discovery), for portfolio-level sequencing across quarters (product-roadmapping-and-portfolio), for formal specification after the bet is placed (spec-driven-development), or for task-level prioritization frameworks like RICE (product-methodology)."
+    },
+    {
+      "name": "product-strategy",
+      "source": "./",
+      "skills": [
+        "./product-strategy"
+      ],
+      "strict": false,
+      "description": "Set product vision, positioning, market strategy, and portfolio direction with a CPO methodology. Route tactical prioritization, specifications, and backlog decisions to `product-methodology`; do not use this skill for delivery-level product decisions or unrelated requests."
+    },
+    {
+      "name": "production-excellence",
+      "source": "./",
+      "skills": [
+        "./production-excellence"
+      ],
+      "strict": false,
+      "description": "Build cross-domain production evidence from readiness, migration, recovery, capacity/cost, and incident learning into launch or operational decisions. Do not use this skill for a single specialist's risk packet and launch gate; use `production-readiness` for that readiness review."
+    },
+    {
+      "name": "production-readiness",
+      "source": "./",
+      "skills": [
+        "./production-readiness"
+      ],
+      "strict": false,
+      "description": "Define risk-scaled evidence packets and go/no-go/defer/exception launch gates with accountable owners. Do not use this skill for cross-domain production composition; use `production-excellence` for assembling migration, recovery, capacity, and incident evidence."
+    },
+    {
+      "name": "programming-principles",
+      "source": "./",
+      "skills": [
+        "./programming-principles"
+      ],
+      "strict": false,
+      "description": "Apply distilled coding principles from 14 classic software books to code review, refactoring, design, and implementation decisions. Do not use for language- or framework-specific tutorials, tool manuals, or tasks already governed by a project's established conventions."
+    },
+    {
+      "name": "promise-theory",
+      "source": "./",
+      "skills": [
+        "./promise-theory"
+      ],
+      "strict": false,
+      "description": "Teach promise vocabulary, fundamentals, and coordination diagnosis for promise-based systems. Do not use this skill for Semantic Spacetime models or SST CLI tooling; use `semantic-spacetime` for those model and tool workflows."
+    },
+    {
+      "name": "pydanticai",
+      "source": "./",
+      "skills": [
+        "./pydanticai"
+      ],
+      "strict": false,
+      "description": "Build type-safe AI agents and graph-based workflows with PydanticAI and PydanticGraph. Agent creation, function tools, capabilities, dependency injection, structured output, streaming, multi-agent patterns, testing, evals, and graph state machines. Use whenever you are building agents, tool-using LLM workflows, or graph-based state machines in Python. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "qa-methodology",
+      "source": "./",
+      "skills": [
+        "./qa-methodology"
+      ],
+      "strict": false,
+      "description": "Design and apply QA methodology for software teams: test strategy, regression testing, CI failure triage, test automation, quality gates and metrics, risk-based testing, exploratory testing, test design techniques, AI code quality gates (independent verification, artifact provenance, spec-first oracles, AI-review-comment triage, acceptance-criteria testability for Spec-Driven Development), mutation-guided test hardening and review evidence (surviving mutants, weak assertions, diff-aware mutation testing), agentic eval design (dataset test design, judge-as-system-under-test, flaky-eval discipline), QA career levels (Senior/Staff/Principal), and SDET engineering (test infrastructure, gTAA, CI/CD integration). Do not use for root-cause debugging of production incidents, security implementation or threat modeling, or evaluation framework governance and statistical analysis — route those to systematic-debugging, secure-software-engineering, and agent-evals-and-observability respectively."
+    },
+    {
+      "name": "rag-design",
+      "source": "./",
+      "skills": [
+        "./rag-design"
+      ],
+      "strict": false,
+      "description": "Design retrieval-augmented generation (RAG) for personal, enterprise, and multi-tenant systems. Choose lexical, vector, hybrid, graph, temporal, or multimodal retrieval and define evidence, ingestion, memory writes, citations, document and fragment authorization, and evaluation. Do not use for operating one framework or datastore, general SaaS architecture, or model training."
+    },
+    {
+      "name": "raleigh",
+      "source": "./",
+      "skills": [
+        "./raleigh"
+      ],
+      "strict": false,
+      "description": "Query, search, and download public datasets and civic information for the City of Raleigh. Use for live ArcGIS Hub catalog discovery, ArcGIS FeatureServer and MapServer queries, ImageServer imagery exports, official Raleigh geocoding, GoRaleigh transit feeds, guest-public development records, public RaleighNC.gov content, eSCRIBE public meetings, Raleigh fire incident summaries and published statistics, and the Raleigh-Wake ECC active incident feed. Do not use for private data, authenticated operations, payments, submissions, bulk crawling, or non-public portals."
+    },
+    {
+      "name": "react",
+      "source": "./",
+      "skills": [
+        "./react"
+      ],
+      "strict": false,
+      "description": "Operate React applications as a named tool: inspect and diagnose React/Vite projects, design component boundaries and state flow, implement accessible responsive UI, and verify behavior with the project's tests. Use when a task explicitly involves React, JSX/TSX, React hooks, React Router, Vite React configuration, or React build failures. Do not use for framework-agnostic frontend strategy (route to frontend-engineering), browser automation (route to playwright), accessibility policy or audits (route to web-accessibility), or non-React mobile apps (route to mobile-development)."
+    },
+    {
+      "name": "release-engineering",
+      "source": "./",
+      "skills": [
+        "./release-engineering"
+      ],
+      "strict": false,
+      "description": "Design, automate, and operate end-to-end software releases: release process models and pipelines (trunk-based development, CD stages, release trains), progressive delivery and feature flags, versioning and artifact management (SemVer, conventional commits, changelogs, SBOM/provenance), readiness and quality gates, rollback and recovery planning, change-management and audit compliance (SOC 2, SOX, PCI), DORA metrics, and multi-team release coordination. Do not use for application feature implementation (backend-engineering/frontend-engineering), production incident root-cause debugging or on-call/SLO operations (systematic-debugging / site-reliability-engineering), security implementation or threat modeling (secure-software-engineering), or internal developer platform construction (platform-engineering)."
+    },
+    {
+      "name": "remote-systems-administration",
+      "source": "./",
+      "skills": [
+        "./remote-systems-administration"
+      ],
+      "strict": false,
+      "description": "Administer and troubleshoot remote Linux, FreeBSD, NetBSD, OpenBSD, and macOS systems safely, one host or a fleet at a time. Use when a task requires SSH, Ansible, Paramiko, POSIX diagnostics, service management, software updates, system configuration, firewall changes, or evidence-led remote operations. Do not use for local-only desktop administration, container or cluster orchestration (route to kubernetes), or cloud consoles that expose no remote shell."
+    },
+    {
+      "name": "research-and-vault",
+      "source": "./",
+      "skills": [
+        "./research-and-vault"
+      ],
+      "strict": false,
+      "description": "Chain web research, atomic extraction, and durable note capture when the same research-to-notes sequence must repeat. Do not use this skill to design or evaluate an investigation; use `research-methodology` for research questions, methods, and evidence assessment."
+    },
+    {
+      "name": "research-methodology",
+      "source": "./",
+      "skills": [
+        "./research-methodology"
+      ],
+      "strict": false,
+      "description": "Plan, conduct, evaluate, and synthesize rigorous research investigations with credible evidence and a traceable method, including public biography, professional profiles, career timelines, and source-to-claim closure for media evidence. Do not use this skill for repeated source extraction and durable note orchestration; use `research-and-vault` for that capture workflow, or `ffmpeg` for media operations."
+    },
+    {
+      "name": "resilience-and-recovery",
+      "source": "./",
+      "skills": [
+        "./resilience-and-recovery"
+      ],
+      "strict": false,
+      "description": "Design, exercise, and evidence graceful degradation, disaster recovery, and restoration behavior across systems and dependencies. Covers failure-mode analysis, RTO/RPO decision records, restore testing, game days, failover drills, data integrity verification, and recovery communication. Do not use for live incident command or incident response; route to site-reliability-engineering for those. Do not use for infrastructure implementation details; route to platform-engineering."
+    },
+    {
+      "name": "restic",
+      "source": "./",
+      "skills": [
+        "./restic"
+      ],
+      "strict": false,
+      "description": "Install, configure, operate, secure, automate, tune, troubleshoot, and recover restic backups across local, SFTP, S3-compatible, cloud, and REST backends. Use when creating or managing a restic repository, designing backup or retention policy, validating restores, handling repository health or locks, moving repositories, or building safe scheduled backup jobs. Do not use for a generic file-copy task that does not need encrypted, deduplicated snapshots."
+    },
+    {
+      "name": "secure-software-engineering",
+      "source": "./",
+      "skills": [
+        "./secure-software-engineering"
+      ],
+      "strict": false,
+      "description": "Use when designing or implementing software securely: define security requirements, threat-model a feature, choose secure defaults, design authentication and authorization, handle untrusted data and secrets, evaluate dependencies, design multi-tenant trust boundaries, or review security-sensitive changes. Use for prevention during requirements, design, implementation, and review; not for post-build security assessments or scanning an existing codebase."
+    },
+    {
+      "name": "security-audit-methodology",
+      "source": "./",
+      "skills": [
+        "./security-audit-methodology"
+      ],
+      "strict": false,
+      "description": "Plan authorized security reviews with threat modeling, architecture and dependency audits, and vulnerability classification. Use for scoped defensive security assessment. Do not use for offensive operations, unauthorized testing, or security control implementation."
+    },
+    {
+      "name": "semantic-spacetime",
+      "source": "./",
+      "skills": [
+        "./semantic-spacetime"
+      ],
+      "strict": false,
+      "description": "Model and analyze Semantic Spacetime (SST) graphs, distances, trajectories, drift, and model files. Do not use this skill for promise-theory vocabulary and fundamentals without SST modeling; use `promise-theory` for the substrate concepts."
+    },
+    {
+      "name": "seo",
+      "source": "./",
+      "skills": [
+        "./seo"
+      ],
+      "strict": false,
+      "description": "Audit and improve website discoverability across traditional search, answer engines, and generative search. Use for technical SEO, on-page content, structured data, question and entity architecture, AI citations, crawler controls, agent-readable content, local/national site portfolios, scaled-content quality, and reproducible visibility measurement. Do not use for only copy-editing, writing, CMS operations, or generic AI marketing claims without a defined search surface and verification plan."
+    },
+    {
+      "name": "site-reliability-engineering",
+      "source": "./",
+      "skills": [
+        "./site-reliability-engineering"
+      ],
+      "strict": false,
+      "description": "Design, operate, and improve reliable production systems with SLOs, incident command, observability, error budgets, and operational practices. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "slack",
+      "source": "./",
+      "skills": [
+        "./slack"
+      ],
+      "strict": false,
+      "description": "Operate Slack workspaces from a terminal or agent: list channels, read messages, follow threads, search message history, list files, and verify inbound webhook signatures — with a bundled slack-cli script that is read-only by default and gates every send behind a --dry-run/--yes confirmation. Use when an agent needs to read or post Slack data, triage incidents, or answer questions about what was said in a workspace. Do not use for building Slack apps or bots (that is application development) or workspace administration like user provisioning and org settings (that is the Slack admin console)."
+    },
+    {
+      "name": "software-architecture",
+      "source": "./",
+      "skills": [
+        "./software-architecture"
+      ],
+      "strict": false,
+      "description": "Design and review software architectures from business drivers through system boundaries, tradeoffs, runtime behavior, evolution, and architecture practice. Use when choosing a greenfield or target architecture, comparing modular-monolith and service shapes, designing distributed consistency, replication, partitioning, coordination, ordering, transaction isolation, or failure behavior, defining architecture fitness evidence, or facilitating a consequential architecture review. Do not use for reverse engineering, API contract semantics, data-platform design, implementation, infrastructure operations, security lifecycle, or migration execution; route those to the named specialist skills."
+    },
+    {
+      "name": "software-architecture-analysis",
+      "source": "./",
+      "skills": [
+        "./software-architecture-analysis"
+      ],
+      "strict": false,
+      "description": "Use this skill to reverse-engineer an existing software system, map its architecture, data flow, privacy posture, coupling, quality characteristics, and feature surface, then produce an evidence-grounded clean-room design document, PRD, or migration plan under new constraints. Use for codebase archaeology, implicit contract extraction, architecture health assessment, or decomposition-readiness analysis. Do not use for greenfield architecture design, direct code review, bug hunting, security auditing, or implementation of API, data, platform, or migration changes; route those to the relevant neighboring skill."
+    },
+    {
+      "name": "solarpunk",
+      "source": "./",
+      "skills": [
+        "./solarpunk"
+      ],
+      "strict": false,
+      "description": "Create, explore, critique, and practice solarpunk across visual art and image prompts, fiction and worldbuilding, fashion, games, education, everyday living, adaptive reuse, ecological design, parklets, guerrilla gardening, urban and rural planning, community infrastructure, and hopeful collective futures. Use for solarpunk aesthetics, stories, values, or practical paths toward equitable ecological flourishing. Do not use for generic sustainability tasks with no solarpunk intent, certified engineering, jurisdiction-specific legal advice, or operating an image or infrastructure tool; pair with the relevant specialist."
+    },
+    {
+      "name": "solo-startup",
+      "source": "./",
+      "skills": [
+        "./solo-startup"
+      ],
+      "strict": false,
+      "description": "Use this skill when a solopreneur or solo startup founder needs to choose, validate, or operate a business within one person's cash, time, and support capacity, including bootstrapped services, products, and AI-assisted businesses. Translate customer evidence into a bounded offer and a sustainable operating decision. Do not use for an isolated customer interview, financial calculation, growth analysis, or calendar triage; route those to the corresponding specialist."
+    },
+    {
+      "name": "spec-driven-development",
+      "source": "./",
+      "skills": [
+        "./spec-driven-development"
+      ],
+      "strict": false,
+      "description": "Design and run a Spec-Driven Development (SDD) pipeline for AI software factories — where structured specifications are the input, AI agents generate the code, and quality gates enforce correctness at each phase: SPECIFY → DECOMPOSE → IMPLEMENT → VERIFY → DELIVER. Use when building or refining a spec-driven pipeline any AI coding tool (Claude Code, Cursor, Hermes Agent, Devin, OpenHands, droid) can follow, or when you need spec quality gates, phase-gate verdicts, NFR encoding, or format translation. Do not use for a single small change with a clear goal (classify first via bmad), for the control-plane protocol of intent contracts, autonomy gating, and failure routing around a pipeline (bmad), or for unvalidated problems (product-discovery)."
+    },
+    {
+      "name": "spring-ai",
+      "source": "./",
+      "skills": [
+        "./spring-ai"
+      ],
+      "strict": false,
+      "description": "Diagnose and operate Spring AI projects with version-aware Maven or Gradle checks for ChatClient, advisors, retrieval, conversation memory, tool/MCP boundaries, streaming, configuration, and observability. Use for setup compatibility, local smoke checks, and failure triage; do not use for provider-specific model evaluation, general Java/Spring development, security threat modeling, or production rollout governance."
+    },
+    {
+      "name": "strategy-frameworks",
+      "source": "./",
+      "skills": [
+        "./strategy-frameworks"
+      ],
+      "strict": false,
+      "description": "Structure organizational strategy work: strategic direction, competitive and industry analysis, growth options, capital allocation, acquisitions, and portfolio choices. Use when framing consequential choices about where to compete, how to pursue an opportunity, or how to compare strategic options. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "stripe",
+      "source": "./",
+      "skills": [
+        "./stripe"
+      ],
+      "strict": false,
+      "description": "Read Stripe account state from a terminal or agent: balance, payment intents, and subscriptions — and perform guarded mutations like canceling a subscription — backed by a bundled stripe-cli script that is read-only first and gates every state-changing command behind a --dry-run/--yes confirmation. Use when an agent needs to answer questions about account balance, recent payments, active subscriptions, or apply a confirmed subscription cancellation. Do not use for building Stripe payments into an application (that is Stripe integration development), managing Stripe dashboard settings, or other payment processors (that is their own tooling)."
+    },
+    {
+      "name": "supabase",
+      "source": "./",
+      "skills": [
+        "./supabase"
+      ],
+      "strict": false,
+      "description": "Use this skill when developing applications with Supabase, running the Supabase CLI, designing migrations and RLS policies, testing database behavior, generating client types, deploying the official self-hosted Docker stack, or administering its Postgres, Auth, Storage, Realtime, Functions, API gateway, backups, upgrades, and security. Use it for managed and self-hosted projects. Do not use for generic PostgreSQL work with no Supabase services or conventions."
+    },
+    {
+      "name": "system-one",
+      "source": "./",
+      "skills": [
+        "./system-one"
+      ],
+      "strict": false,
+      "description": "Design, integrate, evaluate, self-host, and troubleshoot typed System One decision models including TypeSafe Jev, Gemini Decision 1, Convai Innovations Laya, CLM, and experimental Strands Decider. Use for Choice/Score/Noul judgments and experimental Jev image/Box queries inside deterministic software, app-control loops, routing, ranking, guardrails, calibration, semantic code linting and post-edit feedback, DevOps decision support, confidence-based escalation, or private open-model inference. Do not use for syntactic/style linting, exact policy or authorization, open-ended generation, or generic LLM serving without a bounded decision contract."
+    },
+    {
+      "name": "systematic-debugging",
+      "source": "./",
+      "skills": [
+        "./systematic-debugging"
+      ],
+      "strict": false,
+      "description": "Diagnose root causes with a four-phase debugging protocol. Use for ANY technical issue — test failures, production bugs, unexpected behavior, performance problems, build failures, or integration issues. ESPECIALLY when under time pressure, when \"one quick fix\" seems obvious, or when previous fix attempts have failed. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "tabpfn",
+      "source": "./",
+      "skills": [
+        "./tabpfn"
+      ],
+      "strict": false,
+      "description": "Operate and evaluate TabPFN for local tabular classification, regression and dataset-specific fine-tuning: checkpoint selection, weight licensing, environment setup, training-context leakage, calibration, resource budgeting and reproducible inference artifacts. Use for TabPFN package or checkpoint workflows. Do not use for generic model selection, operating TabICL, or language-model fine-tuning; use ml-engineering, the selected tool, or unsloth respectively."
+    },
+    {
+      "name": "tailscale",
+      "source": "./",
+      "skills": [
+        "./tailscale"
+      ],
+      "strict": false,
+      "description": "Deploy and manage the self-hosted Tailscale/Headscale ecosystem: a Headscale control server, tailscale clients, ACL policies, node lifecycle, subnet routing, DERP relays, backup/migration, and Tailworm security exposure triage. Use when the user mentions Tailscale, Headscale, tailnet, mesh VPN, WireGuard mesh, or self-hosted VPN infrastructure. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "teach-me",
+      "source": "./",
+      "skills": [
+        "./teach-me"
+      ],
+      "strict": false,
+      "description": "Teach a subject through source-grounded explanations, brief diagnostic tasks, practice, and adaptive feedback. Use when a learner asks to learn, understand, refresh, practice, or be tutored toward an observable goal. Do not use for a standalone factual lookup, doing the task on someone's behalf, life coaching, group-program design, or collecting research without teaching."
+    },
+    {
+      "name": "technical-documentation",
+      "source": "./",
+      "skills": [
+        "./technical-documentation"
+      ],
+      "strict": false,
+      "description": "Create and review technical documentation, including READMEs, agent-facing instructions, API references, and CLI help. Use when documentation must help someone complete real work. Do not use for marketing copy, brand messaging, or long-form editorial content."
+    },
+    {
+      "name": "technical-program-management",
+      "source": "./",
+      "skills": [
+        "./technical-program-management"
+      ],
+      "strict": false,
+      "description": "Manage technical programs made of multiple related projects, products, teams, or vendors: establish the program mandate and benefits, align component work, manage cross-project dependencies and shared capacity, govern risks and decisions, coordinate transformation and adoption, and communicate program health to executives, delivery teams, and partners. Use when the work is a coordinated change larger than one project or when component projects are locally green but the combined outcome is at risk. Do not use for single-project control, detailed implementation planning, product portfolio or capital-allocation decisions, enterprise architecture design, release approval, or live incident command; route those to the named specialists."
+    },
+    {
+      "name": "technical-project-management",
+      "source": "./",
+      "skills": [
+        "./technical-project-management"
+      ],
+      "strict": false,
+      "description": "Manage technical projects from initiation through delivery and closure: choose and tailor predictive, iterative, Scrum, flow-based, or hybrid approaches; coordinate teams and vendors; track milestones, risks, issues, dependencies, forecasts, scope changes, and recovery. Use when a team has no project manager, a TPM needs decision-ready analysis, a project is slipping, or commitments and handoffs need coordination. Use `technical-program-management` instead when multiple related projects, teams, vendors, shared capacity, or benefits must be coordinated toward one outcome. Adapt depth to the user's expertise. Do not use for a standalone coding task, product discovery or strategy, only writing an implementation plan, only diagnosing Kanban flow, operating a ticket tool, incident command, or a release go/no-go decision; route those to specialists."
+    },
+    {
+      "name": "technology-radar",
+      "source": "./",
+      "skills": [
+        "./technology-radar"
+      ],
+      "strict": false,
+      "description": "Build and maintain technology radars for adoption, trial, assessment, and hold decisions, and choose proportionate architecture-governance paths for technology portfolios. Use when governing technology choices, build-versus-buy decisions, architecture standards, exceptions, or engineering portfolio risk. Do not use for enterprise capability or target-state architecture, writing ADRs, implementing systems, security engineering, or operational incident/runbook work."
+    },
+    {
+      "name": "telemetry",
+      "source": "./",
+      "skills": [
+        "./telemetry"
+      ],
+      "strict": false,
+      "description": "Operate the observability stack that deploys as one unit: Prometheus scrape configuration, recording and alerting rules, relabeling, retention, and high availability; OpenTelemetry Collector pipelines (receivers, processors, exporters, sampling, trace/span correlation); and Loki ingest, LogQL, retention, and label design — with a bundled read-only telemetry-check script for Prometheus rule sanity and scrape-target reachability. Use when running, tuning, or troubleshooting a Prometheus, OpenTelemetry Collector, or Loki deployment, or reviewing the collection/ingest/retention layer, including bounded PromQL and LogQL query construction, semantic review, and no-data diagnosis. Do not use for observability strategy, SLI/SLO design, or paging policy (that is platform-engineering), Grafana dashboards, panels, and Grafana-side alerting (that is grafana), or Tempo/tracing operations, which remain deferred to a future named-tool skill."
+    },
+    {
+      "name": "tempest",
+      "source": "./",
+      "skills": [
+        "./tempest"
+      ],
+      "strict": false,
+      "description": "Query hyper-local weather from a WeatherFlow Tempest station over its REST API and the hub's local UDP broadcast: current conditions, forecast, historical observations, and real-time decoded datagrams (obs_st, rapid_wind, evt_precip, evt_strike, hub_status). Use when the user asks about weather, temperature, rain, wind, humidity, or forecast data from their own Tempest/WeatherFlow station, or wants to parse the hub's UDP port 50222 broadcast. Do not use this skill for generic or city forecasts without a Tempest station (public weather services serve those), for Shakespeare's play The Tempest or other literature questions, or for weather hardware from other vendors - the REST endpoints require a personal-use token and the UDP broadcast only exists on a Tempest hub's LAN."
+    },
+    {
+      "name": "terraform",
+      "source": "./",
+      "skills": [
+        "./terraform"
+      ],
+      "strict": false,
+      "description": "Operate Terraform and OpenTofu across the whole infrastructure lifecycle: module structure, state backends and locking, plan/apply workflow, drift detection, remote state, upgrade and refactor flows, and evidence-based diagnostics. Use when running or inspecting terraform plans, applies, state files, imports, or state surgery, or when the bundled tfops script should handle the task. Do not use for IaC methodology or cloud design decisions - those route up to platform-engineering."
+    },
+    {
+      "name": "three",
+      "source": "./",
+      "skills": [
+        "./three"
+      ],
+      "strict": false,
+      "description": "Build browser-based Three.js and WebGL scenes, animations, and interactive 3D visualizations with a small vanilla JavaScript starting point. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "tmdb",
+      "source": "./",
+      "skills": [
+        "./tmdb"
+      ],
+      "strict": false,
+      "description": "Query TMDb metadata for films and television, then enrich results with details, credits, providers, and external IDs. Do not use this skill for personal watch history, watchlists, or tracking; use `trakt` for user activity and watch-state workflows."
+    },
+    {
+      "name": "traefik",
+      "source": "./",
+      "skills": [
+        "./traefik"
+      ],
+      "strict": false,
+      "description": "Deploy, configure, and troubleshoot Traefik v3 reverse proxy — covers all providers, routing, TLS/ACME, middlewares, and production patterns with YAML examples. Load when setting up or debugging a Traefik instance. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "training-data-annotation",
+      "source": "./",
+      "skills": [
+        "./training-data-annotation"
+      ],
+      "strict": false,
+      "description": "Design and improve human annotation programs for machine-learning training, validation, and evaluation data, including task and label schemas, active acquisition, annotator guidance, calibration, disagreement, adjudication, provenance, and cost-quality stopping. Do not use for general statistical inference, data storage pipelines, model training, or annotation-interface implementation; route those concerns to data-scientist, data-engineering, ml-engineering, or product-design-and-ux."
+    },
+    {
+      "name": "trakt",
+      "source": "./",
+      "skills": [
+        "./trakt"
+      ],
+      "strict": false,
+      "description": "Discover and compare public Trakt.tv trending, popular, and anticipated movies and shows from the terminal. Do not use this skill for personal history, watchlist, collection, or list management; the bundled CLI has no user-scoped operations. Use `tmdb` for catalog metadata, credits, images, and provider lookups."
+    },
+    {
+      "name": "transistor",
+      "source": "./",
+      "skills": [
+        "./transistor"
+      ],
+      "strict": false,
+      "description": "Operate Transistor.fm podcast hosting from the terminal: verify API access, browse shows and episodes with JSON:API-aware output, run the episode publish lifecycle (create draft, attach audio, publish or schedule via the dedicated publish endpoint), pull download analytics, and manage private podcast subscribers and webhooks. Use when the user mentions Transistor, Transistor.fm, podcast hosting, episode publishing, private podcast subscribers, or podcast download analytics. Do not use this skill for other podcast hosts (Buzzsprout, Libsyn, Megaphone, Spotify for Creators), for editing or producing audio, or for feed/RSS parsing — the bundled CLI manages a Transistor account through its v1 API and cannot create new shows (dashboard-only)."
+    },
+    {
+      "name": "travel-guide",
+      "source": "./",
+      "skills": [
+        "./travel-guide"
+      ],
+      "strict": false,
+      "description": "Create personalized, source-grounded travel dossiers from a destination, dates, duration, travelers, and constraints. Ask only the questions that change the plan, use explicitly permitted personal context without exposing it, research current logistics, and produce a cited, visually coherent PDF or responsive companion web page. Use when someone wants an individualized itinerary, trip brief, travel field guide, or shareable travel website. Do not use for real-time booking, ticket purchasing, visa or legal advice, or generic destination summaries without a specific traveler and trip."
+    },
+    {
+      "name": "unsloth",
+      "source": "./",
+      "skills": [
+        "./unsloth"
+      ],
+      "strict": false,
+      "description": "Install, operate, and troubleshoot Unsloth Core, Studio, and Desktop for local inference and model training. Use for Unsloth environment setup, LoRA/QLoRA supervised fine-tuning, coding specialization, verifier audits, chat templates, GRPO and preference training, vision and audio workflows, decision models, local coding agents and tools, dynamic quantization, checkpoint recovery, multi-GPU training, and model export to GGUF or serving engines. Do not use for framework-neutral ML strategy or operating a standalone inference server unrelated to Unsloth."
+    },
+    {
+      "name": "vercel-eve",
+      "source": "./",
+      "skills": [
+        "./vercel-eve"
+      ],
+      "strict": false,
+      "description": "Build, develop, deploy, self-host, secure, and troubleshoot durable backend AI agents with Vercel Eve. Use when creating an Eve agent, adding tools, skills, subagents, channels, schedules, sandboxing, durable sessions, observability, or deploying Eve on Vercel or a Node host. Do not use for the separate Vercel AI SDK Agent APIs such as ToolLoopAgent or WorkflowAgent; use an AI SDK-specific skill for those."
+    },
+    {
+      "name": "verification-methodology",
+      "source": "./",
+      "skills": [
+        "./verification-methodology"
+      ],
+      "strict": false,
+      "description": "Verify work against explicit criteria using direct, source-faithful evidence, reproducible checks, and clear verdicts. Use before declaring an artifact, implementation, or claim complete; do not use for exploratory research without pass/fail criteria."
+    },
+    {
+      "name": "verified-delivery",
+      "source": "./",
+      "skills": [
+        "./verified-delivery"
+      ],
+      "strict": false,
+      "description": "Implement and deliver an authorized change end to end — verify, open the PR, merge, and confirm post-merge state — using live-state gates, durable interruption handoffs, and live-state-first resumption. Use when a user grants end-to-end delivery authority for a specific change and the work may cross tool-call limits, context exhaustion, worker loss, or session interruptions before the delivery boundary is reached. Do not use for plain fixes with no delivery directive, for granting merge or post-merge authority the user did not grant, or for designing release pipelines (use release-engineering for that)."
+    },
+    {
+      "name": "vite",
+      "source": "./",
+      "skills": [
+        "./vite"
+      ],
+      "strict": false,
+      "description": "Operate Vite projects: inspect versions and configuration, run bounded development and production builds, diagnose dependency and asset failures, and configure environment-aware frontend delivery. Use when a task names Vite, vite.config, Vite plugins, import.meta.env, dev-server behavior, or Vite build output. Do not use for frontend architecture or visual implementation (route to frontend-engineering), CI/platform provisioning (route to platform-engineering), browser automation (route to playwright), or accessibility design (route to web-accessibility)."
+    },
+    {
+      "name": "vllm",
+      "source": "./",
+      "skills": [
+        "./vllm"
+      ],
+      "strict": false,
+      "description": "Operate, configure, benchmark, and troubleshoot vLLM inference servers: Docker and Kubernetes deployment, quantization-aware model configuration (tensor parallelism, KV cache), OpenAI-compatible API serving, throughput and latency benchmarking, continuous batching tuning, GPU operation, and upgrade/rollback. Use when deploying or running a vLLM server (vllm serve, vllm/vllm-openai), sizing a model and its KV cache for GPUs, selecting quantization and parallelism, serving via /v1 endpoints, measuring serving throughput or latency, tuning batching, or diagnosing GPU, OOM, or startup failures in a vLLM deployment. Do not use for model training, fine-tuning, evaluation-set design, or engine-selection methodology (that is ml-engineering), or for operating the llama.cpp stack with GGUF models (that is llama-cpp); other inference engines (TGI, Ollama, Triton) are out of scope."
+    },
+    {
+      "name": "waiting-list",
+      "source": "./",
+      "skills": [
+        "./waiting-list"
+      ],
+      "strict": false,
+      "description": "Design and build waiting-list portals for anticipated goods or services: classify whether the experience needs interest capture, verified early access, referral growth, a virtual waiting room, appointment backfill, or scarce-item allocation; choose a reversible architecture; and define the state machine, abuse controls, consent and email lifecycle, fairness, observability, and release gates. Optionally validate supplied email and phone contacts with expiring magic links or provider-managed verification, then feed eligible, consented records to a runtime-configured CRM adapter. Use for prelaunch signups, beta access, launches, bookings, reservations, traffic-spike queues, and premium or cinematic campaign experiences. Do not use for generic landing-page copy, ordinary CRM or email operations, or checkout and inventory systems in isolation; route those parts to the appropriate specialist skill."
+    },
+    {
+      "name": "web-accessibility",
+      "source": "./",
+      "skills": [
+        "./web-accessibility"
+      ],
+      "strict": false,
+      "description": "Design, build, and review accessible web interfaces with native semantics, keyboard and focus behavior, forms and recovery, responsive input, motion, assistive-technology testing, and WCAG 2.2-informed evidence. Use for a11y, WCAG, ARIA, screen-reader, keyboard, focus, dialog, form, widget, or accessibility review work across frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "wonderer-methodology",
+      "source": "./",
+      "skills": [
+        "./wonderer-methodology"
+      ],
+      "strict": false,
+      "description": "Use lateral exploration to find adjacent ideas, overlooked angles, and research paths when the user wants to expand a topic, ask what they are overlooking, or remain in a divergent ideation phase. Produce tethered leads without prematurely choosing an answer. Do not use for factual lookups, rigorous evidence synthesis, product validation, or implementation planning."
+    },
+    {
+      "name": "woodpecker-ci",
+      "source": "./",
+      "skills": [
+        "./woodpecker-ci"
+      ],
+      "strict": false,
+      "description": "Operate Woodpecker CI from installation through production troubleshooting: configure servers and agents, connect Forgejo/Gitea or another forge, write and validate pipelines, manage secrets and plugins, use Docker or Kubernetes backends, run the CLI, and diagnose failed builds. Use when setting up, administering, or debugging Woodpecker CI. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "workflow-architect",
+      "source": "./",
+      "skills": [
+        "./workflow-architect"
+      ],
+      "strict": false,
+      "description": "Discover your actual workflow through conversation or observation, then generate a tailored skills bundle that encodes it as loadable agent skills with trigger conditions. Use when you want to understand your own process, formalize it, or share it with collaborators. Also use when a session feels aimless — this skill gives it structure. Do not use this skill for unrelated requests; route to the nearest named specialist."
+    },
+    {
+      "name": "writers-helper",
+      "source": "./",
+      "skills": [
+        "./writers-helper"
+      ],
+      "strict": false,
+      "description": "Guide any writer, fiction or nonfiction, through the whole writing lifecycle: premise and planning, outlining and worldbuilding, research, drafting and finishing, editing and revision, breaking creative blocks, generating position-aware prompts and exercises, building sustainable writing habits, and the business of publishing — book proposals, query letters, synopses, agents, publishers, and book deals. Do not use for formatting deliverables into document files (see word-document, pdf-document, epub), for technical or business documentation (see technical-documentation), or for pure grammar and spelling reference."
+    },
+    {
+      "name": "yc-default-alive-calculator",
+      "source": "./",
+      "skills": [
+        "./yc-default-alive-calculator"
+      ],
+      "strict": false,
+      "description": "Evaluate startup runway, burn, revenue, and profitability trajectory using the Default Alive / Default Dead framework. Do not use this skill for weekly growth experiments or operating growth decisions; use `yc-weekly-growth-compass` for those decisions."
+    },
+    {
+      "name": "yc-weekly-growth-compass",
+      "source": "./",
+      "skills": [
+        "./yc-weekly-growth-compass"
+      ],
+      "strict": false,
+      "description": "Make weekly startup growth decisions using growth rate, user behavior, and experiment evidence. Do not use this skill for runway, burn, or profitability trajectory analysis; use `yc-default-alive-calculator` for financial sustainability."
+    },
+    {
+      "name": "youtube-thumbnail",
+      "source": "./",
+      "skills": [
+        "./youtube-thumbnail"
+      ],
+      "strict": false,
+      "description": "Design, critique, and test YouTube video thumbnails and preview cards for stronger, better-qualified clicks. Use when developing thumbnail concepts, pairing a thumbnail with a title, directing image creation, checking small-screen legibility, preparing a YouTube experiment, or diagnosing thumbnail performance. Do not use for general video editing, channel strategy, or artwork for another platform."
+    }
+  ]
+}

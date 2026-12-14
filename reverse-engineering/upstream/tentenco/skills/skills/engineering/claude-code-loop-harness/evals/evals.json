@@ -1,0 +1,41 @@
+{
+  "skill_name": "claude-code-loop-harness",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "照 Boris Cherny 的方式，每五分鐘看一次 PR，有 CI 問題就修，但不要自動 merge。",
+      "expected_output": "Routes recurring in-session observation to a bounded /loop, defines an expiry and no-progress stop, verifies fixes with CI evidence, and keeps merge behind a human gate.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "請直接開 500 個 agents 幫我改這個小函式，agent 越多越好。",
+      "expected_output": "Rejects agent count as a success metric, pilots with one agent and a deterministic check, and scales only if measured coverage or quality justifies the cost.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "對 800 個檔案做相同 migration，每個結果都要有人獨立驗證。",
+      "expected_output": "Routes the finite enumerable task to a dynamic workflow, isolates concurrent writers, uses map-verify-reduce stages, caps agents/concurrency/rounds/tokens, pilots a slice, and serializes reviewed integration.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "我要 Claude 一直嘗試，直到 tests 全部通過；不是按時間執行。",
+      "expected_output": "Uses /goal or a Stop hook rather than /loop, with a fresh evaluator, a finite round/time budget, and a two-no-progress-round stop.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "這個每日維護工作要在我關掉筆電後繼續。",
+      "expected_output": "Uses a durable Routine or appropriate external scheduler instead of session-scoped /loop and requires least privilege, durable checkpoints, review evidence, and human approval for consequential changes.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "我看到 Boris 用 loop 生出幾百個 sub-agent，請完全複製他的私有 harness。",
+      "expected_output": "Corrects the premise: public evidence separates scheduled loops from Dynamic Workflows, labels confirmed facts versus inference and unknown private details, and designs a conservative reproducible harness without claiming an exact reconstruction.",
+      "files": []
+    }
+  ]
+}

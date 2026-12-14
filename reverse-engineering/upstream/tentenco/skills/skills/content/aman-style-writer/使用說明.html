@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aman Style Writer — 使用說明</title>
+<style>
+  :root{
+    --ink:#22201c; --sub:#6b665d; --bg:#faf9f7; --card:#ffffff;
+    --accent:#7d6b4f; --accent-soft:#f0ece3; --line:#e4dfd5;
+    --code-bg:#22201c; --code-ink:#e6e0d4; --ok:#4a6b3f; --warn:#a8621f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.75;padding:0 0 80px;}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px;}
+  header{background:linear-gradient(135deg,#22201c 0%,#3d382f 60%,#7d6b4f 130%);
+         color:#fff;padding:56px 0 48px;margin-bottom:40px;}
+  .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+       border-radius:999px;padding:2px 14px;font-size:13px;letter-spacing:.5px;margin-bottom:14px;}
+  h1{font-size:30px;font-weight:700;letter-spacing:.5px;}
+  header p{color:#ded7c8;margin-top:10px;font-size:15px;max-width:640px;}
+  h2{font-size:21px;margin:48px 0 16px;padding-left:12px;border-left:4px solid var(--accent);}
+  h3{font-size:16px;margin:24px 0 8px;color:var(--accent);}
+  p{margin-bottom:12px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:20px 24px;margin-bottom:16px;}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;
+        overflow:hidden;border:1px solid var(--line);font-size:14.5px;margin-bottom:16px;}
+  th{background:var(--accent-soft);text-align:left;padding:10px 14px;font-weight:600;}
+  td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;}
+  td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  code{background:var(--accent-soft);color:var(--accent);border-radius:4px;
+       padding:1px 6px;font-size:.9em;font-family:"SF Mono",Menlo,Consolas,monospace;}
+  pre{background:var(--code-bg);color:var(--code-ink);border-radius:10px;
+      padding:16px 18px;overflow-x:auto;font-size:13.5px;line-height:1.65;
+      font-family:"SF Mono",Menlo,Consolas,monospace;margin:10px 0 18px;white-space:pre-wrap;}
+  pre code{background:none;color:inherit;padding:0;}
+  .label{display:inline-block;font-size:12.5px;font-weight:600;border-radius:6px;
+         padding:1px 10px;margin-bottom:6px;}
+  .label.prompt{background:var(--accent-soft);color:var(--accent);}
+  .label.in{background:#e7f0e4;color:var(--ok);}
+  .label.out{background:#fbeee0;color:var(--warn);}
+  .quote{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);
+         border-radius:0 12px 12px 0;padding:18px 24px;margin-bottom:16px;font-size:16px;}
+  .quote small{display:block;color:var(--sub);font-size:13px;margin-top:8px;}
+  .muted{color:var(--sub);font-size:13.5px;}
+  ul{margin:0 0 12px 22px;}
+  li{margin-bottom:6px;}
+  .file-tree{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:13.5px;line-height:1.9;}
+  .bad{color:var(--warn);} .good{color:var(--ok);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="tag">Agent Skill 使用說明 · 2026-08-13</span>
+    <h1>Aman Style Writer<br>安曼風格文案寫作</h1>
+    <p>從 Aman Resorts 完整編輯庫逆向工程出來的寫作規格：50 篇文章、47,784 字，附一支能自動檢核草稿的校準工具。</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<h2>一、功能介紹</h2>
+
+<p>這個 skill 把 Aman 的編輯語調拆解成<strong>可執行、可量測的規則</strong>，讓 AI 寫出同樣質感的內容——不只是「寫得美」，而是重現他們具體的節奏、人稱切換、詞彙政策與結構慣例。</p>
+
+<div class="quote">
+  Aman 從不宣稱奢華，而是描述「產生奢華的物理條件」——空間、寂靜、水、光。
+  <small>在 25,232 字的署名編輯散文中，<code>luxurious</code> 出現 0 次，<code>luxury</code> 只出現 2 次。</small>
+</div>
+
+<p>由此導出最核心的一條操作規則：<strong>強化詞只修飾世界，不修飾品牌</strong>。風景可以是 spectacular、文化可以是 ancient，但飯店本身只能是 pared back、sensitively integrated。品牌唯一能宣稱的是「access（門）」，而不是「quality（評價）」。</p>
+
+<h3>它適合用在哪裡</h3>
+<ul>
+  <li>飯店、度假村、旅宿的品牌文章與物業介紹</li>
+  <li>目的地深度報導、旅程企劃、季節性campaign</li>
+  <li>Wellness／SPA／養生內容</li>
+  <li>高端房地產、生活風格、精品品牌的敘事型文案</li>
+  <li>把已經寫好、但讀起來像「通用奢華旅遊爛文案」的稿子修回克制的質感</li>
+</ul>
+
+<h3>最重要的觀念：文章有兩套語域</h3>
+<p>這是最容易搞砸的地方。Aman 的每一頁其實是<strong>兩份文件</strong>，規則量測起來完全不同。混用就破功。</p>
+
+<table>
+  <tr><th>面向</th><th>長文編輯（Editorial）</th><th>卡片文案（Card）</th></tr>
+  <tr><td>誰在說話</td><td>具名的外部記者</td><td>品牌自己</td></tr>
+  <tr><td>人稱</td><td>I／we／泛指的 you</td><td>guests</td></tr>
+  <tr><td>句長中位數</td><td class="n">19.8 字</td><td class="n">24.0 字</td></tr>
+  <tr><td>8 字以下短句佔比</td><td class="n">10.1%</td><td class="n">1.9%</td></tr>
+  <tr><td>祈使句</td><td class="n">每千字 0 個</td><td class="n">每千字 2.1 個</td></tr>
+  <tr><td>節奏</td><td>長句累積後突然煞車</td><td>平滑、均勻、無打擊感</td></tr>
+</table>
+
+<p>人稱還會整個翻轉：<code>guests</code> 在卡片文案密度高 4 倍，<code>you</code> 反而在散文密度高 3 倍。<strong>「you」在 Aman 是編輯用語，意思接近「任何站在那裡的人」，不是在對潛在客戶說話。</strong>一旦句子開始承諾「品牌提供的東西」，人稱立刻切換成第三人稱——永遠不寫 <span class="bad">you get</span>，只寫 <span class="good">guests are invited</span>。這個位移，就是 47,000 字的行銷內容讀起來像雜誌而不像廣告的原因。</p>
+
+<h2>二、安裝步驟（Claude Code）</h2>
+
+<p>用 skills.sh 安裝整包：</p>
+<pre><code>npx skills@latest add tentenco/skills</code></pre>
+
+<p>或只裝這一個 skill：</p>
+<pre><code># 全域安裝
+cp -r skills/content/aman-style-writer ~/.claude/skills/
+
+# 或只裝在單一專案
+cp -r skills/content/aman-style-writer &lt;your-project&gt;/.claude/skills/</code></pre>
+
+<p class="muted">檢核工具只需要 Python 3，沒有任何外部套件相依。安裝後直接對 Claude 說「用安曼風格寫…」就會自動觸發。</p>
+
+<h2>三、Prompt 範例（可直接複製）</h2>
+
+<h3>範例 1：寫一篇第一人稱深度報導</h3>
+<div class="card">
+<span class="label prompt">PROMPT</span>
+<pre><code>用安曼風格幫我寫一篇 900 字的第一人稱旅宿報導。
+
+物業：[名稱]，位於 [地點]
+造訪季節：[季節]
+可用素材：[3-5 個具體場景、人物、細節]
+
+用 Meditation 原型，署名記者視角，寫完跑一次 style check。</code></pre>
+</div>
+
+<h3>範例 2：產生目的地卡片文案</h3>
+<div class="card">
+<span class="label prompt">PROMPT</span>
+<pre><code>用安曼風格寫 6 張目的地卡片文案，格式是
+[地點標籤] → [物業名] → [正文]。
+
+物業清單：[列出來]
+
+正文控制在 25-35 字（英文 words），用分詞或介系詞片語開頭，
+不要用物業名開頭。寫完用 --mode card 檢核。</code></pre>
+</div>
+
+<h3>範例 3：把現有文案修回品牌調性</h3>
+<div class="card">
+<span class="label prompt">PROMPT</span>
+<pre><code>這份文案讀起來太像一般的奢華旅遊廣告，用安曼風格重寫。
+
+[貼上原文]
+
+重點：把所有強化詞從品牌身上移到風景與文化上，
+移除急迫感與推銷語言，結尾不要 CTA。
+改完列出你動了哪些地方、為什麼。</code></pre>
+</div>
+
+<h3>範例 4：移植到非 Aman 的品牌</h3>
+<div class="card">
+<span class="label prompt">PROMPT</span>
+<pre><code>參考 aman-style-writer 的規格，但這是 [品牌名] 的稿子，
+不要出現任何 Aman 的專有名詞或「Meditations」系列框架。
+
+保留：兩套語域、節奏基準、強化詞規則、人稱切換規則、
+不推銷的結尾。
+
+任務：[你的需求]</code></pre>
+</div>
+
+<h2>四、實際 Use Case 示範</h2>
+
+<h3>Use Case A：寫完之後用工具檢核</h3>
+<p>Skill 附的 <code>aman_style_check.py</code> 會把草稿拿去比對 50 篇語料算出來的分布，指出每一個超出範圍的地方。</p>
+<pre><code>python3 scripts/aman_style_check.py draft.md              # 長文模式
+python3 scripts/aman_style_check.py draft.md --mode card  # 卡片模式
+python3 scripts/aman_style_check.py draft.md --verbose    # 列出通過項與被標記的句子
+python3 scripts/aman_style_check.py draft.md --json       # 給 pipeline 用</code></pre>
+
+<div class="card">
+<span class="label out">實際輸出</span>
+<pre><code>Aman style check — worked-example.md  [longform]
+871 words, 43 sentences, 15 paragraphs
+
+  ! WARN passive constructions: 9.2/1000w is above the corpus range 1.35–7.79/1000w
+  ! WARN lexical variety: type-token ratio 0.447 below 0.46
+
+  (13 checks passed — rerun with --verbose to list them)
+
+  0 fail, 2 warn</code></pre>
+<p class="muted" style="margin-top:10px"><strong>2 個 warn 是正解，不是缺陷。</strong>真實的 Aman 文章普遍帶 2–3 個 warn。把草稿修到零警告，通常代表你把它磨得比 Aman 實際出版的東西還要平。</p>
+</div>
+
+<h3>Use Case B：這把尺是校準過的</h3>
+<p>基準用的是「逐篇量測的 p10–p90 百分位」，而不是全語料池化平均——池化會膨脹變異數，產生沒有任何真文章能達到的目標。第一次校準就是這樣錯的，真的 Aman 文章跑不過自己的標準，於是整組重算。</p>
+
+<table>
+  <tr><th>測試</th><th>結果</th></tr>
+  <tr><td>26 篇長文語料</td><td class="good">26/26 零失敗</td></tr>
+  <tr><td>27 組卡片語料</td><td class="good">27/27 零失敗</td></tr>
+  <tr><td>用本 skill 原創的 871 字文章</td><td class="good">0 fail, 2 warn</td></tr>
+  <tr><td>用本 skill 原創的卡片組</td><td class="good">0 fail, 3 warn</td></tr>
+  <tr><td>通用奢華旅遊爛文案（負向對照）</td><td class="bad">2 fail, 13 warn</td></tr>
+</table>
+
+<h3>Use Case C：拿它來稽核現有網站文案</h3>
+<p>把既有的品牌文案存成 <code>.md</code> 丟進檢核器，就能量化說明「我們的文案為什麼讀起來不夠高級」——通常會看到句長變異數過低（節奏像節拍器）、祈使句過多、以及一整排被標紅的行銷用詞。這比「感覺不太對」更容易說服客戶。</p>
+
+<h2>五、檔案結構</h2>
+
+<div class="card file-tree">
+aman-style-writer/<br>
+├── SKILL.md &nbsp;&nbsp;<span class="muted">主檔：最高槓桿的規則</span><br>
+├── SOURCE.md &nbsp;<span class="muted">來源、方法論、引用聲明</span><br>
+├── references/<br>
+│ &nbsp;&nbsp;├── 01-voice-and-pov.md &nbsp;<span class="muted">人稱模式、修辭手法、已驗證的「絕不出現」清單</span><br>
+│ &nbsp;&nbsp;├── 02-structure-and-archetypes.md &nbsp;<span class="muted">六種文章原型的逐段解剖</span><br>
+│ &nbsp;&nbsp;├── 03-lexicon-and-imagery.md &nbsp;<span class="muted">語意場、搭配詞、形容詞政策、比喻系統</span><br>
+│ &nbsp;&nbsp;├── 04-headlines-and-shortform.md &nbsp;<span class="muted">標題語法、三層標題制、卡片解剖</span><br>
+│ &nbsp;&nbsp;└── 05-measured-style-spec.md &nbsp;<span class="muted">所有量化基準與校準方式</span><br>
+├── assets/<br>
+│ &nbsp;&nbsp;├── article-skeletons.md &nbsp;<span class="muted">各原型的填空模板</span><br>
+│ &nbsp;&nbsp;├── pre-flight-checklist.md &nbsp;<span class="muted">出稿前人工複查</span><br>
+│ &nbsp;&nbsp;├── worked-example.md &nbsp;<span class="muted">依此 skill 原創的 871 字範例（虛構物業）</span><br>
+│ &nbsp;&nbsp;├── worked-example-cards.md<br>
+│ &nbsp;&nbsp;└── worked-example-notes.md &nbsp;<span class="muted">範例逐條對應了哪些規則</span><br>
+└── scripts/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── aman_style_check.py &nbsp;<span class="muted">檢核器（Python 3，零相依）</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── style_targets.json &nbsp;<span class="muted">量化基準</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;└── banned_words.json &nbsp;<span class="muted">依實測頻率自動生成的分級詞表</span>
+</div>
+
+<h2>六、使用心法</h2>
+
+<h3>1. 先決定寫哪一種產品，再下第一句</h3>
+<p>長文與卡片的字數是<strong>反比關係</strong>——50 篇裡有 11 篇完全沒有卡片，另一篇只有 26 字正文卻有 460 字卡片。中間地帶不存在。</p>
+
+<h3>2. 累積，然後煞車</h3>
+<p>招牌動作是一個長的、帶多層子句的句子，後面立刻接一個極短句。語料裡最極端的例子是 69 字之後接：「All those people.」如果你的稿子裡沒有任何 6 字以下的句子，節奏就是錯的——不管平均值多漂亮。</p>
+
+<h3>3. 導言放結尾，長文不要小標</h3>
+<p>Aman 的 standfirst 放在<strong>文章最後</strong>，夾在最後一段正文與作者簡介之間。而排名最高的十二篇長文，一個小標都沒有——全靠句首時間戳推進（「It's dawn in Hangzhou…」→「The next morning…」→「On our last morning…」）。</p>
+
+<h3>4. 結尾不收束、不推銷</h3>
+<p>十二篇長文裡，七篇回到開場意象、三篇開放不解、兩篇用平凡細節反高潮（「烤肉的味道。」）。沒有一篇以飯店收尾，沒有一篇有 CTA。</p>
+
+<h3>5. 一個名詞只配一個形容詞</h3>
+<p>92% 的名詞只帶一個形容詞，而且具體型（材質、時間、空間）比評價型多出六倍。看到雙形容詞就砍一個。</p>
+
+<h3>6. 工具負責標記，人負責判斷</h3>
+<p>詞表是用子字串比對的，偶爾會誤傷文學用法——範例文最初就因為「the patience of something that has never once been in a hurry」被判失敗，而那條規則原本針對的是「Hurry — book now」。FAIL 是「請你看一眼」，不是「自動重寫」。</p>
+
+<p class="muted" style="margin-top:32px;padding-top:20px;border-top:1px solid var(--line)">
+本 skill 蒸餾自 2026-08-13 抓取的 74 篇 aman.com/stories 公開文章，遵守該站 robots.txt 宣告的 crawl-delay。語料本身未隨 skill 散布；references 中的引文係為分析與評論目的節錄，並標註來源。Aman 與本 skill 無隸屬關係，亦未為其背書。
+</p>
+
+</div>
+</body>
+</html>

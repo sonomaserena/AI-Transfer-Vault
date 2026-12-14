@@ -1,0 +1,129 @@
+name: Jev model-teacher calibration
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Successful main-branch skill-eval push or manual smoke with complete model and Jev artifacts
+        required: true
+        type: string
+      seed:
+        description: Frozen selection seed (use the same seed for an exact replay)
+        required: true
+        default: jev-543-blind-v1
+        type: string
+      teacher_model:
+        description: Exact Nous Portal model ID returned by GET /v1/models
+        required: true
+        default: openai/gpt-6-luna
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ inputs.source_run_id }}-${{ inputs.seed }}-${{ inputs.teacher_model }}
+  cancel-in-progress: false
+
+jobs:
+  teacher-label:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out trusted main-branch code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.12'
+      - name: Verify source is a completed main-branch paired evaluation
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN_ID: ${{ inputs.source_run_id }}
+          SEED: ${{ inputs.seed }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$SOURCE_RUN_ID" =~ ^[1-9][0-9]{0,19}$ || ! "$SEED" =~ ^[A-Za-z0-9._-]{1,80}$ ]]; then
+            echo 'Invalid source run ID or seed' >&2
+            exit 2
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN_ID" \
+            --jq '{id, head_branch, event, conclusion, path}' |
+            python3 system-one/scripts/jev_teacher_source.py --source-run-id "$SOURCE_RUN_ID"
+      - name: Verify teacher model is available before sending review data
+        env:
+          TEACHER_MODEL: ${{ inputs.teacher_model }}
+        run: |
+          set -o pipefail
+          if [[ ! "$TEACHER_MODEL" =~ ^[A-Za-z0-9._/-]{1,100}$ ]]; then
+            echo 'Invalid teacher model ID' >&2
+            exit 2
+          fi
+          model_ids=$(curl --fail --silent --show-error --max-time 20 \
+            https://inference-api.nousresearch.com/v1/models | jq -r '.data[].id')
+          if ! printf '%s\n' "$model_ids" | grep -Fxq "$TEACHER_MODEL"; then
+            echo "Requested teacher model is absent from Nous Portal's public API catalog" >&2
+            echo 'Available model IDs (first 40):' >&2
+            printf '%s\n' "$model_ids" | grep -E '^[A-Za-z0-9._/-]{1,100}$' | awk 'NR <= 40' >&2
+            exit 2
+          fi
+      - name: Download real-model comparison artifacts as untrusted data
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: paired-eval-model-artifacts
+          path: private/reports
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run_id }}
+      - name: Download matching Jev audit as untrusted data
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: jev-eval-audit
+          path: private/audit
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run_id }}
+      - name: Prepare prediction-blind packet
+        env:
+          SOURCE_RUN_ID: ${{ inputs.source_run_id }}
+          SEED: ${{ inputs.seed }}
+        run: |
+          python3 system-one/scripts/jev_eval_calibration.py prepare \
+            --reports private/reports \
+            --audit private/audit/jev-eval-audit.json \
+            --output-dir private/review \
+            --run-id "$SOURCE_RUN_ID" --seed "$SEED"
+      - name: Probe inference route with synthetic text only
+        env:
+          NOUS_API_KEY: ${{ secrets.NOUS_API_KEY }}
+          TEACHER_MODEL: ${{ inputs.teacher_model }}
+        run: |
+          python3 system-one/scripts/jev_teacher_label.py --probe --model "$TEACHER_MODEL"
+      - name: Obtain two blind inference-model passes
+        env:
+          NOUS_API_KEY: ${{ secrets.NOUS_API_KEY }}
+          TEACHER_MODEL: ${{ inputs.teacher_model }}
+        run: |
+          python3 system-one/scripts/jev_teacher_label.py \
+            --items private/review/review-items.json \
+            --model "$TEACHER_MODEL" \
+            --output-dir private/teacher
+      - name: Score consensus pseudo-labels against Jev
+        run: |
+          python3 system-one/scripts/jev_eval_calibration.py score \
+            --private-map private/review/private-map.json \
+            --labels private/teacher/consensus-labels.json \
+            --output private/score.json
+          echo '## Jev model-teacher screen (advisory)' >> "$GITHUB_STEP_SUMMARY"
+          jq -r '"Two-pass teacher consensus resolved: \(.agreement_non_uncertain)/\(.total); uncertain: \(.counts.uncertain // 0). These are same-model pseudo-labels, not independent ground truth or a release gate."' private/teacher/safe-summary.json >> "$GITHUB_STEP_SUMMARY"
+          jq -r '"Population: \(.population.resolved)/\(.population.selected) resolved; suggested-met false accepts against teacher consensus: \(.population.false_met_accepts). Challenge: \(.challenge_high_met.resolved)/\(.challenge_high_met.selected) resolved; suggested-met disagreements: \(.challenge_high_met.false_met_accepts)."' private/score.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload non-text aggregate evidence only
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: jev-teacher-calibration-summary
+          path: |
+            private/teacher/safe-summary.json
+            private/score.json
+          retention-days: 14

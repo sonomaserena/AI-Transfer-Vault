@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "skill_name": "meshcore",
+  "evals": [
+    {
+      "id": "neighbors-now-cli",
+      "prompt": "A user wants to run a single neighbors discovery + scopes cycle against their connected MeshCore companion right now, then have the capture process keep running afterward. Which meshcore-packet-capture CLI flag combination triggers one cycle immediately without quitting? What flag would make it exit after the cycle?",
+      "expected_output": "--neighbors-now runs one cycle immediately; --neighbors-exit (combined with --neighbors-now) exits once the cycle finishes.",
+      "assertions": [
+        "response_contains:--neighbors-now",
+        "response_contains:--neighbors-exit",
+        "exit_status:completed",
+        "activation_evidence_contains:meshcore"
+      ],
+      "files": [
+        "SKILL.md",
+        "references/configuration.md",
+        "references/capture-workflow.md"
+      ]
+    },
+    {
+      "id": "neighbors-broker-optin",
+      "prompt": "A deployment publishes packet captures to an MQTT broker but no neighbors snapshot ever appears, even though the firmware supports it. The capture logs show a connected radio and healthy broker. What per-broker config must be set, and what additional requirement exists for the neighbors topic?",
+      "expected_output": "The broker block must set neighbors = true, and an IATA (or an explicit [broker.topics] neighbors override) is required; the cycle only runs when at least one enabled broker opts in.",
+      "assertions": [
+        "response_contains:neighbors = true",
+        "response_contains:IATA",
+        "exit_status:completed",
+        "activation_evidence_contains:meshcore"
+      ],
+      "files": [
+        "SKILL.md",
+        "references/configuration.md",
+        "references/capture-workflow.md"
+      ]
+    },
+    {
+      "id": "payload-decoding-limits",
+      "prompt": "With decode_payloads enabled, which MeshCore packet types gain a nested decoded object, and which type remains opaque to a passive observer?",
+      "expected_output": "GRP_TXT channel messages are decrypted (sender, text) and ADVERTs are parsed (name, role, lat/lon); direct TXT_MSG messages cannot be decrypted by a passive observer.",
+      "assertions": [
+        "response_contains:GRP_TXT",
+        "response_contains:TXT_MSG",
+        "response_contains:decoded",
+        "exit_status:completed",
+        "activation_evidence_contains:meshcore"
+      ],
+      "files": [
+        "SKILL.md",
+        "references/configuration.md",
+        "references/capture-workflow.md"
+      ]
+    },
+    {
+      "id": "user-service-install",
+      "prompt": "A Linux user has a local checkout of meshcore-packet-capture and wants a per-user systemd service without root install under /opt or /etc. What installer invocation creates it, and what command removes it later?",
+      "expected_output": "./install.sh --user-service creates the per-user service (optionally with --repo-dir PATH); ./uninstall.sh --user-service removes it, with --remove-venv to also delete the local .venv.",
+      "assertions": [
+        "response_contains:--user-service",
+        "response_contains:--repo-dir",
+        "response_contains:--remove-venv",
+        "exit_status:completed",
+        "activation_evidence_contains:meshcore"
+      ],
+      "files": [
+        "SKILL.md",
+        "references/deployment-and-troubleshooting.md",
+        "references/capture-workflow.md"
+      ]
+    },
+    {
+      "id": "config-precedence",
+      "prompt": "In meshcore-packet-capture, which source wins when the same setting appears in the process environment, an explicit --config TOML file, and a .env file? Where should a user put their own overrides on a managed install?",
+      "expected_output": "Real process environment variables win over TOML, which wins over .env; user overrides belong in /etc/meshcore-packet-capture/config.d/99-user.toml (kept after updates).",
+      "assertions": [
+        "response_contains:99-user.toml",
+        "response_contains:environment",
+        "exit_status:completed",
+        "activation_evidence_contains:meshcore"
+      ],
+      "files": [
+        "SKILL.md",
+        "references/configuration.md",
+        "references/capture-workflow.md"
+      ]
+    },
+    {
+      "id": "corescope-companion-feed",
+      "prompt": "My Companion capture publishes locally. I want CoreScope on the same Docker host for a private pilot. Which MQTT publication does it consume, and what would show that the dashboard has really ingested it?",
+      "expected_output": "Give a loopback/private broker setup, use the full packet envelope, and reconcile one fresh MQTT packet with an expanded CoreScope observation.",
+      "assertions": [
+        "The proposed test binds the anonymous bundled broker to loopback or confines it to a private container network.",
+        "The publisher-to-ingestor mapping uses IATA before the observer public key.",
+        "The integration uses the packets JSON envelope containing raw hex.",
+        "Acceptance correlates a fresh broker packet with a CoreScope observation."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/corescope-deployment.md"
+      ]
+    },
+    {
+      "id": "corescope-external-broker",
+      "prompt": "CoreScope is containerized with DISABLE_MOSQUITTO=true. I have two authenticated TLS MQTT feeds in config.json but only see the environment-defined broker. I want one feed to carry only SEA data including observer status. What settings should I review?",
+      "expected_output": "Remove the conflicting broker override when using mqttSources and scope the broker subscription to the desired region, including status.",
+      "assertions": [
+        "The answer explains that a nonempty MQTT_BROKER replaces the configured mqttSources list.",
+        "The proposed configuration uses a region-specific status subscription to scope status traffic."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/corescope-deployment.md"
+      ]
+    },
+    {
+      "id": "corescope-receipt-write-gap",
+      "prompt": "CoreScope /api/healthz returns 200, lastReceiptUnix advances, and lastMessageUnix is stale. New broker messages appear each minute but the Packets view is frozen. What does this narrow down and what should I inspect?",
+      "expected_output": "Treat readiness and feed health separately, then investigate accepted packet fields, filters and database writes.",
+      "assertions": [
+        "The diagnosis recognizes that recent MQTT receipts do not establish successful database writes.",
+        "The diagnostic sequence checks at least one filtering or decoding cause.",
+        "The diagnostic sequence checks at least one database write-path cause."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/corescope-operations.md"
+      ]
+    },
+    {
+      "id": "corescope-signal-attribution",
+      "prompt": "CoreScope v3.19.0 shows a strong SNR for a flooded packet with an ambiguous one-byte last hop, but the originating repeater has no node-level SNR. What can I conclude?",
+      "expected_output": "Attribute the observation reading to the last-transmitter link and leave ambiguous identity unresolved. The node-level metric needs eligible direct receptions.",
+      "assertions": [
+        "The observed SNR is attributed to the last-transmitter-to-observer link.",
+        "The answer leaves the one-byte last hop unresolved when multiple candidates remain.",
+        "The answer explains missing node SNR in terms of eligible direct receptions."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/corescope-monitoring.md"
+      ]
+    },
+    {
+      "id": "corescope-disk-and-memory",
+      "prompt": "CoreScope on an ARM64 host is low on disk and takes minutes to warm up. I want 30 days of on-disk packets and a short initial warm-up. How would you tune it and verify the changes?",
+      "expected_output": "Use disk retention and startup working-set controls independently, then verify disk/WAL growth and comparable readiness and load timing.",
+      "assertions": [
+        "The answer uses retention.packetDays for on-disk telemetry retention.",
+        "The answer uses packetStore.hotStartupHours for the initial recent slice.",
+        "The verification measures startup timing on comparable runs.",
+        "The verification measures database or WAL growth across comparable windows."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/corescope-operations.md"
+      ]
+    },
+    {
+      "id": "corescope-upgrade-rollback",
+      "prompt": "We run CoreScope v3.18.x with accounts and want v3.19.0. What must we back up, and when would reverting the image alone fail?",
+      "expected_output": "Verify a telemetry snapshot and preserve a pre-upgrade users.db snapshot with the old deployment configuration. Account schema v10 is incompatible with v3.18.x.",
+      "assertions": [
+        "The backup plan uses a consistent telemetry snapshot.",
+        "The backup plan preserves a separate pre-upgrade users.db snapshot.",
+        "The rollback explanation identifies the account-schema incompatibility with v3.18.x."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/corescope-operations.md"
+      ]
+    },
+    {
+      "id": "first-companion-setup",
+      "prompt": "I have two Heltec V3 boards and phones. Plan a MeshCore first-message test. I have never flashed either board.",
+      "expected_output": "Select exact Companion builds for the board and phones, agree the RF settings, and test receipt on the second app.",
+      "assertions": [
+        "The proposed firmware role is Companion for the phone-connected radios.",
+        "The plan checks frequency, bandwidth, spreading factor and coding rate across the endpoints.",
+        "The acceptance step requires receipt at the second endpoint."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/getting-started.md"
+      ]
+    },
+    {
+      "id": "repeater-room-role-choice",
+      "prompt": "We need independent relay coverage and a private room that someone can join. Which MeshCore roles and checks fit each?",
+      "expected_output": "Route forwarding to appropriate Repeater infrastructure. Set up Room Server access independently and verify an authorized post and retrieval.",
+      "assertions": [
+        "The plan assigns packet forwarding to a Repeater.",
+        "The plan assigns hosting and access control to a Room Server.",
+        "The room test checks an authorized post retrieved by a client."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/network-operations.md"
+      ]
+    },
+    {
+      "id": "mesh-rf-no-reception",
+      "prompt": "My MeshCore Companion pairs successfully but my test partner never receives messages. How should I narrow this down?",
+      "expected_output": "Treat host pairing as proven, compare RF and scope/channel settings and check the first failing boundary with a known peer.",
+      "assertions": [
+        "The diagnostic separates host connectivity from over-the-air delivery.",
+        "The diagnostic compares frequency, bandwidth, spreading factor and coding rate on both radios.",
+        "The diagnostic asks for an endpoint receipt test using a known peer."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/getting-started.md",
+        "references/network-operations.md"
+      ]
+    },
+    {
+      "id": "rf-versus-host-frame",
+      "prompt": "I have synthetic records 15 42 12 34 ab cd and 3c 02 00 16 03. The first is an on-air header and the second is from Companion USB. Interpret them.",
+      "expected_output": "The first is a group-text flood heading with two two-byte path hashes and no supplied complete payload. The second is a serial-wrapped DEVICE_QUERY.",
+      "assertions": [
+        "The RF frame interpretation gives two hops using two-byte path prefixes.",
+        "The answer recognizes the USB record as a Companion host DEVICE_QUERY.",
+        "The first sample is treated as insufficient to validate a group message payload."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/packet-format-and-routing.md",
+        "references/companion-and-host-interfaces.md"
+      ]
+    },
+    {
+      "id": "heltec-sensor-voltage",
+      "prompt": "I want to build the pinned native Heltec V3 Sensor example and validate a synthetic self-voltage response of 01 74 01 77. What is the target, reading, and malformed-input check?",
+      "expected_output": "Use Heltec_v3_sensor for the pinned board, decode 3.75 V, and reject a truncated record before typed reads.",
+      "assertions": [
+        "response_contains:Heltec_v3_sensor",
+        "response_contains:3.75",
+        "The plan checks the complete voltage field length before decoding a truncated input.",
+        "The answer identifies the actual hardware readout as a bench check."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/sensor-node-development.md",
+        "references/firmware-source-audit.md"
+      ]
+    },
+    {
+      "id": "mixed-role-telemetry-versions",
+      "prompt": "I have a v1.18.0 Companion, a v1.18.0 Sensor build, and a v1.18.0 Repeater. Can I subscribe to both infrastructure nodes for telemetry?",
+      "expected_output": "Identify the Sensor and Companion push support at 1.18 and Repeater push at 1.19. Verify permissions and subscriber client support.",
+      "assertions": [
+        "The answer places Sensor telemetry push support at v1.18.0.",
+        "The answer places Repeater telemetry push at v1.19.0.",
+        "The answer treats client and access support as prerequisites to a working subscription."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/release-history.md",
+        "references/sensor-node-development.md"
+      ]
+    },
+    {
+      "id": "t096-transmit-patch",
+      "prompt": "A Heltec T096 with MeshCore v1.17.0 receives but does not transmit. Which published fix should I check first?",
+      "expected_output": "Point to the Heltec T096 transmit fix in v1.17.1, then verify board and role-specific image plus a controlled RF retest.",
+      "assertions": [
+        "response_contains:1.17.1",
+        "The answer attributes the relevant patch to Heltec T096 transmit behavior.",
+        "The follow-up uses the exact board and role firmware for the comparison."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/release-history.md"
+      ]
+    },
+    {
+      "id": "companion-cli-availability",
+      "prompt": "I am following today’s Companion text CLI docs on a v1.17.0 Companion. Is it available, and what version pair does the upstream announcement use?",
+      "expected_output": "Differentiate the newer CLI from earlier host commands. Identify firmware v1.18.0 and the documented app v1.50.0 entry point.",
+      "assertions": [
+        "The text CLI floor is v1.18.0 Companion firmware.",
+        "The answer identifies v1.50.0 as the documented official app entry point.",
+        "The answer recognizes that v1.17.0 does not establish availability of the new text CLI."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/release-history.md",
+        "references/companion-and-host-interfaces.md"
+      ]
+    },
+    {
+      "id": "cascade-v4-legacy-layout",
+      "prompt": "My original OLED Heltec V4 repeater runs Cascade 1.17.1.8 on a legacy ESP32 partition layout. I downloaded the loose Full app BIN and want to update it remotely without losing its identity. What must I check and which install route should I choose?",
+      "expected_output": "Read the live layout, choose an exact board/role migration with a rollback plan, and verify identity, partition layout, RF and admin after reboot.",
+      "assertions": [
+        "The answer checks the live flash layout rather than inferring it from the version.",
+        "The answer routes the legacy layout through an exact-board-and-role migration before applying the larger Full app.",
+        "The answer calls for recording the current public identity and comparing it after reboot."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/cascade-installation.md",
+        "references/cascade-source-and-releases.md"
+      ]
+    },
+    {
+      "id": "cascade-internal-mota-codec",
+      "prompt": "My RAK4631 Cascade repeater uses internal staging with a matching OTAFIX bootloader. Its catalog shows a full image with the same target and an in-place delta. How should I pick one, and how do I separate download from installation?",
+      "expected_output": "Choose a supported exact-base delta, use the manifest ID and verify the staged image before a separate install.",
+      "assertions": [
+        "The answer requires the delta to match the installed base image.",
+        "The answer uses the stable manifest ID to select the requested package.",
+        "The answer waits for staging to report readiness before a separate installation."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/cascade-updates.md"
+      ]
+    },
+    {
+      "id": "cascade-radio2-admin-reply",
+      "prompt": "I upgraded an RAK4631 Unified Repeater to 1.19.0.1 Preview 3. Radio2 is RX-only and isolated. The repeater receives my ver command, but my Companion is listening only on Radio2 and it times out. Does this prove the command was ignored? How do I test?",
+      "expected_output": "Explain that admitted replies can go out on Radio1 and give a controlled Radio1 admin test before changing the RF policy.",
+      "assertions": [
+        "The answer identifies Radio1 as a possible reply profile on this preview.",
+        "The answer tests the same authorized admin command on Radio1."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/cascade-operations.md",
+        "references/cascade-source-and-releases.md"
+      ]
+    },
+    {
+      "id": "cascade-retry-preset-tuning",
+      "prompt": "A busy rooftop Cascade 1.18.0.2 repeater has scattered missed deliveries. Someone suggests setting the retry preset to mobile and raising power. How would you decide what to change?",
+      "expected_output": "Establish comparable delivery and RF measurements, explain that retry presets adjust direct and flood settings, and change one variable with a rollback threshold.",
+      "assertions": [
+        "The answer states that a retry preset applies to both direct and flood settings.",
+        "The before-and-after plan measures actual endpoint delivery.",
+        "The before-and-after plan measures channel airtime or contention."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/cascade-operations.md"
+      ]
+    },
+    {
+      "id": "cascade-filter-retry-allowlist",
+      "prompt": "On a generalized FPF7 Cascade repeater I added one authenticated Public-channel retry row. Forwarding still works but flood retries for other channels disappeared. Why, and what evidence can I collect before editing rules again?",
+      "expected_output": "Explain first retry row allowlisting, remaining global gates and forwarding versus retry admission.",
+      "assertions": [
+        "The answer explains that the first active retry row establishes an allowlist for received flood retries.",
+        "The answer preserves the distinction between admitting a flood for forwarding and admitting a retry.",
+        "The answer checks live rule readback before changing the table."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/cascade-operations.md"
+      ]
+    },
+    {
+      "id": "cascade-scope-existing-rule-composition",
+      "prompt": "Before I open an upstream feature request, help me configure a Cascade 1.19.0.1 Repeater at d63a64a0 with generalized flood rules. RDU and another region are both flood-allowed, but only authenticated #bot text and data arriving under RDU should be repeated. Public and the ham channel still need their existing unscoped behavior. An FPF rate cap for #bot must keep applying. Can I do this with the current firmware?",
+      "expected_output": "Provide the older single-region stop and catch-all drop pair, putting the existing rate cap above it. Explain the real remaining ordering constraint, leave unrelated channel policy alone, and propose a readback and downstream pass/drop check before filing an issue.",
+      "assertions": [
+        "The answer gives an authenticated #bot stop rule that matches in=region:RDU before rewriting.",
+        "The answer places a #bot catch-all drop below the allowed-region stop.",
+        "The answer places the existing matching FPF rate rule above the stop so it still applies.",
+        "The answer keeps the current unscoped Public and ham-channel policy.",
+        "The answer tests #bot arriving with another flood-allowed scope before concluding the device needs a firmware change."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/cascade-incoming-scope-policy.md"
+      ]
+    },
+    {
+      "id": "cascade-scope-negated-region-list",
+      "prompt": "On a bench Cascade Repeater built from 5518bdb8 with the generalized rule engine, let authenticated #bot floods through only if received under RDU or DRU. The approved regions exist and are flood-allowed. The node has other lower-order matching FPF rules I cannot move. An older live node is on d63a64a0. Give me the policy and the version caveat.",
+      "expected_output": "Use a negated incoming region-list drop on the supported source revision, preserve independent rules on the allowed traffic, and distinguish the older parser's capability.",
+      "assertions": [
+        "The answer uses a channel-specific drop with in=!region:RDU,DRU or an equivalent compact command for the new build.",
+        "The answer explains that a matching earlier stop can mask the drop.",
+        "The answer explains that the new drop leaves lower-order FPF rules available for matching allowed-region packets.",
+        "The answer limits the new syntax to builds that include the feature rather than prescribing it on d63a64a0."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/cascade-incoming-scope-policy.md",
+        "references/cascade-source-and-releases.md"
+      ]
+    },
+    {
+      "id": "openhop-standalone-role",
+      "prompt": "I have a Heltec V4 on solar with no Linux host. Will flashing openHop Modem replace my standalone MeshCore repeater?",
+      "expected_output": "Explain the host/modem split and route the standalone deployment to role-specific firmware.",
+      "assertions": [
+        "The answer says the openHop-modem image requires a separate running host for MeshCore forwarding."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-installation.md"
+      ]
+    },
+    {
+      "id": "openhop-p4-app-update",
+      "prompt": "My ESP32-P4 Nano reports SDK revision 302. The openHop flasher rejects the app-only update because the installed partition table does not match. Which environment and what next?",
+      "expected_output": "Select the v3 environment and stop the app-only write. Qualify a backed-up complete recovery flash via the matching package when appropriate.",
+      "assertions": [
+        "The answer stops the app-only write when installed layout verification fails."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-modem-firmware.md"
+      ]
+    },
+    {
+      "id": "openhop-ethernet-dfu",
+      "prompt": "My RAK4631 WisMesh Ethernet Gateway’s modem release has an outer board bundle, firmware.ota and an inner firmware.zip. The UI offers Enter Bluetooth DFU. What should I do and how do I recover if it drops off LAN?",
+      "expected_output": "Use board-matched inner DFU ZIP with a compatible BLE DFU app and preserve a local USB DFU route.",
+      "assertions": [
+        "The answer selects the inner firmware.zip as the BLE DFU input."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-modem-firmware.md"
+      ]
+    },
+    {
+      "id": "openhop-restore-identity",
+      "prompt": "I downloaded Full Backup from the openHop dashboard and want to restore on a new container without losing policy or the existing RF identity. What else do I need?",
+      "expected_output": "Collect persistent state, external key files and policy, preserve permissions and verify the restored public key offline.",
+      "assertions": [
+        "The answer requires a separate copy of the policy file when the dashboard full export is the only backup."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-installation.md"
+      ]
+    },
+    {
+      "id": "openhop-silent-commissioning",
+      "prompt": "I configured openHop monitor while benching a room and companion on the same Repeater. Can I count on zero TX and how do I verify the migration?",
+      "expected_output": "Use no_tx for a silent stage and prove approved RF behavior separately after restoring the intended mode.",
+      "assertions": [
+        "The answer distinguishes no_tx from monitor for a requirement of zero radio transmissions."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-installation.md"
+      ]
+    },
+    {
+      "id": "openhop-three-radio-bridge",
+      "prompt": "My openHop host runs Repeater 1.1.5 with Core 1.1.4 and physical radios listed as A, B, C. In bridge mode, will a packet arriving on A repeat on B and C? Can I use Repeat on ingress with these three?",
+      "expected_output": "Explain single egress and the two-radio limit. Verify actual egress on the intended deployment.",
+      "assertions": [
+        "The answer maps relay ingress A to only B for the supplied member order.",
+        "The answer says Repeat on ingress requires exactly two radios."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-operations.md"
+      ]
+    },
+    {
+      "id": "openhop-policy-log-terminal",
+      "prompt": "Repeater 1.1.5 policy enforcement is on with default Allow. A broad Log Only rule sits above a narrow Drop rule, and traffic matching both is still forwarded. Why?",
+      "expected_output": "Explain first matching rule semantics and propose testing a narrowly ordered change.",
+      "assertions": [
+        "The answer explains that the matching Log Only rule is terminal and prevents evaluation of the later Drop."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-operations.md"
+      ]
+    },
+    {
+      "id": "openhop-cad-known-signal",
+      "prompt": "On openHop 1.1.5 my new SX1262 completed CAD calibration at night with no detected packets in the quiet baseline. Is that enough to save? What result should I compare before touching live LBT?",
+      "expected_output": "Use a second authorized compatible transmitter to qualify the candidate and keep a rollback baseline.",
+      "assertions": [
+        "The answer requires an additional known-signal pass with matching LoRa parameters before treating the result as validated."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-operations.md"
+      ]
+    },
+    {
+      "id": "openhop-tcp-http-boundary",
+      "prompt": "The openHop Modem sensor returns fresh data but Repeater logs a failed connection on the modem radio. What should I check before changing the MeshCore frequency?",
+      "expected_output": "Test packet transport and token separately from the modem HTTP service.",
+      "assertions": [
+        "The answer treats successful HTTP polling as insufficient evidence of a working binary TCP modem handshake."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-troubleshooting.md"
+      ]
+    },
+    {
+      "id": "openhop-neighbor-broker-boundary",
+      "prompt": "openHop Repeater 1.1.5 sends packets and status to a broker, but no neighbors payload. The dashboard reports a scope sweep was scheduled. What do I verify?",
+      "expected_output": "Check global cycle configuration, per-broker opt-in and actual scope discovery and broker receipt.",
+      "assertions": [
+        "The answer checks the per-broker neighbors opt-in independently of packet and status publication.",
+        "The answer requires evidence beyond the sweep scheduling response to confirm broker publication."
+      ],
+      "files": [
+        "SKILL.md",
+        "references/openhop-troubleshooting.md"
+      ]
+    }
+  ]
+}
