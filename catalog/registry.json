@@ -274,6 +274,24 @@
       "proposed_use": "Identify an appropriate evidence method for authorized design references or owned implementations; independently design improvements.",
       "first_step": "Use the existing index; check availability, license and scope before acquisition.",
       "availability": "INDEX ONLY; no new acquisition or verification."
+    },
+    {
+      "id": "phonesthetic",
+      "title": "Phonesthetic intelligence",
+      "path": "extracted/phonesthetic",
+      "entrypoint": "catalog/PHONESTHETIC.md",
+      "tags": [
+        "naming",
+        "phonetics",
+        "sound symbolism",
+        "onomastics",
+        "IPA",
+        "phonotactics"
+      ],
+      "capability": "Naming, pronunciation analysis, language inventories and sound symbolism research.",
+      "proposed_use": "Compare candidate names against documented pronunciations.",
+      "first_step": "Read the source and rights table.",
+      "availability": "Nine exact snapshots and five external references."
     }
   ],
   "skills": [
@@ -2904,6 +2922,24 @@
       "tags": "creative-design",
       "description": "See source; individual capability not reviewed.",
       "basis": "path only"
+    },
+    {
+      "name": "naming",
+      "path": "extracted/phonesthetic/glacierphonk/naming/SKILL.md",
+      "collection": "phonesthetic",
+      "kind": "candidate",
+      "tags": "writing-publishing",
+      "description": "Develop names for products and projects using metaphors.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "name": "test-quality",
+      "path": "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md",
+      "collection": "phonesthetic",
+      "kind": "candidate",
+      "tags": "engineering",
+      "description": "Review test quality in the MCP Python SDK.",
+      "basis": "SKILL.md front matter"
     }
   ],
   "inventory": [
@@ -3021,6 +3057,22 @@
       "path": "superpowers.zip",
       "files": 1,
       "bytes": 735590
+    },
+    {
+      "path": "extracted/phonesthetic",
+      "files": 2723,
+      "bytes": 54595189
+    }
+  ],
+  "supplemental_audits": [
+    {
+      "commit": "d1f588520fd07edd614cc3b703620efe277b21d8",
+      "path": "extracted/phonesthetic",
+      "files": 2723,
+      "bytes": 54595189,
+      "skill_paths": 2,
+      "snapshots": 9,
+      "index_only": 5
     }
   ]
 }

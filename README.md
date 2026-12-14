@@ -8,6 +8,8 @@ A growing collection of resources, ideas, tools and methods worth keeping, explo
 
 [Explore the collection](catalog/COLLECTIONS.md) · [Discover possibilities](catalog/OPPORTUNITIES.md) · [Browse the skills](catalog/SKILLS.md)
 
+[Phonesthetic intelligence · 9 snapshots and 5 external references](catalog/PHONESTHETIC.md)
+
 </div>
 
 ---

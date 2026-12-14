@@ -228,6 +228,27 @@
         "REL-021"
       ],
       "possible_output": "Several grounded cross-domain hypotheses and one low-cost pilot."
+    },
+    {
+      "id": "INT-10",
+      "intent": "explore names, pronunciation and sound symbolism",
+      "queries": [
+        "naming",
+        "phonetics",
+        "sound symbolism",
+        "onomastics",
+        "IPA",
+        "phonotactics",
+        "phonesthetic",
+        "conlang",
+        "phonemes"
+      ],
+      "starting_points": [
+        "collection:phonesthetic",
+        "skill:phonesthetic:extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+      ],
+      "relationships": [],
+      "possible_output": "A shortlist annotated with pronunciations and sources."
     }
   ]
 }

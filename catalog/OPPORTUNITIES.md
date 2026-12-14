@@ -6,6 +6,7 @@ These are proposed applications of available resources, not implemented integrat
 
 | Priority | Capability | Concrete result | Source / starting point | Tags |
 |---|---|---|---|---|
+| Medium | Pronunciation review | Compare a candidate name with a speaker-confirmed IPA transcription and record uncertainties | [Epitran](../extracted/phonesthetic/dmort27/epitran/README.md) | naming, IPA |
 | High | Spoken idea capture | A brain dump becomes a decision log, clarified requirements, acceptance criteria and a coding-agent handoff | [Voice Ramble Spec Agent](../reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md) | intent, handoff, all projects |
 | High | Workflow discovery | A reusable phase-aware skill bundle based on a real successful session | [Workflow Architect](../reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md) | Skill House, workflows |
 | High | Adaptive knowledge intake | A proposed patch to an existing skill after novelty and leverage filtering, rather than redundant context | [Skill Learning](../reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md) | Skill House, research |

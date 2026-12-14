@@ -4,6 +4,10 @@
 
 Snapshot: a46fcd5484507b1a3846c466e6ab3e733f3e465a. Primary documentation was inspected for the acquired collections; descriptions are summaries, applications are proposed uses. No upstream code was executed. Collection tags include capabilities and broad project associations only. This is a public repository; keep confidential project context elsewhere.
 
+## [Phonesthetic intelligence](PHONESTHETIC.md)
+
+Nine pinned source trees and five external references for naming, phonetics and sound symbolism. [Machine-readable records](index/collections/phonesthetic.json)
+
 ## Anthropic Skill Creator
 
 **Tags:** skill-authoring, human-review, evaluations, trigger-optimization, Skill House

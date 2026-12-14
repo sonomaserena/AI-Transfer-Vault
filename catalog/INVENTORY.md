@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Collections](COLLECTIONS.md) · [Skills](SKILLS.md)
 
+## [Phonesthetic supplement](PHONESTHETIC.md)
+
+At `d1f588520fd07edd614cc3b703620efe277b21d8`, `extracted/phonesthetic/` contains 2,723 files (54,595,189 bytes) including two SKILL.md paths. Five external references have no local source copy. This scoped review excludes intervening unrelated acquisitions.
+
+## Original inventory
+
 Audited commit: [a46fcd5484507b1a3846c466e6ab3e733f3e465a](https://github.com/sonomaserena/AI-Transfer-Vault/commit/a46fcd5484507b1a3846c466e6ab3e733f3e465a). Recursive tree response was not truncated. 9335 tracked blobs; 292 SKILL.md paths. Counts include archives and unpacked copies, tests and fixtures. These are source-snapshot counts before the catalog commit.
 
 | Directory or file | Tracked blobs | Bytes in tracked blobs |

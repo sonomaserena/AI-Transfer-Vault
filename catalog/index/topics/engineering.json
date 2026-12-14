@@ -344,6 +344,15 @@
       "kind": "candidate",
       "description": "Bootstrap a brand-new Claude Code project into the \"Fable 5 orchestrator × Codex executor\" architecture in one invocation: verifies the OpenAI Codex plugin, pins Fable 5 as the main model, installs deep-reasoner (Opus), fast-worker (Sonnet), and code",
       "basis": "upstream README excerpt"
+    },
+    {
+      "name": "test-quality",
+      "path": "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md",
+      "collection": "phonesthetic",
+      "kind": "candidate",
+      "description": "Review test quality in the MCP Python SDK.",
+      "basis": "SKILL.md front matter",
+      "id": "skill:phonesthetic:extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md"
     }
   ]
 }

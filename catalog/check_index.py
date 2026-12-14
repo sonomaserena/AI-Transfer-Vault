@@ -17,6 +17,12 @@ def is_source(path):
 
 try:
     changes = [p.decode("utf-8", "surrogateescape") for p in git("diff", "--no-renames", "--name-only", "-z", baseline, "HEAD").split(b"\0") if p]
+    # A collection review advances only its own directory's baseline.
+    for audit in manifest.get("supplemental_audits", []):
+        prefix = audit["path"] + "/"
+        changes = [p for p in changes if not p.startswith(prefix)]
+        delta = git("diff", "--no-renames", "--name-only", "-z", audit["commit"], "HEAD", "--", prefix)
+        changes.extend(p.decode("utf-8", "surrogateescape") for p in delta.split(b"\0") if p)
     tracked = {p.decode("utf-8", "surrogateescape") for p in git("ls-tree", "-r", "--name-only", "-z", "HEAD").split(b"\0") if p}
 except subprocess.CalledProcessError:
     raise SystemExit("Cannot compare source snapshots; fetch the audited commit or use a full checkout.")

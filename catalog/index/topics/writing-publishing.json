@@ -164,6 +164,15 @@
       "kind": "candidate",
       "description": "Convert any piece of content — an article, notes, a prompt, a workflow, a debugging session — into a reusable, scoped, testable Agent Skill, including judging whether it's worth skill-ifying at all and choosing between a Skill, prompt, checklist, or ",
       "basis": "upstream README excerpt"
+    },
+    {
+      "name": "naming",
+      "path": "extracted/phonesthetic/glacierphonk/naming/SKILL.md",
+      "collection": "phonesthetic",
+      "kind": "candidate",
+      "description": "Develop names for products and projects using metaphors.",
+      "basis": "SKILL.md front matter",
+      "id": "skill:phonesthetic:extracted/phonesthetic/glacierphonk/naming/SKILL.md"
     }
   ]
 }

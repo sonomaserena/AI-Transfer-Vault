@@ -6,6 +6,11 @@
 
 Use browser Find for tags such as `writing-publishing`, `agent-systems`, `creative-design` or a specific skill name. Project-level tags appear in COLLECTIONS.md.
 
+## [Phonesthetic intelligence](PHONESTHETIC.md) supplement
+
+- [naming](../extracted/phonesthetic/glacierphonk/naming/SKILL.md) · writing-publishing · Develop names for products and projects using metaphors.
+- [test-quality](../extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md) · engineering · Review test quality in the MCP Python SDK.
+
 ## Anthropic Skill Creator
 
 | Skill | Kind | Discovery tags | Description / evidence basis |

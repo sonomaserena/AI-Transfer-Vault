@@ -2,6 +2,8 @@
 
 The audited Git snapshot for the current discovery index is `3ba0ae19381bbfe74e620d398f70f587bec46189`. The canonical legacy records are in [registry.json](registry.json). The discovery views are derived or curated; they must not silently replace source evidence.
 
+The manifest also records directory-specific reviews in `supplemental_audits`. The checker compares each listed directory to its own commit. Keep these directories disjoint. Historical blob and skill counts describe their original snapshots. The phonesthetic supplement leaves earlier game development and Material Maker changes pending review.
+
 ## After every acquisition or significant source change
 
 1. Check for unindexed changes: run `python3 catalog/check_index.py` from a full checkout (or compare Git trees/commits through the GitHub connector). No dependencies or external services.

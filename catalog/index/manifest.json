@@ -6,9 +6,10 @@
   "coverage": {
     "tracked_blobs": 9340,
     "skill_paths": 292,
-    "collection_records": 16,
+    "collection_records": 17,
     "relationship_hypotheses": 22,
-    "intent_routes": 9
+    "intent_routes": 10,
+    "indexed_skill_records": 294
   },
   "collections": [
     {
@@ -246,6 +247,22 @@
         "reference-only"
       ],
       "skill_records": 0
+    },
+    {
+      "id": "phonesthetic",
+      "title": "Phonesthetic intelligence",
+      "path": "extracted/phonesthetic",
+      "entrypoint": "catalog/PHONESTHETIC.md",
+      "tags": [
+        "naming",
+        "phonetics",
+        "sound symbolism",
+        "onomastics",
+        "IPA",
+        "phonotactics"
+      ],
+      "record": "catalog/index/collections/phonesthetic.json",
+      "skill_records": 2
     }
   ],
   "topics": [
@@ -267,7 +284,7 @@
     {
       "tag": "engineering",
       "path": "catalog/index/topics/engineering.json",
-      "count": 38
+      "count": 39
     },
     {
       "tag": "knowledge-analysis",
@@ -287,11 +304,22 @@
     {
       "tag": "writing-publishing",
       "path": "catalog/index/topics/writing-publishing.json",
-      "count": 18
+      "count": 19
     }
   ],
   "relationships": "catalog/index/relationships.json",
   "intent_routes": "catalog/index/intents.json",
   "source_of_truth": "catalog/registry.json",
-  "refresh_policy": "Compare current tree with audited_source_commit; read changed primary sources before updating semantic records. No automatic content review."
+  "refresh_policy": "Compare current tree with audited_source_commit; read changed primary sources before updating semantic records. No automatic content review.",
+  "supplemental_audits": [
+    {
+      "commit": "d1f588520fd07edd614cc3b703620efe277b21d8",
+      "path": "extracted/phonesthetic",
+      "files": 2723,
+      "bytes": 54595189,
+      "skill_paths": 2,
+      "snapshots": 9,
+      "index_only": 5
+    }
+  ]
 }
