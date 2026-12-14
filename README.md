@@ -52,16 +52,16 @@ This is an optional organizational convention; transfer directories can retain t
 | Source code and skill specifications | Repository navigation and analysis |
 | HTML and documentation | Source review |
 | PDFs, DOCX, images and audio | May require compatible tools or separate processing |
-| ZIP archives | Automatically extracted on main in private repositories |
+| ZIP archives | Automatically extracted on main in public or private repositories |
 | Other archive formats | Extract manually before uploading |
 
 ## Automatic ZIP extraction
 
 Upload a ZIP to the repository root or a transfer folder and commit it directly to `main`. The [Extract transfer ZIPs](https://github.com/sonomaserena/AI-Transfer-Vault/actions/workflows/extract-zips.yml) GitHub Actions workflow processes tracked ZIPs outside `extracted/` and `.github/`.
 
-**Privacy prerequisite:** The vault must be private. Change repository visibility in Settings → General → Danger Zone before uploading confidential material. If an archive was already committed while the repository was public, assume it may have been accessible to others.
+**Public vault:** This repository is intended for public-safe transfer materials. GitHub-hosted standard Actions runners are free for public repositories. Anyone can access uploaded archives and extracted contents; never upload confidential files or credentials. Private repositories can also run the workflow, subject to their Actions allowance.
 
-For archives that were uploaded before automation was installed, or after a visibility change, open Actions → Extract transfer ZIPs → Run workflow, select `main`, and run it. Automatic push triggers handle future ZIP uploads.
+For archives that were uploaded before automation was installed, open Actions → Extract transfer ZIPs → Run workflow, select `main`, and run it. Automatic push triggers handle future ZIP uploads.
 
 ```text
 Skill_Seekers.zip
@@ -108,7 +108,7 @@ the repository without authorization.
 - Keep transfer packages isolated and preserve their original file hierarchy.
 - Scope access and edits to the designated transfer.
 - Never commit API keys, passwords, tokens, or other secrets.
-- Keep the repository private and grant only necessary access.
+- Keep public transfers limited to material you are authorized to share publicly.
 - Remember that deleting files from the current branch does not erase them from Git history.
 - Repository access does not guarantee support for every file format or unlimited AI context capacity.
 
