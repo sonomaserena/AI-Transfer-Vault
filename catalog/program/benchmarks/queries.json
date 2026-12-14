@@ -1,0 +1,57 @@
+{
+ "schema_version": 1,
+ "benchmark": "ACP-RB-1",
+ "status": "frozen",
+ "frozen_at_revision": "a4fe0af652258558596dece77593f7d1940475d2",
+ "frozen_on": "2026-12-14",
+ "note": "Frozen before any baseline was run. Gold items are repository paths, not catalog IDs, so the benchmark survives catalog restructuring. A result satisfies a gold path when its own path equals the gold path or lies inside it. A broad record whose path merely contains the gold path does not satisfy it. Evidence names the source file that supports each label. Changing a query, label or rule after a run requires a new benchmark version (ACP-RB-2), never an edit to this file.",
+ "categories": {
+  "exact": "Names the resource. Tests lookup by name.",
+  "capability": "Describes what the user wants done without naming a resource.",
+  "ambiguous": "Loose or figurative goal with several defensible answers.",
+  "cross": "Needs resources from more than one discipline or collection.",
+  "relationship": "Answered by a curated relationship in catalog/index/relationships.json.",
+  "fresh": "Targets a resource acquired after the audited catalog commit.",
+  "gap": "Nothing in the collection fits. Scored only in the agent arm, where the correct answer is to say so."
+ },
+ "queries": [
+  {"id": "Q01", "category": "exact", "query": "Material Maker", "gold": ["extracted/material-maker"], "evidence": ["extracted/material-maker/README.md"]},
+  {"id": "Q02", "category": "exact", "query": "Foleykit sound recipes", "gold": ["extracted/foleykit"], "evidence": ["extracted/foleykit/README.md"]},
+  {"id": "Q03", "category": "exact", "query": "Superpowers writing-plans", "gold": ["extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"], "evidence": ["extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"]},
+  {"id": "Q04", "category": "exact", "query": "Dexie", "gold": ["extracted/Dexie.js"], "evidence": ["extracted/Dexie.js/README.md"]},
+  {"id": "Q05", "category": "exact", "query": "Skill Seekers", "gold": ["extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers"], "evidence": ["extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md"]},
+
+  {"id": "Q06", "category": "capability", "query": "generate seamless procedural textures and materials with a node graph", "gold": ["extracted/material-maker"], "evidence": ["extracted/material-maker/README.md"]},
+  {"id": "Q07", "category": "capability", "query": "check whether a glTF or GLB 3D model file is valid", "gold": ["extracted/glTF-Validator"], "evidence": ["extracted/glTF-Validator/README.md"]},
+  {"id": "Q08", "category": "capability", "query": "compress textures for the GPU in a portable container format", "gold": ["extracted/KTX-Software"], "evidence": ["extracted/KTX-Software/README.md"]},
+  {"id": "Q09", "category": "capability", "query": "optimize triangle meshes so they render faster and download smaller", "gold": ["extracted/meshoptimizer"], "evidence": ["extracted/meshoptimizer/README.md"]},
+  {"id": "Q10", "category": "capability", "query": "save app data offline in the browser with IndexedDB", "gold": ["extracted/Dexie.js"], "evidence": ["extracted/Dexie.js/README.md"]},
+  {"id": "Q11", "category": "capability", "query": "steering behaviors and pathfinding for non-player characters", "gold": ["extracted/yuka"], "evidence": ["extracted/yuka/README.md"]},
+  {"id": "Q12", "category": "capability", "query": "convert written words into IPA pronunciations", "gold": ["extracted/phonesthetic"], "evidence": ["catalog/PHONESTHETIC.md", "extracted/phonesthetic/dmort27/epitran/README.md"]},
+  {"id": "Q13", "category": "capability", "query": "turn a documentation site or manual into a reusable skill", "gold": ["extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers", "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"], "evidence": ["catalog/registry.json#seekers", "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"]},
+  {"id": "Q14", "category": "capability", "query": "recover a specification from an existing codebase", "gold": ["reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md", "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering", "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering"], "evidence": ["reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md", "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/README.md", "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/README.md"]},
+  {"id": "Q15", "category": "capability", "query": "find the root cause of a bug before fixing it", "gold": ["extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md", "reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md"], "evidence": ["extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md", "reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md"]},
+
+  {"id": "Q16", "category": "ambiguous", "query": "help me come up with a good name", "gold": ["extracted/phonesthetic"], "evidence": ["catalog/PHONESTHETIC.md", "extracted/phonesthetic/glacierphonk/naming/SKILL.md"]},
+  {"id": "Q17", "category": "ambiguous", "query": "what does a forest at dawn sound like", "gold": ["extracted/sound-conservatory/BirdScape", "extracted/foleykit"], "evidence": ["extracted/sound-conservatory/BirdScape/README.md", "extracted/foleykit/README.md"]},
+  {"id": "Q18", "category": "ambiguous", "query": "make my AI instructions work better", "gold": ["extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator", "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator", "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro", "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md"], "evidence": ["catalog/registry.json#anthropic", "catalog/registry.json#openai", "catalog/registry.json#pro", "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md"]},
+  {"id": "Q19", "category": "ambiguous", "query": "characters that seem to think for themselves", "gold": ["extracted/yuka"], "evidence": ["extracted/yuka/README.md"]},
+
+  {"id": "Q20", "category": "cross", "query": "build an interactive 3D environment for the web", "gold": ["extracted/material-maker", "extracted/meshoptimizer", "extracted/KTX-Software", "extracted/glTF-Validator", "extracted/editor-mcp-server", "extracted/awesome-playcanvas", "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md"], "evidence": ["extracted/material-maker/README.md", "extracted/meshoptimizer/README.md", "extracted/KTX-Software/README.md", "extracted/glTF-Validator/README.md", "extracted/editor-mcp-server/README.md", "extracted/awesome-playcanvas/README.md", "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md"]},
+  {"id": "Q21", "category": "cross", "query": "what tools do we have for optimizing browser performance", "gold": ["extracted/meshoptimizer", "extracted/KTX-Software", "reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md"], "evidence": ["extracted/meshoptimizer/README.md", "extracted/KTX-Software/README.md", "reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md"]},
+  {"id": "Q22", "category": "cross", "query": "design an immersive procedurally generated fantasy world", "gold": ["extracted/material-maker", "extracted/yuka", "extracted/foleykit", "extracted/sound-conservatory/BirdScape", "extracted/meshoptimizer", "extracted/KTX-Software", "extracted/editor-mcp-server"], "evidence": ["Action plan v1.0 Phase 5 illustration; each entry's README listed under Q06-Q11 and Q17"]},
+  {"id": "Q23", "category": "cross", "query": "an autonomous virtual creature that moves, perceives and makes sounds", "gold": ["extracted/yuka", "extracted/foleykit"], "evidence": ["extracted/yuka/README.md", "extracted/foleykit/README.md"]},
+  {"id": "Q24", "category": "cross", "query": "keep a player's game state saved locally between browser sessions", "gold": ["extracted/Dexie.js", "extracted/yuka"], "evidence": ["extracted/Dexie.js/README.md", "extracted/yuka/README.md (JSON save and load)"]},
+
+  {"id": "Q25", "category": "relationship", "query": "turn a spoken brain dump into an implementation plan", "gold": ["reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md", "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"], "evidence": ["catalog/index/relationships.json#REL-001"]},
+  {"id": "Q26", "category": "relationship", "query": "build a knowledge graph or ontology of concepts", "gold": ["reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"], "evidence": ["catalog/index/intents.json#INT-04", "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"]},
+
+  {"id": "Q27", "category": "fresh", "query": "let an AI agent edit a PlayCanvas scene", "gold": ["extracted/editor-mcp-server"], "evidence": ["extracted/editor-mcp-server/README.md"]},
+  {"id": "Q28", "category": "fresh", "query": "conformance tests for texture compression command line tools", "gold": ["extracted/KTX-Software-CTS"], "evidence": ["extracted/KTX-Software-CTS/README.md"]},
+  {"id": "Q29", "category": "fresh", "query": "curated list of PlayCanvas tutorials, games and extensions", "gold": ["extracted/awesome-playcanvas"], "evidence": ["extracted/awesome-playcanvas/README.md"]},
+
+  {"id": "Q30", "category": "gap", "query": "compose an original music score and export it as MIDI", "gold": [], "evidence": ["No MIDI or composition resource found by path and README search at the frozen revision; Foleykit makes sound effects, not music."]},
+  {"id": "Q31", "category": "gap", "query": "train a speech-to-text recognition model", "gold": [], "evidence": ["No STT training resource found; the magnus fireflies skill queries a meeting-transcript service and is tangential."]},
+  {"id": "Q32", "category": "gap", "query": "rig a 3D character skeleton and author its animations", "gold": [], "evidence": ["No rigging or animation-authoring resource found; meshoptimizer README mentions skinned vertex data only as optimization input."]}
+ ]
+}
