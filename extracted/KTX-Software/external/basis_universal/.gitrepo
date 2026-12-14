@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = https://github.com/KhronosGroup/basis_universal.git
+	branch = fixes_for_ktx
+	commit = 7d68d61f72931180fc0b9e655675541ba6909b6a
+	parent = 8460d97f42e156e7e4624143d1e0517045e4c789
+	method = merge
+	cmdver = 0.4.9
