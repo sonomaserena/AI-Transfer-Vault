@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "foleykit"
+version = "0.2.0"
+description = "Sound effects written as code: no samples, every sound synthesised from noise and oscillators."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-SOUNDS.md"]
+keywords = ["sound effects", "sfx", "audio", "synthesis", "procedural", "game audio"]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Sound Synthesis",
+]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "soundfile>=0.12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+foleykit = "foleykit.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/foleykit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
