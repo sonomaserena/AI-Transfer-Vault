@@ -1,0 +1,17 @@
+# Index maintenance
+
+The audited Git snapshot for the current discovery index is `3ba0ae19381bbfe74e620d398f70f587bec46189`. The canonical legacy records are in [registry.json](registry.json). The discovery views are derived or curated; they must not silently replace source evidence.
+
+## After every acquisition or significant source change
+
+1. Check for unindexed changes: run `python3 catalog/check_index.py` from a full checkout (or compare Git trees/commits through the GitHub connector). No dependencies or external services.
+2. Review added/modified primary documentation, manifests, license and provenance. Record missing or ambiguous evidence, and distinguish fixture/example/template from candidate resource. Do not execute third-party code.
+3. Update the canonical collection and skill records, existing collection and skill Markdown indexes, inventory and applicable shards. Preserve existing stable IDs: collection IDs are legacy registry IDs; skill IDs are `skill:<collection>:<original path>`. If a path is renamed, record its former ID as an alias rather than silently repointing relationships.
+4. Add relevant capability labels and synonyms; check existing connections for duplicates or conflicts. For each proposed relationship require two source paths, a mechanism, practical handoff, and a verification requirement. Promote a relationship to verified only when a test result is recorded.
+5. Update the intent routes, opportunity notes and manifest with the newly audited source commit and counts. Check that each indexed path resolves, all relationships and routes reference valid IDs, and that new entries are discoverable through at least one route or shard. Record actual coverage and omissions.
+
+## Refresh policy
+
+Git is the source of truth for current paths. A missing catalog entry is a discovery gap, not evidence of absence. If the source-change check reports new files, continue to offer existing results with a freshness warning and search the changed paths directly. This initial implementation uses a manual/read-only check, not automatic semantic indexing. The existing ZIP extraction automation is unchanged.
+
+A future scheduled or push-triggered check can generate a reviewable index-drift report. A future curator agent can enrich semantic records in a branch; human approval should govern adoption, external calls, or material changes. The extraction workflow may create commits with GitHub's workflow token; such commits generally do not trigger other push workflows, so any later automation must account for extraction completion.

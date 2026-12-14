@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "note": "Curated routing hypotheses, not exhaustive; read source before recommending execution.",
+  "routes": [
+    {
+      "id": "INT-01",
+      "intent": "turn messy thoughts into plans",
+      "queries": [
+        "brain dump",
+        "voice notes",
+        "intent",
+        "requirements",
+        "handoff",
+        "planning"
+      ],
+      "starting_points": [
+        "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+        "collection:openai",
+        "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"
+      ],
+      "relationships": [
+        "REL-001",
+        "REL-002"
+      ],
+      "possible_output": "A confirmed spec and actionable plan."
+    },
+    {
+      "id": "INT-02",
+      "intent": "learn from reading and existing work",
+      "queries": [
+        "research",
+        "knowledge",
+        "source ingestion",
+        "notes",
+        "learning",
+        "reuse"
+      ],
+      "starting_points": [
+        "collection:seekers",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+        "collection:learn",
+        "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"
+      ],
+      "relationships": [
+        "REL-005",
+        "REL-006",
+        "REL-007",
+        "REL-021"
+      ],
+      "possible_output": "A provenance-aware knowledge pack or update proposal."
+    },
+    {
+      "id": "INT-03",
+      "intent": "improve AI instructions and workflows",
+      "queries": [
+        "skill",
+        "agent",
+        "evaluation",
+        "prompt",
+        "automation",
+        "workflow",
+        "release"
+      ],
+      "starting_points": [
+        "collection:openai",
+        "collection:anthropic",
+        "collection:yao",
+        "collection:pro",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+        "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md"
+      ],
+      "relationships": [
+        "REL-003",
+        "REL-004",
+        "REL-008",
+        "REL-022"
+      ],
+      "possible_output": "A scoped improvement with evidence, portability and review."
+    },
+    {
+      "id": "INT-04",
+      "intent": "connect concepts and build a knowledge system",
+      "queries": [
+        "ontology",
+        "taxonomy",
+        "relationships",
+        "knowledge graph",
+        "worldbuilding",
+        "asset registry",
+        "semantic"
+      ],
+      "starting_points": [
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+        "collection:seekers"
+      ],
+      "relationships": [
+        "REL-009",
+        "REL-010",
+        "REL-013",
+        "REL-018",
+        "REL-021"
+      ],
+      "possible_output": "A concept map with typed relationships and source references."
+    },
+    {
+      "id": "INT-05",
+      "intent": "write, edit and publish",
+      "queries": [
+        "fiction",
+        "journalism",
+        "writing",
+        "editorial",
+        "voice",
+        "draft",
+        "revision",
+        "publication",
+        "titles"
+      ],
+      "starting_points": [
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+        "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md"
+      ],
+      "relationships": [
+        "REL-011",
+        "REL-012",
+        "REL-013",
+        "REL-020"
+      ],
+      "possible_output": "A staged writing and editorial workflow."
+    },
+    {
+      "id": "INT-06",
+      "intent": "understand and reconstruct a system",
+      "queries": [
+        "reverse engineering",
+        "codebase",
+        "architecture",
+        "behavior",
+        "requirements",
+        "specification",
+        "replica"
+      ],
+      "starting_points": [
+        "collection:universal",
+        "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+        "collection:requirements",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md"
+      ],
+      "relationships": [
+        "REL-014",
+        "REL-015",
+        "REL-016"
+      ],
+      "possible_output": "An as-is map and traceable acceptance criteria."
+    },
+    {
+      "id": "INT-07",
+      "intent": "design an audiovisual or environmental experience",
+      "queries": [
+        "sound",
+        "audio",
+        "ambience",
+        "ecology",
+        "birds",
+        "procedural",
+        "sound design",
+        "game"
+      ],
+      "starting_points": [
+        "collection:foley",
+        "collection:bird",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+      ],
+      "relationships": [
+        "REL-017",
+        "REL-018"
+      ],
+      "possible_output": "An environmental sound concept and reproducible asset recipes."
+    },
+    {
+      "id": "INT-08",
+      "intent": "reduce AI cost and coordination overhead",
+      "queries": [
+        "delegation",
+        "context",
+        "tokens",
+        "multi-model",
+        "cost",
+        "routing",
+        "handoff"
+      ],
+      "starting_points": [
+        "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+        "collection:openai"
+      ],
+      "relationships": [
+        "REL-019",
+        "REL-008"
+      ],
+      "possible_output": "A measured delegation proposal."
+    },
+    {
+      "id": "INT-09",
+      "intent": "explore unexpected possibilities",
+      "queries": [
+        "inspiration",
+        "what can I build",
+        "combine",
+        "synthesis",
+        "opportunity",
+        "discover",
+        "serendipity"
+      ],
+      "starting_points": [
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+        "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+        "collection:seekers"
+      ],
+      "relationships": [
+        "REL-009",
+        "REL-013",
+        "REL-018",
+        "REL-019",
+        "REL-021"
+      ],
+      "possible_output": "Several grounded cross-domain hypotheses and one low-cost pilot."
+    }
+  ]
+}

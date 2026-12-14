@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "specialized",
+    "title": "Specialized reverse-engineering index",
+    "path": "reverse-engineering",
+    "entrypoint": "reverse-engineering/README.md",
+    "tags": [
+      "design-extraction",
+      "behavioral-specs",
+      "architecture",
+      "reference-only"
+    ],
+    "capability": "Six external references: suite routing, replica evaluation, design-system extraction, behavioral specs, codebase discovery and compiled-software analysis.",
+    "proposed_use": "Identify an appropriate evidence method for authorized design references or owned implementations; independently design improvements.",
+    "first_step": "Use the existing index; check availability, license and scope before acquisition.",
+    "availability": "INDEX ONLY; no new acquisition or verification."
+  },
+  "skills": []
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "audited_source_commit": "3ba0ae19381bbfe74e620d398f70f587bec46189",
+  "original_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "source_tree_truncated": false,
+  "coverage": {
+    "tracked_blobs": 9340,
+    "skill_paths": 292,
+    "collection_records": 16,
+    "relationship_hypotheses": 22,
+    "intent_routes": 9
+  },
+  "collections": [
+    {
+      "id": "anthropic",
+      "title": "Anthropic Skill Creator",
+      "record": "catalog/index/collections/anthropic.json",
+      "path": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+      "entrypoint": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md",
+      "tags": [
+        "skill-authoring",
+        "human-review",
+        "evaluations",
+        "trigger-optimization",
+        "Skill House"
+      ],
+      "skill_records": 1
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI Skill Creator",
+      "record": "catalog/index/collections/openai.json",
+      "path": "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator",
+      "entrypoint": "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md",
+      "tags": [
+        "skill-authoring",
+        "autonomy-calibration",
+        "progressive-disclosure",
+        "Skill House"
+      ],
+      "skill_records": 1
+    },
+    {
+      "id": "seekers",
+      "title": "Skill Seekers",
+      "record": "catalog/index/collections/seekers.json",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+      "entrypoint": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+      "tags": [
+        "knowledge-ingestion",
+        "source-normalization",
+        "cross-platform",
+        "research",
+        "Skill House"
+      ],
+      "skill_records": 26
+    },
+    {
+      "id": "yao",
+      "title": "Yao Meta Skill / Skill OS 2.0",
+      "record": "catalog/index/collections/yao.json",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+      "entrypoint": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/README.md",
+      "tags": [
+        "skill-ir",
+        "cross-platform",
+        "release-governance",
+        "review-ui",
+        "Skill House"
+      ],
+      "skill_records": 12
+    },
+    {
+      "id": "pro",
+      "title": "Skill Creator Pro",
+      "record": "catalog/index/collections/pro.json",
+      "path": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+      "entrypoint": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+      "tags": [
+        "lint",
+        "versioning",
+        "changelog",
+        "skill-testing",
+        "Skill House"
+      ],
+      "skill_records": 1
+    },
+    {
+      "id": "superpowers",
+      "title": "Superpowers",
+      "record": "catalog/index/collections/superpowers.json",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers",
+      "entrypoint": "extracted/superpowers--13500a9df3ae/contents/superpowers/README.md",
+      "tags": [
+        "planning",
+        "debugging",
+        "skill-writing",
+        "verification",
+        "development",
+        "Skill House"
+      ],
+      "skill_records": 15
+    },
+    {
+      "id": "foley",
+      "title": "Foleykit",
+      "record": "catalog/index/collections/foley.json",
+      "path": "extracted/foleykit",
+      "entrypoint": "extracted/foleykit/README.md",
+      "tags": [
+        "procedural-audio",
+        "reproducibility",
+        "sound-metadata",
+        "interface-feedback",
+        "Where Stars Hatch"
+      ],
+      "skill_records": 1
+    },
+    {
+      "id": "bird",
+      "title": "BirdScape",
+      "record": "catalog/index/collections/bird.json",
+      "path": "extracted/sound-conservatory/BirdScape",
+      "entrypoint": "extracted/sound-conservatory/BirdScape/README.md",
+      "tags": [
+        "ecological-worldbuilding",
+        "geo-data",
+        "bioacoustics",
+        "ambience",
+        "Where Stars Hatch"
+      ],
+      "skill_records": 0
+    },
+    {
+      "id": "universal",
+      "title": "Universal Reverse Engineering",
+      "record": "catalog/index/collections/universal.json",
+      "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+      "entrypoint": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/README.md",
+      "tags": [
+        "evidence",
+        "hypotheses",
+        "behavior-discovery",
+        "reverse-engineering"
+      ],
+      "skill_records": 1
+    },
+    {
+      "id": "learn",
+      "title": "Gary Blankenship / Skill Learning",
+      "record": "catalog/index/collections/learn.json",
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md",
+      "entrypoint": "reverse-engineering/upstream/garyblankenship/SKILL.md/README.md",
+      "tags": [
+        "adaptive-learning",
+        "novelty-filtering",
+        "skill-evolution",
+        "Skill House"
+      ],
+      "skill_records": 2
+    },
+    {
+      "id": "magnus",
+      "title": "Magnus919 Agent Skills",
+      "record": "catalog/index/collections/magnus.json",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills",
+      "entrypoint": "reverse-engineering/upstream/magnus919/agent-skills/README.md",
+      "tags": [
+        "editorial",
+        "governance",
+        "research",
+        "architecture",
+        "design",
+        "productivity",
+        "Skill House"
+      ],
+      "skill_records": 203
+    },
+    {
+      "id": "sinedied",
+      "title": "Sinedied Agent Skills",
+      "record": "catalog/index/collections/sinedied.json",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills",
+      "entrypoint": "reverse-engineering/upstream/sinedied/agent-skills/README.md",
+      "tags": [
+        "reverse-spec",
+        "documentation",
+        "titles",
+        "agent-friendly-ui",
+        "Skill House"
+      ],
+      "skill_records": 8
+    },
+    {
+      "id": "tenten",
+      "title": "Tenten Skills",
+      "record": "catalog/index/collections/tenten.json",
+      "path": "reverse-engineering/upstream/tentenco/skills",
+      "entrypoint": "reverse-engineering/upstream/tentenco/skills/README.md",
+      "tags": [
+        "voice-to-spec",
+        "content-to-skill",
+        "editorial-analysis",
+        "orchestration",
+        "Skill House"
+      ],
+      "skill_records": 20
+    },
+    {
+      "id": "requirements",
+      "title": "Reverse Requirements Engineering",
+      "record": "catalog/index/collections/requirements.json",
+      "path": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering",
+      "entrypoint": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/README.md",
+      "tags": [
+        "requirements-recovery",
+        "traceability",
+        "acceptance-criteria",
+        "architecture"
+      ],
+      "skill_records": 1
+    },
+    {
+      "id": "wpank",
+      "title": "wpank/ai",
+      "record": "catalog/index/collections/wpank.json",
+      "path": "reverse-engineering",
+      "entrypoint": "reverse-engineering/README.md",
+      "tags": [
+        "pattern-extraction",
+        "reverse-engineering",
+        "reference-only"
+      ],
+      "skill_records": 0
+    },
+    {
+      "id": "specialized",
+      "title": "Specialized reverse-engineering index",
+      "record": "catalog/index/collections/specialized.json",
+      "path": "reverse-engineering",
+      "entrypoint": "reverse-engineering/README.md",
+      "tags": [
+        "design-extraction",
+        "behavioral-specs",
+        "architecture",
+        "reference-only"
+      ],
+      "skill_records": 0
+    }
+  ],
+  "topics": [
+    {
+      "tag": "agent-systems",
+      "path": "catalog/index/topics/agent-systems.json",
+      "count": 38
+    },
+    {
+      "tag": "audio-media",
+      "path": "catalog/index/topics/audio-media.json",
+      "count": 2
+    },
+    {
+      "tag": "creative-design",
+      "path": "catalog/index/topics/creative-design.json",
+      "count": 14
+    },
+    {
+      "tag": "engineering",
+      "path": "catalog/index/topics/engineering.json",
+      "count": 38
+    },
+    {
+      "tag": "knowledge-analysis",
+      "path": "catalog/index/topics/knowledge-analysis.json",
+      "count": 26
+    },
+    {
+      "tag": "operations",
+      "path": "catalog/index/topics/operations.json",
+      "count": 27
+    },
+    {
+      "tag": "specialist",
+      "path": "catalog/index/topics/specialist.json",
+      "count": 152
+    },
+    {
+      "tag": "writing-publishing",
+      "path": "catalog/index/topics/writing-publishing.json",
+      "count": 18
+    }
+  ],
+  "relationships": "catalog/index/relationships.json",
+  "intent_routes": "catalog/index/intents.json",
+  "source_of_truth": "catalog/registry.json",
+  "refresh_policy": "Compare current tree with audited_source_commit; read changed primary sources before updating semantic records. No automatic content review."
+}

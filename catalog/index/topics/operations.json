@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "topic": "operations",
+  "note": "Legacy discovery tags; broad and name-derived; verify actual capabilities. Specialist is a fallback, not a domain.",
+  "skills": [
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/SKILL.md",
+      "name": "agent-production-operations",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Operate an evaluated agent with tools and authority in production through a runtime control plane covering versioning, staged rollout, fallback, cost and latency budgets, tool health, human escalation, disablement, and trace-to-eval feedback.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ai-operating-economics/SKILL.md",
+      "name": "ai-operating-economics",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ai-operating-economics/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Decide whether an AI-enabled workflow should be adopted, scaled, constrained, redesigned, or retired by connecting workflow outcomes, worker or user effects, quality guardrails, full operating cost, telemetry, uncertainty, and accountable governance.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md",
+      "name": "capacity-and-cost-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Model technical capacity, unit cost, and budget constraints connected to demand, performance, and reliability decisions. Covers growth forecasting, peak sizing, degraded-mode capacity, multi-tenant demand distributions and skew, pooled/siloed headroo",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/go-to-market/SKILL.md",
+      "name": "go-to-market",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/go-to-market/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "CMO methodology — positioning and messaging frameworks (April Dunford's positioning, message hierarchy), customer acquisition strategy (paid, organic, PLG, SLG), brand architecture (brand house vs house of brands), growth modeling (CAC/LTV by channel",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md",
+      "name": "implementation-planning",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Turn an approved requirement or specification into an executable, dependency-aware delivery plan. Covers work breakdown into vertical slices, dependency mapping with critical-path analysis, ownership assignment, sequencing and parallelism, staged rol",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/legal-strategy/SKILL.md",
+      "name": "legal-strategy",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/legal-strategy/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "CLO/General Counsel methodology — regulatory landscape analysis (GDPR, CCPA, AI Act, sector-specific), IP strategy (patent, trademark, trade secret, open source licensing), contract risk assessment (indemnification, liability caps, force majeure), da",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md",
+      "name": "operational-design",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and improve operational processes and organizational scaling — process design, operational metrics, compliance and audit, vendor management, and team topology. Covers value stream mapping, BPMN, bottleneck analysis, scaling from 10 to 100 to 1",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-adoption/SKILL.md",
+      "name": "product-adoption",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-adoption/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Diagnose and design product adoption — onboarding, activation, behavior change, feature discovery, rollout segmentation, and sustained use after launch. Covers consumer, B2B, internal-tool, and public-service contexts with evidence-based decision poi",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-analytics-and-measurement/SKILL.md",
+      "name": "product-analytics-and-measurement",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-analytics-and-measurement/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Turn intended product outcomes into observable, governed evidence. Covers metric trees (leading/lagging indicators, countermetrics, guardrails), event and tracking plans (identity, session, data quality, ownership), instrumentation QA, funnels, cohor",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md",
+      "name": "product-design-and-ux",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Turn validated evidence and approved product scope into traceable user-facing behavior: information architecture, plain-language content, task flows, applicable state and recovery models, interface contracts, authorized usability evidence, and observ",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-discovery/SKILL.md",
+      "name": "product-discovery",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-discovery/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Discover product requirements from human stakeholders — map who to talk to, ask questions that surface hidden assumptions, detect gaps in real time, resolve conflicts, and translate conversations into structured specs. Phase 0 upstream of any spec-dr",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-experimentation/SKILL.md",
+      "name": "product-experimentation",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-experimentation/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Run end-to-end product experiments from assumption to decision — translate assumptions into testable hypotheses, select the right method (qualitative interviews, prototypes, concierge tests, fake doors, feature flags, A/B tests), define guardrails an",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md",
+      "name": "product-lifecycle-learning",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Close the launch-to-learning loop for product features and capabilities — compare expected vs. observed outcomes using explicit epistemic categories (expected/observed/uncertain/inferred), update the assumption ledger, assess feature health across mu",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle/SKILL.md",
+      "name": "product-lifecycle",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Route a product through its full lifecycle — discovery, strategy and portfolio choice, roadmap, UX and requirements, experimentation, delivery handoff, adoption, success, and lifecycle review — by composing existing specialist product skills with pha",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-methodology/SKILL.md",
+      "name": "product-methodology",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-methodology/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Product management frameworks for translating validated evidence into prioritized backlogs, documented decisions, specifications, and stakeholder communications. Covers RICE scoring, MoSCoW prioritization, opportunity solution trees, decision logs, s",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-operations-and-governance/SKILL.md",
+      "name": "product-operations-and-governance",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-operations-and-governance/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Define and run product governance — recurring decision rights, intake, portfolio cadences, evidence standards, and cross-functional operating contracts. Covers six review cadences (intake/opportunity, portfolio, roadmap, experiment, launch, lifecycle",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-roadmapping-and-portfolio/SKILL.md",
+      "name": "product-roadmapping-and-portfolio",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-roadmapping-and-portfolio/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Build and maintain outcome-based product roadmaps and portfolio views that sequence strategic bets by evidence, not dates. Covers Now/Next/Later views, strategic-bet management with continue/pause/kill/revisit criteria, capacity allocation, dependenc",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md",
+      "name": "product-shaping",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Set appetites instead of estimates and shape raw ideas into bounded pitches before committing time: Basecamp's Shape Up method adapted for teams whose builders include AI agents. Covers appetite-setting, problem narrowing (grab-bag detection), breadb",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-strategy/SKILL.md",
+      "name": "product-strategy",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-strategy/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "CPO methodology — product vision and strategy (North Star, product principles), competitive analysis and positioning, roadmap prioritization (RICE, Kano, OST), product-market fit frameworks (Sean Ellis test, retention curves), market sizing (TAM/SAM/",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/production-excellence/SKILL.md",
+      "name": "production-excellence",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/production-excellence/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Cross-domain production gate model — assembles readiness, migration, recovery, capacity/cost, and incident-learning evidence into a launch or operational decision (go/no-go/defer/exception/escalation) with an accountable owner and a post-launch learn",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/production-readiness/SKILL.md",
+      "name": "production-readiness",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/production-readiness/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Assemble cross-domain production evidence into a risk-scaled launch decision. Defines three risk classes (Low/Standard/High) with proportional evidence requirements, an 11-category evidence checklist with named source or explicit gap for every catego",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/solo-startup/SKILL.md",
+      "name": "solo-startup",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/solo-startup/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Choose, validate, and operate a solo business within one founder's cash, time,\ndistribution and support capacity. Connect customer evidence to a bounded offer,\ncapacity-aware economics and a proceed/revise/stop decision, with primary-source\nresearch ",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/strategy-frameworks/SKILL.md",
+      "name": "strategy-frameworks",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/strategy-frameworks/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Structure organizational strategy decisions about direction, industry structure, growth, capital allocation, acquisitions, and portfolios. Uses frameworks as prompts for evidence and trade-offs, not automatic recommendations.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/technical-project-management/SKILL.md",
+      "name": "technical-project-management",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/technical-project-management/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Manage technical projects from initiation through closure: choose and tailor delivery approaches, coordinate teams and vendors, maintain credible forecasts, handle scope changes, recover troubled projects, and hand off operations. Adapts to teams wit",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/yc-weekly-growth-compass/SKILL.md",
+      "name": "yc-weekly-growth-compass",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/yc-weekly-growth-compass/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Paul Graham's \"Startup = Growth\" framework as an operational weekly practice. Computes growth rates from single-period or time-series data, benchmarks against YC tiers (1% concerning → 10%+ outstanding), projects compound growth, and frames every dec",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md",
+      "name": "co-founder-business-research",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Turn an idea or reference business into source-backed research and a working Dashboard: reconstruct the business model, inspect actual products and suppliers, model full costs and staged budgets, track evidence and decisions, and deliver tested inter",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md",
+      "name": "go-to-market-audit",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Turn a raw product or monetization idea into a battle-tested go-to-market plan: evidence reconnaissance over existing assets, a 12-station decision-tree grilling (strategic role, ICP, beachhead market, pricing, build sequencing, kill criteria and mor",
+      "basis": "upstream README excerpt"
+    }
+  ]
+}

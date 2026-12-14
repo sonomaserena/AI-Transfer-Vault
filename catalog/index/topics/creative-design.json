@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "topic": "creative-design",
+  "note": "Legacy discovery tags; broad and name-derived; verify actual capabilities. Specialist is a fallback, not a domain.",
+  "skills": [
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md",
+      "name": "api-design-and-evolution",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design, govern, document, review, and evolve consumer-facing HTTP, GraphQL, RPC, event, webhook, and streaming interfaces. Covers consumer jobs, domain semantics, API landscapes, ownership, lifecycle, topology, contracts, failure behavior, compatibil",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/brand-designer/SKILL.md",
+      "name": "brand-designer",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/brand-designer/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Create comprehensive brand identity documentation for any brand. Guides you through documenting strategy, visual identity (logo, color, typography, imagery), voice and tone, application guidelines, governance, and asset inventory. Produces markdown s",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/color-management/SKILL.md",
+      "name": "color-management",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/color-management/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Expert-level ICC profile color management for open-source workflows. Covers color science fundamentals (CIELAB, xyY, chromaticity), working space selection (sRGB, ProPhotoRGB, ACEScg, Rec.2020), ICC profile operations (convert, assign, extract, embed",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/infographic/SKILL.md",
+      "name": "infographic",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/infographic/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Create source-grounded visual explanations for any audience. Separates information structure from fourteen distinct visual treatments, with capability-aware rendering, exact data/text checks, accessibility, and final polish. Includes adaptable briefs",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/nous-branding/SKILL.md",
+      "name": "nous-branding",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/nous-branding/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Generate images and content consistent with the Nous Research brand identity.\nShips four reference images (color palette card, official high-res mascot,\nbrand collage) that can be used as img2img inputs. Covers the Nous Girl\nmascot specs, cyber-class",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md",
+      "name": "operational-design",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and improve operational processes and organizational scaling — process design, operational metrics, compliance and audit, vendor management, and team topology. Covers value stream mapping, BPMN, bottleneck analysis, scaling from 10 to 100 to 1",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/org-design/SKILL.md",
+      "name": "org-design",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/org-design/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "CHRO methodology — organizational design (team topologies, span of control, reporting structures), talent strategy (make-vs-buy, skill taxonomies, succession planning), compensation frameworks (market benchmarking, equity design, leveling), culture a",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md",
+      "name": "product-design-and-ux",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Turn validated evidence and approved product scope into traceable user-facing behavior: information architecture, plain-language content, task flows, applicable state and recovery models, interface contracts, authorized usability evidence, and observ",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md",
+      "name": "rag-design",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design personal and enterprise RAG across lexical, vector, graph, temporal, and multimodal evidence. Define a predictable retrieval harness, evidence-level authorization, agent memory maintenance, and acceptance tests.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md",
+      "name": "three",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Build browser-based Three.js and WebGL scenes, animations, and interactive 3D visualizations.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/youtube-thumbnail/SKILL.md",
+      "name": "youtube-thumbnail",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/youtube-thumbnail/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design truthful, compelling YouTube thumbnails with video-grounded concepts, title pairing, small-screen visual checks, current platform requirements, reusable briefs, and evidence-aware testing guidance.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md",
+      "name": "image-gen",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "description": "Generate and edit images using OpenAI-compatible image APIs (gpt-image family).",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md",
+      "name": "brand-competitor-analysis",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Turn a company URL into a research-backed competitive landscape: discover and verify 30–50 qualified rivals across regions and market tiers, rank them by best-available value, and deliver a self-contained HTML report with branding, marketing, and sal",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md",
+      "name": "cinema-worldbuilder-pro-2.0",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    }
+  ]
+}

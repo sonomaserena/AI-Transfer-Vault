@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "sinedied",
+    "title": "Sinedied Agent Skills",
+    "path": "reverse-engineering/upstream/sinedied/agent-skills",
+    "entrypoint": "reverse-engineering/upstream/sinedied/agent-skills/README.md",
+    "tags": [
+      "reverse-spec",
+      "documentation",
+      "titles",
+      "agent-friendly-ui",
+      "Skill House"
+    ],
+    "capability": "Eight skills including reverse-spec, impactful-titles, README design and agent-friendly terminal UX.",
+    "proposed_use": "Recover a functional specification from existing code; improve project documentation, article titling and developer-facing usability.",
+    "first_step": "Read .agents/skills/reverse-spec/SKILL.md or impactful-titles for writing tasks.",
+    "availability": "MIT snapshot; see acquisition ledger."
+  },
+  "skills": [
+    {
+      "name": "agent-friendly-tui",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/agent-friendly-tui/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "10 rules for designing terminal UIs and CLIs that are pleasant for AI agents to use.",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/agent-friendly-tui/SKILL.md"
+    },
+    {
+      "name": "copilot-sdk-nodejs",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/copilot-sdk-nodejs/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Build Node.js/TypeScript apps with the GitHub Copilot SDK (@github/copilot-sdk).",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/copilot-sdk-nodejs/SKILL.md"
+    },
+    {
+      "name": "image-gen",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "creative-design",
+      "description": "Generate and edit images using OpenAI-compatible image APIs (gpt-image family).",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md"
+    },
+    {
+      "name": "impactful-titles",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "writing-publishing",
+      "description": "Craft impactful, memorable titles for talks, blog posts, and other content.",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md"
+    },
+    {
+      "name": "public-tunnel",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/public-tunnel/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Expose a local port through a temporary public tunnel for demos or sharing.",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/public-tunnel/SKILL.md"
+    },
+    {
+      "name": "readme",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/readme/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Create or update a polished README.md for any project.",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/readme/SKILL.md"
+    },
+    {
+      "name": "reverse-spec",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "knowledge-analysis",
+      "description": "Reverse-engineer an existing codebase into a detailed SPEC.md for re-implementation.",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md"
+    },
+    {
+      "name": "telegram-send",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/telegram-send/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Send messages (and media) to yourself via a Telegram bot from any agent workflow.",
+      "basis": "upstream README excerpt",
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/telegram-send/SKILL.md"
+    }
+  ]
+}

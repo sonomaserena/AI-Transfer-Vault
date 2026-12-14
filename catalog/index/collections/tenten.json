@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "tenten",
+    "title": "Tenten Skills",
+    "path": "reverse-engineering/upstream/tentenco/skills",
+    "entrypoint": "reverse-engineering/upstream/tentenco/skills/README.md",
+    "tags": [
+      "voice-to-spec",
+      "content-to-skill",
+      "editorial-analysis",
+      "orchestration",
+      "Skill House"
+    ],
+    "capability": "20 skill files spanning engineering, content, marketing, business and video; source includes guides and some helper tooling.",
+    "proposed_use": "Capture dictated ideas, convert notes into bounded skills, extract measurable editorial style traits from authorized writing, and explore cost-aware delegation.",
+    "first_step": "Start with voice-ramble-spec-agent, content-to-skill and token-saving-prompt-enhancer; adapt language and platform assumptions.",
+    "availability": "MIT snapshot; check component dependencies and content rights."
+  },
+  "skills": [
+    {
+      "name": "co-founder-business-research",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "knowledge-analysis, operations",
+      "description": "Turn an idea or reference business into source-backed research and a working Dashboard: reconstruct the business model, inspect actual products and suppliers, model full costs and staged budgets, track evidence and decisions, and deliver tested inter",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md"
+    },
+    {
+      "name": "aman-style-writer",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "writing-publishing",
+      "description": "Write editorial and marketing copy in the house voice of Aman Resorts — a writing specification reverse-engineered from their complete published editorial library (50 articles, 47,784 words). Ships a two-register model (long-form editorial vs card co",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md"
+    },
+    {
+      "name": "codex-auto-clip-workflow",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "agent-systems, engineering",
+      "description": "Automate short-form video editing by having an AI coding agent clone a reference viral video's shot structure onto your own footage — FFmpeg shot detection, visual clip matching, TTS voiceover + subtitles, output as an editable CapCut (剪映) draft.",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md"
+    },
+    {
+      "name": "kura-yang-content-pipeline",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "writing-publishing",
+      "description": "Write publish-ready Traditional Chinese long-form features on design, architecture, hospitality, products, and people in a Kura Yang / MOT TIMES-inspired editorial voice, with built-in controls for varied rhythm, semantic density, and deliberate impe",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md"
+    },
+    {
+      "name": "tenten-blog-writer",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "writing-publishing",
+      "description": "Write a bilingual editorial package from a topic, draft, or social URL: a Traditional Chinese long-form article plus a natively written (not translated) English version, with a 30-item AI-tell sweep, Taiwan localization and MOE punctuation, depth and",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md"
+    },
+    {
+      "name": "agent-research-eval",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "knowledge-analysis, agent-systems",
+      "description": "Ask the same frozen question across configured AI product web interfaces, collect answers with send-once browser automation, blind-score them with a local frontier judge and adversarial challenger, then archive a standalone HTML scorecard and a separ",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md"
+    },
+    {
+      "name": "chatgpt-pro-coding-agent",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/chatgpt-pro-coding-agent/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Use ChatGPT Pro Web as an external senior engineer through a fixed ChatGPT Project and CodexPro MCP while Codex retains repository authority, send-once state, local verification, and the final completion claim.",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/chatgpt-pro-coding-agent/SKILL.md"
+    },
+    {
+      "name": "claude-code-loop-harness",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "agent-systems, engineering",
+      "description": "Design and run bounded agent harnesses inspired by Boris Cherny's public Claude Code methods. Separates /loop, /goal, hooks, routines, Dynamic Workflows, and worktrees while enforcing pilots, hard budgets, independent verification, human approval gat",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md"
+    },
+    {
+      "name": "content-to-skill",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "writing-publishing, agent-systems",
+      "description": "Convert any piece of content — an article, notes, a prompt, a workflow, a debugging session — into a reusable, scoped, testable Agent Skill, including judging whether it's worth skill-ifying at all and choosing between a Skill, prompt, checklist, or ",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"
+    },
+    {
+      "name": "fable-codex-setup",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "engineering",
+      "description": "Bootstrap a brand-new Claude Code project into the \"Fable 5 orchestrator × Codex executor\" architecture in one invocation: verifies the OpenAI Codex plugin, pins Fable 5 as the main model, installs deep-reasoner (Opus), fast-worker (Sonnet), and code",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md"
+    },
+    {
+      "name": "multi-model-orchestrator",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/multi-model-orchestrator/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Run complex dev tasks as a multi-model team: the main model acts as tech-lead orchestrator, delegating deep reasoning to an Opus subagent, mechanical work to a Sonnet subagent, and fresh-perspective problems to Codex as a blind peer. Saves top-tier m",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/multi-model-orchestrator/SKILL.md"
+    },
+    {
+      "name": "reuse-first",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/reuse-first/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Require an evidence-backed reuse decision before substantial implementation: inspect internal code, discover relevant Agent Skills, research repositories and packages, score viable candidates, then explicitly choose USE, ADAPT, HARVEST, or BUILD befo",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/reuse-first/SKILL.md"
+    },
+    {
+      "name": "token-saving-prompt-enhancer",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Decompose work for cost-aware multi-model orchestration; adapt its Claude-specific assumptions.",
+      "basis": "skill excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md"
+    },
+    {
+      "name": "voice-ramble-spec-agent",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "knowledge-analysis, agent-systems",
+      "description": "Turn spoken ideas into a confirmed, testable specification with facts, decisions and uncertainties separated.",
+      "basis": "skill excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md"
+    },
+    {
+      "name": "brand-competitor-analysis",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "creative-design",
+      "description": "Turn a company URL into a research-backed competitive landscape: discover and verify 30–50 qualified rivals across regions and market tiers, rank them by best-available value, and deliver a self-contained HTML report with branding, marketing, and sal",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md"
+    },
+    {
+      "name": "go-to-market-audit",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "operations",
+      "description": "Turn a raw product or monetization idea into a battle-tested go-to-market plan: evidence reconnaissance over existing assets, a 12-station decision-tree grilling (strategic role, ICP, beachhead market, pricing, build sequencing, kill criteria and mor",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md"
+    },
+    {
+      "name": "sns-ops-ai-team",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/sns-ops-ai-team/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Stand up a role-based \"AI operations team\" for social-media content — strategy, research, planning, copywriting, traffic + sales design, task tracking — so the AI does the operating work and the human only reviews and approves.",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/marketing/sns-ops-ai-team/SKILL.md"
+    },
+    {
+      "name": "tenten-link-building",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/tenten-link-building/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Automated internal link building for SEO: query a live MCP content index (titles, keywords, GA4 traffic-weighted ranking) while writing articles, insert 3–5 same-language internal links under a strict policy, then submit the published URL back for se",
+      "basis": "upstream README excerpt",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/marketing/tenten-link-building/SKILL.md"
+    },
+    {
+      "name": "banana-pro-director-2.0",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/video/banana-pro-director-2.0/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/video/banana-pro-director-2.0/SKILL.md"
+    },
+    {
+      "name": "cinema-worldbuilder-pro-2.0",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "tags": "creative-design",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md"
+    }
+  ]
+}

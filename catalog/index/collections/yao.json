@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "yao",
+    "title": "Yao Meta Skill / Skill OS 2.0",
+    "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+    "entrypoint": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/README.md",
+    "tags": [
+      "skill-ir",
+      "cross-platform",
+      "release-governance",
+      "review-ui",
+      "Skill House"
+    ],
+    "capability": "Platform-neutral skill representation, target compilers, eval evidence, Review Studio, release gates and adoption-drift proposals.",
+    "proposed_use": "Model an instruction system once and compile platform-specific surfaces; adapt its evidence dashboard and release ledger to document and plugin upgrades.",
+    "first_step": "Inspect skill-ir/, reports/, schemas/ and examples/; adopt only gates proportionate to risk.",
+    "availability": "Archive; MIT; upstream identifies beta/external-test evidence limitations."
+  },
+  "skills": [
+    {
+      "name": "geo-content-brief-skill",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "writing-publishing, agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md"
+    },
+    {
+      "name": "meta-skill-y",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/SKILL.md",
+      "collection": "yao",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/SKILL.md"
+    },
+    {
+      "name": "generated-skill",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md"
+    },
+    {
+      "name": "final",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/final/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/final/SKILL.md"
+    },
+    {
+      "name": "v0",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v0/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v0/SKILL.md"
+    },
+    {
+      "name": "v1",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v1/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v1/SKILL.md"
+    },
+    {
+      "name": "generated-skill",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md"
+    },
+    {
+      "name": "generated-skill",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/simple-note-cleanup/generated-skill/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/simple-note-cleanup/generated-skill/SKILL.md"
+    },
+    {
+      "name": "generated-skill",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/team-frontend-review/generated-skill/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/team-frontend-review/generated-skill/SKILL.md"
+    },
+    {
+      "name": "governance_invalid_manifest",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/governance_invalid_manifest/SKILL.md",
+      "collection": "yao",
+      "kind": "fixture",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/governance_invalid_manifest/SKILL.md"
+    },
+    {
+      "name": "package_invalid_yaml",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_invalid_yaml/SKILL.md",
+      "collection": "yao",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_invalid_yaml/SKILL.md"
+    },
+    {
+      "name": "package_missing_interface_field",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_missing_interface_field/SKILL.md",
+      "collection": "yao",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_missing_interface_field/SKILL.md"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "anthropic",
+    "title": "Anthropic Skill Creator",
+    "path": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator",
+    "entrypoint": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md",
+    "tags": [
+      "skill-authoring",
+      "human-review",
+      "evaluations",
+      "trigger-optimization",
+      "Skill House"
+    ],
+    "capability": "Build and improve skills through real tasks, baseline comparison, user review and trigger tuning.",
+    "proposed_use": "Turn an accepted writing or production workflow into test prompts and a small review set; reuse the review interface to compare versions.",
+    "first_step": "Read the SKILL.md; choose a small representative task and use the lightest useful evaluation.",
+    "availability": "Archive; LICENSE.txt retained."
+  },
+  "skills": [
+    {
+      "name": "Anthropic Skill Creator",
+      "path": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md",
+      "collection": "anthropic",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:anthropic:extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md"
+    }
+  ]
+}

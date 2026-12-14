@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "seekers",
+    "title": "Skill Seekers",
+    "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+    "entrypoint": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+    "tags": [
+      "knowledge-ingestion",
+      "source-normalization",
+      "cross-platform",
+      "research",
+      "Skill House"
+    ],
+    "capability": "Upstream describes ingestion of 18 source types and packaging for 22 targets; includes project scanning, MCP and retrieval integrations.",
+    "proposed_use": "Convert scattered manuals, book notes, documentation or approved source repositories into reusable reference packs; produce a structured knowledge layer for writing, research and development.",
+    "first_step": "Pilot one authorized source with a small package; inspect fidelity and output before scaling.",
+    "availability": "Archive; MIT according to README; dependencies and input rights still apply."
+  },
+  "skills": [
+    {
+      "name": "skill-builder",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/distribution/claude-plugin/skills/skill-builder/SKILL.md",
+      "collection": "seekers",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/distribution/claude-plugin/skills/skill-builder/SKILL.md"
+    },
+    {
+      "name": "skill-seekers",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md",
+      "collection": "seekers",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md"
+    },
+    {
+      "name": "chat",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat/SKILL.md"
+    },
+    {
+      "name": "chat_empty",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_empty/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_empty/SKILL.md"
+    },
+    {
+      "name": "chat_single",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_single/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_single/SKILL.md"
+    },
+    {
+      "name": "chat_topics",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_topics/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_topics/SKILL.md"
+    },
+    {
+      "name": "epub",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "writing-publishing",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md"
+    },
+    {
+      "name": "epub_kw",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "writing-publishing",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md"
+    },
+    {
+      "name": "html",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html/SKILL.md"
+    },
+    {
+      "name": "html_kw",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_kw/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_kw/SKILL.md"
+    },
+    {
+      "name": "html_multi",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_multi/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_multi/SKILL.md"
+    },
+    {
+      "name": "jupyter",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter/SKILL.md"
+    },
+    {
+      "name": "jupyter_dir",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_dir/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_dir/SKILL.md"
+    },
+    {
+      "name": "jupyter_kw",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_kw/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_kw/SKILL.md"
+    },
+    {
+      "name": "jupyter_topics",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_topics/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_topics/SKILL.md"
+    },
+    {
+      "name": "man",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man/SKILL.md"
+    },
+    {
+      "name": "man_kw",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_kw/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_kw/SKILL.md"
+    },
+    {
+      "name": "man_single",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_single/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_single/SKILL.md"
+    },
+    {
+      "name": "pdf",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf/SKILL.md"
+    },
+    {
+      "name": "pdf_chapters",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_chapters/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_chapters/SKILL.md"
+    },
+    {
+      "name": "pdf_kw",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_kw/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_kw/SKILL.md"
+    },
+    {
+      "name": "pptx",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx/SKILL.md"
+    },
+    {
+      "name": "pptx_kw",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx_kw/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx_kw/SKILL.md"
+    },
+    {
+      "name": "rss",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss/SKILL.md"
+    },
+    {
+      "name": "rss_empty",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss_empty/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss_empty/SKILL.md"
+    },
+    {
+      "name": "word",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md"
+    }
+  ]
+}

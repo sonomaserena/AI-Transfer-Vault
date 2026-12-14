@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "foley",
+    "title": "Foleykit",
+    "path": "extracted/foleykit",
+    "entrypoint": "extracted/foleykit/README.md",
+    "tags": [
+      "procedural-audio",
+      "reproducibility",
+      "sound-metadata",
+      "interface-feedback",
+      "Where Stars Hatch"
+    ],
+    "capability": "335 parameterized sound recipes in UI, nature, mechanical and trailer packs; onset, peak, end, loudness and seeds.",
+    "proposed_use": "Build a reproducible sound asset pipeline: parameter recipes, perceptual tags, variation sets, UI cues, timed audiovisual events, and measurable audition records.",
+    "first_step": "Read src/foleykit/catalog.py, core.py and packs/; prototype a small original UI/ambient set in isolation.",
+    "availability": "Source MIT and rendered sounds CC0 per LICENSE-SOUNDS.md; no WAV bank bundled."
+  },
+  "skills": [
+    {
+      "name": "templates",
+      "path": "extracted/foleykit/scripts/templates/SKILL.md",
+      "collection": "foley",
+      "kind": "template",
+      "tags": "specialist",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:foley:extracted/foleykit/scripts/templates/SKILL.md"
+    }
+  ]
+}

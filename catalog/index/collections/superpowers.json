@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "superpowers",
+    "title": "Superpowers",
+    "path": "extracted/superpowers--13500a9df3ae/contents/superpowers",
+    "entrypoint": "extracted/superpowers--13500a9df3ae/contents/superpowers/README.md",
+    "tags": [
+      "planning",
+      "debugging",
+      "skill-writing",
+      "verification",
+      "development",
+      "Skill House"
+    ],
+    "capability": "Composable development methodology covering discovery, plan, implementation, review and verification; writing-skills treats instructions as behavior to test.",
+    "proposed_use": "Transfer its plan and review patterns into project handoffs and its writing-skills methodology into skill design; use systematic debugging to reduce repeated guesswork.",
+    "first_step": "Start with skills/writing-skills, brainstorming and writing-plans; adapt rigid steps to the task.",
+    "availability": "Archive; LICENSE retained."
+  },
+  "skills": [
+    {
+      "name": "brainstorming",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/brainstorming/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Explore intent and design before committing implementation.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/brainstorming/SKILL.md"
+    },
+    {
+      "name": "diagnosing-superpowers",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/diagnosing-superpowers/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Investigate problems with the Superpowers workflow.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/diagnosing-superpowers/SKILL.md"
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/dispatching-parallel-agents/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Divide independent tasks between agents where appropriate.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/dispatching-parallel-agents/SKILL.md"
+    },
+    {
+      "name": "executing-plans",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/executing-plans/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Carry out an existing approved plan in stages.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/executing-plans/SKILL.md"
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/finishing-a-development-branch/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Evaluate integration and cleanup options after work is verified.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/finishing-a-development-branch/SKILL.md"
+    },
+    {
+      "name": "receiving-code-review",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "engineering",
+      "description": "Evaluate review feedback against evidence before changing code.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md"
+    },
+    {
+      "name": "requesting-code-review",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "engineering",
+      "description": "Request scoped review of an implementation.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md"
+    },
+    {
+      "name": "subagent-driven-development",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/subagent-driven-development/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Coordinate implementation and review in discrete tasks.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/subagent-driven-development/SKILL.md"
+    },
+    {
+      "name": "systematic-debugging",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "engineering",
+      "description": "Find root cause before selecting a fix.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md"
+    },
+    {
+      "name": "test-driven-development",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "engineering",
+      "description": "Use failing and passing tests to guide implementation.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md"
+    },
+    {
+      "name": "using-git-worktrees",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "engineering",
+      "description": "Isolate development branches in separate working directories.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md"
+    },
+    {
+      "name": "using-superpowers",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-superpowers/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Entrypoint for the composable methodology.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-superpowers/SKILL.md"
+    },
+    {
+      "name": "verification-before-completion",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Require fresh evidence before claiming completion.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md"
+    },
+    {
+      "name": "writing-plans",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Translate a design into concrete implementation steps.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"
+    },
+    {
+      "name": "writing-skills",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Apply behavioral testing to reusable instructions.",
+      "basis": "methodology summary",
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md"
+    }
+  ]
+}

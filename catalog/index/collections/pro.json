@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "pro",
+    "title": "Skill Creator Pro",
+    "path": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+    "entrypoint": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+    "tags": [
+      "lint",
+      "versioning",
+      "changelog",
+      "skill-testing",
+      "Skill House"
+    ],
+    "capability": "Baseline-driven creation, lint, semantic versions, changelogs, trigger tuning and router/workflow shapes.",
+    "proposed_use": "Use lightweight versus full tracks to reduce testing burden; standardize release notes and router design for a family of tools.",
+    "first_step": "Inspect scripts/ and references/; test lint/version utilities in a disposable copy.",
+    "availability": "Archive; MIT declared; no tests run here."
+  },
+  "skills": [
+    {
+      "name": "skill-creator-pro",
+      "path": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+      "collection": "pro",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:pro:extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md"
+    }
+  ]
+}

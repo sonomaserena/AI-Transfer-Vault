@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "topic": "knowledge-analysis",
+  "note": "Legacy discovery tags; broad and name-derived; verify actual capabilities. Specialist is a fallback, not a domain.",
+  "skills": [
+    {
+      "id": "skill:universal:reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+      "name": "reverse-engineering",
+      "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+      "collection": "universal",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:learn:reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+      "name": "skill-learning",
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+      "collection": "learn",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:learn:reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md",
+      "name": "opencode-learn",
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md",
+      "collection": "learn",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:requirements:reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md",
+      "name": "reverse-requirements-engineering",
+      "path": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md",
+      "collection": "requirements",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+      "name": "data-architect",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Act as a virtual data architect. Discover data assets, assess maturity, evaluate platforms, design architectures, establish governance, and create migration plans. Covers modern data patterns (data mesh, data lakehouse, streaming, real-time analytics",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/data-cleaning/SKILL.md",
+      "name": "data-cleaning",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-cleaning/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Clean, profile, validate, reshape, and document messy data through an evidence-first, reproducible workflow with reusable plans, contracts, reports, and a dependency-free profiler.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md",
+      "name": "data-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and operate data infrastructure — database operations (vector, relational, graph, time-series), ETL/ELT pipeline design (dbt patterns, incremental loading), SQL analytical patterns, data quality monitoring, schema migration, and storage infras",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/data-scientist/SKILL.md",
+      "name": "data-scientist",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-scientist/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "PhD-level expertise in data science, statistics, and machine learning. Rigorous statistical methodology, experimental design, causal inference, Bayesian analysis, model selection and diagnostics, and research-grade communication. Ships five analysis ",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/enterprise-architecture/SKILL.md",
+      "name": "enterprise-architecture",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/enterprise-architecture/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Connect enterprise outcomes to capabilities, value streams, application and information portfolios, operating models, decision rights, and feasible transition architectures. Keeps system design, organization design, product roadmaps, technology postu",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/incident-learning/SKILL.md",
+      "name": "incident-learning",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/incident-learning/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Convert operational incident and near-miss evidence into verified, owned improvements across product, code, tests, evals, operations, and governance. Separates observed facts from causal hypotheses and unresolved uncertainty; maps escaped-from gaps (",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/multi-tenant-saas-architecture/SKILL.md",
+      "name": "multi-tenant-saas-architecture",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/multi-tenant-saas-architecture/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design end-to-end multi-tenant SaaS architectures by connecting tenant semantics, control/application planes, tenancy and partitioning choices, onboarding, entitlements, metering, billing handoffs, lifecycle, restore, noisy-neighbor behavior, and ten",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "name": "ontology-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Taxonomies, disputed definitions, identity, roles, semantic mappings and consistency checks.",
+      "basis": "skill excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md",
+      "name": "open-knowledge-format",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Google's Open Knowledge Format (OKF) v0.1 — create, validate, and consume vendor-neutral AI agent knowledge bundles. Markdown files with YAML frontmatter, organized in directory hierarchies with cross-links and progressive disclosure. Ships a validat",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md",
+      "name": "product-lifecycle-learning",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Close the launch-to-learning loop for product features and capabilities — compare expected vs. observed outcomes using explicit epistemic categories (expected/observed/uncertain/inferred), update the assumption ledger, assess feature health across mu",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md",
+      "name": "rag-design",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design personal and enterprise RAG across lexical, vector, graph, temporal, and multimodal evidence. Define a predictable retrieval harness, evidence-level authorization, agent memory maintenance, and acceptance tests.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "name": "research-and-vault",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Research, capture atomic claims with URLs/dates, then save durable notes with gaps.",
+      "basis": "skill excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md",
+      "name": "research-methodology",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Turn an open question into a bounded, evidence-led investigation rather than a plausible-sounding synthesis.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/semantic-spacetime/SKILL.md",
+      "name": "semantic-spacetime",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/semantic-spacetime/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Model and diagnose shared semantic ground between agents with Mark Burgess's Semantic Spacetime: discrete graph spacetimes where meaning evolves over time, typed gamma(3,4) edges expose semantic drift and absorbing states, and cooperative promises ca",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+      "name": "software-architecture-analysis",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Reverse-engineer a software codebase to understand its architecture, data flow, privacy posture, feature surface, coupling, quality characteristics, data ownership, and workflow recovery — then produce an evidence-grounded clean-room design document,",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/software-architecture/SKILL.md",
+      "name": "software-architecture",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and review software architectures from business drivers through system boundaries, tradeoffs, runtime behavior, evolution, and architecture practice. Use for greenfield or target architecture, modular-monolith decisions, distributed consistenc",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/spec-driven-development/SKILL.md",
+      "name": "spec-driven-development",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/spec-driven-development/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and run a Spec-Driven Development (SDD) pipeline for AI software factories — where structured specifications are the input, AI agents generate the code, and quality gates enforce correctness at each pipeline phase. Covers the 5-phase pipeline ",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/training-data-annotation/SKILL.md",
+      "name": "training-data-annotation",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/training-data-annotation/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design reliable training-data annotation and active-learning workflows: label definitions, acquisition policies, representative audits, annotator conditions, adjudication, provenance and cost-quality stopping.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "name": "reverse-spec",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "description": "Reverse-engineer an existing codebase into a detailed SPEC.md for re-implementation.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md",
+      "name": "co-founder-business-research",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Turn an idea or reference business into source-backed research and a working Dashboard: reconstruct the business model, inspect actual products and suppliers, model full costs and staged budgets, track evidence and decisions, and deliver tested inter",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md",
+      "name": "agent-research-eval",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Ask the same frozen question across configured AI product web interfaces, collect answers with send-once browser automation, blind-score them with a local frontier judge and adversarial challenger, then archive a standalone HTML scorecard and a separ",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "name": "voice-ramble-spec-agent",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Turn spoken ideas into a confirmed, testable specification with facts, decisions and uncertainties separated.",
+      "basis": "skill excerpt"
+    }
+  ]
+}

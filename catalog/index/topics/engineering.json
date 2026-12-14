@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "topic": "engineering",
+  "note": "Legacy discovery tags; broad and name-derived; verify actual capabilities. Specialist is a fallback, not a domain.",
+  "skills": [
+    {
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md",
+      "name": "receiving-code-review",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "description": "Evaluate review feedback against evidence before changing code.",
+      "basis": "methodology summary"
+    },
+    {
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md",
+      "name": "requesting-code-review",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "description": "Request scoped review of an implementation.",
+      "basis": "methodology summary"
+    },
+    {
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+      "name": "systematic-debugging",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "description": "Find root cause before selecting a fix.",
+      "basis": "methodology summary"
+    },
+    {
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+      "name": "test-driven-development",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "description": "Use failing and passing tests to guide implementation.",
+      "basis": "methodology summary"
+    },
+    {
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md",
+      "name": "using-git-worktrees",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md",
+      "collection": "superpowers",
+      "kind": "candidate",
+      "description": "Isolate development branches in separate working directories.",
+      "basis": "methodology summary"
+    },
+    {
+      "id": "skill:universal:reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+      "name": "reverse-engineering",
+      "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+      "collection": "universal",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:learn:reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md",
+      "name": "opencode-learn",
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md",
+      "collection": "learn",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:requirements:reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md",
+      "name": "reverse-requirements-engineering",
+      "path": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md",
+      "collection": "requirements",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md",
+      "name": "api-design-and-evolution",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design, govern, document, review, and evolve consumer-facing HTTP, GraphQL, RPC, event, webhook, and streaming interfaces. Covers consumer jobs, domain semantics, API landscapes, ownership, lifecycle, topology, contracts, failure behavior, compatibil",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/backend-engineering/SKILL.md",
+      "name": "backend-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/backend-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and implement backend services and APIs — REST, gRPC, GraphQL endpoint patterns, clean/hexagonal/layered services, event-driven handlers, outbox/inbox delivery, migration coexistence, database access, integrations, errors, and service-level te",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md",
+      "name": "capacity-and-cost-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Model technical capacity, unit cost, and budget constraints connected to demand, performance, and reliability decisions. Covers growth forecasting, peak sizing, degraded-mode capacity, multi-tenant demand distributions and skew, pooled/siloed headroo",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+      "name": "cli-builder",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Build and refactor CLI tools for AI agent consumption. 10 universal patterns (non-interactive, --json, --dry-run, idempotent, lazy auth, progressive help), an agent-compatibility test suite, a Python API client pattern, and a bash scaffold template. ",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/code-review/SKILL.md",
+      "name": "code-review",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/code-review/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Review a change for correctness, security, maintainability, and test adequacy, and reach a verdict the evidence supports. Covers scoping and attention budgets, risk tiers, a 13-class defect taxonomy, severity-labeled comments, verdict and residual-ri",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/confluence-cli/SKILL.md",
+      "name": "confluence-cli",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/confluence-cli/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Atlassian Confluence from the terminal. List spaces, browse pages, view content with body extraction, search with CQL, and create pages. Same API token as Jira.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md",
+      "name": "data-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and operate data infrastructure — database operations (vector, relational, graph, time-series), ETL/ELT pipeline design (dbt patterns, incremental loading), SQL analytical patterns, data quality monitoring, schema migration, and storage infras",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/digital-twin/SKILL.md",
+      "name": "digital-twin",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/digital-twin/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design and operate trustworthy digital twins and federated twin universes for software systems, engineering processes, infrastructure, agentic software factories, and cyber-physical operations. Covers architecture, synchronization, provenance, simula",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md",
+      "name": "flaresolverr-cli",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Use a small FlareSolverr JSON CLI for browser-backed GET and POST requests, readiness checks, and session lifecycle management.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/forgejo-cli/SKILL.md",
+      "name": "forgejo-cli",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/forgejo-cli/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Safe Forgejo API v1 CLI for issues, pull requests, repositories, file contents, metadata, webhooks, and user settings. Includes a guarded generic /api/v1/ route for version-specific endpoints such as Actions and admin APIs.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/forward-deployed-engineering/SKILL.md",
+      "name": "forward-deployed-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/forward-deployed-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Carry an embedded technical engagement from an ambiguous need to an adopted, measurable capability and a deliberate generalization decision across discovery, build, deployment, adoption, and field learning.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/frontend-engineering/SKILL.md",
+      "name": "frontend-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/frontend-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Build and maintain web frontends — component architecture, state management, API integration, responsive layout, client-side performance, and frontend testing patterns. Framework agnostic, focused on web frontend implementation. Do not use for backen",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/github-runner/SKILL.md",
+      "name": "github-runner",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/github-runner/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Deploy, manage, and troubleshoot self-hosted GitHub Actions runners. Covers systemd, Docker, Kubernetes (ARC), and Scale Set Client deployments.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/harness-engineering/SKILL.md",
+      "name": "harness-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/harness-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Design, build, diagnose, and evolve agent harnesses across instructions, tools, environments, durable state, context, verification, recovery, and bounded loops. Ships safe scaffolding, structural audits, explicit check execution, and evidence-based i",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/migration-engineering/SKILL.md",
+      "name": "migration-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/migration-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Plan and execute safe cross-system migrations, including service extraction from monoliths, with compatibility windows, dual-running, backfills, reconciliation, cutover, deprecation, and cleanup. Distinguishes rollback, roll-forward, restore, and irr",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ml-engineering/SKILL.md",
+      "name": "ml-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ml-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Machine learning engineering methodology — model training, fine-tuning (LoRA/QLoRA), evaluation, quantization, deployment, and MLOps pipeline design. Grounded in practical engineering patterns for production ML systems.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "name": "ontology-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Taxonomies, disputed definitions, identity, roles, semantic mappings and consistency checks.",
+      "basis": "skill excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md",
+      "name": "platform-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Infrastructure as code, CI/CD, container orchestration, service networking — methodology and reference patterns for building and operating internal developer platforms.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/privacy-engineering/SKILL.md",
+      "name": "privacy-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/privacy-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Translate privacy principles and legal requirements into verifiable engineering artifacts — data-lifecycle records, privacy acceptance criteria, data-flow and access maps, retention/deletion verification plans, and privacy change reviews. Covers seve",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md",
+      "name": "product-shaping",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Set appetites instead of estimates and shape raw ideas into bounded pitches before committing time: Basecamp's Shape Up method adapted for teams whose builders include AI agents. Covers appetite-setting, problem narrowing (grab-bag detection), breadb",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/release-engineering/SKILL.md",
+      "name": "release-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/release-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Senior-to-principal release engineering methodology — release process models and CD pipelines, progressive delivery and feature flags, versioning and artifacts, readiness gates, rollback planning, change-governance and compliance evidence, DORA metri",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/secure-software-engineering/SKILL.md",
+      "name": "secure-software-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/secure-software-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Build security into software requirements, design, implementation, review, and release decisions. Covers threat modeling, authorization, data and secret handling, dependencies, tenant isolation, security evidence, incident learning, and AI boundaries",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/security-audit-methodology/SKILL.md",
+      "name": "security-audit-methodology",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/security-audit-methodology/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Give authorized teams a disciplined way to identify and prioritize security risks without mistaking a checklist for a security guarantee.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md",
+      "name": "site-reliability-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Build practical reliability practices around the work teams actually perform: measurable service objectives, useful alerts, incident response, and learning-oriented follow-up.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md",
+      "name": "systematic-debugging",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "4-phase root cause debugging protocol: understand bugs before fixing. Covers schema/environment divergence, exception type specificity in fallback chains, progressive characterization grids for API/retrieval failures, dependency source detection (edi",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-deploy/SKILL.md",
+      "name": "headscale-deploy",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-deploy/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailscale-client/SKILL.md",
+      "name": "tailscale-client",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailscale-client/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md",
+      "name": "codex-auto-clip-workflow",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Automate short-form video editing by having an AI coding agent clone a reference viral video's shot structure onto your own footage — FFmpeg shot detection, visual clip matching, TTS voiceover + subtitles, output as an editable CapCut (剪映) draft.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md",
+      "name": "claude-code-loop-harness",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Design and run bounded agent harnesses inspired by Boris Cherny's public Claude Code methods. Separates /loop, /goal, hooks, routines, Dynamic Workflows, and worktrees while enforcing pilots, hard budgets, independent verification, human approval gat",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md",
+      "name": "fable-codex-setup",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Bootstrap a brand-new Claude Code project into the \"Fable 5 orchestrator × Codex executor\" architecture in one invocation: verifies the OpenAI Codex plugin, pins Fable 5 as the main model, installs deep-reasoner (Opus), fast-worker (Sonnet), and code",
+      "basis": "upstream README excerpt"
+    }
+  ]
+}

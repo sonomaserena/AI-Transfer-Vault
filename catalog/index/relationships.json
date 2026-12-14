@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "semantics": {
+    "feeds": "proposed artifact handoff",
+    "complements": "different responsibilities",
+    "transfer": "cross-domain adaptation hypothesis",
+    "overlaps": "similar responsibilities; avoid redundancy"
+  },
+  "nodes": [
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "title": "voice-ramble-spec-agent",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "description": "Turn spoken ideas into a confirmed, testable specification with facts, decisions and uncertainties separated.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "tenten"
+    },
+    {
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+      "title": "writing-plans",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+      "description": "Translate a design into concrete implementation steps.",
+      "basis": "methodology summary",
+      "kind": "candidate",
+      "collection": "superpowers"
+    },
+    {
+      "id": "collection:openai",
+      "title": "OpenAI Skill Creator",
+      "path": "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md",
+      "description": "Design modular, concise skills with the correct degrees of freedom and resources loaded only when needed.",
+      "basis": "existing collection catalog",
+      "availability": "Archive; LICENSE.txt retained."
+    },
+    {
+      "id": "collection:anthropic",
+      "title": "Anthropic Skill Creator",
+      "path": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md",
+      "description": "Build and improve skills through real tasks, baseline comparison, user review and trigger tuning.",
+      "basis": "existing collection catalog",
+      "availability": "Archive; LICENSE.txt retained."
+    },
+    {
+      "id": "collection:yao",
+      "title": "Yao Meta Skill / Skill OS 2.0",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/README.md",
+      "description": "Platform-neutral skill representation, target compilers, eval evidence, Review Studio, release gates and adoption-drift proposals.",
+      "basis": "existing collection catalog",
+      "availability": "Archive; MIT; upstream identifies beta/external-test evidence limitations."
+    },
+    {
+      "id": "collection:pro",
+      "title": "Skill Creator Pro",
+      "path": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+      "description": "Baseline-driven creation, lint, semantic versions, changelogs, trigger tuning and router/workflow shapes.",
+      "basis": "existing collection catalog",
+      "availability": "Archive; MIT declared; no tests run here."
+    },
+    {
+      "id": "collection:seekers",
+      "title": "Skill Seekers",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+      "description": "Upstream describes ingestion of 18 source types and packaging for 22 targets; includes project scanning, MCP and retrieval integrations.",
+      "basis": "existing collection catalog",
+      "availability": "Archive; MIT according to README; dependencies and input rights still apply."
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "title": "research-and-vault",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "description": "Research, capture atomic claims with URLs/dates, then save durable notes with gaps.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "magnus"
+    },
+    {
+      "id": "collection:learn",
+      "title": "Gary Blankenship / Skill Learning",
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/README.md",
+      "description": "Command/agent/skill separation, source extraction, existing-skill matching, novelty and leverage filters, approval-based updates.",
+      "basis": "existing collection catalog",
+      "availability": "MIT snapshot; see acquisition ledger."
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "title": "content-to-skill",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "description": "Convert any piece of content — an article, notes, a prompt, a workflow, a debugging session — into a reusable, scoped, testable Agent Skill, including judging whether it's worth skill-ifying at all and choosing between a Skill, prompt, checklist, or ",
+      "basis": "upstream README excerpt",
+      "kind": "candidate",
+      "collection": "tenten"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "title": "workflow-architect",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "description": "Observe recurring workflows and encode phases as a triggered skill bundle.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "magnus"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "title": "ontology-engineering",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "description": "Taxonomies, disputed definitions, identity, roles, semantic mappings and consistency checks.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "magnus"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "title": "writers-helper",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "description": "Fiction/nonfiction planning, worldbuilding, drafting, revision and publishing; author retains judgment.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "magnus"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "title": "copy-editor",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "description": "Editing passes, style sheets and queries that protect voice and meaning.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "magnus"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+      "title": "managing-editor",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+      "description": "Editorial intake, decision rights, schedules, contributor handoffs and sign-off.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "magnus"
+    },
+    {
+      "id": "collection:universal",
+      "title": "Universal Reverse Engineering",
+      "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/README.md",
+      "description": "Separates observed, inferred, verified and unknown; quick and full investigation modes with evidence logs.",
+      "basis": "existing collection catalog",
+      "availability": "MIT snapshot; see acquisition ledger."
+    },
+    {
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "title": "reverse-spec",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "description": "Reverse-engineer an existing codebase into a detailed SPEC.md for re-implementation.",
+      "basis": "upstream README excerpt",
+      "kind": "candidate",
+      "collection": "sinedied"
+    },
+    {
+      "id": "collection:requirements",
+      "title": "Reverse Requirements Engineering",
+      "path": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/README.md",
+      "description": "Four phases and 16 artifacts connecting code evidence to domain maps, business rules, workflows and acceptance criteria.",
+      "basis": "existing collection catalog",
+      "availability": "MIT snapshot; upstream compatibility claims not independently tested."
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+      "title": "software-architecture-analysis",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+      "description": "Reverse-engineer a software codebase to understand its architecture, data flow, privacy posture, feature surface, coupling, quality characteristics, data ownership, and workflow recovery — then produce an evidence-grounded clean-room design document,",
+      "basis": "upstream README excerpt",
+      "kind": "candidate",
+      "collection": "magnus"
+    },
+    {
+      "id": "collection:foley",
+      "title": "Foleykit",
+      "path": "extracted/foleykit/README.md",
+      "description": "335 parameterized sound recipes in UI, nature, mechanical and trailer packs; onset, peak, end, loudness and seeds.",
+      "basis": "existing collection catalog",
+      "availability": "Source MIT and rendered sounds CC0 per LICENSE-SOUNDS.md; no WAV bank bundled."
+    },
+    {
+      "id": "collection:bird",
+      "title": "BirdScape",
+      "path": "extracted/sound-conservatory/BirdScape/README.md",
+      "description": "Streamlit location interface plus eBird observations and NatureLM-audio-based soundscape design as described by upstream.",
+      "basis": "existing collection catalog",
+      "availability": "MIT source; provenance notes no external datasets or dependencies downloaded."
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+      "title": "token-saving-prompt-enhancer",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+      "description": "Decompose work for cost-aware multi-model orchestration; adapt its Claude-specific assumptions.",
+      "basis": "skill excerpt",
+      "kind": "candidate",
+      "collection": "tenten"
+    },
+    {
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "title": "impactful-titles",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "description": "Craft impactful, memorable titles for talks, blog posts, and other content.",
+      "basis": "upstream README excerpt",
+      "kind": "candidate",
+      "collection": "sinedied"
+    },
+    {
+      "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+      "title": "writing-skills",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+      "description": "Apply behavioral testing to reusable instructions.",
+      "basis": "methodology summary",
+      "kind": "candidate",
+      "collection": "superpowers"
+    }
+  ],
+  "edges": [
+    {
+      "id": "REL-001",
+      "from": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "to": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+      "type": "feeds",
+      "rationale": "Confirmed requirements from a spoken brain dump can seed an actionable development plan.",
+      "handoff": "Confirmed spec, constraints, acceptance criteria → implementation steps",
+      "source_evidence": [
+        "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+        "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Check assumptions survived handoff."
+    },
+    {
+      "id": "REL-002",
+      "from": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "to": "collection:openai",
+      "type": "complements",
+      "rationale": "Intent capture separates decisions and uncertainties; skill authoring guidance can calibrate how much discretion the resulting instructions permit.",
+      "handoff": "Confirmed intent → scoped instruction contract",
+      "source_evidence": [
+        "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+        "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Check source requirements and decision authority."
+    },
+    {
+      "id": "REL-003",
+      "from": "collection:openai",
+      "to": "collection:anthropic",
+      "type": "complements",
+      "rationale": "Modular instruction architecture and user-reviewed task comparisons address different parts of skill design.",
+      "handoff": "Candidate modular skill → task samples and human review",
+      "source_evidence": [
+        "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md",
+        "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Test the same representative tasks; compare quality and cost."
+    },
+    {
+      "id": "REL-004",
+      "from": "collection:yao",
+      "to": "collection:pro",
+      "type": "complements",
+      "rationale": "Cross-platform skill representation and release-oriented validation can be studied as separate layers.",
+      "handoff": "Platform-neutral contract → target packages and version checks",
+      "source_evidence": [
+        "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/README.md",
+        "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Inspect target support, licenses, and duplicate gates."
+    },
+    {
+      "id": "REL-005",
+      "from": "collection:seekers",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "type": "feeds",
+      "rationale": "Source ingestion and atomic claim capture can support an evidence-backed reference collection.",
+      "handoff": "Authorized source bundle → dated claims, provenance and gaps",
+      "source_evidence": [
+        "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Check source fidelity and rights."
+    },
+    {
+      "id": "REL-006",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "to": "collection:learn",
+      "type": "feeds",
+      "rationale": "Evidence-backed findings are candidates for novelty and usefulness filtering before durable skill changes.",
+      "handoff": "Claim records → proposed skill amendments",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+        "reverse-engineering/upstream/garyblankenship/SKILL.md/README.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Read Skill Learning source and verify novelty decisions."
+    },
+    {
+      "id": "REL-007",
+      "from": "collection:learn",
+      "to": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "type": "complements",
+      "rationale": "Novelty review can be paired with deciding which artifact type is actually warranted.",
+      "handoff": "Vetted insight → skill, checklist, prompt or no change",
+      "source_evidence": [
+        "reverse-engineering/upstream/garyblankenship/SKILL.md/README.md",
+        "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Check the decision criteria and avoid redundant artifacts."
+    },
+    {
+      "id": "REL-008",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "to": "collection:openai",
+      "type": "feeds",
+      "rationale": "Observed successful workflows can supply the concrete inputs for modular skill design.",
+      "handoff": "Observed workflow phases → candidate skill bundle",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+        "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Verify reproducibility outside the original session."
+    },
+    {
+      "id": "REL-009",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "type": "complements",
+      "rationale": "Workflow roles and artifacts can be given consistent definitions and relationships.",
+      "handoff": "Workflow map → controlled vocabulary and entity links",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Test terminology against real examples."
+    },
+    {
+      "id": "REL-010",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "type": "complements",
+      "rationale": "A taxonomy can connect atomic source claims, concepts and entities without losing provenance.",
+      "handoff": "Concept IDs and definitions ↔ dated source claims",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Resolve ambiguous terms; preserve conflicting evidence."
+    },
+    {
+      "id": "REL-011",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "type": "feeds",
+      "rationale": "Draft development and line-level editing are distinct editorial responsibilities.",
+      "handoff": "Draft and author goals → style sheet, edits and queries",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Check author voice and deliberate exceptions."
+    },
+    {
+      "id": "REL-012",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+      "type": "feeds",
+      "rationale": "Editorial judgments and unresolved author queries can inform production review.",
+      "handoff": "Edited draft, queries and style sheet → release checklist",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Preserve author sign-off."
+    },
+    {
+      "id": "REL-013",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "type": "transfer",
+      "rationale": "Narrative entities and world rules can be represented as a consistent ontology.",
+      "handoff": "Fiction concepts → entities, relations and consistency checks",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Keep fictional canon and speculative ideas separate."
+    },
+    {
+      "id": "REL-014",
+      "from": "collection:universal",
+      "to": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "type": "feeds",
+      "rationale": "Behavioral evidence and hypotheses can seed a bounded reconstruction specification.",
+      "handoff": "Observed behavior → as-is specification",
+      "source_evidence": [
+        "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/README.md",
+        "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Verify traceability and distinguish unknowns."
+    },
+    {
+      "id": "REL-015",
+      "from": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "to": "collection:requirements",
+      "type": "complements",
+      "rationale": "Behavior descriptions and recovered requirements support acceptance criteria.",
+      "handoff": "Reconstruction spec → requirement-to-evidence map",
+      "source_evidence": [
+        "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+        "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/README.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Check each material rule against authorized sources."
+    },
+    {
+      "id": "REL-016",
+      "from": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+      "to": "collection:requirements",
+      "type": "complements",
+      "rationale": "Architecture and business-rule recovery provide different views of an existing implementation.",
+      "handoff": "Data flow and component map → requirement traceability",
+      "source_evidence": [
+        "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+        "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/README.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Avoid treating inferred architecture as fact."
+    },
+    {
+      "id": "REL-017",
+      "from": "collection:foley",
+      "to": "collection:bird",
+      "type": "complements",
+      "rationale": "Procedural sound recipes and ecological context could inform different layers of an environmental audio scene.",
+      "handoff": "Environmental brief + parameterized sound recipes → audition candidates",
+      "source_evidence": [
+        "extracted/foleykit/README.md",
+        "extracted/sound-conservatory/BirdScape/README.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Verify dependencies, audio rights, and perceptual quality."
+    },
+    {
+      "id": "REL-018",
+      "from": "collection:foley",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "type": "transfer",
+      "rationale": "Structured sound parameters can be mapped into a taxonomy of sound events and asset relationships.",
+      "handoff": "Sound recipe metadata → typed audio asset catalog",
+      "source_evidence": [
+        "extracted/foleykit/README.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Validate actual metadata fields and distinguish measured from subjective qualities."
+    },
+    {
+      "id": "REL-019",
+      "from": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "type": "complements",
+      "rationale": "Observed workflow phases could reveal which steps merit specialized delegation and which should remain simple.",
+      "handoff": "Workflow stages → proposed cost-aware routing",
+      "source_evidence": [
+        "reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Compare with direct single-model baseline."
+    },
+    {
+      "id": "REL-020",
+      "from": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "type": "complements",
+      "rationale": "Naming candidates can be checked against an established editorial register.",
+      "handoff": "Title shortlist → style and meaning review",
+      "source_evidence": [
+        "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Human judges atmosphere and editorial fit."
+    },
+    {
+      "id": "REL-021",
+      "from": "collection:seekers",
+      "to": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "type": "transfer",
+      "rationale": "Source normalization and semantic mapping may form an AI-readable knowledge network.",
+      "handoff": "Source pack → entity and relationship map",
+      "source_evidence": [
+        "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+        "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Verify extraction and links to original evidence."
+    },
+    {
+      "id": "REL-022",
+      "from": "collection:anthropic",
+      "to": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+      "type": "overlaps",
+      "rationale": "Both emphasize evaluation of reusable instructions; combine only complementary practices.",
+      "handoff": "Candidate test methods → single proportionate evaluation design",
+      "source_evidence": [
+        "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md",
+        "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md"
+      ],
+      "status": "proposed relationship; not integration-tested",
+      "verification_needed": "Avoid duplicate tests; compare actual methods."
+    }
+  ]
+}

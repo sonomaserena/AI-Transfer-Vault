@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "topic": "writing-publishing",
+  "note": "Legacy discovery tags; broad and name-derived; verify actual capabilities. Specialist is a fallback, not a domain.",
+  "skills": [
+    {
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md",
+      "name": "epub",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:seekers:extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md",
+      "name": "epub_kw",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md",
+      "collection": "seekers",
+      "kind": "fixture",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:yao:extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md",
+      "name": "geo-content-brief-skill",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md",
+      "collection": "yao",
+      "kind": "example",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md",
+      "name": "amazon-memo",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Choose, draft, and revise Amazon-style narrative decision memos, PR/FAQs, and shorter briefs. Includes evidence-led reasoning, practical human-readability revision, reading meetings, and adaptations that respect independent written cultures.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "name": "copy-editor",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Editing passes, style sheets and queries that protect voice and meaning.",
+      "basis": "skill excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md",
+      "name": "documents",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Generate, inspect, validate, and fix PDF, Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) documents through one shared workflow (scope, content model, template, render, validate, deliver) with per-format references, generation templates, and a st",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/epub/SKILL.md",
+      "name": "epub",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/epub/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "EPUB file format expert — read, write, edit, convert, and repair EPUB2/EPUB3 ebooks.\nTen CLI scripts: structure inspection, text extraction, knowledge extraction (LLM mode\nvia env vars), scaffold creation, surgical editing, image extraction, batch pr",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ghost/SKILL.md",
+      "name": "ghost",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ghost/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Ghost CMS from the terminal. Manage posts and pages, list tags, and check site info. Admin API key from Ghost Integrations. JWT authentication handled automatically.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md",
+      "name": "gutenberg",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Search, download, and extract public-domain books from Project Gutenberg. Look up books by ID or keyword via gutendex, download plain-text and EPUB editions, strip licensing boilerplate, and classify fiction vs non-fiction. Ships a portable Python CL",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+      "name": "managing-editor",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Editorial intake, decision rights, schedules, contributor handoffs and sign-off.",
+      "basis": "skill excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/seo/SKILL.md",
+      "name": "seo",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/seo/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Audit and improve visibility across traditional search, answer engines, and generative search, with provider-scoped evidence and reproducible measurement.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md",
+      "name": "technical-documentation",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Make documentation useful at the moment someone needs to install, operate, extend, or troubleshoot a system.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "name": "writers-helper",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Fiction/nonfiction planning, worldbuilding, drafting, revision and publishing; author retains judgment.",
+      "basis": "skill excerpt"
+    },
+    {
+      "id": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "name": "impactful-titles",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "collection": "sinedied",
+      "kind": "candidate",
+      "description": "Craft impactful, memorable titles for talks, blog posts, and other content.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md",
+      "name": "aman-style-writer",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Write editorial and marketing copy in the house voice of Aman Resorts — a writing specification reverse-engineered from their complete published editorial library (50 articles, 47,784 words). Ships a two-register model (long-form editorial vs card co",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md",
+      "name": "kura-yang-content-pipeline",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Write publish-ready Traditional Chinese long-form features on design, architecture, hospitality, products, and people in a Kura Yang / MOT TIMES-inspired editorial voice, with built-in controls for varied rhythm, semantic density, and deliberate impe",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md",
+      "name": "tenten-blog-writer",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Write a bilingual editorial package from a topic, draft, or social URL: a Traditional Chinese long-form article plus a natively written (not translated) English version, with a 30-item AI-tell sweep, Taiwan localization and MOE punctuation, depth and",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "name": "content-to-skill",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "collection": "tenten",
+      "kind": "candidate",
+      "description": "Convert any piece of content — an article, notes, a prompt, a workflow, a debugging session — into a reusable, scoped, testable Agent Skill, including judging whether it's worth skill-ifying at all and choosing between a Skill, prompt, checklist, or ",
+      "basis": "upstream README excerpt"
+    }
+  ]
+}

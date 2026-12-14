@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "topic": "audio-media",
+  "note": "Legacy discovery tags; broad and name-derived; verify actual capabilities. Specialist is a fallback, not a domain.",
+  "skills": [
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md",
+      "name": "ffmpeg",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Expert FFmpeg command-line guidance for inspecting, remuxing, transcoding, filtering, combining, streaming, and troubleshooting media with explicit mappings, build-aware assumptions, and post-run verification.",
+      "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/lastfm/SKILL.md",
+      "name": "lastfm",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/lastfm/SKILL.md",
+      "collection": "magnus",
+      "kind": "candidate",
+      "description": "Last.fm music data API from the terminal. Lookup user listening history, get artist/album/track metadata, discover similar music via collaborative filtering, explore global and per-country charts, search, manage tags, and scrobble listening events. A",
+      "basis": "upstream README excerpt"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "a46fcd5484507b1a3846c466e6ab3e733f3e465a",
+  "collection": {
+    "id": "universal",
+    "title": "Universal Reverse Engineering",
+    "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering",
+    "entrypoint": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/README.md",
+    "tags": [
+      "evidence",
+      "hypotheses",
+      "behavior-discovery",
+      "reverse-engineering"
+    ],
+    "capability": "Separates observed, inferred, verified and unknown; quick and full investigation modes with evidence logs.",
+    "proposed_use": "Recover behavior from authorized examples or existing tools before writing a new specification; use a hypothesis ledger to prevent assumptions becoming requirements.",
+    "first_step": "Read reverse-engineering/SKILL.md; apply to an owned, harmless black box.",
+    "availability": "MIT snapshot; see acquisition ledger."
+  },
+  "skills": [
+    {
+      "name": "reverse-engineering",
+      "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+      "collection": "universal",
+      "kind": "candidate",
+      "tags": "knowledge-analysis, engineering",
+      "description": "See source; individual capability not reviewed.",
+      "basis": "path only",
+      "id": "skill:universal:reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md"
+    }
+  ]
+}

@@ -14,6 +14,8 @@ A growing collection of resources, ideas, tools and methods worth keeping, explo
 
 ## Resource library — start here
 
+**For AI collaborators:** [Start here](catalog/START.md) for progressive retrieval, intent routing, relationship discovery and the shared ChatGPT/Claude handoff protocol.
+
 A Common Place brings together resources from different disciplines and makes their reusable capabilities discoverable. The catalog organizes resources by what they can enable, with broad project tags as secondary navigation. Existing archive and extraction paths are preserved.
 
 | Find | Open |
@@ -23,6 +25,9 @@ A Common Place brings together resources from different disciplines and makes th
 | Every discovered SKILL.md path, including fixtures | [Skill discovery index](catalog/SKILLS.md) |
 | Source paths, counts, provenance and refresh rules | [Inventory & maintenance](catalog/INVENTORY.md) |
 | Structured data for AI collaborators | [Machine-readable registry](catalog/registry.json) |
+| Find resources by intent or explore combinations | [Discovery desk](catalog/DISCOVERY.md) |
+| See how resources could work together | [Relationship atlas](catalog/RELATIONSHIPS.md) |
+| Check index freshness and maintain records | [Maintenance](catalog/MAINTENANCE.md) |
 | Existing specialized reverse-engineering references | [Reverse engineering index](reverse-engineering/README.md) |
 
 **Initial catalog baseline (historical snapshot, not a live count):** December 13, 2026 · 9,335 tracked blobs · 292 skill-file paths · six extracted ZIP packages, six acquired reverse-engineering snapshots, two audio repositories, plus index-only external references. Counts exclude the newly added catalog. Descriptions and opportunities have different evidence levels; installation and execution are not part of cataloging.
