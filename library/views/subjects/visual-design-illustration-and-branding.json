@@ -1,0 +1,504 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Documents brand strategy, visual identity, voice, assets and application guidelines."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create comprehensive brand identity documentation for any brand. Guides you through documenting strategy, visual identity (logo, color, typography, imagery), voice and tone, customer-centered messaging handoffs, application guidelines, governance, and asset inventory. Produces markdown specs, compiled brand books, and brand-compliant images via reference-image-aware generation. Use when you need to capture a brand's identity in structured, durable form — for vault storage, agency handoff, or press kit distribution. Do not use for market positioning decisions or conversion experiments; use go-t",
+      "license": "MIT",
+      "name": "brand-designer",
+      "title": "Brand Designer"
+    },
+    "description": "Documents brand strategy, visual identity, voice, assets and application guidelines.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIV. Visual identity & communication",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Develop a coherent brand bible for a fictional game universe.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-066",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Market positioning decisions and interaction design use separate methods.",
+    "name": "Brand Designer",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-067",
+      "ACP-071",
+      "ACP-204",
+      "ACP-205",
+      "APP-036"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-066",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/brand-designer/SKILL.md",
+      "fingerprint": "de28a4be8d19915854ec4daf3c69d5c891db601b06bb5ab2521fcc28fc9aa360",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/brand-designer/SKILL.md | The Skills Book v1.0 ACP-066",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/brand-designer/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/brand-designer/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Manages ICC profiles, working spaces, gamut analysis and color conversions."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Manage color workflows with ICC profiles, working spaces, gamut mapping, and color science. Use when inspecting ICC profiles, converting between color spaces, checking gamut clipping, validating well-behaved working spaces, or troubleshooting color workflow issues with ImageMagick, ArgyllCMS, Exiftool, or LittleCMS. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "color-management",
+      "title": "Color Management Skill"
+    },
+    "description": "Manages ICC profiles, working spaces, gamut analysis and color conversions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIV. Visual identity & communication",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Check whether concept art retains intended colors across output formats.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-067",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Tool availability and output profiles matter; not general art direction.",
+    "name": "Color Management",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-066",
+      "ACP-071",
+      "ACP-204",
+      "ACP-205",
+      "APP-036"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-067",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/color-management/SKILL.md",
+      "fingerprint": "13daa47b5e50ce791221fe4a941368c8cfd9fa313fa9f079cf8ff414c4c70013",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/color-management/SKILL.md | The Skills Book v1.0 ACP-067",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/color-management/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/color-management/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Turns evidence and ideas into visual explanations through information structure and aesthetic choices."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, create, or improve an infographic, visual explainer, illustrated guide, comparison poster, process graphic, or data story for any audience. Use for turning evidence and ideas into a clear, polished visual explanation, including choosing information structure, visual encoding, and a distinct aesthetic. Do not use for standalone decorative artwork, complete brand identity systems, statistical analysis alone, or ordinary document formatting.",
+      "license": "MIT",
+      "name": "infographic",
+      "title": "Infographic"
+    },
+    "description": "Turns evidence and ideas into visual explanations through information structure and aesthetic choices.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIV. Visual identity & communication",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a clear visual guide to a complex skill taxonomy.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-068",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Requires an appropriate renderer; verify labels, relationships and data.",
+    "name": "Infographic",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-068",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/infographic/SKILL.md",
+      "fingerprint": "17bd395512bf7380c93ddb7c96002a93178531c84b997e6401ba6e323c2d4fdb",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/infographic/SKILL.md | The Skills Book v1.0 ACP-068",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/infographic/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/infographic/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Applies a specific brand’s cyber-classical visual language, palette, textures and mascot references."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Generate images and content consistent with the Nous Research brand identity. Use when creating visuals in the Nous / Theia / Hermes ecosystem: a \"cyber-classical\" style blending neo-classical statuary, cyberpunk/industrial grunge, and retro anime illustration. Covers official brand color palette, typography (Inter/IBM Plex Sans, JetBrains Mono, heavy distressed display faces), the Nous Girl mascot, texture system, and image prompt construction. Ships reference images for palette, mascot, and brand collage that can be used as img2img inputs. Do not use this skill for unrelated requests; route ",
+      "license": "MIT",
+      "name": "nous-branding",
+      "title": "Nous Branding"
+    },
+    "description": "Applies a specific brand’s cyber-classical visual language, palette, textures and mascot references.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIV. Visual identity & communication",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Study how a visual style guide encodes recurring motifs.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-069",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Brand-specific identity; reuse of assets requires appropriate rights and permissions.",
+    "name": "Nous Branding",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-069",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/nous-branding/SKILL.md",
+      "fingerprint": "672133698688cb5bac049664677567847954e0d3b095284d87a7eab084d9d756",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/nous-branding/SKILL.md | The Skills Book v1.0 ACP-069",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/nous-branding/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/nous-branding/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Generates and edits images using a Python client for compatible image APIs."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "Create and edit images using OpenAI image generation API with GPT image models (gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2 and later). Use when the user asks to generate an image from a text prompt, edit or modify an existing image, create illustrations, logos, icons, concept art, or any visual content using AI image generation. Also use when combining multiple source images into a new composition.",
+      "license": "Complete terms in LICENSE.md",
+      "name": "image-gen",
+      "title": "Image Generation & Editing"
+    },
+    "description": "Generates and edits images using a Python client for compatible image APIs.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XV. Image, cinema & interactive media",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create concept art variants from authorized visual references.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-072",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Requires a compatible endpoint, credentials and budget; model availability must be checked.",
+    "name": "Image Generation & Editing",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-072",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md",
+      "fingerprint": "10d800fa92811a6ea92bd749856155dcb31489739b72a8be48f307c554d594f2",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md | The Skills Book v1.0 ACP-072",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/image-gen/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs truthful video previews with title pairing, small-screen checks and testable concepts."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, critique, and test YouTube video thumbnails and preview cards for stronger, better-qualified clicks. Use when developing thumbnail concepts, pairing a thumbnail with a title, directing image creation, checking small-screen legibility, preparing a YouTube experiment, or diagnosing thumbnail performance. Do not use for general video editing, channel strategy, or artwork for another platform.",
+      "license": "MIT",
+      "name": "youtube-thumbnail",
+      "title": "YouTube thumbnail design"
+    },
+    "description": "Designs truthful video previews with title pairing, small-screen checks and testable concepts.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XV. Image, cinema & interactive media",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create thumbnail briefs for a game development diary.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-074",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Clicks alone do not establish success; concepts must reflect the real video.",
+    "name": "YouTube Thumbnail",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-074",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/youtube-thumbnail/SKILL.md",
+      "fingerprint": "1dfe6dce8f3aaa938a7d678873e4ccbfd9dcfb40f0c977d9cae7919365a8fa12",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/youtube-thumbnail/SKILL.md | The Skills Book v1.0 ACP-074",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/youtube-thumbnail/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/youtube-thumbnail/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Authors and validates versionable diagrams for processes, architecture, data and interactions."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Author, render, troubleshoot, and review Mermaid diagrams for documentation, architecture, processes, and technical communication. Use when a versionable diagram must communicate a defined audience job across a real renderer, including narrative, hierarchy, labels, legends, accessibility fallback, and uncertainty. Do not use for C4 level/model ownership, architecture decisions, or full accessibility conformance.",
+      "license": "MIT",
+      "name": "mermaid-diagrams",
+      "title": "Mermaid Diagrams"
+    },
+    "description": "Authors and validates versionable diagrams for processes, architecture, data and interactions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLI. Document, visual & cinematic tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create a sequence diagram showing an agent handoff and approval gate.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-203",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible renderer for visual validation; C4 modeling decisions belong to the specialist skill.",
+    "name": "Mermaid Diagrams",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-203",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/mermaid-diagrams/SKILL.md",
+      "fingerprint": "0f7e81f616b77d4270ff32ee531c4a0be0131041d73777103f1e1efb52b806be",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/mermaid-diagrams/SKILL.md | The Skills Book v1.0 ACP-203",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/mermaid-diagrams/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/mermaid-diagrams/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures prompts for photorealistic character references, outfit studies, character sheets and scene plates."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Higgsfield image prompt director for Banana Pro, Soul Cinema, and GPT-2. Modes: (0) face lock for new characters — Banana Pro single-pass (default), GPT-2 single-pass (higher fidelity, higher credits), or Soul Cinema two-pass, all on mid-gray seamless (locked default; white on request) with black camisole/tank baseline, (1) single-image character outfit — Banana Pro or Soul Cinema two-step, (2) 6-panel character sheet, (3) cinematic scene plates with or without characters, (4) GPT-2 detail face/chest-up, (5) outfit replacement — swap a face onto an outfit using two refs. Reads references for h",
+      "name": "banana-pro-director-2.0",
+      "title": "Banana Pro Director 2.0 — Image Asset Builder"
+    },
+    "description": "Structures prompts for photorealistic character references, outfit studies, character sheets and scene plates.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLI. Document, visual & cinematic tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a consistent reference sheet for an original fictional character.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-205",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Targets Higgsfield tools and photorealistic output; model access and identity consistency require separate verification.",
+    "name": "Banana Pro Director 2.0",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-066",
+      "ACP-067",
+      "ACP-071",
+      "ACP-204",
+      "APP-036"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-205",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/video/banana-pro-director-2.0/SKILL.md",
+      "fingerprint": "d2bfb82df8a0229fec8bbd1316f6f6c4fe051cae5302ab70f3b800c9e0f44b7a",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/video/banana-pro-director-2.0/SKILL.md | The Skills Book v1.0 ACP-205",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/video/banana-pro-director-2.0/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/video/banana-pro-director-2.0/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines an archival industrial CRT-noir visual language for still images and motion."
+    ],
+    "category": "Visual design, illustration and branding",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill to create subject-neutral images and videos in an analog occultism / industrial CRT noir aesthetic: near-monochrome archival technical atmosphere, severe low-key lighting, tactile signal degradation, industrial geometry, and quiet unresolved tension. Use for portraits, products, environments, interfaces, diagrams, abstract forms, stills, and motion. Do not use for colorful cyberpunk, vaporwave, glossy advertising, conventional horror, or clean digital renders.",
+      "license": "MIT",
+      "name": "analog-occultism",
+      "title": "Analog Occultism / Industrial CRT Noir"
+    },
+    "description": "Defines an archival industrial CRT-noir visual language for still images and motion.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVIII. Creative worlds & personal knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Write a visual brief for an eerie fictional research archive.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-237",
+    "inventory_category": "Independent / Visual design, illustration and branding",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Aesthetic-specific; image or video generation requires a compatible backend and separate quality verification.",
+    "name": "Analog Occultism",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-237",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/analog-occultism/SKILL.md",
+      "fingerprint": "af4525538b2294f63787e1c7160b8ba8d57b982cb65a3b3322d1200ac0d2b75d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/analog-occultism/SKILL.md | The Skills Book v1.0 ACP-237",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/analog-occultism/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/analog-occultism/SKILL.md"
+    },
+    "tested": false
+  }
+]

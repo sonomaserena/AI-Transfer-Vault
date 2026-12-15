@@ -1,0 +1,390 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Formalizes variables, objectives, hard constraints, feasibility, baselines and trade-offs for optimization decisions."
+    ],
+    "category": "Data science, modeling and optimization",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Define, compare, and audit constrained optimization decisions with explicit variables, units, hard and soft constraints, feasibility, Pareto tradeoffs, and honest solver evidence. Do not use for statistical modeling or ML fitting, which belong to data-scientist or ml-engineering, or for operating a named solver.",
+      "license": "MIT",
+      "name": "constrained-optimization",
+      "title": "Constrained optimization"
+    },
+    "description": "Formalizes variables, objectives, hard constraints, feasibility, baselines and trade-offs for optimization decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVI. Evidence & analytical methods",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare production schedules under fixed time and cost limits.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-081",
+    "inventory_category": "Independent / Data science, modeling and optimization",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Heuristics do not prove optimality; solver results need independent validation.",
+    "name": "Constrained Optimization",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-081",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/constrained-optimization/SKILL.md",
+      "fingerprint": "815bd6ea634654b098662e45ea417f52b70ef48791cdc5c418a89accaf7ccca6",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/constrained-optimization/SKILL.md | The Skills Book v1.0 ACP-081",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/constrained-optimization/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/constrained-optimization/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs workload-grounded data architectures, data ownership, quality agreements, modeling and migration decisions."
+    ],
+    "category": "Data science, modeling and optimization",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill to assess, design, and evolve data architectures, including data platforms, data products, data mesh adoption, event-driven data flows, governance, modeling, and migration decisions. Load it when teams need workload-grounded tradeoffs, ownership and quality agreements, or a current-to-target data architecture. Do not use it for pipeline or platform operations, implementation details, interface contract semantics, SQL tuning, or statistical modeling; route those to data-engineering, platform-engineering, api-design-and-evolution, postgres, or data-scientist.",
+      "name": "data-architect",
+      "title": "Data Architect"
+    },
+    "description": "Designs workload-grounded data architectures, data ownership, quality agreements, modeling and migration decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIII. Data & machine learning",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a shared asset register with explicit data ownership.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-112",
+    "inventory_category": "Independent / Data science, modeling and optimization",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Does not operate pipelines or provide statistical analysis.",
+    "name": "Data Architect",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-112",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+      "fingerprint": "da944fded9e03d1e220c221af5956c2d1ed4bfa8cc1e7ccb29499c477a77f756",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md | The Skills Book v1.0 ACP-112",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/data-architect/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs and operates data transformations, databases, ETL/ELT, schema changes and quality checks."
+    ],
+    "category": "Data science, modeling and optimization",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and operate data infrastructure — database operations (vector, relational, graph, time-series), ETL/ELT pipeline design (dbt patterns, incremental loading), SQL analytical patterns, data quality monitoring, schema migration, and storage infrastructure management, including model-assisted transformation contracts, deterministic acceptance, bounded retries, and sink reconciliation. Do not use for statistical analysis or ML model development.",
+      "license": "MIT",
+      "name": "data-engineering",
+      "title": "Data Engineering Methodology"
+    },
+    "description": "Designs and operates data transformations, databases, ETL/ELT, schema changes and quality checks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIII. Data & machine learning",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a reproducible import from a skill registry to a searchable store.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-113",
+    "inventory_category": "Independent / Data science, modeling and optimization",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "engineering"
+    ],
+    "limitations": "Statistical modeling and ML development are separate; reconcile transformed output.",
+    "name": "Data Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-113",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md",
+      "fingerprint": "3622aa5458899df15ff7693ac0faa94c4e754e7df086938dde0bf03068c86b1d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md | The Skills Book v1.0 ACP-113",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/data-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Profiles and repairs messy data through reproducible transformations, validation and reversible repair records."
+    ],
+    "category": "Data science, modeling and optimization",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Clean, profile, validate, reshape, and document messy tabular, text, JSON, and relational data through an evidence-first, reproducible workflow. Use when preparing data for analysis, reporting, modeling, ingestion, migration, or matching, including AI-suggested repair, entity-match review, score calibration limits, and reversible repair ledgers. Do not use for statistical modeling, dashboard design, or operating a named data platform; route those tasks to data-scientist, data-engineering, or the relevant tool skill.",
+      "license": "MIT",
+      "name": "data-cleaning",
+      "title": "Data cleaning"
+    },
+    "description": "Profiles and repairs messy data through reproducible transformations, validation and reversible repair records.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIII. Data & machine learning",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Deduplicate skill entries while preserving source paths and raw input.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-114",
+    "inventory_category": "Independent / Data science, modeling and optimization",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Make lossy choices explicit; not statistical modeling or dashboard design.",
+    "name": "Data Cleaning",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-041",
+      "ACP-042",
+      "ACP-158",
+      "ACP-159"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-15"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-114",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/data-cleaning/SKILL.md",
+      "fingerprint": "d57e82fd0bb92cde9aa86bbe0c7cd894c01a87b2eb66515fb01d9e8c55f67d68",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/data-cleaning/SKILL.md | The Skills Book v1.0 ACP-114",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-cleaning/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/data-cleaning/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports statistical analysis, experimental design, causal inference, model selection and uncertainty assessment."
+    ],
+    "category": "Data science, modeling and optimization",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use for PhD-level expertise in data science, statistics, and machine learning: rigorous statistical analysis, experimental design, causal inference, advanced modeling, research methodology, or data science project leadership. Load when the user asks about statistical methods, experimental design, model selection, A/B testing, hypothesis testing, power analysis, regression, causality, Bayesian analysis, or research methodology. For insurance, actuarial, claims, reserving, solvency, credibility, tail-risk, or financial-risk statistical modeling, use `actuarial-risk-modeling`; for deterministic o",
+      "license": "MIT",
+      "name": "data-scientist",
+      "title": "PhD-Level Data Science"
+    },
+    "description": "Supports statistical analysis, experimental design, causal inference, model selection and uncertainty assessment.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIII. Data & machine learning",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Estimate whether an evaluation sample can detect a meaningful performance change.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-115",
+    "inventory_category": "Independent / Data science, modeling and optimization",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Actual analyses require appropriate data, dependencies and justified assumptions.",
+    "name": "Data Scientist",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-017",
+      "ACP-018",
+      "ACP-077",
+      "ACP-078"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-06"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-115",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/data-scientist/SKILL.md",
+      "fingerprint": "47a6724b99d3fdd229025993907d1fe4ede381474683c8b9cd9448deb96f1db8",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/data-scientist/SKILL.md | The Skills Book v1.0 ACP-115",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/data-scientist/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/data-scientist/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs synchronized representations of real systems for simulation, operational decisions and feedback."
+    ],
+    "category": "Data science, modeling and optimization",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, build, evaluate, govern, monitor, evolve, and retire digital twins and federated twin universes for software systems, engineering processes, agentic software factories, infrastructure, and cyber-physical operations. Use when a task involves digital-twin architecture, digital thread, simulation, predictive maintenance, twin health, agent authority, or dark-factory design. Do not use for ordinary observability dashboards, static dependency graphs, generic AI governance, or operating one named infrastructure tool without a twin-specific representation and feedback loop.",
+      "license": "MIT",
+      "name": "digital-twin",
+      "title": "Digital Twin"
+    },
+    "description": "Designs synchronized representations of real systems for simulation, operational decisions and feedback.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIV. Hardware, simulation & spatial systems",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Model a software delivery pipeline and test how changes affect its behavior.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-220",
+    "inventory_category": "Independent / Data science, modeling and optimization",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires a defined original, synchronization contract and decision boundary; a static diagram is insufficient.",
+    "name": "Digital Twin",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-220",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/digital-twin/SKILL.md",
+      "fingerprint": "ac24238c9d5361cdac072b98b6c5abb8fb73e6b85238d0fa8acd4c13d451e544",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/digital-twin/SKILL.md | The Skills Book v1.0 ACP-220",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/digital-twin/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/digital-twin/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Queries public Raleigh civic datasets, maps, transit feeds and meeting information."
+    ],
+    "category": "Data science, modeling and optimization",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Query, search, and download public datasets and civic information for the City of Raleigh. Use for live ArcGIS Hub catalog discovery, ArcGIS FeatureServer and MapServer queries, ImageServer imagery exports, official Raleigh geocoding, GoRaleigh transit feeds, guest-public development records, public RaleighNC.gov content, eSCRIBE public meetings, Raleigh fire incident summaries and published statistics, and the Raleigh-Wake ECC active incident feed. Do not use for private data, authenticated operations, payments, submissions, bulk crawling, or non-public portals.",
+      "license": "MIT",
+      "name": "raleigh",
+      "title": "Raleigh Civic Data"
+    },
+    "description": "Queries public Raleigh civic datasets, maps, transit feeds and meeting information.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIX. Everyday systems & network services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Research public neighborhood development records for a local history project.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-243",
+    "inventory_category": "Independent / Data science, modeling and optimization",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Read-only public endpoints; no authenticated transactions or private data access.",
+    "name": "Raleigh Civic Data",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-243",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/raleigh/SKILL.md",
+      "fingerprint": "5d8e1f9f161479677c2ce2ec5cc5fc5582c875f001c426d42f78d35cdac8c93b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/raleigh/SKILL.md | The Skills Book v1.0 ACP-243",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/raleigh/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/raleigh/SKILL.md"
+    },
+    "tested": false
+  }
+]

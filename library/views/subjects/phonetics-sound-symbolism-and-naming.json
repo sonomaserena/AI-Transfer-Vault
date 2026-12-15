@@ -1,0 +1,294 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Develops memorable project and product names through a metaphor-led brief and staged reference lookup."
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "classification": "Candidate",
+    "collection": "glacierphonk",
+    "collection_id": "phonesthetic",
+    "declared_metadata": {
+      "description": "Name products, SaaS, brands, open source projects, bots, and apps. Use when the user needs to name something, find a brand name, or pick a product name. Metaphor-driven process that produces memorable, meaningful names and avoids AI slop.",
+      "name": "naming",
+      "title": "Naming Skill"
+    },
+    "description": "Develops memorable project and product names through a metaphor-led brief and staged reference lookup.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Supplement A. Naming & phonesthetic discovery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Explore names for a fictional region or an original creative tool.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-076",
+    "inventory_category": "Independent / Phonetics, sound symbolism and naming",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Product-oriented method; literary phonesthetics requires additional evidence. Availability checks need authorized tools.",
+    "name": "Naming",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-073",
+      "ACP-221",
+      "ACP-238",
+      "ACP-239"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-076",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/phonesthetic/glacierphonk/naming/SKILL.md",
+      "fingerprint": "426af68268e9ef83e5feb26453af4b46c43f2baed9be1a568a30d7790521a746",
+      "inventory_evidence": "extracted/phonesthetic/glacierphonk/naming/SKILL.md | The Skills Book v1.0 ACP-076",
+      "path": "extracted/phonesthetic/glacierphonk/naming/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "cross-linguistic sound symbolism",
+      "comparative lexical data",
+      "CLDF"
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "declared_metadata": {},
+    "description": "Provides a CLDF dataset derived from a 2020 study of relationships between semantic and phonetic features.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Ground a naming experiment in published comparative observations rather than assumed universal sound meanings.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Dataset",
+    "id": "res-4ea12e202a453744e39c",
+    "limitations": "Associations are statistical and sample-dependent; CC BY 4.0 attribution required per README.",
+    "name": "Johansson et al. sound symbolism dataset",
+    "related_ids": [
+      "res-bb5b404959e13a37d60f",
+      "res-7659d7487338431cf930",
+      "res-6759c751308f65fb41e6"
+    ],
+    "requirements": "CLDF-capable data processing; cite the original article (doi:10.1515/lingty-2020-2034) and the particular data release.",
+    "source": {
+      "fingerprint": "b45e4c1a9ab1971a927aca58301dc4359b00a9cd63ff264ea77cfad8980817da",
+      "inventory_evidence": "extracted/phonesthetic/lexibank/johanssonsoundsymbolic/README.md",
+      "path": "extracted/phonesthetic/lexibank/johanssonsoundsymbolic/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/lexibank/johanssonsoundsymbolic/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "phoneme inventories",
+      "distinctive features",
+      "language comparison"
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "declared_metadata": {},
+    "description": "Collects phonological inventories and features, with data aggregation scripts and source references.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Select plausible phoneme inventories for a fictional language and check cross-language patterns.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Phonological dataset",
+    "id": "res-6759c751308f65fb41e6",
+    "limitations": "Development snapshot may differ from a published release; inventories vary by source and variety, and are not definitive rules for fictional names.",
+    "name": "PHOIBLE",
+    "related_ids": [
+      "res-bb5b404959e13a37d60f",
+      "res-7659d7487338431cf930",
+      "res-4ea12e202a453744e39c"
+    ],
+    "requirements": "Access to the data files and documentation; use a pinned release for reproducible analysis.",
+    "source": {
+      "fingerprint": "d4458c90ad85901b1dd1c7b8f0a81a56bd4f02607603a897e411cd67ba270917",
+      "inventory_evidence": "extracted/phonesthetic/phoible/dev/README.md",
+      "path": "extracted/phonesthetic/phoible/dev/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/phoible/dev/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "grapheme-to-phoneme conversion",
+      "pronunciation processing"
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "declared_metadata": {},
+    "description": "Converts text to phone sequences using language-dependent speech backends.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Compare plausible pronunciations of proposed place names before selecting a sound profile.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Python library",
+    "id": "res-73fe26e0133633b263b0",
+    "limitations": "Backend coverage and invented-word pronunciation vary; GPLv3-or-later terms require review for distribution.",
+    "name": "Phonemizer",
+    "related_ids": [
+      "res-907ec71552d11f525905",
+      "res-bb5b404959e13a37d60f",
+      "ACP-076"
+    ],
+    "requirements": "Python >=3.10 plus configured backend (e.g. eSpeak or Festival); exact version dynamically specified.",
+    "source": {
+      "fingerprint": "b893753de24d0fdcf4ecb644910361a02559212961162cd6fb7a572ecc5c9425",
+      "inventory_evidence": "extracted/phonesthetic/bootphon/phonemizer/pyproject.toml | extracted/phonesthetic/bootphon/phonemizer/README.md",
+      "path": "extracted/phonesthetic/bootphon/phonemizer/pyproject.toml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/bootphon/phonemizer/pyproject.toml"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "sound symbolism",
+      "conlang roots",
+      "statistical feature analysis"
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "declared_metadata": {},
+    "description": "Analyzes cross-linguistic transcriptions and uses statistical correspondences and assignment algorithms to propose consonant-vowel roots.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Explore candidate roots for a fictional language with a specified phonemic inventory and reserved concepts.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Linguistic toolkit",
+    "id": "res-7659d7487338431cf930",
+    "limitations": "Designed for the kawaba conlang; statistical patterns are probabilistic and may reflect dataset bias. Do not treat them as universal meanings.",
+    "name": "CV Root Generator",
+    "related_ids": [
+      "res-907ec71552d11f525905",
+      "res-bb5b404959e13a37d60f",
+      "res-4ea12e202a453744e39c"
+    ],
+    "requirements": "Python >=3.8; pandas, NumPy, SciPy, PanPhon, Epitran and IDS CLDF input files.",
+    "source": {
+      "fingerprint": "815b5a86ec0e7837a390d4be871a9a3a94576c62ee75750f4a05b2bd17adf6ee",
+      "inventory_evidence": "extracted/phonesthetic/avrymapl/cv-root-generator/README.md",
+      "path": "extracted/phonesthetic/avrymapl/cv-root-generator/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/avrymapl/cv-root-generator/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "name frequency",
+      "transliteration",
+      "name relationships"
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "declared_metadata": {},
+    "description": "Contains documentation and sample rows for seven datasets on names, including relative frequency and multilingual representation.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Inspect sample columns to design a naming research plugin's query and provenance model.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Sample dataset collection",
+    "id": "res-83eab305ef4070fd37ff",
+    "limitations": "The stated 38,067-name coverage refers to the upstream collection, not locally complete data. Frequencies are estimates, not census counts; do not infer an individual's gender from a name.",
+    "name": "Onomaverse Names Datasets",
+    "related_ids": [
+      "res-73fe26e0133633b263b0",
+      "ACP-076",
+      "ACP-016"
+    ],
+    "requirements": "Local samples; full releases must be obtained separately; CC BY 4.0 attribution per README.",
+    "source": {
+      "fingerprint": "470ea44aa16330ef1b26428a5306aa5d50a6c1b886e251463b624c6554bcb364",
+      "inventory_evidence": "extracted/phonesthetic/onomaverse/datasets/README.md",
+      "path": "extracted/phonesthetic/onomaverse/datasets/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/onomaverse/datasets/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "IPA transcription",
+      "transliteration",
+      "linguistic preprocessing"
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "declared_metadata": {},
+    "description": "Provides written-language transcription into IPA for supported languages.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Normalize a multilingual word list into IPA before comparing sound patterns.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Python library",
+    "id": "res-907ec71552d11f525905",
+    "limitations": "Language and script support are finite; transliteration is not a definitive account of spoken pronunciation.",
+    "name": "Epitran",
+    "related_ids": [
+      "res-73fe26e0133633b263b0",
+      "res-bb5b404959e13a37d60f",
+      "ACP-076"
+    ],
+    "requirements": "Python >=3.10; PanPhon >=0.20, regex and other declared dependencies.",
+    "source": {
+      "fingerprint": "ed0fc5a18d28dcc56fdd18b34b9b2711439b40376a8848df5a8707ba153aff90",
+      "inventory_evidence": "extracted/phonesthetic/dmort27/epitran/pyproject.toml | extracted/phonesthetic/dmort27/epitran/README.md",
+      "path": "extracted/phonesthetic/dmort27/epitran/pyproject.toml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/dmort27/epitran/pyproject.toml"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "IPA feature encoding",
+      "phonological comparison",
+      "linguistic data"
+    ],
+    "category": "Phonetics, sound symbolism and naming",
+    "declared_metadata": {
+      "version": "0.22.3"
+    },
+    "description": "Maps IPA segments into phonological features and includes utilities for checking IPA and aligning wordlists.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Compare candidate fictional names by articulatory properties rather than spelling alone.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Python library",
+    "id": "res-bb5b404959e13a37d60f",
+    "limitations": "Feature distance is not a direct measure of beauty, atmosphere or cultural meaning; validate segmentation.",
+    "name": "PanPhon",
+    "related_ids": [
+      "res-907ec71552d11f525905",
+      "res-7659d7487338431cf930",
+      "res-6759c751308f65fb41e6"
+    ],
+    "requirements": "Python >=3.10; NumPy, pandas, regex and other declared dependencies; version 0.22.3.",
+    "source": {
+      "fingerprint": "4c44d889f66c5b9d6755223515e292d1d4badacf7ff36252ef1ec2b6b2fd5580",
+      "inventory_evidence": "extracted/phonesthetic/dmort27/panphon/pyproject.toml | extracted/phonesthetic/dmort27/panphon/README.md",
+      "path": "extracted/phonesthetic/dmort27/panphon/pyproject.toml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/dmort27/panphon/pyproject.toml"
+    },
+    "tested": false
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs retrieval-augmented generation using lexical, vector, graph, temporal or multimodal evidence with access controls."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design retrieval-augmented generation (RAG) for personal, enterprise, and multi-tenant systems. Choose lexical, vector, hybrid, graph, temporal, or multimodal retrieval and define evidence, ingestion, memory writes, citations, document and fragment authorization, and evaluation. Do not use for operating one framework or datastore, general SaaS architecture, or model training.",
+      "license": "MIT",
+      "name": "rag-design",
+      "title": "RAG Design"
+    },
+    "description": "Designs retrieval-augmented generation using lexical, vector, graph, temporal or multimodal evidence with access controls.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IX. Knowledge & workflow design",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan retrieval over a large skill library with source-linked answers.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-042",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design",
+      "knowledge-analysis"
+    ],
+    "limitations": "Architecture guidance requires workload-specific implementation and testing.",
+    "name": "RAG Design",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-041",
+      "ACP-114",
+      "ACP-158",
+      "ACP-159"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-15"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-042",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md",
+      "fingerprint": "6590ec9fa1ca8154964658da59ec8aaa6508e9b7118925e7a16d3e31e2fed22e",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md | The Skills Book v1.0 ACP-042",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/rag-design/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides model selection, training, fine-tuning, evaluation, deployment, quantization and regression management."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan and execute production ML engineering work — classifier versus generative model selection, zero-shot baselines, coding specialization, model training and fine-tuning (LoRA/QLoRA), evaluation and eval-set design, quantization decisions, inference deployment, lineage, feature parity, drift response, and regression triage, experimental weight inspection and targeted editing, grounded in practical engineering patterns for production ML systems. Do not use for statistical modeling and experimental design (that's the data scientist) or for operating a specific inference engine (that's a tool sk",
+      "license": "MIT",
+      "name": "ml-engineering",
+      "title": "ML Engineering Methodology"
+    },
+    "description": "Guides model selection, training, fine-tuning, evaluation, deployment, quantization and regression management.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIII. Data & machine learning",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare a zero-shot baseline with a fine-tuned classifier.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-116",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Statistical study design and specific inference-engine operation are separate.",
+    "name": "ML Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-116",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/ml-engineering/SKILL.md",
+      "fingerprint": "b64dd059bd48ac04cf6b50d81a7544864d3f76d9194318d657a0e6297aa28187",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/ml-engineering/SKILL.md | The Skills Book v1.0 ACP-116",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ml-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/ml-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Composes typed search and natural-language processing pipelines using retrievers, document stores and generators."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build production search and NLP pipelines with Haystack. Pipeline DAG composition, document stores, retrievers, PromptBuilder (Jinja2), generators, evaluation, Hayhooks deployment. Use when building search pipelines or comparing NLP application frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "haystack",
+      "title": "Haystack Expert Skill"
+    },
+    "description": "Composes typed search and natural-language processing pipelines using retrievers, document stores and generators.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXII. Retrieval, prompt programs & decision models",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a search pipeline over an authorized documentation collection.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-158",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires compatible components and a representative evaluation set; retrieval quality is not guaranteed.",
+    "name": "Haystack",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-041",
+      "ACP-042",
+      "ACP-114",
+      "ACP-159"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-15"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-158",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/haystack/SKILL.md",
+      "fingerprint": "f3fecc2a705230fa61b365919f9259205deb5c520bb0e7760805b7dbc4b014a1",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/haystack/SKILL.md | The Skills Book v1.0 ACP-158",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/haystack/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/haystack/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Connects data loaders, indexes, retrieval, synthesis and event-driven workflows for LLM applications."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build LLM applications with the LlamaIndex framework. Use when working with LlamaIndex or comparing RAG and agent orchestration frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "llamaindex",
+      "title": "LlamaIndex Expert Skill"
+    },
+    "description": "Connects data loaders, indexes, retrieval, synthesis and event-driven workflows for LLM applications.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXII. Retrieval, prompt programs & decision models",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype question answering over the Skills Book and its source documents.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-159",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Needs appropriate data access, dependencies and evidence checks; not a general-purpose guarantee of grounded answers.",
+    "name": "LlamaIndex",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-041",
+      "ACP-042",
+      "ACP-114",
+      "ACP-158"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-15"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-159",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/llamaindex/SKILL.md",
+      "fingerprint": "da0cb7479dd2769cf0ab4b60e0ecba1e3ec21d9e94868027df884758e116df59",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/llamaindex/SKILL.md | The Skills Book v1.0 ACP-159",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/llamaindex/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/llamaindex/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Optimizes typed language-model programs against metrics using compiled prompt and module configurations."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Optimize and build programmatic prompt systems with Stanford DSPy. Signatures, modules (Predict, ChainOfThought, ReAct), optimizer/teleprompter selection, compilation, caching, evaluation. Use when doing programmatic prompt optimization or building compiled prompt programs. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "dspy",
+      "title": "DSPy Expert Skill"
+    },
+    "description": "Optimizes typed language-model programs against metrics using compiled prompt and module configurations.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXII. Retrieval, prompt programs & decision models",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare optimized and baseline extraction prompts on held-out cases.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-160",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires an appropriate model runtime, representative data and credible metrics; guard against evaluation leakage.",
+    "name": "DSPy",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-160",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md",
+      "fingerprint": "803278f310552aa82db38d454f8804700575aaebe33f7f6ab784f528a29ce6c3",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md | The Skills Book v1.0 ACP-160",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Operates a multi-provider AI gateway with model routing, budgets, rate limits, caching and observability."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate, configure, secure, and troubleshoot the LiteLLM AI gateway (proxy) and Python SDK: run the proxy (litellm --config), route to 100+ providers through one OpenAI-compatible API, configure model lists and routing/reliability, virtual keys, teams, budgets, rate limits, caching, guardrails, observability, and spend, and diagnose request failures. Use when deploying or running a LiteLLM proxy or gateway (config.yaml, ghcr.io/berriai/litellm), wiring the Python SDK or OpenAI SDK through it, or hardening a public-facing deployment. Do not use for operating a single inference engine (vllm, lla",
+      "license": "MIT",
+      "name": "litellm",
+      "title": "LiteLLM AI Gateway Operations"
+    },
+    "description": "Operates a multi-provider AI gateway with model routing, budgets, rate limits, caching and observability.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIII. Model serving, routing & training",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare the cost and reliability of authorized model routes in a sandbox.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-162",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires compatible gateway software and scoped credentials; live configuration and spending need authorization.",
+    "name": "LiteLLM",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-162",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/litellm/SKILL.md",
+      "fingerprint": "0b895a5fa6523d7ce3395414665e1f51fc3406aa55deb89e1701a80e98c715cf",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/litellm/SKILL.md | The Skills Book v1.0 ACP-162",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/litellm/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/litellm/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides local GGUF inference, server operation, hardware selection, benchmarking and troubleshooting."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate, configure, benchmark, and troubleshoot llama.cpp across CPU, Metal, CUDA, HIP/ROCm, Vulkan, SYCL, and hybrid or multi-GPU systems. Use when installing or building llama.cpp, selecting or inspecting GGUF models, running llama-cli or bounded llama-completion, serving an OpenAI-compatible API with llama-server, tuning memory and performance, or diagnosing backend, context, template, and API failures. Do not use for model training or fine-tuning, general inference-framework selection, llama-cpp-python or other bindings, LlamaIndex, Ollama, or LM Studio operation.",
+      "license": "MIT",
+      "name": "llama-cpp",
+      "title": "llama.cpp Operations"
+    },
+    "description": "Guides local GGUF inference, server operation, hardware selection, benchmarking and troubleshooting.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIII. Model serving, routing & training",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Benchmark a permitted local model on available hardware.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-163",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible model, binary and sufficient resources; verify actual acceleration and model rights.",
+    "name": "llama.cpp",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-163",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/llama-cpp/SKILL.md",
+      "fingerprint": "4a5086728ce60f588b161f50962be2f72ef5200c64b08b593ba50462704bf79f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/llama-cpp/SKILL.md | The Skills Book v1.0 ACP-163",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/llama-cpp/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/llama-cpp/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides inference-server deployment, parallelism, quantization, cache sizing and throughput measurement."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate, configure, benchmark, and troubleshoot vLLM inference servers: Docker and Kubernetes deployment, quantization-aware model configuration (tensor parallelism, KV cache), OpenAI-compatible API serving, throughput and latency benchmarking, continuous batching tuning, GPU operation, and upgrade/rollback. Use when deploying or running a vLLM server (vllm serve, vllm/vllm-openai), sizing a model and its KV cache for GPUs, selecting quantization and parallelism, serving via /v1 endpoints, measuring serving throughput or latency, tuning batching, or diagnosing GPU, OOM, or startup failures in ",
+      "license": "MIT",
+      "name": "vllm",
+      "title": "vLLM Inference Serving"
+    },
+    "description": "Guides inference-server deployment, parallelism, quantization, cache sizing and throughput measurement.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIII. Model serving, routing & training",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Estimate serving latency for a representative workload using a controlled benchmark.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-164",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires supported compute and model files; not a training or general model-selection methodology.",
+    "name": "vLLM",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-164",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/vllm/SKILL.md",
+      "fingerprint": "3ed4fcbb8f338345e3480a9b8907b0d5b41b720d6eb2c7962afdaea930cd2b63",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/vllm/SKILL.md | The Skills Book v1.0 ACP-164",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/vllm/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/vllm/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports model training, fine-tuning, quantization, local inference and export through Unsloth products."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Install, operate, and troubleshoot Unsloth Core, Studio, and Desktop for local inference and model training. Use for Unsloth environment setup, LoRA/QLoRA supervised fine-tuning, coding specialization, verifier audits, chat templates, GRPO and preference training, vision and audio workflows, decision models, local coding agents and tools, dynamic quantization, checkpoint recovery, multi-GPU training, and model export to GGUF or serving engines. Do not use for framework-neutral ML strategy or operating a standalone inference server unrelated to Unsloth.",
+      "license": "MIT",
+      "name": "unsloth",
+      "title": "Unsloth"
+    },
+    "description": "Supports model training, fine-tuning, quantization, local inference and export through Unsloth products.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIII. Model serving, routing & training",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Pilot fine-tuning with a permitted small dataset and frozen evaluation cases.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-165",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Hardware, model licenses and product-specific capabilities must be verified; training may incur substantial cost.",
+    "name": "Unsloth",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-165",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/unsloth/SKILL.md",
+      "fingerprint": "32e27737202ac094eaaf27dcea424b432386ea2c692ac7ac1042efedd6d8fe05",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/unsloth/SKILL.md | The Skills Book v1.0 ACP-165",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/unsloth/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/unsloth/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides tabular classification and regression with checkpoint selection, calibration and reproducible evaluation."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate and evaluate TabPFN for local tabular classification, regression and dataset-specific fine-tuning: checkpoint selection, weight licensing, environment setup, training-context leakage, calibration, resource budgeting and reproducible inference artifacts. Use for TabPFN package or checkpoint workflows. Do not use for generic model selection, operating TabICL, or language-model fine-tuning; use ml-engineering, the selected tool, or unsloth respectively.",
+      "license": "MIT",
+      "name": "tabpfn",
+      "title": "TabPFN"
+    },
+    "description": "Guides tabular classification and regression with checkpoint selection, calibration and reproducible evaluation.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIII. Model serving, routing & training",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare predictions on a small authorized tabular dataset against a simple baseline.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-166",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible checkpoint, resource budget and leakage checks; ordinary fitting differs from gradient fine-tuning.",
+    "name": "TabPFN",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-166",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tabpfn/SKILL.md",
+      "fingerprint": "031981541a77466523471f1f4f8ad94565fc68682b9ab4aa51d8695521d1bbc5",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tabpfn/SKILL.md | The Skills Book v1.0 ACP-166",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tabpfn/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tabpfn/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs auditable label schemas, annotation instructions, calibration, adjudication and cost-quality stopping."
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and improve human annotation programs for machine-learning training, validation, and evaluation data, including task and label schemas, active acquisition, annotator guidance, calibration, disagreement, adjudication, provenance, and cost-quality stopping. Do not use for general statistical inference, data storage pipelines, model training, or annotation-interface implementation; route those concerns to data-scientist, data-engineering, ml-engineering, or product-design-and-ux.",
+      "license": "MIT",
+      "name": "training-data-annotation",
+      "title": "Training Data Annotation"
+    },
+    "description": "Designs auditable label schemas, annotation instructions, calibration, adjudication and cost-quality stopping.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIV. Intelligence methods & capability discovery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create consistent human review labels for skill evaluation cases.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-167",
+    "inventory_category": "Independent / Machine learning, inference and retrieval",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Does not implement annotation interfaces or train models; label reliability needs evidence.",
+    "name": "Training Data Annotation",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-167",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/training-data-annotation/SKILL.md",
+      "fingerprint": "734c9f28a34b58e9a7a901649f17aba7ce9b3f69834412aae339f0170ed5ae3d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/training-data-annotation/SKILL.md | The Skills Book v1.0 ACP-167",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/training-data-annotation/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/training-data-annotation/SKILL.md"
+    },
+    "tested": false
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Audits discoverability across conventional search, answer engines and generative search."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Audit and improve website discoverability across traditional search, answer engines, and generative search. Use for technical SEO, on-page content, structured data, question and entity architecture, AI citations, crawler controls, agent-readable content, local/national site portfolios, scaled-content quality, and reproducible visibility measurement. Do not use for only copy-editing, writing, CMS operations, or generic AI marketing claims without a defined search surface and verification plan.",
+      "license": "MIT",
+      "name": "seo",
+      "title": "SEO"
+    },
+    "description": "Audits discoverability across conventional search, answer engines and generative search.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XII. Voice, style & documentation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Improve article metadata and measure visibility on specified search surfaces.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-060",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Requires target access and defined measurements; rankings are not guaranteed.",
+    "name": "SEO",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-060",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/seo/SKILL.md",
+      "fingerprint": "8e44a94b5348644c21f51eaddf1fb325f83bddc839c69a1e3d46aaca1057c0bd",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/seo/SKILL.md | The Skills Book v1.0 ACP-060",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/seo/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/seo/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Maps a company’s competitors and produces a source-grounded HTML strategy report."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Turn a single company URL into an exhaustive competitor landscape report — a value-ranked comparison table (30–50 companies) plus a Branding / Marketing / Sales strategy read. TRIGGER whenever the user pastes or names a company website and wants competitors, alternatives, rivals, a competitive landscape, market map, or \"who else is in this space\" — e.g. \"分析這家公司的競爭者\", \"幫我做競品分析\", \"who are Klaviyo's competitors\", \"competitive landscape for stripe.com\", \"map the market around this brand\", \"找出這個產業的所有對手\", \"competitor comparison table\", \"size up the competition for our client\". Also trigger when a us",
+      "name": "brand-competitor-analysis",
+      "title": "Brand Competitor Landscape Analyst"
+    },
+    "description": "Maps a company’s competitors and produces a source-grounded HTML strategy report.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIII. Publishing & source libraries",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare creative brands by positioning and offering.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-065",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Requires live research; completeness and rankings depend on evidence and scope.",
+    "name": "Brand Competitor Analysis",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-065",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md",
+      "fingerprint": "102e330924d141705d6c2014e2fe62b9e1d69bcdeaba3088df52816385645f3b",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md | The Skills Book v1.0 ACP-065",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/marketing/brand-competitor-analysis/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Develops positioning, target-customer profiles, acquisition channels and growth economics."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan and evaluate go-to-market strategy using positioning, acquisition, growth economics, market-entry, competitive-response, and governed agent-assisted acquisition experiments. Use for ICP, customer-centered messaging, website narrative, outcome-linked operating partnerships, channel, CAC/LTV, beachhead, or automated-GTM strategy decisions. Do not use for campaign execution, CRM mutations, legal interpretation, product strategy, or visual brand design.",
+      "license": "MIT",
+      "name": "go-to-market",
+      "title": "Go-to-Market — CMO Methodology"
+    },
+    "description": "Develops positioning, target-customer profiles, acquisition channels and growth economics.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVII. Strategy & founder decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan how to introduce a new creative tool to its intended audience.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-086",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Strategy only; campaign execution, CRM changes and legal interpretation are separate.",
+    "name": "Go-to-Market",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-086",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/go-to-market/SKILL.md",
+      "fingerprint": "ba7308716a67c8f7d4350415790264469411a7b67d5d95dab89ef7df3e6b1fad",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/go-to-market/SKILL.md | The Skills Book v1.0 ACP-086",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/go-to-market/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/go-to-market/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs success plans, renewal evidence, account handoffs and recurring customer relationships."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Guide recurring human-relationship practices — success plans, health evidence, renewal and expansion signals, QBRs, handoffs, escalation, and closed-loop Voice of Customer. Do not use this skill for products without accounts, renewals, QBRs, or a customer-success team, including some internal tools, pure transactional products without recurring relationships, and public services without account-based engagement. Load only when the product context includes a recurring human relationship; decline or route away otherwise.",
+      "license": "MIT",
+      "name": "conditional-customer-success",
+      "title": "Conditional Customer Success"
+    },
+    "description": "Designs success plans, renewal evidence, account handoffs and recurring customer relationships.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVI. Business viability & customer relationships",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Develop an account review and feedback-closure process for a subscription service.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-178",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Only appropriate for products with ongoing human customer relationships.",
+    "name": "Conditional Customer Success",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-178",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/conditional-customer-success/SKILL.md",
+      "fingerprint": "ebd2f920ca552849a4fe5cc4a770c74caccfea1f4fad4bf5b48f5431a89f6113",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/conditional-customer-success/SKILL.md | The Skills Book v1.0 ACP-178",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/conditional-customer-success/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/conditional-customer-success/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Stress-tests a product idea across customer, pricing, channels, sequencing, risk and launch decisions."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Run a complete Go-To-Market audit that turns a raw product or monetization idea into a battle-tested GTM plan - evidence reconnaissance, a 12-station decision-tree grilling (strategic role, ICP, beachhead market, delivery/trust, pricing, build sequencing, channels, hidden landmines, brand+domain, kill criteria, ops ownership, final confirmation), then a GTM-STRATEGY.md plus a polished self-contained HTML review deliverable. Use whenever the user pitches a product or monetization idea and wants it validated, stress-tested, or planned - \"can I charge for this\", \"turn this tool/side project into ",
+      "name": "go-to-market-audit",
+      "title": "Go-To-Market Audit"
+    },
+    "description": "Stress-tests a product idea across customer, pricing, channels, sequencing, risk and launch decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVII. Market operations & commercial workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Evaluate whether a free tool could support a sustainable paid offering.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-182",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Proposed decisions require owner approval; research and a plan do not establish market demand.",
+    "name": "Go-to-Market Audit",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-087",
+      "ACP-089",
+      "ACP-090",
+      "ACP-091",
+      "ACP-093"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-182",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md",
+      "fingerprint": "8071beb411b4b0f6525885b6f063195e9fd659d512616cd0e6bf81d098bfaafb",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md | The Skills Book v1.0 ACP-182",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/marketing/go-to-market-audit/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Reads contact and deal information and supports confirmed deal-stage changes through a CLI."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate HubSpot CRM from a terminal or agent: list and search contact records, view deal pipeline stages, and — with explicit confirmation — move deals between stages, backed by a bundled crm-cli script that is read-only by default and gates every stage change behind a --dry-run/--yes confirmation. Use when an agent needs to answer questions about contacts or deals, produce pipeline views, or apply a confirmed stage change. Do not use for building HubSpot apps or workflow automations (that is HubSpot app development), marketing/sequence automation, or other CRMs like Salesforce (that is their ",
+      "license": "MIT",
+      "name": "crm",
+      "title": "HubSpot CRM Operations"
+    },
+    "description": "Reads contact and deal information and supports confirmed deal-stage changes through a CLI.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVII. Market operations & commercial workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Inspect an authorized sales pipeline and identify stalled opportunities.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-184",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires scoped HubSpot credentials; stage changes require explicit confirmation.",
+    "name": "HubSpot CRM",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-184",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/crm/SKILL.md",
+      "fingerprint": "c9a6d9773cf6af95c96ee69b334c07447b99f609cf22fe97e80ed008bd0854ca",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/crm/SKILL.md | The Skills Book v1.0 ACP-184",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/crm/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/crm/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Finds relevant internal articles through Tenten's live content index and records newly published URLs."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Automated internal link building for Tenten content via the Tenten Content Index MCP (index.tenten.dev). Use whenever writing or updating any Tenten article — tenten.co blog/learning/shopify/d2c posts, tentenai.com or geo.tenten.co pages — to insert internal links by querying the live database of 2,800+ published Tenten URLs (titles, keywords, GA4 traffic), and to submit the new URL back after publishing. Triggers - writing articles for tenten.co, internal linking, link building, cross-linking, 內部連結, 站內連結, 交叉連結, 發佈文章後提交索引.",
+      "name": "tenten-link-building",
+      "title": "Tenten 內部連結(Internal Link Building)"
+    },
+    "description": "Finds relevant internal articles through Tenten's live content index and records newly published URLs.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVII. Market operations & commercial workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Adapt its internal-link discovery pattern for an owned editorial archive.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-186",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Depends on the Tenten-specific MCP and authorization; publishing and index writes are separate actions.",
+    "name": "Tenten Link Building",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-186",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/marketing/tenten-link-building/SKILL.md",
+      "fingerprint": "2ff599ee0cb772a75924d3d775597676cb3f19b90d26c5efea047e75113b496f",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/marketing/tenten-link-building/SKILL.md | The Skills Book v1.0 ACP-186",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/tenten-link-building/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/marketing/tenten-link-building/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines social-media operating roles for research, strategy, copywriting, planning and human approval."
+    ],
+    "category": "Marketing, sales and audience growth",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Stand up a role-based \"AI operations team\" for social-media / SNS content so the AI does the operating work (strategy, research, planning, copywriting, traffic + sales design, task tracking) and the human only reviews and approves. Use this WHENEVER the user wants to \"build an SNS/social-media team\", \"组建运营 团队\", \"帮我组建SNS运营团队\", run social accounts with AI, \"let AI run my content ops\", delegate account operations, or asks how to stop doing social-media busywork themselves and become the final decision-maker. Also use it when someone has one overloaded social account and wants to hand off pieces o",
+      "name": "sns-ops-ai-team",
+      "title": "SNS Ops AI Team"
+    },
+    "description": "Defines social-media operating roles for research, strategy, copywriting, planning and human approval.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XL. Communications & audience operations",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design an editorial calendar and review responsibilities for a single publisher.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-200",
+    "inventory_category": "Independent / Marketing, sales and audience growth",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Role design does not authorize autonomous agents, account access or publishing; verify actual resource costs.",
+    "name": "SNS Operations AI Team",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-200",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/marketing/sns-ops-ai-team/SKILL.md",
+      "fingerprint": "3345ac1c0202b1fc52c59ea93b20dcf1c93357d3f4239016a2f8eae10121c4e4",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/marketing/sns-ops-ai-team/SKILL.md | The Skills Book v1.0 ACP-200",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/marketing/sns-ops-ai-team/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/marketing/sns-ops-ai-team/SKILL.md"
+    },
+    "tested": false
+  }
+]

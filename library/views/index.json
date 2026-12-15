@@ -1,0 +1,464 @@
+{
+  "changes": "changes.json",
+  "edition_revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+  "subjects": {
+    "AI agents, orchestration and evaluation": {
+      "file": "subjects/ai-agents-orchestration-and-evaluation.json",
+      "ids": [
+        "ACP-026",
+        "ACP-028",
+        "ACP-029",
+        "ACP-031",
+        "ACP-032",
+        "ACP-033",
+        "ACP-034",
+        "ACP-035",
+        "ACP-040",
+        "ACP-049",
+        "ACP-050",
+        "ACP-152",
+        "ACP-153",
+        "ACP-154",
+        "ACP-155",
+        "ACP-156",
+        "ACP-157",
+        "ACP-161",
+        "ACP-172",
+        "ACP-173",
+        "ACP-174",
+        "ACP-246",
+        "res-481dbdb88d62e6282d06",
+        "res-9703716265ae4e2b2c4a"
+      ]
+    },
+    "Business strategy, startups and operations": {
+      "file": "subjects/business-strategy-startups-and-operations.json",
+      "ids": [
+        "ACP-082",
+        "ACP-083",
+        "ACP-084",
+        "ACP-085",
+        "ACP-096",
+        "ACP-097",
+        "ACP-098",
+        "ACP-179",
+        "ACP-180"
+      ]
+    },
+    "Cloud infrastructure, reliability and releases": {
+      "file": "subjects/cloud-infrastructure-reliability-and-releases.json",
+      "ids": [
+        "ACP-025",
+        "ACP-124",
+        "ACP-125",
+        "ACP-127",
+        "ACP-128",
+        "ACP-129",
+        "ACP-130",
+        "ACP-131",
+        "ACP-132",
+        "ACP-133",
+        "ACP-135",
+        "ACP-137",
+        "ACP-138",
+        "ACP-139",
+        "ACP-140",
+        "ACP-142",
+        "ACP-143",
+        "ACP-144"
+      ]
+    },
+    "Code review, testing and debugging": {
+      "file": "subjects/code-review-testing-and-debugging.json",
+      "ids": [
+        "ACP-022",
+        "ACP-023",
+        "ACP-024",
+        "ACP-030",
+        "ACP-117",
+        "ACP-118",
+        "ACP-119",
+        "ACP-151",
+        "ACP-227",
+        "ACP-229",
+        "ACP-230",
+        "ACP-258",
+        "res-4e5aecccfb99c6054390"
+      ]
+    },
+    "Communication, collaboration and service integrations": {
+      "file": "subjects/communication-collaboration-and-service-integrations.json",
+      "ids": [
+        "ACP-191",
+        "ACP-192",
+        "ACP-193",
+        "ACP-194",
+        "ACP-195",
+        "ACP-196",
+        "ACP-197",
+        "ACP-198",
+        "ACP-199",
+        "ACP-224",
+        "ACP-245",
+        "ACP-247",
+        "ACP-248"
+      ]
+    },
+    "Data science, modeling and optimization": {
+      "file": "subjects/data-science-modeling-and-optimization.json",
+      "ids": [
+        "ACP-081",
+        "ACP-112",
+        "ACP-113",
+        "ACP-114",
+        "ACP-115",
+        "ACP-220",
+        "ACP-243"
+      ]
+    },
+    "Databases, synchronization and storage": {
+      "file": "subjects/databases-synchronization-and-storage.json",
+      "ids": [
+        "ACP-145",
+        "ACP-146",
+        "res-025b5584dfb7623a0508",
+        "res-0bbfabb8079672845f1b",
+        "res-116bab15cd26b8e05120",
+        "res-a2dbc552613f05cfa529",
+        "res-a61f8bc705f749ad6388",
+        "res-c07a28b01d2f6b54cf18",
+        "res-cce3015516f2422ebc78",
+        "res-d12abff449f5a589de48"
+      ]
+    },
+    "Finance, payments, risk and law": {
+      "file": "subjects/finance-payments-risk-and-law.json",
+      "ids": [
+        "ACP-095",
+        "ACP-099",
+        "ACP-181",
+        "ACP-185"
+      ]
+    },
+    "Games, 3D graphics and asset processing": {
+      "file": "subjects/games-3d-graphics-and-asset-processing.json",
+      "ids": [
+        "ACP-071",
+        "ACP-221",
+        "res-14bc833c5294c01dc24c",
+        "res-2b5c3875ee8aa43ecaec",
+        "res-382254fa0f94d7d84659",
+        "res-65beb4922a074b6a45f3",
+        "res-8072f10a1427ef7862c6",
+        "res-b7797dcfeb83ca7fb23c",
+        "res-d03fbe26c6b5cd8f0b95",
+        "res-ec39bab00e8e5d82737a",
+        "res-f2d91d627238c98b677b"
+      ]
+    },
+    "Hardware, embedded systems and sensor data": {
+      "file": "subjects/hardware-embedded-systems-and-sensor-data.json",
+      "ids": [
+        "ACP-217",
+        "ACP-218",
+        "ACP-219",
+        "ACP-222",
+        "ACP-223",
+        "ACP-225"
+      ]
+    },
+    "Learning, personal development and community": {
+      "file": "subjects/learning-personal-development-and-community.json",
+      "ids": [
+        "ACP-011",
+        "ACP-187",
+        "ACP-188",
+        "ACP-189",
+        "ACP-190",
+        "ACP-226",
+        "ACP-240",
+        "ACP-241",
+        "ACP-242"
+      ]
+    },
+    "Machine learning, inference and retrieval": {
+      "file": "subjects/machine-learning-inference-and-retrieval.json",
+      "ids": [
+        "ACP-042",
+        "ACP-116",
+        "ACP-158",
+        "ACP-159",
+        "ACP-160",
+        "ACP-162",
+        "ACP-163",
+        "ACP-164",
+        "ACP-165",
+        "ACP-166",
+        "ACP-167"
+      ]
+    },
+    "Marketing, sales and audience growth": {
+      "file": "subjects/marketing-sales-and-audience-growth.json",
+      "ids": [
+        "ACP-060",
+        "ACP-065",
+        "ACP-086",
+        "ACP-178",
+        "ACP-182",
+        "ACP-184",
+        "ACP-186",
+        "ACP-200"
+      ]
+    },
+    "Networking and connectivity": {
+      "file": "subjects/networking-and-connectivity.json",
+      "ids": [
+        "ACP-201",
+        "ACP-249",
+        "ACP-250",
+        "ACP-251",
+        "ACP-252",
+        "ACP-253",
+        "ACP-254",
+        "ACP-255",
+        "ACP-256",
+        "ACP-257"
+      ]
+    },
+    "Phonetics, sound symbolism and naming": {
+      "file": "subjects/phonetics-sound-symbolism-and-naming.json",
+      "ids": [
+        "ACP-076",
+        "res-4ea12e202a453744e39c",
+        "res-6759c751308f65fb41e6",
+        "res-73fe26e0133633b263b0",
+        "res-7659d7487338431cf930",
+        "res-83eab305ef4070fd37ff",
+        "res-907ec71552d11f525905",
+        "res-bb5b404959e13a37d60f"
+      ]
+    },
+    "Product management, experiments and user experience": {
+      "file": "subjects/product-management-experiments-and-user-experience.json",
+      "ids": [
+        "ACP-046",
+        "ACP-047",
+        "ACP-070",
+        "ACP-087",
+        "ACP-088",
+        "ACP-089",
+        "ACP-090",
+        "ACP-091",
+        "ACP-092",
+        "ACP-093",
+        "ACP-094",
+        "ACP-177"
+      ]
+    },
+    "Project planning, delivery and teamwork": {
+      "file": "subjects/project-planning-delivery-and-teamwork.json",
+      "ids": [
+        "ACP-012",
+        "ACP-014",
+        "ACP-015",
+        "ACP-021",
+        "ACP-036",
+        "ACP-037",
+        "ACP-038",
+        "ACP-100",
+        "ACP-101",
+        "ACP-126",
+        "ACP-147",
+        "ACP-148",
+        "ACP-149",
+        "ACP-150",
+        "ACP-168",
+        "ACP-169",
+        "ACP-232",
+        "ACP-233",
+        "ACP-234"
+      ]
+    },
+    "Research, knowledge management and discovery": {
+      "file": "subjects/research-knowledge-management-and-discovery.json",
+      "ids": [
+        "ACP-016",
+        "ACP-017",
+        "ACP-018",
+        "ACP-041",
+        "ACP-043",
+        "ACP-064",
+        "ACP-077",
+        "ACP-078",
+        "ACP-079",
+        "ACP-136",
+        "ACP-170",
+        "ACP-171",
+        "ACP-207",
+        "res-7fe05de0d5ab026fff30",
+        "res-edf9cd126f62d15d7d0e"
+      ]
+    },
+    "Reverse engineering and requirements recovery": {
+      "file": "subjects/reverse-engineering-and-requirements-recovery.json",
+      "ids": [
+        "ACP-019",
+        "ACP-020",
+        "ACP-039",
+        "ACP-080",
+        "ACP-235",
+        "ACP-236",
+        "res-5baee59445c2e1ede131"
+      ]
+    },
+    "Security, privacy and AI governance": {
+      "file": "subjects/security-privacy-and-ai-governance.json",
+      "ids": [
+        "ACP-027",
+        "ACP-121",
+        "ACP-122",
+        "ACP-134",
+        "ACP-244"
+      ]
+    },
+    "Skill creation, learning and evaluation": {
+      "file": "subjects/skill-creation-learning-and-evaluation.json",
+      "ids": [
+        "ACP-001",
+        "ACP-002",
+        "ACP-003",
+        "ACP-004",
+        "ACP-005",
+        "ACP-006",
+        "ACP-007",
+        "ACP-008",
+        "ACP-009",
+        "ACP-010",
+        "ACP-013",
+        "ACP-044",
+        "ACP-175",
+        "ACP-176",
+        "APP-001",
+        "APP-002",
+        "APP-003",
+        "APP-004",
+        "APP-005",
+        "APP-006",
+        "APP-007",
+        "APP-008",
+        "APP-009",
+        "APP-010",
+        "APP-011",
+        "APP-012",
+        "APP-013",
+        "APP-014",
+        "APP-015",
+        "APP-016",
+        "APP-017",
+        "APP-018",
+        "APP-019",
+        "APP-020",
+        "APP-021",
+        "APP-022",
+        "APP-023",
+        "APP-024",
+        "APP-025",
+        "APP-026",
+        "APP-027",
+        "APP-028",
+        "APP-029",
+        "APP-030",
+        "APP-031",
+        "APP-032",
+        "APP-033",
+        "APP-034",
+        "APP-035",
+        "res-9eb9885efb0c5c8de7c4"
+      ]
+    },
+    "Software design, development and architecture": {
+      "file": "subjects/software-design-development-and-architecture.json",
+      "ids": [
+        "ACP-045",
+        "ACP-048",
+        "ACP-102",
+        "ACP-103",
+        "ACP-104",
+        "ACP-105",
+        "ACP-106",
+        "ACP-107",
+        "ACP-109",
+        "ACP-110",
+        "ACP-120",
+        "ACP-123",
+        "ACP-141",
+        "ACP-228",
+        "ACP-231"
+      ]
+    },
+    "Video, audio and media services": {
+      "file": "subjects/video-audio-and-media-services.json",
+      "ids": [
+        "ACP-073",
+        "ACP-075",
+        "ACP-204",
+        "ACP-208",
+        "ACP-209",
+        "ACP-210",
+        "ACP-211",
+        "ACP-212",
+        "ACP-213",
+        "APP-036",
+        "res-0730d821bfe76815bcae",
+        "res-96752b0b2648744f6b8a",
+        "res-f001c808c53a7423050b"
+      ]
+    },
+    "Visual design, illustration and branding": {
+      "file": "subjects/visual-design-illustration-and-branding.json",
+      "ids": [
+        "ACP-066",
+        "ACP-067",
+        "ACP-068",
+        "ACP-069",
+        "ACP-072",
+        "ACP-074",
+        "ACP-203",
+        "ACP-205",
+        "ACP-237"
+      ]
+    },
+    "Web interfaces, accessibility and publishing systems": {
+      "file": "subjects/web-interfaces-accessibility-and-publishing-systems.json",
+      "ids": [
+        "ACP-063",
+        "ACP-108",
+        "ACP-111",
+        "ACP-183",
+        "ACP-214",
+        "ACP-215",
+        "ACP-216"
+      ]
+    },
+    "Writing, editing, documents and publishing": {
+      "file": "subjects/writing-editing-documents-and-publishing.json",
+      "ids": [
+        "ACP-051",
+        "ACP-052",
+        "ACP-053",
+        "ACP-054",
+        "ACP-055",
+        "ACP-056",
+        "ACP-057",
+        "ACP-058",
+        "ACP-059",
+        "ACP-061",
+        "ACP-062",
+        "ACP-202",
+        "ACP-206",
+        "ACP-238",
+        "ACP-239"
+      ]
+    }
+  }
+}

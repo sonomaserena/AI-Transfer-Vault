@@ -1,0 +1,326 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides evidence-based circuit design, component selection, measurement and staged bench verification."
+    ],
+    "category": "Hardware, embedded systems and sensor data",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, review, prototype, measure, and troubleshoot electronic circuits using component evidence, worst-case calculations, interface contracts, and staged bench verification. Use for component selection, analog or digital building blocks, power and protection, sensor conditioning, schematic-to-wiring review, instrumented diagnosis, and I2C electrical integration. Do not use as a substitute for exact device documentation, ESP32 firmware operations, FPGA RTL development, named CAD-tool operation, or regulated design certification.",
+      "license": "MIT",
+      "name": "electronics",
+      "title": "Electronics"
+    },
+    "description": "Guides evidence-based circuit design, component selection, measurement and staged bench verification.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIV. Hardware, simulation & spatial systems",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review a low-voltage sensor circuit against its component datasheets.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-217",
+    "inventory_category": "Independent / Hardware, embedded systems and sensor data",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Physical tests require appropriate equipment, verified limits and authorization; not regulated design certification.",
+    "name": "Electronics",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-217",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/electronics/SKILL.md",
+      "fingerprint": "ed86c11c9439f0e5fa32bd677097cf9cc0efcd0296e98e2ab694d3ad5fd407d3",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/electronics/SKILL.md | The Skills Book v1.0 ACP-217",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/electronics/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/electronics/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides firmware development, board identification, peripherals, debugging and recovery across ESP32 frameworks."
+    ],
+    "category": "Hardware, embedded systems and sensor data",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build, configure, flash, test, debug, and recover firmware for ESP32-family boards, including ESP-Mosaico kit bring-up, ESP-IDF C/C++, Arduino/PlatformIO, MicroPython, CircuitPython, ESPHome, Zephyr, Rust, and NuttX. Use when identifying an ESP32 board, choosing a framework, wiring GPIO or peripheral buses, integrating sensors or actuators, diagnosing serial/boot/power/network failures, planning OTA and production security, or automating hardware tests and fault injection. Do not use as a substitute for the exact board schematic, SoC datasheet, or attached component datasheet.",
+      "license": "MIT",
+      "name": "esp32-development",
+      "title": "ESP32 Development"
+    },
+    "description": "Guides firmware development, board identification, peripherals, debugging and recovery across ESP32 frameworks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIV. Hardware, simulation & spatial systems",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype a permitted environmental sensor with a documented board and firmware setup.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-218",
+    "inventory_category": "Independent / Hardware, embedded systems and sensor data",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires the exact hardware, toolchain and electrical documentation; flashing needs a verified recovery path.",
+    "name": "ESP32 Development",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-218",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/esp32-development/SKILL.md",
+      "fingerprint": "87961a0539e43a5df5c801432fad5b024233270fdb51184dcb692931e42ff5bc",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/esp32-development/SKILL.md | The Skills Book v1.0 ACP-218",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/esp32-development/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/esp32-development/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs and verifies programmable hardware logic using RTL, clock/reset models, constraints and testbenches."
+    ],
+    "category": "Hardware, embedded systems and sensor data",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, review, simulate, and verify FPGA logic using explicit RTL contracts, clock and reset models, CDC analysis, timing constraints, and reproducible implementation evidence. Use for synthesizable HDL, fixed-point arithmetic, handshakes, testbenches, resource tradeoffs, timing closure, and FPGA release or bring-up planning. Do not use for ordinary MCU firmware, generic circuit design, a substitute vendor-tool manual, or unsupported claims of hardware or timing signoff.",
+      "license": "MIT",
+      "name": "fpga-development",
+      "title": "FPGA Development"
+    },
+    "description": "Designs and verifies programmable hardware logic using RTL, clock/reset models, constraints and testbenches.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIV. Hardware, simulation & spatial systems",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Specify and simulate a simple digital signal-processing block.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-219",
+    "inventory_category": "Independent / Hardware, embedded systems and sensor data",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Target-specific timing and hardware claims require appropriate vendor tools and physical evidence.",
+    "name": "FPGA Development",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-219",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/fpga-development/SKILL.md",
+      "fingerprint": "fddc6d53ad66de1fc37dab2b19e5e3c42a528035a1c3062ac7e2590cc7944e0c",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/fpga-development/SKILL.md | The Skills Book v1.0 ACP-219",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/fpga-development/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/fpga-development/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Configures and diagnoses MQTT brokers, client delivery, authentication, bridges and persistence."
+    ],
+    "category": "Hardware, embedded systems and sensor data",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Eclipse Mosquitto MQTT brokers. Use for installation, mosquitto.conf, MQTT 3.1.1 or 5 delivery, TLS and WebSocket listeners, password files and ACLs, Dynamic Security, bridges, persistence, backups, upgrades, performance tuning, and broker or client troubleshooting with mosquitto_pub and mosquitto_sub. Do not use for operating other brokers, generic IoT application architecture, or client SDK implementation without a Mosquitto behavior to investigate.",
+      "license": "MIT",
+      "name": "mosquitto",
+      "title": "Eclipse Mosquitto"
+    },
+    "description": "Configures and diagnoses MQTT brokers, client delivery, authentication, bridges and persistence.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLV. Connectivity & contextual services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Test message delivery in an authorized sensor-network prototype.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-222",
+    "inventory_category": "Independent / Hardware, embedded systems and sensor data",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible broker and authorized access; does not design generic IoT applications.",
+    "name": "Eclipse Mosquitto",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-222",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/mosquitto/SKILL.md",
+      "fingerprint": "9a162e2e1fe06cdad37932fd5512c72aa0a9dc4523cc7265a3957ca242f79614",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/mosquitto/SKILL.md | The Skills Book v1.0 ACP-222",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/mosquitto/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/mosquitto/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports MeshCore LoRa network roles, firmware compatibility, packet observation and monitoring."
+    ],
+    "category": "Hardware, embedded systems and sensor data",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Set up, operate, troubleshoot, and develop for MeshCore LoRa networks. Covers Companion, Repeater, Room Server and sensor firmware, on-air and host protocols, release compatibility, KeyMind Cascade repeater firmware and LoRa OTA, openHop Repeater host software and Modem firmware, meshcore-packet-capture, MQTT observers, and CoreScope. Do not use for Meshtastic, generic LoRa or electronics work, or unrelated MQTT administration.",
+      "license": "MIT",
+      "name": "meshcore",
+      "title": "MeshCore"
+    },
+    "description": "Supports MeshCore LoRa network roles, firmware compatibility, packet observation and monitoring.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLV. Connectivity & contextual services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Inventory an authorized experimental radio mesh before proposing maintenance.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-223",
+    "inventory_category": "Independent / Hardware, embedded systems and sensor data",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Hardware and firmware are required for live tests; transmissions, captures and changes need authorization and applicable regulatory compliance.",
+    "name": "MeshCore",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-223",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/meshcore/SKILL.md",
+      "fingerprint": "bb221f8a7e05707e3ecbe6aecc0637714244f6ccb785e0dc91dafbf818599c43",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/meshcore/SKILL.md | The Skills Book v1.0 ACP-223",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/meshcore/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/meshcore/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Queries WeatherFlow station observations, forecasts and local hub datagrams."
+    ],
+    "category": "Hardware, embedded systems and sensor data",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Query hyper-local weather from a WeatherFlow Tempest station over its REST API and the hub's local UDP broadcast: current conditions, forecast, historical observations, and real-time decoded datagrams (obs_st, rapid_wind, evt_precip, evt_strike, hub_status). Use when the user asks about weather, temperature, rain, wind, humidity, or forecast data from their own Tempest/WeatherFlow station, or wants to parse the hub's UDP port 50222 broadcast. Do not use this skill for generic or city forecasts without a Tempest station (public weather services serve those), for Shakespeare's play The Tempest o",
+      "license": "MIT",
+      "name": "tempest",
+      "title": "tempest — Hyper-local weather from your Tempest station"
+    },
+    "description": "Queries WeatherFlow station observations, forecasts and local hub datagrams.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLV. Connectivity & contextual services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Inspect data from an authorized weather station for a local environmental log.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-225",
+    "inventory_category": "Independent / Hardware, embedded systems and sensor data",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a station and token for REST or local network access for UDP; not a generic city forecast tool.",
+    "name": "Tempest",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-225",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tempest/SKILL.md",
+      "fingerprint": "b37840bdebc84fe2c50325c62d527c48160f5f8eb9845e87cdec243da4c9ebdc",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tempest/SKILL.md | The Skills Book v1.0 ACP-225",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tempest/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tempest/SKILL.md"
+    },
+    "tested": false
+  }
+]

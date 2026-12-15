@@ -1,0 +1,836 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Maps outcomes to capabilities, value streams, applications, information and transition choices."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and evolve enterprise architectures by connecting business capabilities, value streams, applications, information, technology, operating models, and transition choices. Use when mapping an enterprise portfolio, comparing current and target states, sequencing transition architectures, or defining federated architecture decision rights and stakeholder communication. Do not use for system or solution design, API or data-platform design, organizational or talent design, product roadmaps, technology adoption, or corporate strategy; route those to the named specialist skills.",
+      "license": "MIT",
+      "name": "enterprise-architecture",
+      "title": "Enterprise Architecture"
+    },
+    "description": "Maps outcomes to capabilities, value streams, applications, information and transition choices.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IX. Knowledge & workflow design",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Map responsibilities and dependencies across a portfolio of creative tools.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-045",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Portfolio-level methodology, distinct from individual system design.",
+    "name": "Enterprise Architecture",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-045",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/enterprise-architecture/SKILL.md",
+      "fingerprint": "fe1e594d3eed4f4c0c1682908b9e3c853033b093c18bd292b69a398d975c5172",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/enterprise-architecture/SKILL.md | The Skills Book v1.0 ACP-045",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/enterprise-architecture/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/enterprise-architecture/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides CLI and terminal interface design for predictable, machine-friendly agent interaction."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "10 rules for building agent-friendly terminal UIs and CLIs. Use whenever designing, building, refactoring, or reviewing a command-line tool, terminal UI, TUI, REPL, shell utility, or MCP wrapper that will be invoked by AI agents (in addition to humans). Triggers on requests involving CLI design, command flags, exit codes, output formatting, prompts, JSON output, help text, async jobs, or making a tool \"agent-friendly\".",
+      "license": "Complete terms in LICENSE.md",
+      "name": "agent-friendly-tui",
+      "title": "Agent-Friendly Terminal UIs — 10 Rules"
+    },
+    "description": "Guides CLI and terminal interface design for predictable, machine-friendly agent interaction.",
+    "direct_boundary_references": [],
+    "editorial_theme": "X. Lifecycle, tools & comparative evaluation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review a command-line tool for noninteractive operation and clear output.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-048",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Destructive operations still require appropriate authorization.",
+    "name": "Agent-Friendly Terminal UIs",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-048",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/agent-friendly-tui/SKILL.md",
+      "fingerprint": "95e748c93292c78c898f261899def9467036d4ed0f2ba3ab3239d2438d9c8b35",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/agent-friendly-tui/SKILL.md | The Skills Book v1.0 ACP-048",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/agent-friendly-tui/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/agent-friendly-tui/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs system boundaries, architecture trade-offs, distributed behavior and verifiable fitness criteria."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and review software architectures from business drivers through system boundaries, tradeoffs, runtime behavior, evolution, and architecture practice. Use when choosing a greenfield or target architecture, comparing modular-monolith and service shapes, designing distributed consistency, replication, partitioning, coordination, ordering, transaction isolation, or failure behavior, defining architecture fitness evidence, or facilitating a consequential architecture review. Do not use for reverse engineering, API contract semantics, data-platform design, implementation, infrastructure opera",
+      "license": "MIT",
+      "name": "software-architecture",
+      "title": "Software Architecture"
+    },
+    "description": "Designs system boundaries, architecture trade-offs, distributed behavior and verifiable fitness criteria.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXI. Software architecture & decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare a modular monolith with separate services for a game backend.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-102",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Does not implement subsystems or reverse-engineer existing systems.",
+    "name": "Software Architecture",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-080",
+      "ACP-103",
+      "ACP-105",
+      "ACP-121",
+      "ACP-122",
+      "ACP-250",
+      "ACP-251",
+      "ACP-256"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-16",
+      "cross_reference-06"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-102",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/software-architecture/SKILL.md",
+      "fingerprint": "edac1c761d6200e279f1fd00c10954aa88d3e9d1c4ed1cc4c8ec84c945437fa7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture/SKILL.md | The Skills Book v1.0 ACP-102",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/software-architecture/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Records consequential architectural decisions, alternatives, consequences and evidence in durable decision records."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Write, review, and maintain architecture decision records with clear context, alternatives, consequences, confirmation links, and lifecycle governance. Use when a consequential technical decision or its enforceable architectural constraint must remain understandable. Do not use for system-wide evolutionary architecture design, general observability, or operating a named test or CI tool.",
+      "license": "MIT",
+      "name": "adr-authoring",
+      "title": "ADR Authoring"
+    },
+    "description": "Records consequential architectural decisions, alternatives, consequences and evidence in durable decision records.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXI. Software architecture & decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Document why a project adopts a particular storage architecture.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-103",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Preserve local numbering and governance; not a substitute for architecture design.",
+    "name": "ADR Authoring",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-080",
+      "ACP-102",
+      "ACP-105"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-06"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-103",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/adr-authoring/SKILL.md",
+      "fingerprint": "b440fd4e89fca32d71044b1587fb9a6f8dd33c1afb3043cbb61737858814bb2e",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/adr-authoring/SKILL.md | The Skills Book v1.0 ACP-103",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/adr-authoring/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/adr-authoring/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs consumer-facing API and event contracts, compatibility, failure behavior, ownership and lifecycle."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, govern, document, review, and evolve consumer-facing APIs and event interfaces. Use when choosing REST/HTTP, GraphQL, RPC, events, webhooks, or streaming; writing OpenAPI or AsyncAPI contracts; assessing an API landscape, ownership, duplication, lifecycle, discoverability, retirement, gateways, service meshes, north-south or east-west traffic, routing, policy, observability, or failure boundaries; defining schemas, pagination, mutations, errors, idempotency, or compatibility; or planning versioning, deprecation, and migration. Do not use for product discovery, platform operations, full",
+      "license": "MIT",
+      "name": "api-design-and-evolution",
+      "title": "API Design And Evolution"
+    },
+    "description": "Designs consumer-facing API and event contracts, compatibility, failure behavior, ownership and lifecycle.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXI. Software architecture & decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Specify an idempotent asset-upload API with clear versioning.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-104",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design",
+      "engineering"
+    ],
+    "limitations": "Does not own implementation, security audits or platform operations.",
+    "name": "API Design & Evolution",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-104",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md",
+      "fingerprint": "abf04c2c090e9a9022ebbded9f40249f85bde1eae2582300d12f51fdbe2076b4",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md | The Skills Book v1.0 ACP-104",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/api-design-and-evolution/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Communicates architecture at context, container, component and code levels using C4 views."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create and review C4 software-architecture diagrams using Mermaid or Structurizr. Use when teams need a communication-ready system context, container, component, or code-level view, including audience, narrative, hierarchy, labels, legends, accessibility, and uncertainty. Do not use for Mermaid syntax/rendering work without C4 modeling, architecture decisions, or full accessibility conformance reviews.",
+      "license": "MIT",
+      "name": "c4-diagramming",
+      "title": "C4 Diagramming"
+    },
+    "description": "Communicates architecture at context, container, component and code levels using C4 views.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXI. Software architecture & decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Map a game client, API, database and asset service for collaborators.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-105",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Rendering requires suitable Mermaid or Structurizr tooling; diagrams do not settle design decisions.",
+    "name": "C4 Diagramming",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-080",
+      "ACP-102",
+      "ACP-103"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-06"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-105",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/c4-diagramming/SKILL.md",
+      "fingerprint": "a29bf08ccf98c13dbfb91e9c63e079f670827d2b19fbe758ba9e090eff01d20a",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/c4-diagramming/SKILL.md | The Skills Book v1.0 ACP-105",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/c4-diagramming/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/c4-diagramming/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Applies coding and design principles distilled from 14 software-engineering books, as reported by the source."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Apply distilled coding principles from 14 classic software books to code review, refactoring, design, and implementation decisions. Do not use for language- or framework-specific tutorials, tool manuals, or tasks already governed by a project's established conventions.",
+      "license": "MIT",
+      "name": "programming-principles",
+      "title": "Programming Principles (14 Books)"
+    },
+    "description": "Applies coding and design principles distilled from 14 software-engineering books, as reported by the source.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXI. Software architecture & decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review a refactor for readability, coupling and maintainability.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-106",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Respect established project conventions; not a language-specific tutorial.",
+    "name": "Programming Principles",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-106",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/programming-principles/SKILL.md",
+      "fingerprint": "2e4fc1e82935ca58f3597b25354e1ec6ada24ff9c869a3b8bc248b11b816652f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/programming-principles/SKILL.md | The Skills Book v1.0 ACP-106",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/programming-principles/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/programming-principles/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides server implementation, service integrations, database access, transaction boundaries and message delivery."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and implement backend services and APIs — REST, gRPC, GraphQL, event-driven handlers, transaction boundaries, outbox/inbox delivery, migration coexistence, database access, integration, error handling, and service-level testing. Use for application/domain/infrastructure implementation decisions. Language and framework agnostic. Do not use for frontend, data engineering, platform provisioning, API contract ownership, service decomposition strategy, or cross-system migration planning.",
+      "license": "MIT",
+      "name": "backend-engineering",
+      "title": "Backend Engineering Methodology"
+    },
+    "description": "Guides server implementation, service integrations, database access, transaction boundaries and message delivery.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXII. Application engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Implement a reliable save-state endpoint with duplicate handling.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-107",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "API contracts, architecture and cross-system migration decisions belong to other skills.",
+    "name": "Backend Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-107",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/backend-engineering/SKILL.md",
+      "fingerprint": "4ca72d7d3ab116dc7fff76982a40be2c91b0ee172efc88f5d07dcf0ea8c1ce61",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/backend-engineering/SKILL.md | The Skills Book v1.0 ACP-107",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/backend-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/backend-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Covers iOS and Android scaffolding, signing, testing, app lifecycle, offline sync and store delivery."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build, test, sign, and ship mobile apps across iOS, Android, Flutter, and React Native — project scaffolding, builds and code signing, device and emulator testing, store submission (App Store and Play Store), app lifecycle and backgrounding, offline and sync, and mobile-specific testing. Use when the task involves creating, building, testing, or shipping a mobile app for iOS or Android, or reasoning about mobile behavior such as background execution, push notifications, offline storage, and data sync. Do not use for web frontend work (that is frontend-engineering), backend services and APIs (t",
+      "license": "MIT",
+      "name": "mobile-development",
+      "title": "Mobile Development"
+    },
+    "description": "Covers iOS and Android scaffolding, signing, testing, app lifecycle, offline sync and store delivery.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXII. Application engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan device testing for a mobile game release.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-109",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires the relevant platform toolchain and authorized store access for submission.",
+    "name": "Mobile Development",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-109",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/mobile-development/SKILL.md",
+      "fingerprint": "9b1e37ae9025b3ad623fe7b9dc8b956b0c4c993aa90ef5fece988229f9228835",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/mobile-development/SKILL.md | The Skills Book v1.0 ACP-109",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/mobile-development/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/mobile-development/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs reliable agent-facing command-line tools with stable help, structured output, idempotence and dry-run previews."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build or refactor agent-facing CLI tools with non-interactive commands, stable --help and --json contracts, idempotent operations, and --dry-run previews. Use for CLI design, agent-friction refactors, output/exit-code debugging, or automation safety. Do not use for GUI/TUI design, conversational tools, MCP server design, or general API architecture; use api-design-and-evolution for the latter.",
+      "license": "MIT",
+      "name": "cli-builder",
+      "title": "CLI Builder"
+    },
+    "description": "Designs reliable agent-facing command-line tools with stable help, structured output, idempotence and dry-run previews.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXII. Application engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Give a catalog validator consistent JSON output and exit codes.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-110",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires suitable CLI tools for implementation; not general MCP or graphical interface design.",
+    "name": "CLI Builder",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-110",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+      "fingerprint": "940fbfc535664f6cc34807d5f15b4d4646107af82dfa5c7d48580a973f9051f5",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md | The Skills Book v1.0 ACP-110",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/cli-builder/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Improves user-relevant speed through baselines, profiling, controlled experiments and field verification."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Optimize software performance through user-journey baselines, profiling, representative benchmarks, controlled experiments, and field verification. Use when asked to make an application, service, workflow, or hot path faster or more efficient, or to build the measurement loop first. Do not use for a reliability incident, capacity forecast, generic product A/B test, or operating a named telemetry or load-testing tool without an optimization objective.",
+      "license": "MIT",
+      "name": "performance-optimization",
+      "title": "Performance optimization"
+    },
+    "description": "Improves user-relevant speed through baselines, profiling, controlled experiments and field verification.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIV. Quality, security & performance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Measure and reduce a slow asset-loading path.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-120",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "A faster microbenchmark alone does not demonstrate user benefit.",
+    "name": "Performance Optimization",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-108",
+      "ACP-111",
+      "ACP-118",
+      "ACP-151",
+      "ACP-215"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-17"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-120",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md",
+      "fingerprint": "7fc07feb2c776c553d5ab4ab0a2d6be34afa8cfee8c54bd59a9a821bf69500c2",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md | The Skills Book v1.0 ACP-120",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/performance-optimization/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Plans safe system transitions using compatibility windows, dual-running, reconciliation, cutover and recovery."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan and execute safe cross-system migrations, including service extraction from monoliths. Use when moving data, schemas, interfaces, infrastructure, or service ownership through compatibility windows, dual-running, reconciliation, cutover, recovery, or deprecation. Do not use for deciding whether decomposition is justified, designing a target architecture, or implementing one named technology; route those to the relevant architecture or specialist skill.",
+      "license": "MIT",
+      "name": "migration-engineering",
+      "title": "Migration Engineering"
+    },
+    "description": "Plans safe system transitions using compatibility windows, dual-running, reconciliation, cutover and recovery.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXV. Platform, privacy & delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Move an existing skill catalog to a new schema without losing identities.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-123",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Target architecture and whether migration is justified must be decided separately.",
+    "name": "Migration Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-123",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/migration-engineering/SKILL.md",
+      "fingerprint": "691090ec0710646790cf57d381bc97a433cf22baef717d9312ceb6b0f4d65165",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/migration-engineering/SKILL.md | The Skills Book v1.0 ACP-123",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/migration-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/migration-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Connects tenancy, subscriptions, isolation, entitlements, metering and service lifecycle in system design."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and review end-to-end multi-tenant SaaS architectures: tenant and subscription semantics, control and application planes, pooled or isolated tenancy, onboarding, entitlements, metering, billing handoffs, lifecycle, partitioning, and tenant-aware operations. Use when a subscription product needs a coherent tenant model and architecture decision across these seams. Do not use for threat modeling or isolation controls, API contract semantics, data-platform design, backend implementation, migration execution, privacy compliance artifacts, capacity evidence, financial modeling, or infrastruc",
+      "license": "MIT",
+      "name": "multi-tenant-saas-architecture",
+      "title": "Multi-Tenant SaaS Architecture"
+    },
+    "description": "Connects tenancy, subscriptions, isolation, entitlements, metering and service lifecycle in system design.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVIII. Infrastructure & service platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design tenant boundaries for a shared creative workspace.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-141",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Does not implement isolation controls, billing or capacity evidence.",
+    "name": "Multi-Tenant SaaS Architecture",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-141",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/multi-tenant-saas-architecture/SKILL.md",
+      "fingerprint": "bd71d195e9929ec1712182cbabaff20962a27f39012e4bf0d17ca4d968ffc19e",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/multi-tenant-saas-architecture/SKILL.md | The Skills Book v1.0 ACP-141",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/multi-tenant-saas-architecture/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/multi-tenant-saas-architecture/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Verifies completed work and guides integration choices and safe workspace cleanup."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+      "name": "finishing-a-development-branch",
+      "title": "Finishing a Development Branch"
+    },
+    "description": "Verifies completed work and guides integration choices and safe workspace cleanup.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVI. Development review & workspaces",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review passing tests and choose whether to merge or retain an isolated feature branch.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-228",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires actual repository state and user authority for integration; preserves uncommitted files absent specific permission.",
+    "name": "Finishing a Development Branch",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-228",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/finishing-a-development-branch/SKILL.md",
+      "fingerprint": "a4457c3e115bd52d97255aa0da9e2e4d662b82b14fe948167078ad4ae07fad9b",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/finishing-a-development-branch/SKILL.md | The Skills Book v1.0 ACP-228",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/finishing-a-development-branch/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/finishing-a-development-branch/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Identifies or creates isolated development workspaces using native tools or Git worktrees."
+    ],
+    "category": "Software design, development and architecture",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+      "name": "using-git-worktrees",
+      "title": "Using Git Worktrees"
+    },
+    "description": "Identifies or creates isolated development workspaces using native tools or Git worktrees.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVI. Development review & workspaces",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Keep a proposed patch separate from an active working branch.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-231",
+    "inventory_category": "Independent / Software design, development and architecture",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires Git or native isolation tools; do not overwrite existing work or assume branch cleanup is authorized.",
+    "name": "Using Git Worktrees",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-038",
+      "ACP-117",
+      "ACP-119",
+      "ACP-126",
+      "ACP-149"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-12"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-231",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md",
+      "fingerprint": "9e217cf08d80fa8d7e85a8e12d287166ce67c5fa9df9891edf749d2cecd371c6",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md | The Skills Book v1.0 ACP-231",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-git-worktrees/SKILL.md"
+    },
+    "tested": false
+  }
+]

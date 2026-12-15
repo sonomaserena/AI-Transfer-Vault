@@ -1,0 +1,283 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines AI risk tiers, decision rights, lifecycle gates and controls over tool authority and autonomy."
+    ],
+    "category": "Security, privacy and AI governance",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and operate AI governance: principles, decision rights, risk tiers, lifecycle gates, fairness, transparency, privacy, security, compliance mapping, maturity and board reporting across SaaS, API, self-hosted and agentic systems. Use to admit, update or retire Agent Skills, MCP servers and A2A capabilities; approve an agent for production actions; or decide earned-autonomy promotion, reduction or revocation. Cover GxP, ALCOA+, data integrity, electronic records, assurance and QMS interfaces for life sciences. Do not use for legal interpretation (legal-strategy), data-platform mechanics (d",
+      "license": "MIT",
+      "name": "ai-governance",
+      "title": "AI Governance"
+    },
+    "description": "Defines AI risk tiers, decision rights, lifecycle gates and controls over tool authority and autonomy.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VI. Agent architecture & governance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Set criteria for admitting, updating or retiring a plugin.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-027",
+    "inventory_category": "Independent / Security, privacy and AI governance",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Governance guidance does not establish legal compliance or execute runtime changes.",
+    "name": "AI Governance",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-027",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/ai-governance/SKILL.md",
+      "fingerprint": "3f586fdc3331f6ff549485cfa2c9c70260242fde0823f1068299087af5e269d8",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/ai-governance/SKILL.md | The Skills Book v1.0 ACP-027",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ai-governance/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/ai-governance/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds preventive security into requirements, threat models, authorization, secrets and dependency decisions."
+    ],
+    "category": "Security, privacy and AI governance",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use when designing or implementing software securely: define security requirements, threat-model a feature, choose secure defaults, design authentication and authorization, handle untrusted data and secrets, evaluate dependencies, design multi-tenant trust boundaries, or review security-sensitive changes. Use for prevention during requirements, design, implementation, and review; not for post-build security assessments or scanning an existing codebase.",
+      "license": "MIT",
+      "name": "secure-software-engineering",
+      "title": "Secure Software Engineering"
+    },
+    "description": "Builds preventive security into requirements, threat models, authorization, secrets and dependency decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIV. Quality, security & performance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design safe access boundaries for a private creative workspace.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-121",
+    "inventory_category": "Independent / Security, privacy and AI governance",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Not a vulnerability scanner or a certification that a release is secure.",
+    "name": "Secure Software Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-102",
+      "ACP-122",
+      "ACP-250",
+      "ACP-251",
+      "ACP-256"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-16"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-121",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/secure-software-engineering/SKILL.md",
+      "fingerprint": "ee5ea54cffddef204282590681787abed1e2a6af399b2fc010faf81990c023d6",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/secure-software-engineering/SKILL.md | The Skills Book v1.0 ACP-121",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/secure-software-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/secure-software-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Translates privacy requirements into observable data flows, retention, deletion, consent and verification artifacts."
+    ],
+    "category": "Security, privacy and AI governance",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Translate privacy principles and legal requirements into data-flow, lifecycle, acceptance, and verification artifacts. Map data classification, purpose, processing, access, retention, deletion, residency, and consent; define verifiable privacy acceptance criteria; and produce data-lifecycle records, retention/deletion verification plans, and privacy change reviews. Use when engineering privacy into a system, feature, or data flow — not for legal advice, jurisdiction-specific regulatory interpretation, or replacing security engineering or incident response.",
+      "license": "MIT",
+      "name": "privacy-engineering",
+      "title": "Privacy Engineering"
+    },
+    "description": "Translates privacy requirements into observable data flows, retention, deletion, consent and verification artifacts.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXV. Platform, privacy & delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Specify retention and deletion checks for private project data.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-122",
+    "inventory_category": "Independent / Security, privacy and AI governance",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Not legal advice or a replacement for security engineering.",
+    "name": "Privacy Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-102",
+      "ACP-121",
+      "ACP-250",
+      "ACP-251",
+      "ACP-256"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-16"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-122",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/privacy-engineering/SKILL.md",
+      "fingerprint": "1a3fe775ab16718713fcb58497185d2f78b53882be3754320f95c8f43489501d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/privacy-engineering/SKILL.md | The Skills Book v1.0 ACP-122",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/privacy-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/privacy-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures authorized defensive reviews of software, dependencies, architecture and operational controls."
+    ],
+    "category": "Security, privacy and AI governance",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan authorized security reviews with threat modeling, architecture and dependency audits, and vulnerability classification. Use for scoped defensive security assessment. Do not use for offensive operations, unauthorized testing, or security control implementation.",
+      "license": "MIT",
+      "name": "security-audit-methodology",
+      "title": "Security Audit Methodology"
+    },
+    "description": "Structures authorized defensive reviews of software, dependencies, architecture and operational controls.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVII. Operational diagnostics & technology selection",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess a private workspace's access controls within an approved scope.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-134",
+    "inventory_category": "Independent / Security, privacy and AI governance",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires explicit authorization; cannot certify compliance or replace qualified security review.",
+    "name": "Security Audit Methodology",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-134",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/security-audit-methodology/SKILL.md",
+      "fingerprint": "f0273b41563f953b1d4d14e33128a0bc4533326f03698a098895765cf0341b41",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/security-audit-methodology/SKILL.md | The Skills Book v1.0 ACP-134",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/security-audit-methodology/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/security-audit-methodology/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides defensive configuration of detection, alerts and remediation components."
+    ],
+    "category": "Security, privacy and AI governance",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Deploy, configure, and operate CrowdSec Security Engine, cscli, remediation components, acquisition pipelines, and AppSec WAF. Use for Linux or Docker installation, detection-to-blocking design, incident review, and safe changes. Do not use for generic firewall, Kubernetes, or reverse-proxy design; route those to the named platform skill and use this skill for CrowdSec integration.",
+      "license": "MIT",
+      "name": "crowdsec",
+      "title": "CrowdSec"
+    },
+    "description": "Guides defensive configuration of detection, alerts and remediation components.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIX. Everyday systems & network services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Check whether an authorized server’s detection and blocking components are functioning together.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-244",
+    "inventory_category": "Independent / Security, privacy and AI governance",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires permitted access and installed tools; detection alone does not establish traffic protection.",
+    "name": "CrowdSec",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-244",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/crowdsec/SKILL.md",
+      "fingerprint": "c3f16b9b4479ec10a10a05da7054193bbffe8efed3ec3c57a44836b4dd7cb5cb",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/crowdsec/SKILL.md | The Skills Book v1.0 ACP-244",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/crowdsec/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/crowdsec/SKILL.md"
+    },
+    "tested": false
+  }
+]

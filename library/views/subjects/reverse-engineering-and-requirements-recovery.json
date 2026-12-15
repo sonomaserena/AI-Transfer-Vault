@@ -1,0 +1,364 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Investigates unfamiliar systems by separating observations, hypotheses, tests and verified conclusions."
+    ],
+    "category": "Reverse engineering and requirements recovery",
+    "classification": "Candidate",
+    "collection": "Emil Uzelac",
+    "collection_id": "universal",
+    "declared_metadata": {
+      "description": "Systematically investigate how an unfamiliar software program, file format, electronic device, protocol, product, or process works. Use for reverse engineering, black-box analysis, architecture reconstruction, behavior mapping, controlled experiments, and any \"how does this work\", \"what does this file or program do\", \"figure out this format\", or \"why does it produce this output\" request. Separates observations from hypotheses and verified conclusions.",
+      "license": "MIT",
+      "name": "reverse-engineering",
+      "title": "Reverse Engineering: Observe → Model → Test → Explain"
+    },
+    "description": "Investigates unfamiliar systems by separating observations, hypotheses, tests and verified conclusions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IV. Knowledge & evidence",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Reconstruct the behavior of an owned tool from input-output examples.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-019",
+    "inventory_category": "Independent / Reverse engineering and requirements recovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "engineering"
+    ],
+    "limitations": "Respect authorization and distinguish inferred from verified behavior.",
+    "name": "Universal Reverse Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-019",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+      "fingerprint": "5f0f7ecd36e15d57467bcc029425daeae78387191a9965c7f7affad63b1d617b",
+      "inventory_evidence": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md | The Skills Book v1.0 ACP-019",
+      "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Recovers business intent, functional flows and traceable acceptance criteria from existing codebases."
+    ],
+    "category": "Reverse engineering and requirements recovery",
+    "classification": "Candidate",
+    "collection": "Karthicktvmurugan",
+    "collection_id": "requirements",
+    "declared_metadata": {
+      "description": "Analyse one or more codebases and progressively reverse-engineer business-facing artefacts — from discovery through to traceable acceptance criteria. Supports new team onboarding, legacy modernisation, test strategy development, team handovers, and feature impact assessment where documentation does not exist.",
+      "license": "MIT",
+      "name": "reverse-requirements-engineering",
+      "title": "Reverse Requirements Engineering Skill"
+    },
+    "description": "Recovers business intent, functional flows and traceable acceptance criteria from existing codebases.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IV. Knowledge & evidence",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Recover a missing feature specification from an owned repository.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-020",
+    "inventory_category": "Independent / Reverse engineering and requirements recovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "engineering"
+    ],
+    "limitations": "Uses iterative human review; inferred product intent requires confirmation.",
+    "name": "Reverse Requirements Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-020",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md",
+      "fingerprint": "63f28fd3cec4831c9eee4549f888ba74ced4f346f7b82a722532545a53420021",
+      "inventory_evidence": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md | The Skills Book v1.0 ACP-020",
+      "path": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Recovers a reconstruction-grade specification from an existing codebase and available behavior evidence."
+    ],
+    "category": "Reverse engineering and requirements recovery",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "Reverse-engineer an existing codebase into an extremely detailed SPEC.md that is sufficient for another agent to rebuild a closely matching working application. Use when the user asks to generate a full spec, PRD, architecture blueprint, implementation plan, acceptance criteria, edge cases, design/writing style guide, or a reconstruction-ready technical specification from existing code.",
+      "license": "Complete terms in LICENSE.md",
+      "name": "reverse-spec",
+      "title": "Reverse Spec"
+    },
+    "description": "Recovers a reconstruction-grade specification from an existing codebase and available behavior evidence.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VIII. Execution & specification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Document an owned application so another developer can rebuild it.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-039",
+    "inventory_category": "Independent / Reverse engineering and requirements recovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Unknown behavior remains explicitly unknown; respect source rights.",
+    "name": "Reverse Spec",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-039",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "fingerprint": "4fc2a7a77932f21e19ec9ac97052e246182559d600c3c0b5b5815814d7ee72f4",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md | The Skills Book v1.0 ACP-039",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Reconstructs existing software architecture, data flows, features and implicit contracts from evidence."
+    ],
+    "category": "Reverse engineering and requirements recovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill to reverse-engineer an existing software system, map its architecture, data flow, privacy posture, coupling, quality characteristics, and feature surface, then produce an evidence-grounded clean-room design document, PRD, or migration plan under new constraints. Use for codebase archaeology, implicit contract extraction, architecture health assessment, or decomposition-readiness analysis. Do not use for greenfield architecture design, direct code review, bug hunting, security auditing, or implementation of API, data, platform, or migration changes; route those to the relevant ne",
+      "license": "MIT",
+      "name": "software-architecture-analysis",
+      "title": "Software Architecture Analysis — Codebase Reverse Engineering to Design Document"
+    },
+    "description": "Reconstructs existing software architecture, data flows, features and implicit contracts from evidence.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVI. Evidence & analytical methods",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Study an authorized tool and produce a clean-room redesign brief.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-080",
+    "inventory_category": "Independent / Reverse engineering and requirements recovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Requires repository and appropriate runtime access; does not substitute for security auditing.",
+    "name": "Software Architecture Analysis",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-102",
+      "ACP-103",
+      "ACP-105"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-06"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-080",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+      "fingerprint": "b1518f3a81e156e0f4905273ae244c865c562bf9220ad58be75d67ebab1196c5",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md | The Skills Book v1.0 ACP-080",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Plans static binary inspection and structures findings for authorized reverse-engineering work."
+    ],
+    "category": "Reverse engineering and requirements recovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan static inspection of unknown binary files with a deterministic CLI whose Ghidra operations are currently unimplemented and fail closed. Use when you need to inspect a PE, ELF, or Mach-O file — triage suspicious binaries, map imported APIs, decompile functions, trace call paths, or produce structured evidence reports. Do not use for runtime analysis (debugging, dynamic tracing, sandbox execution), for modifying or patching binaries, or for binaries you already know everything about. The skill owns planning, hypothesis formation, and evidence synthesis; the CLI owns all deterministic operat",
+      "license": "MIT",
+      "name": "binary-analysis",
+      "title": "Binary Analysis — Agent Skill"
+    },
+    "description": "Plans static binary inspection and structures findings for authorized reverse-engineering work.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVII. Delivery orchestration & specialist engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare an evidence plan for examining a permitted executable’s imported libraries.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-235",
+    "inventory_category": "Independent / Reverse engineering and requirements recovery",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "The bundled Ghidra operations are explicitly unimplemented and fail closed; not a working analysis engine or dynamic execution tool.",
+    "name": "Binary Analysis",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-235",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/binary-analysis/SKILL.md",
+      "fingerprint": "ff781fc3a49f420e9e3bb3b36c1a68de36598003a8a7e785239cd203c2008a22",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/binary-analysis/SKILL.md | The Skills Book v1.0 ACP-235",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/binary-analysis/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/binary-analysis/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides feasibility research and authorized investigation of camera firmware and interoperability."
+    ],
+    "category": "Reverse engineering and requirements recovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Investigate, reverse-engineer, develop, and validate digital-camera modifications and interoperability, including custom firmware, hidden settings, camera control protocols, feature unlocks, and model-specific recovery. Use for feasibility research, offline analysis, controlled experiments, and explicitly authorized installation on photographic, cinema, and action cameras across manufacturers, especially Fujifilm X and Ricoh GR. Do not use for ordinary photography advice, routine vendor firmware updates, media editing, or unauthorized camera access.",
+      "license": "MIT",
+      "name": "camera-hacking",
+      "title": "Camera Hacking"
+    },
+    "description": "Guides feasibility research and authorized investigation of camera firmware and interoperability.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVII. Delivery orchestration & specialist engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Evaluate whether a camera supports a documented remote-control interface.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-236",
+    "inventory_category": "Independent / Reverse engineering and requirements recovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires exact device evidence, permissions, tools and recovery planning; no unauthorized device access.",
+    "name": "Camera Hacking",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-236",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/camera-hacking/SKILL.md",
+      "fingerprint": "5ab06afd442c3ed4635297780e825666a4e07ffce3ea8f561f578f342355f126",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/camera-hacking/SKILL.md | The Skills Book v1.0 ACP-236",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/camera-hacking/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/camera-hacking/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "reverse engineering discovery",
+      "source acquisition",
+      "methodology selection"
+    ],
+    "category": "Reverse engineering and requirements recovery",
+    "declared_metadata": {},
+    "description": "Indexes seven priority repositories and the terms or status of their acquisitions, with references to local snapshots.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Select relevant architecture recovery and requirements methods before reviewing an existing application.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Reference index",
+    "id": "res-5baee59445c2e1ede131",
+    "limitations": "One source was index-only because a repository-wide license was not identified; snapshot code and instructions are not installed or approved.",
+    "name": "Reverse Engineering source directory",
+    "related_ids": [
+      "ACP-019",
+      "ACP-020",
+      "ACP-039",
+      "ACP-080"
+    ],
+    "requirements": "Read access to directory and acquisition manifest; upstream access for index-only resources.",
+    "source": {
+      "fingerprint": "caff29d5ec468c897e1393c01a971bfb851273da639f62d66754ad7838fac4fa",
+      "inventory_evidence": "reverse-engineering/README.md",
+      "path": "reverse-engineering/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/README.md"
+    },
+    "tested": false
+  }
+]

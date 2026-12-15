@@ -1,0 +1,527 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures strategic direction, industry analysis, growth options and portfolio choices around evidence and trade-offs."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Structure organizational strategy work: strategic direction, competitive and industry analysis, growth options, capital allocation, acquisitions, and portfolio choices. Use when framing consequential choices about where to compete, how to pursue an opportunity, or how to compare strategic options. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "strategy-frameworks",
+      "title": "Strategy Frameworks"
+    },
+    "description": "Structures strategic direction, industry analysis, growth options and portfolio choices around evidence and trade-offs.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVII. Strategy & founder decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare possible directions for an independent creative studio.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-082",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Select frameworks for the decision; they do not automatically determine strategy.",
+    "name": "Strategy Frameworks",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-082",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/strategy-frameworks/SKILL.md",
+      "fingerprint": "bc9ffb88a2556b10adea9f7f7ada75087eb4e33dd18250b0ba033b0b4d84fa99",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/strategy-frameworks/SKILL.md | The Skills Book v1.0 ACP-082",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/strategy-frameworks/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/strategy-frameworks/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports executive attention, decision briefs, information triage, operating rhythms and institutional memory."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Prepare accountable executive decisions, decision support, briefings, information triage, calendar choices, and institutional memory. Use for chief of staff or CoS, executive operations, founder operations, operating rhythm, strategic attention, executive office, board materials, organizational sensing, team health, leadership transitions, gatekeeping, decision memos, executive briefing, strategic time, attention allocation, calendar triage, or meeting audits for a solo operator or organization. Do not use for generic personal assistance, employee surveillance, inferred commitments, automatic ",
+      "license": "MIT",
+      "name": "chief-of-staff-methodology",
+      "title": "Chief of Staff Methodology"
+    },
+    "description": "Supports executive attention, decision briefs, information triage, operating rhythms and institutional memory.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVII. Strategy & founder decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare a weekly decision brief across several ongoing projects.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-083",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Does not infer commitments or automatically mutate tasks or calendars.",
+    "name": "Chief of Staff Methodology",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-011",
+      "ACP-012",
+      "ACP-187",
+      "ACP-240"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-083",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/chief-of-staff-methodology/SKILL.md",
+      "fingerprint": "fdccfb4e6e63b7fb8ee0eb50c34262314b08be08257e0638aa6c50ebcd43dd8c",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/chief-of-staff-methodology/SKILL.md | The Skills Book v1.0 ACP-083",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/chief-of-staff-methodology/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/chief-of-staff-methodology/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Evaluates a solo founder’s offer against customer evidence, available cash, time, distribution and delivery capacity."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill when a solopreneur or solo startup founder needs to choose, validate, or operate a business within one person's cash, time, and support capacity, including bootstrapped services, products, and AI-assisted businesses. Translate customer evidence into a bounded offer and a sustainable operating decision. Do not use for an isolated customer interview, financial calculation, growth analysis, or calendar triage; route those to the corresponding specialist.",
+      "license": "MIT",
+      "name": "solo-startup",
+      "title": "Solo Startup"
+    },
+    "description": "Evaluates a solo founder’s offer against customer evidence, available cash, time, distribution and delivery capacity.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVII. Strategy & founder decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess whether a small paid game tier is manageable for one founder.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-084",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Methodology only; does not contact customers, publish offers or transact.",
+    "name": "Solo Startup",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-085",
+      "ACP-095",
+      "ACP-096",
+      "ACP-179",
+      "ACP-180"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-084",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/solo-startup/SKILL.md",
+      "fingerprint": "d60e84999f41a443287fd4abc133b4f1d6b70f9d9db422b5a1c74d4c90787952",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/solo-startup/SKILL.md | The Skills Book v1.0 ACP-084",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/solo-startup/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/solo-startup/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Connects source-backed business research, offer design, delivery, economics and validation into a working dashboard."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Turn a business idea, founder brief, social post, or reference business into source-backed research, a practical launch plan, and a working research Dashboard. Use for requests such as \"從 idea 到 business research Dashboard\", \"幫我研究這個生意並做成工作台\", or co-founder support combining market research, offers, sourcing or delivery, economics, and execution tracking. For a standalone competitor list, strategy critique, pitch deck, or an already specified UI-only change, keep to that narrower task.",
+      "name": "co-founder-business-research",
+      "title": "Co-founder / Business Research"
+    },
+    "description": "Connects source-backed business research, offer design, delivery, economics and validation into a working dashboard.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVII. Strategy & founder decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare launch scenarios for an independent digital product.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-085",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "operations"
+    ],
+    "limitations": "Requires reliable sources and suitable build tools; planning budgets do not authorize purchases.",
+    "name": "Co-founder Business Research",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-084",
+      "ACP-095",
+      "ACP-096",
+      "ACP-179",
+      "ACP-180"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-085",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md",
+      "fingerprint": "0e76fefd7cf9c797724e3bd591aaf0de42f3476b97b04ede26a2bdfcae7f68b9",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md | The Skills Book v1.0 ACP-085",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/business/co-founder-business-research/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Assesses AI workflows by linking outcomes, human effects, quality, full operating cost and governance."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use when deciding whether an AI-enabled workflow should be adopted, scaled, constrained, redesigned, or retired, and the decision must connect business outcomes, worker or user effects, quality guardrails, full operating cost, telemetry, uncertainty, and accountable governance. Do not use for a standalone financial model, infrastructure cost calculation, agent evaluation design, runtime operations, or general AI governance; route those details to the neighboring specialist skills.",
+      "license": "MIT",
+      "name": "ai-operating-economics",
+      "title": "AI Operating Economics"
+    },
+    "description": "Assesses AI workflows by linking outcomes, human effects, quality, full operating cost and governance.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIX. Measurement & economic decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare manual and AI-assisted editorial workflows for cost and quality.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-096",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Standalone financial models, evaluation design and runtime operations are separate.",
+    "name": "AI Operating Economics",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-084",
+      "ACP-085",
+      "ACP-095",
+      "ACP-179",
+      "ACP-180"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-096",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/ai-operating-economics/SKILL.md",
+      "fingerprint": "d7a083f1cf646bb72cec994a0699c9c329d29cb98c37cd7ee91619a0f73289bc",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/ai-operating-economics/SKILL.md | The Skills Book v1.0 ACP-096",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ai-operating-economics/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/ai-operating-economics/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Improves processes, operating controls, metrics, vendors and scaling models through evidence and pilots."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and improve operational processes, controls, metrics, vendors, and scaling models through bounded pilots and evidence. Do not use for engineering delivery, financial modeling, technology evaluation, or legal advice. design, operational metrics, compliance and audit, vendor management, and team topology. Covers value stream mapping, BPMN, bottleneck analysis, scaling from 10 to 100 to 1000 people, KPI design, balanced scorecard, SOC 2, ISO 27001, GDPR readiness, RFP processes, SLA design, vendor scorecards, team topologies, Conway's Law, and Dunbar's Number. Do not use for engineering de",
+      "license": "MIT",
+      "name": "operational-design",
+      "title": "Operational Design"
+    },
+    "description": "Improves processes, operating controls, metrics, vendors and scaling models through evidence and pilots.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XX. Operations & organizational delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Map an asset-production workflow and identify its bottlenecks.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-097",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design",
+      "operations"
+    ],
+    "limitations": "Does not own engineering delivery, legal advice or financial modeling.",
+    "name": "Operational Design",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-097",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md",
+      "fingerprint": "e025b2b562c723f0a812b5cf5158f58e6ba5353d47a9e78cc6319c9477470c6b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md | The Skills Book v1.0 ACP-097",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/operational-design/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures organizational topology, talent, rewards, culture and health decisions with explicit ownership."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design organizational topology, talent, rewards, culture, and health decisions with explicit decision rights and validation. Do not use for legal advice, project delivery planning, financial modeling, or technology implementation. reporting structures), talent strategy (make-vs-buy, skill taxonomies, succession planning), compensation frameworks (market benchmarking, equity design, leveling), culture architecture (values codification, rituals, psychological safety), organizational health metrics (eNPS, retention risk, engagement surveys), DEI strategy (inclusive design, equitable systems, belo",
+      "license": "MIT",
+      "name": "org-design",
+      "title": "Organizational Design — CHRO Methodology"
+    },
+    "description": "Structures organizational topology, talent, rewards, culture and health decisions with explicit ownership.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XX. Operations & organizational delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Map responsibilities across a growing editorial team.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-098",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Requires context and human accountability; does not provide legal advice or implement technology.",
+    "name": "Organizational Design",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-098",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/org-design/SKILL.md",
+      "fingerprint": "1344870fe12a91b633d75913b4af61642ef4daa59384d1142d0a1168ee302ae3",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/org-design/SKILL.md | The Skills Book v1.0 ACP-098",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/org-design/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/org-design/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Models whether projected revenue reaches profitability before available cash runs out."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Evaluate startup runway, burn, revenue, and profitability trajectory using the Default Alive / Default Dead framework. Do not use this skill for weekly growth experiments or operating growth decisions; use `yc-weekly-growth-compass` for those decisions.",
+      "license": "MIT",
+      "name": "yc-default-alive-calculator",
+      "title": "Default Alive / Default Dead Calculator"
+    },
+    "description": "Models whether projected revenue reaches profitability before available cash runs out.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVI. Business viability & customer relationships",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare a bootstrapped project's runway under several revenue assumptions.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-179",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Assumption-dependent financial diagnostic; not a fundraising model or professional financial advice.",
+    "name": "Default Alive / Default Dead Calculator",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-084",
+      "ACP-085",
+      "ACP-095",
+      "ACP-096",
+      "ACP-180"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-179",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/yc-default-alive-calculator/SKILL.md",
+      "fingerprint": "e2918f9db0a896b17737c603991e37b1816abf811d87e7d1ae77d2efe5fdd6f7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/yc-default-alive-calculator/SKILL.md | The Skills Book v1.0 ACP-179",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/yc-default-alive-calculator/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/yc-default-alive-calculator/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses weekly growth, user behavior and experiment evidence to guide startup growth decisions."
+    ],
+    "category": "Business strategy, startups and operations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Make weekly startup growth decisions using growth rate, user behavior, and experiment evidence. Do not use this skill for runway, burn, or profitability trajectory analysis; use `yc-default-alive-calculator` for financial sustainability.",
+      "license": "MIT",
+      "name": "yc-weekly-growth-compass",
+      "title": "Weekly Growth Compass"
+    },
+    "description": "Uses weekly growth, user behavior and experiment evidence to guide startup growth decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVI. Business viability & customer relationships",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review weekly activation data and decide which growth experiment to test.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-180",
+    "inventory_category": "Independent / Business strategy, startups and operations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Requires reliable measurements; use the runway calculator for financial sustainability.",
+    "name": "Weekly Growth Compass",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-084",
+      "ACP-085",
+      "ACP-095",
+      "ACP-096",
+      "ACP-179"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-180",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/yc-weekly-growth-compass/SKILL.md",
+      "fingerprint": "803b316a7364046dd3c805534b84a6d23d5143840bdb38874d638dd56ee34308",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/yc-weekly-growth-compass/SKILL.md | The Skills Book v1.0 ACP-180",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/yc-weekly-growth-compass/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/yc-weekly-growth-compass/SKILL.md"
+    },
+    "tested": false
+  }
+]

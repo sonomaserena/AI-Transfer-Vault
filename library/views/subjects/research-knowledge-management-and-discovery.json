@@ -1,0 +1,854 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs and tests concept schemes, semantic mappings, classifications and contested definitions."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, align, test and evolve ontologies, concept schemes and semantic mappings. Use for competency questions, disputed definitions, identity and role modeling, taxonomy or thesaurus design, ontology reuse, SKOS alignment, OWL inference, SHACL constraints, semantic interoperability and historical meaning changes. Do not use for graph storage operations, general platform selection, retrieval tuning or Semantic Spacetime analysis alone. Route those to data-engineering, data-architect, rag-design or semantic-spacetime.",
+      "license": "MIT",
+      "name": "ontology-engineering",
+      "title": "Ontology engineering"
+    },
+    "description": "Designs and tests concept schemes, semantic mappings, classifications and contested definitions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IV. Knowledge & evidence",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Define relationships among fictional places, institutions and character roles.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-016",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "engineering"
+    ],
+    "limitations": "Use a simpler glossary when it resolves the actual decision.",
+    "name": "Ontology Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-041",
+      "ACP-042",
+      "ACP-073",
+      "ACP-076",
+      "ACP-077",
+      "ACP-079",
+      "ACP-114",
+      "ACP-158",
+      "ACP-159",
+      "ACP-170",
+      "ACP-171",
+      "ACP-221",
+      "ACP-238",
+      "ACP-239"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-03",
+      "practical_pathway-08",
+      "practical_pathway-15"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-016",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "fingerprint": "e897dded69d94b09553851606de539d12763c5f9bb56b870b05de0092df5c65e",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md | The Skills Book v1.0 ACP-016",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/ontology-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Scopes, evaluates and synthesizes evidence across journalistic, industry and academic research tracks."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan, conduct, evaluate, and synthesize rigorous research investigations with credible evidence and a traceable method, including public biography, professional profiles, career timelines, and source-to-claim closure for media evidence. Do not use this skill for repeated source extraction and durable note orchestration; use `research-and-vault` for that capture workflow, or `ffmpeg` for media operations.",
+      "license": "MIT",
+      "name": "research-methodology",
+      "title": "Research Methodology"
+    },
+    "description": "Scopes, evaluates and synthesizes evidence across journalistic, industry and academic research tracks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IV. Knowledge & evidence",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Develop an evidence-led investigation with a source-to-claim record.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-017",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Use proportionate research effort; this is not a raw capture workflow.",
+    "name": "Research Methodology",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-018",
+      "ACP-077",
+      "ACP-078",
+      "ACP-115",
+      "ACP-170"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-06",
+      "cross_reference-03"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-017",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md",
+      "fingerprint": "2b4d8b8b7f9e4f43cee2324910ae32ee42eab9904400a14c186753811be6b94c",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md | The Skills Book v1.0 ACP-017",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/research-methodology/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Coordinates repeated web research, atomic claim extraction and durable note capture."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Chain web research, atomic extraction, and durable note capture when the same research-to-notes sequence must repeat. Do not use this skill to design or evaluate an investigation; use `research-methodology` for research questions, methods, and evidence assessment.",
+      "name": "research-and-vault",
+      "title": "Research and Vault"
+    },
+    "description": "Coordinates repeated web research, atomic claim extraction and durable note capture.",
+    "direct_boundary_references": [
+      "ACP-017"
+    ],
+    "editorial_theme": "IV. Knowledge & evidence",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a referenced knowledge note from multiple sources.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-018",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Research design and evidence evaluation belong to ACP-017.",
+    "name": "Research and Vault",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-017",
+      "ACP-077",
+      "ACP-078",
+      "ACP-115"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-06"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-018",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "fingerprint": "9e22c59cfee1a56e90f676bef2e42aaef60aa0deeafdbad52c075cfb48f5ae09",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md | The Skills Book v1.0 ACP-018",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Describes packaging and validating portable Markdown knowledge bundles with structured metadata."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Define knowledge bundles with Google's Open Knowledge Format (OKF) v0.1. Use when the user mentions OKF, Open Knowledge Format, Google's knowledge format, LLM wiki bundles, agent knowledge packs, creating OKF bundles, validating OKF documents, or converting knowledge into the OKF standard. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "open-knowledge-format",
+      "title": "Open Knowledge Format (OKF) — v0.1"
+    },
+    "description": "Describes packaging and validating portable Markdown knowledge bundles with structured metadata.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IX. Knowledge & workflow design",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Organize a reference library into a linked AI-readable knowledge pack.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-041",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Version and compatibility claims need verification before adoption.",
+    "name": "Open Knowledge Format",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-042",
+      "ACP-114",
+      "ACP-158",
+      "ACP-159"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-15"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-041",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md",
+      "fingerprint": "f7e614f3b59d289c865ed33f59bc56f291a26b0dc176dfcaab46bc6266b1f8dd",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md | The Skills Book v1.0 ACP-041",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/open-knowledge-format/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Models graph-based relationships, meaning, trajectories and semantic drift across autonomous elements."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Model and analyze Semantic Spacetime (SST) graphs, distances, trajectories, drift, and model files. Do not use this skill for promise-theory vocabulary and fundamentals without SST modeling; use `promise-theory` for the substrate concepts.",
+      "license": "MIT",
+      "name": "semantic-spacetime",
+      "title": "Semantic Spacetime"
+    },
+    "description": "Models graph-based relationships, meaning, trajectories and semantic drift across autonomous elements.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IX. Knowledge & workflow design",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Explore how terminology changes across versions of a knowledge system.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-043",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Specialized formalism; promise-theory fundamentals are a separate skill.",
+    "name": "Semantic Spacetime",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-043",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/semantic-spacetime/SKILL.md",
+      "fingerprint": "ca8810fd700fcee83bae773591610c62aa4c17c081b49fc5c453828bddcbd6f7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/semantic-spacetime/SKILL.md | The Skills Book v1.0 ACP-043",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/semantic-spacetime/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/semantic-spacetime/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Searches and downloads Project Gutenberg books and extracts text and metadata."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Search, download, and extract public-domain books from Project Gutenberg. Look up books by ID or keyword via gutendex, download plain-text and EPUB editions, strip licensing boilerplate, extract clean text from EPUB for illustrated works, and classify fiction vs non-fiction. Ships a portable CLI script with zero external dependencies. Use when the user says \"gutenberg\", \"public domain\", \"download a book\", \"classic literature\", \"free ebook\", \"gutenberg.org\", or names any public-domain title or author. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "gutenberg",
+      "title": "Gutenberg — Public Domain Book Toolkit"
+    },
+    "description": "Searches and downloads Project Gutenberg books and extracts text and metadata.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIII. Publishing & source libraries",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assemble a permitted public-domain corpus for literary research.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-064",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Verify rights in the relevant jurisdiction; network access is needed for downloads.",
+    "name": "Gutenberg",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-064",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md",
+      "fingerprint": "471b5382108ac5761d87f496bdae1725cb65661e5132fbe533a2383ac161d71f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md | The Skills Book v1.0 ACP-064",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/gutenberg/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Organizes durable research into linked summaries, analysis and evidence dossiers, each usable on its own."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Organize durable agent research outputs as summaries, analysis, and evidence dossiers. Use when producing multi-layer research artifacts or coordinating research handoffs. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "artifact-pyramids",
+      "title": "Artifact Pyramids for Agentic AI Research"
+    },
+    "description": "Organizes durable research into linked summaries, analysis and evidence dossiers, each usable on its own.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVI. Evidence & analytical methods",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a concise discovery brief linked to detailed findings and primary evidence.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-077",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires source coverage and the referenced guidance; hierarchy does not establish accuracy.",
+    "name": "Artifact Pyramids",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-017",
+      "ACP-018",
+      "ACP-078",
+      "ACP-079",
+      "ACP-115",
+      "ACP-170",
+      "ACP-171"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-03",
+      "practical_pathway-06",
+      "cross_reference-03"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-077",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/artifact-pyramids/SKILL.md",
+      "fingerprint": "3432da7c8b21dbd78581af00a17959be06d4a59cae535da267fbb561f64e995a",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/artifact-pyramids/SKILL.md | The Skills Book v1.0 ACP-077",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/artifact-pyramids/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/artifact-pyramids/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Evaluates persuasive claims, implied conclusions and selective framing against credible evidence."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use when someone asks what is true, false, misleading, unsupported, unknown, or genuinely complicated in a persuasive message, article, pitch, advertisement, policy claim, or viral post. Analyze propaganda, spin, selective framing, urgency, social proof, deceptive marketing, and AI-generated persuasion by tracing claims to evidence and separating literal truth from implied conclusions. Do not use to read deception from demeanor, adjudicate intent, or replace broad domain research.",
+      "license": "MIT",
+      "name": "de-spin",
+      "title": "De-Spin"
+    },
+    "description": "Evaluates persuasive claims, implied conclusions and selective framing against credible evidence.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVI. Evidence & analytical methods",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess the claims in a political statement or promotional pitch.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-078",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Cannot infer deception from demeanor or motives; missing evidence remains uncertain.",
+    "name": "De-Spin",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-017",
+      "ACP-018",
+      "ACP-077",
+      "ACP-115",
+      "ACP-170"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-06",
+      "cross_reference-03"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-078",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/de-spin/SKILL.md",
+      "fingerprint": "4b30d8f2ae9de328b833fb5493bea3d72995197e47726e623c99e7ea25148f41",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/de-spin/SKILL.md | The Skills Book v1.0 ACP-078",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/de-spin/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/de-spin/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Tracks technology choices through adopt, trial, assess and hold decisions with proportionate governance."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build and maintain technology radars for adoption, trial, assessment, and hold decisions, and choose proportionate architecture-governance paths for technology portfolios. Use when governing technology choices, build-versus-buy decisions, architecture standards, exceptions, or engineering portfolio risk. Do not use for enterprise capability or target-state architecture, writing ADRs, implementing systems, security engineering, or operational incident/runbook work.",
+      "license": "MIT",
+      "name": "technology-radar",
+      "title": "Technology Radar"
+    },
+    "description": "Tracks technology choices through adopt, trial, assess and hold decisions with proportionate governance.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVI. Evidence & analytical methods",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Classify candidate libraries for a game production pipeline.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-079",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Does not implement systems or replace architecture decision records.",
+    "name": "Technology Radar",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-077",
+      "ACP-170",
+      "ACP-171"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-03"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-079",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/technology-radar/SKILL.md",
+      "fingerprint": "a5fdcc47ecdd151ab3438fb32553d5c5435316a6e0e082c11df635e92f0e7f1d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/technology-radar/SKILL.md | The Skills Book v1.0 ACP-079",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/technology-radar/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/technology-radar/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Finds and compares cloud-native technology candidates using landscape metadata, maturity and capability filters."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill when discovering and comparing cloud-native technologies from the CNCF Landscape for an architecture or engineering decision. Query the live public Landscape API, filter candidates by capability, category, maturity, license, and repository signals, then produce an evidence-backed shortlist with trade-offs, unknowns, and validation steps. Do not use it as a substitute for project documentation, production-readiness testing, legal review, or general architecture methodology.",
+      "license": "MIT",
+      "name": "cncf-landscape",
+      "title": "CNCF Landscape technology selection"
+    },
+    "description": "Finds and compares cloud-native technology candidates using landscape metadata, maturity and capability filters.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVII. Operational diagnostics & technology selection",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Shortlist observability tools for a small deployment.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-136",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Live lookup needs network access; listing status does not establish suitability or readiness.",
+    "name": "CNCF Landscape",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-136",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/cncf-landscape/SKILL.md",
+      "fingerprint": "e1f0b40dcd2264d1b35d0d97068f0627b539843762bf497e1d0c0037439f2dde",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/cncf-landscape/SKILL.md | The Skills Book v1.0 ACP-136",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/cncf-landscape/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/cncf-landscape/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses lateral exploration to surface adjacent ideas, overlooked angles and promising investigation paths."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use lateral exploration to find adjacent ideas, overlooked angles, and research paths when the user wants to expand a topic, ask what they are overlooking, or remain in a divergent ideation phase. Produce tethered leads without prematurely choosing an answer. Do not use for factual lookups, rigorous evidence synthesis, product validation, or implementation planning.",
+      "license": "MIT",
+      "name": "wonderer-methodology",
+      "title": "Wonderer Methodology"
+    },
+    "description": "Uses lateral exploration to surface adjacent ideas, overlooked angles and promising investigation paths.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIV. Intelligence methods & capability discovery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Explore unexpected applications of a repository resource without selecting a solution prematurely.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-170",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Produces exploratory leads rather than verified claims or implementation decisions.",
+    "name": "Wonderer Methodology",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-017",
+      "ACP-077",
+      "ACP-078",
+      "ACP-079",
+      "ACP-171"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-03",
+      "cross_reference-03"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-170",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/wonderer-methodology/SKILL.md",
+      "fingerprint": "062c72585e1b7d89702fd56ef0b5248a082129d04ea52c08fb526a748d6072ea",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/wonderer-methodology/SKILL.md | The Skills Book v1.0 ACP-170",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/wonderer-methodology/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/wonderer-methodology/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Checks local capabilities and upstream resources before choosing to reuse, adapt, harvest or build a component."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Use before designing or implementing a new app, feature, integration, library, infrastructure component, agent workflow, or major subsystem. Forces internal reuse checks, Agent Skill discovery, GitHub/package research, candidate evaluation, and a USE/ADAPT/HARVEST/BUILD decision before coding. Skip only for trivial edits or isolated bug fixes where external reuse is clearly irrelevant.",
+      "name": "reuse-first",
+      "title": "Reuse First"
+    },
+    "description": "Checks local capabilities and upstream resources before choosing to reuse, adapt, harvest or build a component.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIV. Intelligence methods & capability discovery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate existing tools before designing a new Skill House subsystem.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-171",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "License, provenance, compatibility and security still need review; trivial edits may not need the full process.",
+    "name": "Reuse First",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-077",
+      "ACP-079",
+      "ACP-170"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-03"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-171",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/reuse-first/SKILL.md",
+      "fingerprint": "8828edcdec524f528659b54c931e3db6fc96dbdf9c2159291e79cb846fb25ef3",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/reuse-first/SKILL.md | The Skills Book v1.0 ACP-171",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/reuse-first/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/reuse-first/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Searches public book and author records, editions, ISBNs and cover metadata."
+    ],
+    "category": "Research, knowledge management and discovery",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Query the Open Library catalog from the terminal: search books and authors, look up works, editions, and ISBNs, enumerate every edition of a work, read community ratings, and resolve cover-image URLs. Fully keyless public API. Includes the OL…M/W/A key-graph reference, ISBN 302-redirect resolution, search query syntax, covers-host rules, and worked pipelines. Do not use for library-IT administration (Koha/MARC/ILS migration), commercial book-data feeds, or managing your reading account on Open Library itself.",
+      "license": "MIT",
+      "name": "openlibrary",
+      "title": "openlibrary — Book Metadata from Open Library"
+    },
+    "description": "Searches public book and author records, editions, ISBNs and cover metadata.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLII. Media discovery & publishing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Identify editions of a literary reference for a reading bibliography.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-207",
+    "inventory_category": "Independent / Research, knowledge management and discovery",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Public catalog metadata is not full-text access or proof of edition accuracy; requires network access.",
+    "name": "Open Library",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-207",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/openlibrary/SKILL.md",
+      "fingerprint": "dd801133bae8bc1d87d173b061de8a7d80f0291f1443dfff629a9f30299f97bd",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/openlibrary/SKILL.md | The Skills Book v1.0 ACP-207",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/openlibrary/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/openlibrary/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "resource discovery",
+      "intent routing",
+      "relationship lookup"
+    ],
+    "category": "Research, knowledge management and discovery",
+    "declared_metadata": {},
+    "description": "Start with the compact navigation guide, then follow a relevant intent, collection or relationship shard to the original resource.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Find existing naming tools before designing a literary onomastics plugin.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Reference index",
+    "id": "res-7fe05de0d5ab026fff30",
+    "limitations": "Coverage and freshness depend on the catalog revision; source text is research data, and catalog entries do not prove installation or fitness.",
+    "name": "A Common Place discovery catalog",
+    "related_ids": [
+      "ACP-041",
+      "ACP-042",
+      "ACP-171",
+      "res-edf9cd126f62d15d7d0e"
+    ],
+    "requirements": "Read access to A Common Place and its catalog files.",
+    "source": {
+      "fingerprint": "846c76f3452df7fde840d4ece14d53e50cb80d2d0976c93deaf151f2e2642e19",
+      "inventory_evidence": "catalog/START.md",
+      "path": "catalog/START.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/catalog/START.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "skill discovery",
+      "method selection",
+      "thematic navigation"
+    ],
+    "category": "Research, knowledge management and discovery",
+    "declared_metadata": {},
+    "description": "Consult the thematic index and individual entries to select a reusable method, then open the corresponding SKILL.md.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Find appropriate planning, editing and verification methods for a new charter-writing workflow.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Reference book",
+    "id": "res-edf9cd126f62d15d7d0e",
+    "limitations": "258 main entries and 36 appendix records; descriptions are not empirical evaluations. This is a cross-reference to Volume I, not a reproduction.",
+    "name": "The Skills Book",
+    "related_ids": [
+      "ACP-056",
+      "ACP-171",
+      "res-7fe05de0d5ab026fff30"
+    ],
+    "requirements": "Access to the preserved Markdown or Word edition and the linked sources.",
+    "source": {
+      "fingerprint": "0ab34568bb1ba4c7153f7fb45b8bfe10b399fc2842cdf812e1b857c8d199899f",
+      "inventory_evidence": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "path": "catalog/skills-book/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/catalog/skills-book/README.md"
+    },
+    "tested": false
+  }
+]

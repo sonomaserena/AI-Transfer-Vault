@@ -1,0 +1,710 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Compares expected and observed product outcomes and supports improvement, pivot, pause or retirement decisions."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Compare intended product outcomes against observed results to close the launch-to-learning loop: collect post-launch evidence, distinguish expected from observed from uncertain from inferred claims, update assumptions, assess feature health, and choose among continue/improve/harvest/pivot/pause/retire — including retirement lifecycles with deprecation, migration, customer treatment, and retained reusable learning. Do not use for incident postmortems or root-cause analysis (routes to incident-learning or site-reliability-engineering); do not use for analytics instrumentation or metric dashboard",
+      "license": "MIT",
+      "name": "product-lifecycle-learning",
+      "title": "Product Lifecycle Learning"
+    },
+    "description": "Compares expected and observed product outcomes and supports improvement, pivot, pause or retirement decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "X. Lifecycle, tools & comparative evaluation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review whether a released feature achieves its intended outcome.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-046",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "operations"
+    ],
+    "limitations": "Retirement requires contextual judgment; avoid arbitrary universal thresholds.",
+    "name": "Product Lifecycle Learning",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-046",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md",
+      "fingerprint": "b899f461cf660f3b280c6d44c078242a8bdd32f5a8b804013dc1882094536758",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md | The Skills Book v1.0 ACP-046",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle-learning/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines product decision rights, evidence standards, review cadences and escalation paths."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Define and run product governance — recurring decision rights, intake, portfolio cadences, evidence standards, and cross-functional operating contracts. Covers six review cadences (intake, portfolio, roadmap, experiment, launch, lifecycle) with named accountable owners, minimum evidence standards per decision type, and escalation paths. Supports lightweight and high-assurance operating modes with configurable governance patterns. Use when designing a product governance model, resolving contested decisions, establishing evidence standards, recording exceptions and escalations, or building cross",
+      "license": "MIT",
+      "name": "product-operations-and-governance",
+      "title": "Product Operations and Governance"
+    },
+    "description": "Defines product decision rights, evidence standards, review cadences and escalation paths.",
+    "direct_boundary_references": [],
+    "editorial_theme": "X. Lifecycle, tools & comparative evaluation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create an intake and lifecycle review process for a product portfolio.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-047",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems",
+      "operations"
+    ],
+    "limitations": "Does not replace executive governance or technical release gates.",
+    "name": "Product Operations and Governance",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-047",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-operations-and-governance/SKILL.md",
+      "fingerprint": "683ee2af7c7279399a7678cc29743fdae93d096c90f33ebe4e2525d9896508f9",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-operations-and-governance/SKILL.md | The Skills Book v1.0 ACP-047",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-operations-and-governance/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-operations-and-governance/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs information architecture, task flows, interface behavior and recovery states from validated scope."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Define user-facing product behavior from validated evidence and approved scope. Use for information architecture, task flows, state and recovery models, interface contracts, usability-study plans, interaction-pattern tradeoffs, AI recommendations and generated outputs, uncertainty, human control, feedback, or engineering UX handoffs. Use after product discovery and product decisions; route WCAG/ARIA conformance work to web-accessibility and formal software specifications to spec-driven-development. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "product-design-and-ux",
+      "title": "Product Design and UX"
+    },
+    "description": "Designs information architecture, task flows, interface behavior and recovery states from validated scope.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIV. Visual identity & communication",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan an asset library’s browsing and editing experience.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-070",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design",
+      "operations"
+    ],
+    "limitations": "Does not replace discovery, visual branding or formal accessibility testing.",
+    "name": "Product Design & UX",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-070",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md",
+      "fingerprint": "b6c38f9f43ea0fd8538b0b06dced6abb77f35f118891460b9d8cdff7f712b1d7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md | The Skills Book v1.0 ACP-070",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-design-and-ux/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Elicits stakeholder and customer needs, tests assumptions, and translates validated findings into requirements."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Discover external customer problems and product requirements from human stakeholders. Assess customer evidence before investing, or map who to talk to, ask questions that surface hidden assumptions, detect gaps in real time, resolve conflicts, and translate conversations into structured SDD specs. Phase 0 upstream of Spec-Driven Development. Also grill a PRD, interrogate a proposal, poke holes in a spec, or interview its author about an existing draft, one consequential question at a time. Do not use for personal-life discovery (daily-life-discovery), general research without product requireme",
+      "license": "MIT",
+      "name": "product-discovery",
+      "title": "Product Discovery — Stakeholder Map"
+    },
+    "description": "Elicits stakeholder and customer needs, tests assumptions, and translates validated findings into requirements.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVIII. Product discovery & direction",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Interrogate a draft feature proposal before committing development effort.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-087",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Requires relevant stakeholder evidence; personal-life discovery and implementation planning are separate.",
+    "name": "Product Discovery",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-088",
+      "ACP-089",
+      "ACP-090",
+      "ACP-091",
+      "ACP-093",
+      "ACP-177",
+      "ACP-182"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-10",
+      "cross_reference-05"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-087",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-discovery/SKILL.md",
+      "fingerprint": "a6c2a3513bbcb0f26afad64695cb9df9995b531d0bec09421e5d30e5c1d9b768",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-discovery/SKILL.md | The Skills Book v1.0 ACP-087",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-discovery/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-discovery/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Turns validated evidence into tactical prioritization, decisions, specifications and stakeholder communications."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Translate validated product evidence into tactical backlog decisions, prioritization, specifications, and stakeholder communications. Do not use this skill for CPO-level vision, positioning, or market strategy; use `product-strategy` for strategic direction.",
+      "license": "MIT",
+      "name": "product-methodology",
+      "title": "Product Methodology"
+    },
+    "description": "Turns validated evidence into tactical prioritization, decisions, specifications and stakeholder communications.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVIII. Product discovery & direction",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prioritize a feature backlog after user research.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-088",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Begins after discovery; vision and market positioning belong to product strategy.",
+    "name": "Product Methodology",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-087",
+      "ACP-089",
+      "ACP-090",
+      "ACP-091",
+      "ACP-177"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-05"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-088",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-methodology/SKILL.md",
+      "fingerprint": "308704aabe2fec82ac4678b04d1d40d7304b8b674a7eba8d61f6afacf05ed4ae",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-methodology/SKILL.md | The Skills Book v1.0 ACP-088",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-methodology/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-methodology/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines product vision, positioning, market strategy and portfolio direction using CPO frameworks."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Set product vision, positioning, market strategy, and portfolio direction with a CPO methodology. Route tactical prioritization, specifications, and backlog decisions to `product-methodology`; do not use this skill for delivery-level product decisions or unrelated requests.",
+      "license": "MIT",
+      "name": "product-strategy",
+      "title": "Product Strategy — CPO Methodology"
+    },
+    "description": "Defines product vision, positioning, market strategy and portfolio direction using CPO frameworks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVIII. Product discovery & direction",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Choose a coherent vision and success metric for a new application.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-089",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Does not own tactical backlog or delivery decisions.",
+    "name": "Product Strategy",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-087",
+      "ACP-088",
+      "ACP-090",
+      "ACP-091",
+      "ACP-093",
+      "ACP-177",
+      "ACP-182"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-10",
+      "cross_reference-05"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-089",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-strategy/SKILL.md",
+      "fingerprint": "12f01cb019dd8e9f7a75dea7131767592fa4946ceaf6a23e4ebc2216e66a547b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-strategy/SKILL.md | The Skills Book v1.0 ACP-089",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-strategy/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-strategy/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Bounds raw ideas into scoped projects using time appetites, pitches, risk reduction and capped downside."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill to shape product or engineering work before committing time to it: set appetites instead of estimates, narrow raw ideas into bounded problems, sketch solutions at the right level of abstraction, de-risk rabbit holes, write pitches, bet with capped downside (circuit breaker), and govern builds with discovered scopes and scope hammering. Adapted from Basecamp's Shape Up and extended for human+AI-agent teams. Use when a raw idea, feature request, or \"redesign X\" grab-bag needs to become a bounded project before anyone builds; when planning how much work an idea is worth; or when de",
+      "license": "MIT",
+      "name": "product-shaping",
+      "title": "Product Shaping"
+    },
+    "description": "Bounds raw ideas into scoped projects using time appetites, pitches, risk reduction and capped downside.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVIII. Product discovery & direction",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Shape a cottage customization feature into a manageable development bet.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-090",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations",
+      "engineering"
+    ],
+    "limitations": "Does not establish demand or replace formal specifications and portfolio roadmaps.",
+    "name": "Product Shaping",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-087",
+      "ACP-088",
+      "ACP-089",
+      "ACP-091",
+      "ACP-093",
+      "ACP-177",
+      "ACP-182"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-10",
+      "cross_reference-05"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-090",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md",
+      "fingerprint": "55f8a1d402edfcef99d6280a7492f943eee6b3e334cd6c0e205dd3d450a613a2",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md | The Skills Book v1.0 ACP-090",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-shaping/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Sequences outcome-based strategic bets by evidence, capacity, dependencies and decision criteria."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build and maintain outcome-based product roadmaps and portfolio views that sequence strategic bets by evidence, not dates. Covers Now/Next/Later views, strategic-bet management, capacity allocation, dependency and confidence mapping, scenario planning, continue/pause/kill/revisit criteria, stakeholder narratives, and roadmap review cadences. Use when building or reviewing a product roadmap, managing a portfolio of bets, or communicating strategic sequencing to stakeholders. Do NOT use for tactical prioritization mechanics (RICE, MoSCoW, Kano, OST — route to product-methodology or product-strat",
+      "license": "MIT",
+      "name": "product-roadmapping-and-portfolio",
+      "title": "Product Roadmapping and Portfolio Management"
+    },
+    "description": "Sequences outcome-based strategic bets by evidence, capacity, dependencies and decision criteria.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XVIII. Product discovery & direction",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a Now/Next/Later roadmap across several planned capabilities.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-091",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Not a detailed schedule or tactical feature-prioritization method.",
+    "name": "Product Roadmapping & Portfolio",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-087",
+      "ACP-088",
+      "ACP-089",
+      "ACP-090",
+      "ACP-093",
+      "ACP-177",
+      "ACP-182"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-10",
+      "cross_reference-05"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-091",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-roadmapping-and-portfolio/SKILL.md",
+      "fingerprint": "dea0056025726ed215239105a33fe19e4101105c60c937abac0a3f5fb4e85d3b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-roadmapping-and-portfolio/SKILL.md | The Skills Book v1.0 ACP-091",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-roadmapping-and-portfolio/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-roadmapping-and-portfolio/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines metric trees, tracking plans, event taxonomies, dashboards and instrumentation quality controls."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Define observable, governed evidence for product outcomes through metric trees, event/tracking plans, instrumentation QA, and measurement governance. Use when defining product metrics, designing tracking plans, building event taxonomies, running product funnels or cohort analysis, setting up dashboard contracts, or auditing instrumentation quality. Do NOT use for statistical inference or experiment design (route to data-scientist), data pipeline implementation (route to data-engineering), data architecture decisions (route to data-architect), observability or infrastructure monitoring (route t",
+      "license": "MIT",
+      "name": "product-analytics-and-measurement",
+      "title": "Product Analytics and Measurement"
+    },
+    "description": "Defines metric trees, tracking plans, event taxonomies, dashboards and instrumentation quality controls.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIX. Measurement & economic decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Specify how to measure whether new players complete onboarding.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-092",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Statistical inference, data pipelines and infrastructure monitoring require specialist methods.",
+    "name": "Product Analytics & Measurement",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-092",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-analytics-and-measurement/SKILL.md",
+      "fingerprint": "3fd54284d8d7ce3c1617df168d3f97d9b7d1dfc45aa9a95147e0f922ec830217",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-analytics-and-measurement/SKILL.md | The Skills Book v1.0 ACP-092",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-analytics-and-measurement/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-analytics-and-measurement/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Turns assumptions into testable hypotheses, selects proportionate experiment methods and records decisions."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Run end-to-end product experiments from assumption to decision: translate assumptions into testable hypotheses and experiment briefs, select the right method among qualitative interviews, prototypes, concierge tests, fake doors, feature flags, and A/B tests, and produce readouts that update the roadmap and decision record. Do not use when a qualitative or prototype test is the clearly right answer without statistical measurement; do not prescribe A/B testing by default; do not treat statistical significance as the only decision criterion or hide ethical and guardrail considerations.",
+      "license": "MIT",
+      "name": "product-experimentation",
+      "title": "Product Experimentation"
+    },
+    "description": "Turns assumptions into testable hypotheses, selects proportionate experiment methods and records decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIX. Measurement & economic decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Pilot two onboarding designs with explicit success criteria and guardrails.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-093",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Do not default to A/B tests; ethics, feasibility and uncertainty matter.",
+    "name": "Product Experimentation",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-087",
+      "ACP-089",
+      "ACP-090",
+      "ACP-091",
+      "ACP-182"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-093",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-experimentation/SKILL.md",
+      "fingerprint": "74b061fc7b6c8bfa74895df53980fd305d4529817db29da204ddf881fc0f5929",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-experimentation/SKILL.md | The Skills Book v1.0 ACP-093",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-experimentation/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-experimentation/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Diagnoses onboarding, activation, feature discovery and sustained use through cohort evidence."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Diagnose and design product adoption for onboarding, activation, behavior change, feature discovery, rollout, and sustained use after launch. Covers consumer, B2B, internal-tool, and public-service contexts with evidence-based decision points and cohort segmentation. Does not own acquisition campaigns or marketing conversion (routes to go-to-market), product-analytics instrumentation (routes to product-analytics-and-measurement), or customer-success account management and health scoring (routes to conditional-customer-success). Do not use this skill for unrelated requests; route to the nearest",
+      "license": "MIT",
+      "name": "product-adoption",
+      "title": "Product Adoption"
+    },
+    "description": "Diagnoses onboarding, activation, feature discovery and sustained use through cohort evidence.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIX. Measurement & economic decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Identify why users discover a new skill library but rarely return.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-094",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Marketing acquisition, instrumentation and account management are separate.",
+    "name": "Product Adoption",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-094",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-adoption/SKILL.md",
+      "fingerprint": "08b4733ac01f37278ea6510c3e76865f8495c96e4ae0843413973eb64d259e51",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-adoption/SKILL.md | The Skills Book v1.0 ACP-094",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-adoption/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-adoption/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Coordinates specialist product methods across discovery, strategy, roadmap, delivery, adoption and review."
+    ],
+    "category": "Product management, experiments and user experience",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Route a product through its full lifecycle — discovery, strategy, portfolio choice, roadmap, UX and requirements, experimentation, delivery handoff, adoption, success, and lifecycle review — by composing existing specialist product skills with phase-entry evidence, handoff artifacts, and escalation rules. Use when evaluating a new product idea, managing a product through its lifecycle, or connecting product phases that currently operate in isolation. Do not use for a single product task that is already owned by a specialist skill (load that skill directly); do not use for software delivery lif",
+      "license": "MIT",
+      "name": "product-lifecycle",
+      "title": "Product Lifecycle"
+    },
+    "description": "Coordinates specialist product methods across discovery, strategy, roadmap, delivery, adoption and review.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVI. Business viability & customer relationships",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Map a product's lifecycle and identify the next evidence-backed decision.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-177",
+    "inventory_category": "Independent / Product management, experiments and user experience",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "A routing bundle; use the specialist directly for a single task.",
+    "name": "Product Lifecycle",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-087",
+      "ACP-088",
+      "ACP-089",
+      "ACP-090",
+      "ACP-091"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-05"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-177",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle/SKILL.md",
+      "fingerprint": "48dd07e3446979f71276b24be2149b2938d86ee4ee42f759edb135804e401345",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle/SKILL.md | The Skills Book v1.0 ACP-177",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/product-lifecycle/SKILL.md"
+    },
+    "tested": false
+  }
+]

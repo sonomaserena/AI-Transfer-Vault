@@ -1,0 +1,414 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Manages Ghost CMS content through its Admin API, including drafts, posts, pages and tags."
+    ],
+    "category": "Web interfaces, accessibility and publishing systems",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Manage Ghost CMS content over the Admin API — browse posts, pages, and tags, draft and publish content, schedule posts, and inspect site info from the terminal. Do not use this skill for Ghost server installation or site administration (installing, nginx, SSL, systemd, updates); those belong to the official npm ghost-cli tooling.",
+      "license": "MIT",
+      "name": "ghost",
+      "title": "ghost — Ghost CMS content from the terminal"
+    },
+    "description": "Manages Ghost CMS content through its Admin API, including drafts, posts, pages and tags.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIII. Publishing & source libraries",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare a draft article in an authorized Ghost publication.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-063",
+    "inventory_category": "Independent / Web interfaces, accessibility and publishing systems",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Requires credentials and connectivity; publishing needs explicit authorization.",
+    "name": "Ghost",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-061",
+      "ACP-062",
+      "ACP-202",
+      "ACP-206"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-18"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-063",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/ghost/SKILL.md",
+      "fingerprint": "7c732074213b7adf5f34480e7a97dd2752171177b4b93a63df2fe203bd5578b3",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/ghost/SKILL.md | The Skills Book v1.0 ACP-063",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ghost/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/ghost/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides web component architecture, state management, responsive layouts, API integration and client-side testing."
+    ],
+    "category": "Web interfaces, accessibility and publishing systems",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build and maintain web frontends — component architecture, state management, API integration, responsive layout, client-side performance, and frontend testing patterns. Framework agnostic, focused on web frontend implementation. Do not use for backend service implementation, data engineering, or platform infrastructure work.",
+      "license": "MIT",
+      "name": "frontend-engineering",
+      "title": "Frontend Engineering Methodology"
+    },
+    "description": "Guides web component architecture, state management, responsive layouts, API integration and client-side testing.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXII. Application engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Improve a concept-art workspace with predictable UI state.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-108",
+    "inventory_category": "Independent / Web interfaces, accessibility and publishing systems",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Web frontend implementation only; not backend or infrastructure work.",
+    "name": "Frontend Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-111",
+      "ACP-118",
+      "ACP-120",
+      "ACP-151",
+      "ACP-215"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-17"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-108",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/frontend-engineering/SKILL.md",
+      "fingerprint": "dae4e96beb0b5de17803994d9898f5a93619a78b69f428c472f6e6ff86642527",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/frontend-engineering/SKILL.md | The Skills Book v1.0 ACP-108",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/frontend-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/frontend-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines accessible web interaction, native semantics, keyboard and focus behavior, recovery and assistive-technology tests."
+    ],
+    "category": "Web interfaces, accessibility and publishing systems",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, build, and review accessible web interfaces with native semantics, keyboard and focus behavior, forms and recovery, responsive input, motion, assistive-technology testing, and WCAG 2.2-informed evidence. Use for a11y, WCAG, ARIA, screen-reader, keyboard, focus, dialog, form, widget, or accessibility review work across frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "web-accessibility",
+      "title": "Web Accessibility"
+    },
+    "description": "Defines accessible web interaction, native semantics, keyboard and focus behavior, recovery and assistive-technology tests.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXII. Application engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Check a studio dialog for keyboard navigation and screen-reader usability.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-111",
+    "inventory_category": "Independent / Web interfaces, accessibility and publishing systems",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Conformance requires actual evidence in supported environments; a tool score alone is insufficient.",
+    "name": "Web Accessibility",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-108",
+      "ACP-117",
+      "ACP-118",
+      "ACP-120",
+      "ACP-151",
+      "ACP-215",
+      "APP-027",
+      "APP-028",
+      "APP-029",
+      "APP-030"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-17",
+      "cross_reference-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-111",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/web-accessibility/SKILL.md",
+      "fingerprint": "0e4bbe672cf5a62fac7dfb2198ee9754f63b93b56f589f2b0d2380503635e91b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/web-accessibility/SKILL.md | The Skills Book v1.0 ACP-111",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/web-accessibility/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/web-accessibility/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs prelaunch signups, verified early access, queue rules and fair allocation with consent and abuse controls."
+    ],
+    "category": "Web interfaces, accessibility and publishing systems",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and build waiting-list portals for anticipated goods or services: classify whether the experience needs interest capture, verified early access, referral growth, a virtual waiting room, appointment backfill, or scarce-item allocation; choose a reversible architecture; and define the state machine, abuse controls, consent and email lifecycle, fairness, observability, and release gates. Optionally validate supplied email and phone contacts with expiring magic links or provider-managed verification, then feed eligible, consented records to a runtime-configured CRM adapter. Use for prelaunc",
+      "license": "MIT",
+      "name": "waiting-list",
+      "title": "Waiting-list portals"
+    },
+    "description": "Designs prelaunch signups, verified early access, queue rules and fair allocation with consent and abuse controls.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVII. Market operations & commercial workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan a beta-access waitlist with explicit eligibility and state transitions.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-183",
+    "inventory_category": "Independent / Web interfaces, accessibility and publishing systems",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Actual identity verification, contact processing and CRM writes need authorized services.",
+    "name": "Waiting-list Portals",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-183",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md",
+      "fingerprint": "4c5211a2e3e31f2185b5ee6054c27d62211beabb09ed6af618bad67722921c05",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md | The Skills Book v1.0 ACP-183",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/waiting-list/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds and troubleshoots Hugo themes, templates, shortcodes and asset pipelines."
+    ],
+    "category": "Web interfaces, accessibility and publishing systems",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build, customize, and debug advanced Hugo CMS themes — template architecture, asset pipeline (CSS/JS/image processing), shortcodes and render hooks, page bundles, cover images, Hugo Modules, performance, SEO, and CI/CD. Use when working on a Hugo theme or site template layer. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "hugo-theme",
+      "title": "Hugo Theme Development"
+    },
+    "description": "Builds and troubleshoots Hugo themes, templates, shortcodes and asset pipelines.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIII. Web, audio & messaging platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Develop a maintainable theme for a writer’s publication archive.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-214",
+    "inventory_category": "Independent / Web interfaces, accessibility and publishing systems",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Targets Hugo projects and version-specific features; verify build and rendered output.",
+    "name": "Hugo Theme Development",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-214",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/hugo-theme/SKILL.md",
+      "fingerprint": "61346724be3319929af6692e1cd427ade66488d6df4a3a72eb4c1c7782510056",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/hugo-theme/SKILL.md | The Skills Book v1.0 ACP-214",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/hugo-theme/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/hugo-theme/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Implements and diagnoses React component boundaries, state flow, responsive interfaces and project tests."
+    ],
+    "category": "Web interfaces, accessibility and publishing systems",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate React applications as a named tool: inspect and diagnose React/Vite projects, design component boundaries and state flow, implement accessible responsive UI, and verify behavior with the project's tests. Use when a task explicitly involves React, JSX/TSX, React hooks, React Router, Vite React configuration, or React build failures. Do not use for framework-agnostic frontend strategy (route to frontend-engineering), browser automation (route to playwright), accessibility policy or audits (route to web-accessibility), or non-React mobile apps (route to mobile-development).",
+      "license": "MIT",
+      "name": "react",
+      "title": "React Application Engineering"
+    },
+    "description": "Implements and diagnoses React component boundaries, state flow, responsive interfaces and project tests.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIII. Web, audio & messaging platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a catalog filter interface with accessible state transitions.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-215",
+    "inventory_category": "Independent / Web interfaces, accessibility and publishing systems",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires the repository’s Node.js environment and package manager for builds; accessibility audits are separate.",
+    "name": "React",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-108",
+      "ACP-111",
+      "ACP-118",
+      "ACP-120",
+      "ACP-151"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-17"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-215",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/react/SKILL.md",
+      "fingerprint": "2c5f6485044eced594d9ae4796f568b002ee8afcad837fecd50a054d1384d572",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/react/SKILL.md | The Skills Book v1.0 ACP-215",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/react/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/react/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Operates Vite configuration, plugins, environment loading and development or production builds."
+    ],
+    "category": "Web interfaces, accessibility and publishing systems",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Vite projects: inspect versions and configuration, run bounded development and production builds, diagnose dependency and asset failures, and configure environment-aware frontend delivery. Use when a task names Vite, vite.config, Vite plugins, import.meta.env, dev-server behavior, or Vite build output. Do not use for frontend architecture or visual implementation (route to frontend-engineering), CI/platform provisioning (route to platform-engineering), browser automation (route to playwright), or accessibility design (route to web-accessibility).",
+      "license": "MIT",
+      "name": "vite",
+      "title": "Vite Operations"
+    },
+    "description": "Operates Vite configuration, plugins, environment loading and development or production builds.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIII. Web, audio & messaging platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Diagnose why an asset resolves in development but fails in production.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-216",
+    "inventory_category": "Independent / Web interfaces, accessibility and publishing systems",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires Node.js and project tooling for live builds; does not own application architecture.",
+    "name": "Vite",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-216",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/vite/SKILL.md",
+      "fingerprint": "39fa1db64458dacfbd013635d3b3198c1b3c7cdce3768d9452fc1033d6c20998",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/vite/SKILL.md | The Skills Book v1.0 ACP-216",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/vite/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/vite/SKILL.md"
+    },
+    "tested": false
+  }
+]

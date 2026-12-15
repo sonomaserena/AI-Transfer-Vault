@@ -1,0 +1,224 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds assumptions-led models for pricing, revenue, costs, cash flow and unit economics."
+    ],
+    "category": "Finance, payments, risk and law",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build and review assumptions-led financial models, unit economics, pricing, fundraising scenarios, and SaaS operating metrics. Use when calculating CAC, LTV, payback, runway, ARR, churn, NDR, Rule of 40, or sales efficiency; when modeling revenue, costs, cash flow, outcome-linked partnerships, revenue-share fees, pricing, cap tables, or financing. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "financial-modeling",
+      "title": "Financial Modeling"
+    },
+    "description": "Builds assumptions-led models for pricing, revenue, costs, cash flow and unit economics.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIX. Measurement & economic decisions",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare base, upside and downside subscription scenarios.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-095",
+    "inventory_category": "Independent / Finance, payments, risk and law",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Analytical aid only; verify assumptions and calculations; not professional financial advice.",
+    "name": "Financial Modeling",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-084",
+      "ACP-085",
+      "ACP-096",
+      "ACP-179",
+      "ACP-180"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-095",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/financial-modeling/SKILL.md",
+      "fingerprint": "84b3c79011d1469b401f4b30ae3d56eb10379dac8ca794b92f406ab77dec40ec",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/financial-modeling/SKILL.md | The Skills Book v1.0 ACP-095",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/financial-modeling/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/financial-modeling/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures issue-spotting for regulatory, contract, IP, privacy and employment concerns."
+    ],
+    "category": "Finance, payments, risk and law",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Analyze legal and regulatory risk, IP, contracts, privacy, governance, and employment questions as structured issue-spotting for counsel. Do not use this methodology as legal advice or for technical security implementation, CRM, or delivery execution.",
+      "license": "MIT",
+      "name": "legal-strategy",
+      "title": "Legal Strategy — CLO/General Counsel Methodology"
+    },
+    "description": "Structures issue-spotting for regulatory, contract, IP, privacy and employment concerns.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XX. Operations & organizational delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare questions for counsel about licensing an upstream dependency.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-099",
+    "inventory_category": "Independent / Finance, payments, risk and law",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Not legal advice or a substitute for qualified counsel.",
+    "name": "Legal Strategy",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-099",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/legal-strategy/SKILL.md",
+      "fingerprint": "8bcfe4a8cbf72c243c48c5cb87b2912226cc5a1a6613b05529fa730db94a6d5b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/legal-strategy/SKILL.md | The Skills Book v1.0 ACP-099",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/legal-strategy/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/legal-strategy/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides statistical modeling of uncertain financial and insurance outcomes, including calibration, survival and tail risk."
+    ],
+    "category": "Finance, payments, risk and law",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use when analyzing, selecting, validating, or communicating models for insurance, actuarial, financial-risk, or other consequential uncertain outcomes. Covers regression, generalized linear models, frequency-severity, panel and longitudinal data, survival, time series, credibility, reserving, tail risk, calibration, and model governance. Do not use for generic software forecasting, ordinary SaaS financial models, or credentialed actuarial, investment, legal, or regulatory advice without the relevant specialist review.",
+      "license": "MIT",
+      "name": "actuarial-risk-modeling",
+      "title": "Actuarial and Financial Risk Modeling"
+    },
+    "description": "Guides statistical modeling of uncertain financial and insurance outcomes, including calibration, survival and tail risk.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVI. Business viability & customer relationships",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess whether a risk model is supported by representative data and defensible assumptions.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-181",
+    "inventory_category": "Independent / Finance, payments, risk and law",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Specialist review is required for consequential actuarial, regulatory or financial decisions.",
+    "name": "Actuarial & Financial Risk Modeling",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-181",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/actuarial-risk-modeling/SKILL.md",
+      "fingerprint": "a5c0d470f6d1c540d5eb220ecc745d016658bae9b051b95137a567f9a393c60b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/actuarial-risk-modeling/SKILL.md | The Skills Book v1.0 ACP-181",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/actuarial-risk-modeling/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/actuarial-risk-modeling/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Inspects balance, payments and subscriptions and supports guarded subscription cancellation."
+    ],
+    "category": "Finance, payments, risk and law",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Read Stripe account state from a terminal or agent: balance, payment intents, and subscriptions — and perform guarded mutations like canceling a subscription — backed by a bundled stripe-cli script that is read-only first and gates every state-changing command behind a --dry-run/--yes confirmation. Use when an agent needs to answer questions about account balance, recent payments, active subscriptions, or apply a confirmed subscription cancellation. Do not use for building Stripe payments into an application (that is Stripe integration development), managing Stripe dashboard settings, or other",
+      "license": "MIT",
+      "name": "stripe",
+      "title": "Stripe Operations"
+    },
+    "description": "Inspects balance, payments and subscriptions and supports guarded subscription cancellation.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVII. Market operations & commercial workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review authorized subscription records and reconcile reported payments.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-185",
+    "inventory_category": "Independent / Finance, payments, risk and law",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires scoped credentials; no payment integration design or unapproved financial mutations.",
+    "name": "Stripe Account Operations",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-185",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/stripe/SKILL.md",
+      "fingerprint": "0f6e758ab0f67bdc3274aabf24b5ab4e87ce2fadc2ce05c9dab1aeabcd8aa37d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/stripe/SKILL.md | The Skills Book v1.0 ACP-185",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/stripe/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/stripe/SKILL.md"
+    },
+    "tested": false
+  }
+]

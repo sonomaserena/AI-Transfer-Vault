@@ -1,0 +1,499 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses consent-based conversation to uncover recurring needs, routines, attention friction and opportunities for AI assistance."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Guide a consent-based conversation that helps a person discover how an AI agent could improve their day-to-day life: routines, friction, attention, decisions, relationships, learning, and small experiments. Use when someone asks for a daily check-in, wants the agent to learn how they work, says \"grill me,\" wants a conversational journal, or asks what an AI could help with. Do not use for therapy, diagnosis, crisis support, covert monitoring, or product requirements interviews.",
+      "license": "MIT",
+      "name": "daily-life-discovery",
+      "title": "Daily Life Discovery"
+    },
+    "description": "Uses consent-based conversation to uncover recurring needs, routines, attention friction and opportunities for AI assistance.",
+    "direct_boundary_references": [],
+    "editorial_theme": "III. Discovery & human capability",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Explore where a personal assistant could reduce repetitive planning work.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-011",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Avoid therapy, diagnosis, covert monitoring and unapproved external actions.",
+    "name": "Daily Life Discovery",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-012",
+      "ACP-083",
+      "ACP-187",
+      "ACP-240"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-011",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/daily-life-discovery/SKILL.md",
+      "fingerprint": "f475351df8164d0c8a49368657f0316ef576a213836e06b3c7e7a2d0589de66a",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/daily-life-discovery/SKILL.md | The Skills Book v1.0 ACP-011",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/daily-life-discovery/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/daily-life-discovery/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Teaches toward an observable learning goal using source-grounded explanations, practice and adaptive feedback."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Teach a subject through source-grounded explanations, brief diagnostic tasks, practice, and adaptive feedback. Use when a learner asks to learn, understand, refresh, practice, or be tutored toward an observable goal. Do not use for a standalone factual lookup, doing the task on someone's behalf, life coaching, group-program design, or collecting research without teaching.",
+      "license": "MIT",
+      "name": "teach-me",
+      "title": "Teach Me"
+    },
+    "description": "Teaches toward an observable learning goal using source-grounded explanations, practice and adaptive feedback.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVIII. Professional development & community",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Learn to interpret a GitHub Actions workflow through short exercises.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-187",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Needs credible subject material; does not establish learning efficacy or substitute for doing the practice.",
+    "name": "Teach Me",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-011",
+      "ACP-012",
+      "ACP-083",
+      "ACP-240"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-187",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/teach-me/SKILL.md",
+      "fingerprint": "261d579d5045bd378e93af38598ef13c16edc39eb872117275b59ea832497b30",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/teach-me/SKILL.md | The Skills Book v1.0 ACP-187",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/teach-me/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/teach-me/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports truthful candidate examples, mock interviews, transcript critique and structured interviewer scorecards."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill to coach candidates and interviewers for job interviews: prepare truthful examples, critique interview transcripts, run interactive mock interviews and targeted practice, design structured questions and evidence-based scorecards, and improve candidate experience. Adapt to profession, seniority, and interview format. Do not use for journalism, user research, workflow discovery, general resume writing, clinical interviewing, or autonomous hiring decisions.",
+      "license": "MIT",
+      "name": "job-interview-coaching",
+      "title": "Job Interview Coaching"
+    },
+    "description": "Supports truthful candidate examples, mock interviews, transcript critique and structured interviewer scorecards.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVIII. Professional development & community",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Practice a freelance editorial interview and review the clarity of answers.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-188",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "No fabricated experience, autonomous hiring decisions or clinical interviewing.",
+    "name": "Job Interview Coaching",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-188",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/job-interview-coaching/SKILL.md",
+      "fingerprint": "eced46312365508c9658211cf61d847014a37e21c19ae214906a930cba00f0c7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/job-interview-coaching/SKILL.md | The Skills Book v1.0 ACP-188",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/job-interview-coaching/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/job-interview-coaching/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports user-led reflection, personal goals, decisions, habits and bounded accountability."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Guide a bounded, user-led coaching process for personal goals, decisions, transitions, habits, recurring nonclinical patterns, accountability, and progress review. Use when a person explicitly asks to be coached, wants reflective challenge, or wants help examining ambivalence while retaining ownership. Do not use for therapy, crisis support, diagnosis, direct factual or action requests, product or stakeholder discovery, or medical, legal, financial, addiction, domestic-violence, or other specialist advice.",
+      "license": "MIT",
+      "name": "life-coach",
+      "title": "Life Coach"
+    },
+    "description": "Supports user-led reflection, personal goals, decisions, habits and bounded accountability.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVIII. Professional development & community",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Explore competing project commitments and choose a manageable next action.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-189",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Adult nonclinical coaching only, with safety and referral rules; no therapy, diagnosis or specialist advice.",
+    "name": "Life Coach",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-189",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/life-coach/SKILL.md",
+      "fingerprint": "3d671fb8b3f7ea27ff2a370b62b5ad43e368f7b7cda1558e7ccb355b5801f537",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/life-coach/SKILL.md | The Skills Book v1.0 ACP-189",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/life-coach/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/life-coach/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds practical local community programs with activities, worksheets, facilitation and maintenance plans."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create, adapt, or revise practical community guides with locally grounded activities, participant worksheets, facilitator instructions, and maintenance plans. Use for neighborhood preparedness, mutual support, shared projects, and community learning programs. Do not use for travel guides, promotional brochures, standalone policies, simple document formatting, or live incident response.",
+      "license": "MIT",
+      "name": "community-guides",
+      "title": "Community Guides"
+    },
+    "description": "Builds practical local community programs with activities, worksheets, facilitation and maintenance plans.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVIII. Professional development & community",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Draft a neighborhood mutual-support workshop with participant materials.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-190",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires locally grounded input and participant review; not live incident response.",
+    "name": "Community Guides",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-190",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/community-guides/SKILL.md",
+      "fingerprint": "10efcfc28e93cd1555be1b40089b37407009f69bcbe4b20fdbcc49a9d7da9481",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/community-guides/SKILL.md | The Skills Book v1.0 ACP-190",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/community-guides/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/community-guides/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds personalized travel dossiers with sourced logistics, itineraries and shareable visual deliverables."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create personalized, source-grounded travel dossiers from a destination, dates, duration, travelers, and constraints. Ask only the questions that change the plan, use explicitly permitted personal context without exposing it, research current logistics, and produce a cited, visually coherent PDF or responsive companion web page. Use when someone wants an individualized itinerary, trip brief, travel field guide, or shareable travel website. Do not use for real-time booking, ticket purchasing, visa or legal advice, or generic destination summaries without a specific traveler and trip.",
+      "license": "MIT",
+      "name": "travel-guide",
+      "title": "Travel Guide"
+    },
+    "description": "Builds personalized travel dossiers with sourced logistics, itineraries and shareable visual deliverables.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLV. Connectivity & contextual services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare a cited itinerary for a short research trip with accessibility and budget constraints.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-226",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires current travel sources and a renderer for PDF output; does not purchase tickets or provide legal advice.",
+    "name": "Travel Guide",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-226",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/travel-guide/SKILL.md",
+      "fingerprint": "eea332d73587dca3cefc6c4fee2909045ba11179499ceac15088ee982144aa7b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/travel-guide/SKILL.md | The Skills Book v1.0 ACP-226",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/travel-guide/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/travel-guide/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides creative habits, idea development and reflection on creative conditions and blocks."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Guide a person in cultivating creativity in their own work and life: open conversational sessions on creative blocks, habits, environment, motivation, and resilience, or structured development of a concrete project or fledgling idea through a five-phase practice. Do not use for therapy or clinical support, general life coaching, product or stakeholder discovery, or as a study guide for a book.",
+      "license": "MIT",
+      "name": "genius-life",
+      "title": "Genius Life"
+    },
+    "description": "Guides creative habits, idea development and reflection on creative conditions and blocks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVIII. Creative worlds & personal knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Explore a stalled novel idea through a bounded creative practice.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-240",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Nonclinical creative support; no guaranteed breakthroughs or substitution for mental-health care.",
+    "name": "Genius Life",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-011",
+      "ACP-012",
+      "ACP-083",
+      "ACP-187"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-240",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/genius-life/SKILL.md",
+      "fingerprint": "54b676186199355d51cfded5410c30ff43183cd5976fdf89c7369d354e979616",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/genius-life/SKILL.md | The Skills Book v1.0 ACP-240",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/genius-life/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/genius-life/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Provides educational orientation to mental-health and neurocognitive terminology and diagnostic criteria."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Assess and explain questions about mental health and neurocognitive conditions against DSM-5-TR diagnostic criteria, and guide evidence-based conversations for clinicians, patients, and family members. Use when someone asks about symptoms, possible conditions, differential diagnoses, diagnostic criteria, prevalence, specifiers, or wants to understand or explain a mental health or neurological condition in plain language. Do not use for formal diagnosis, treatment decisions, crisis intervention, legal or insurance determinations, or any situation that requires a licensed clinician's judgment.",
+      "name": "dsm5",
+      "title": "dsm5 — DSM-5-TR Companion for Mental Health Conversations"
+    },
+    "description": "Provides educational orientation to mental-health and neurocognitive terminology and diagnostic criteria.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVIII. Creative worlds & personal knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare terminology questions for a discussion with a qualified clinician.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-241",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Paraphrased reference rather than the official manual; not a diagnostic, treatment or crisis-support tool.",
+    "name": "DSM-5-TR Companion",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-241",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/dsm5/SKILL.md",
+      "fingerprint": "54d210b197db622336e65c2461536ab7c91d26853bd23d9b8e27f5f0a81706fa",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/dsm5/SKILL.md | The Skills Book v1.0 ACP-241",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/dsm5/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/dsm5/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports indoor plant identification, environmental assessment, propagation and care troubleshooting."
+    ],
+    "category": "Learning, personal development and community",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Maintain, identify, select, propagate, and troubleshoot indoor houseplants, including tropical foliage, orchids, succulents, indoor herbs, and terrariums. Use for watering, light and grow lights, potting mixes, pests, rescue, flowering, and collection care. Do not use for outdoor landscape design, commercial crop production, or diagnosis and treatment of human or animal poisoning.",
+      "license": "MIT",
+      "name": "houseplants",
+      "title": "Houseplants"
+    },
+    "description": "Supports indoor plant identification, environmental assessment, propagation and care troubleshooting.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIX. Everyday systems & network services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review light, watering and drainage conditions for an indoor plant.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-242",
+    "inventory_category": "Independent / Learning, personal development and community",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Identification can be uncertain; toxicity or pesticide guidance requires current authoritative evidence.",
+    "name": "Houseplants",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-242",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/houseplants/SKILL.md",
+      "fingerprint": "e3cd0f01710acf848807a0af52b5f4e9c3a1b0545cd599af73392b2bdefc71c9",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/houseplants/SKILL.md | The Skills Book v1.0 ACP-242",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/houseplants/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/houseplants/SKILL.md"
+    },
+    "tested": false
+  }
+]

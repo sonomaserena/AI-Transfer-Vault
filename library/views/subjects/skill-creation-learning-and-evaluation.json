@@ -1,0 +1,2669 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Creates and improves skills through representative tasks, qualitative review, quantitative evaluation and trigger tuning."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Anthropic",
+    "collection_id": "anthropic",
+    "declared_metadata": {
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "name": "skill-creator",
+      "title": "Skill Creator"
+    },
+    "description": "Creates and improves skills through representative tasks, qualitative review, quantitative evaluation and trigger tuning.",
+    "direct_boundary_references": [],
+    "editorial_theme": "I. Creating & governing skills",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare two versions of a writing assistant using the same test prompts.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-001",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Requires a suitable execution and review environment for empirical claims.",
+    "name": "Anthropic Skill Creator",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-002",
+      "ACP-003",
+      "ACP-004",
+      "ACP-008",
+      "ACP-029",
+      "ACP-049",
+      "ACP-258"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-01",
+      "cross_reference-01"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-001",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Anthropic%20Skill%20Creator--e49fbc02df75/contents/Anthropic%20Skill%20Creator/SKILL.md",
+      "fingerprint": "86d8477218128060d1831b630f3858173bf567a3b66f9ab4c8815514a91ca2f5",
+      "inventory_evidence": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md | The Skills Book v1.0 ACP-001",
+      "path": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Anthropic%20Skill%20Creator--e49fbc02df75/contents/Anthropic%20Skill%20Creator/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures concise, modular skills with specialized workflows, references, scripts and integrations."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "OpenAI",
+    "collection_id": "openai",
+    "declared_metadata": {
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "name": "skill-creator",
+      "title": "Skill Creator"
+    },
+    "description": "Structures concise, modular skills with specialized workflows, references, scripts and integrations.",
+    "direct_boundary_references": [],
+    "editorial_theme": "I. Creating & governing skills",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Convert a detailed editorial procedure into a lean skill with separate reference files.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-002",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Guidance for skill construction; source inspection alone does not establish performance.",
+    "name": "OpenAI Skill Creator",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-001",
+      "ACP-003",
+      "ACP-004",
+      "ACP-008",
+      "ACP-029",
+      "ACP-049",
+      "ACP-258"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-01",
+      "cross_reference-01"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-002",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/OpenAI%20Skill%20Creator--09762c38e93c/contents/skill-creator/SKILL.md",
+      "fingerprint": "de39932dc8e8cc35fd2d3f0faea7d8055e606eafd4b277963d37b46cc513735e",
+      "inventory_evidence": "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md | The Skills Book v1.0 ACP-002",
+      "path": "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/OpenAI%20Skill%20Creator--09762c38e93c/contents/skill-creator/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Routes skill creation and refactoring through proportionate scaffold, production, library or governed modes."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Create, refactor, evaluate, and package agent skills from workflows, prompts, transcripts, docs, or notes. Use for skill creation, reusable workflow packaging, skill improvement, evals, and team-ready distribution.",
+      "name": "yao-meta-skill",
+      "title": "Yao Meta Skill"
+    },
+    "description": "Routes skill creation and refactoring through proportionate scaffold, production, library or governed modes.",
+    "direct_boundary_references": [],
+    "editorial_theme": "I. Creating & governing skills",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Decide whether a workflow warrants a lightweight skill or governed shared package.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-003",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Full compiler, evaluation and release mechanisms require separate verification.",
+    "name": "Yao Meta Skill",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-001",
+      "ACP-002",
+      "ACP-004",
+      "ACP-008",
+      "ACP-029",
+      "ACP-049",
+      "ACP-258"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-01",
+      "cross_reference-01"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-003",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/SKILL.md",
+      "fingerprint": "d7e8f82d464a52b34c3f320ff7321f2b36970035899a43ec542bc623c1704b08",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/SKILL.md | The Skills Book v1.0 ACP-003",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Manages a lifecycle of baseline testing, evaluations, linting, version changes, trigger refinement and packaging."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "zwbao",
+    "collection_id": "pro",
+    "declared_metadata": {
+      "description": "Use when creating new skills, iterating on existing skills, auditing skill quality, bumping skill versions, or optimizing skill trigger descriptions. Pro-grade lifecycle covering scaffold, baseline testing, evals, lint, semver, CHANGELOG, and description optimization. Triggers on \"create a skill\", \"new skill\", \"迭代 skill\", \"优化 skill\", \"skill 版本\", \"skill lint\", \"review this skill\", \"write a skill for X\", \"turn this into a skill\", or whenever the user starts or edits a SKILL.md.",
+      "license": "MIT",
+      "name": "skill-creator-pro",
+      "title": "skill-creator-pro — A pro-grade skill lifecycle"
+    },
+    "description": "Manages a lifecycle of baseline testing, evaluations, linting, version changes, trigger refinement and packaging.",
+    "direct_boundary_references": [],
+    "editorial_theme": "I. Creating & governing skills",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Establish a release checklist for a revised skill.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-004",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Optional pressure tests need an authorized execution runtime.",
+    "name": "Skill Creator Pro",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-001",
+      "ACP-002",
+      "ACP-003",
+      "ACP-008",
+      "ACP-029",
+      "ACP-049",
+      "ACP-258"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-01",
+      "cross_reference-01"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-004",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+      "fingerprint": "40f4be43c2de347b745b43fb314173858ace136b4f77570ffd18208d85066731",
+      "inventory_evidence": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md | The Skills Book v1.0 ACP-004",
+      "path": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Explains the Agent Skills format, metadata, directory structure, progressive disclosure and loading."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill when creating, reviewing, or editing Agent Skills-format skills, or when implementing skill discovery and loading in an agent client. It covers directory structure, SKILL.md metadata, progressive disclosure, evals, and repository conventions. Do not use this skill for general software work that does not involve the Agent Skills format or lifecycle.",
+      "license": "MIT",
+      "name": "agent-skills",
+      "title": "Agent Skills Standard Reference"
+    },
+    "description": "Explains the Agent Skills format, metadata, directory structure, progressive disclosure and loading.",
+    "direct_boundary_references": [],
+    "editorial_theme": "I. Creating & governing skills",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review whether a new package follows the standard format.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-005",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "The bundled specification is a snapshot; verify current standards before release.",
+    "name": "Agent Skills Standard Reference",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-005",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/agent-skills/SKILL.md",
+      "fingerprint": "e3cdfafe19b3f0bba21eda8b53fd65c9bb2785888ad3aaa5221ca4edaa28a170",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/agent-skills/SKILL.md | The Skills Book v1.0 ACP-005",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-skills/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/agent-skills/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Detects knowledge-source types and converts them into skills through a connected MCP server or CLI fallback."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Skill Seekers / plugin",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Automatically detect source types and build AI skills using Skill Seekers. Use when the user wants to create skills from documentation, repos, PDFs, videos, or other knowledge sources.",
+      "name": "skill-builder",
+      "title": "Skill Builder"
+    },
+    "description": "Detects knowledge-source types and converts them into skills through a connected MCP server or CLI fallback.",
+    "direct_boundary_references": [],
+    "editorial_theme": "II. Building & learning capabilities",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Package a permitted documentation site into an AI reference skill.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-006",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Needs the Skill Seekers package and an appropriate connector or CLI.",
+    "name": "Skill Builder",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-006",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/distribution/claude-plugin/skills/skill-builder/SKILL.md",
+      "fingerprint": "12b7878278370828fd9e00fd686ce8d9d98277958dfd46bb3ff83836771abd08",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/distribution/claude-plugin/skills/skill-builder/SKILL.md | The Skills Book v1.0 ACP-006",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/distribution/claude-plugin/skills/skill-builder/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/distribution/claude-plugin/skills/skill-builder/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Routes documents, repositories, PDFs and videos to the relevant ingestion and packaging tools."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Skill Seekers / standalone",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Automatically detect source types and build AI skills using Skill Seekers. Use when the user wants to create skills from documentation, repos, PDFs, videos, or other knowledge sources.",
+      "name": "skill-builder",
+      "title": "Skill Builder"
+    },
+    "description": "Routes documents, repositories, PDFs and videos to the relevant ingestion and packaging tools.",
+    "direct_boundary_references": [
+      "ACP-006"
+    ],
+    "editorial_theme": "II. Building & learning capabilities",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create a reusable reference package from an owned game repository.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-007",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Shares the frontmatter name skill-builder with ACP-006; preserve both paths.",
+    "name": "Skill Seekers",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-006"
+    ],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-007",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md",
+      "fingerprint": "928bcd094f4e7dd1b1f4edb27deafb00c26cad0c2fd6900fe7deea1aa5ee3b37",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md | The Skills Book v1.0 ACP-007",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Applies test-driven development to reusable instructions: baseline failure, skill authoring, retesting and refinement."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "name": "writing-skills",
+      "title": "Writing Skills"
+    },
+    "description": "Applies test-driven development to reusable instructions: baseline failure, skill authoring, retesting and refinement.",
+    "direct_boundary_references": [],
+    "editorial_theme": "II. Building & learning capabilities",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Test whether an editorial skill prevents a recurrent mistake.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-008",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Depends on test design and an authorized fresh execution environment.",
+    "name": "Writing Skills",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-001",
+      "ACP-002",
+      "ACP-003",
+      "ACP-004",
+      "ACP-049",
+      "ACP-258"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-01"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-008",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+      "fingerprint": "339227fb6b1a92cf1349d0119894d5e66c859be3d84ecde6b45013e5f6e0c0fe",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md | The Skills Book v1.0 ACP-008",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Extracts novel, behavior-changing patterns from external material, matches them to existing skills and proposes approved changes."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Gary Blankenship",
+    "collection_id": "learn",
+    "declared_metadata": {
+      "description": "Extracts actionable knowledge from external sources and enhances existing skills using a 4-tier novelty framework. Use when learning from URLs, documentation, or codebases. Proactively use when the user asks to extract patterns from a reference repository or skill marketplace.",
+      "name": "skill-learning",
+      "title": "INSTRUCTIONS FOR CLAUDE: Skill Learning Methodology"
+    },
+    "description": "Extracts novel, behavior-changing patterns from external material, matches them to existing skills and proposes approved changes.",
+    "direct_boundary_references": [],
+    "editorial_theme": "II. Building & learning capabilities",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Extract a useful method from a reference repository for a research skill.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-009",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "agent-systems"
+    ],
+    "limitations": "Reject low-leverage trivia; require approval before applying changes.",
+    "name": "Skill Learning",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-009",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+      "fingerprint": "2174dd049b1376d5a0ee605417cc8231dc70a0fd1265450f0a5126686cd510f5",
+      "inventory_evidence": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md | The Skills Book v1.0 ACP-009",
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Combines source extraction, novelty screening, capability matching and approved updates in a command-oriented workflow."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Gary Blankenship",
+    "collection_id": "learn",
+    "declared_metadata": {
+      "description": "Extracts actionable knowledge from external sources and enhances existing skills using a 4-tier novelty framework. Use PROACTIVELY when a user says \"/learn &lt;source&gt;\", provides documentation URLs, code examples, or explicitly asks to extract patterns from a repository or marketplace.",
+      "name": "opencode-learn",
+      "title": "INSTRUCTIONS FOR AI ASSISTANT: The /learn Command"
+    },
+    "description": "Combines source extraction, novelty screening, capability matching and approved updates in a command-oriented workflow.",
+    "direct_boundary_references": [
+      "ACP-009"
+    ],
+    "editorial_theme": "II. Building & learning capabilities",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Distill a new technique into an existing local skill or prompt.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-010",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "engineering"
+    ],
+    "limitations": "Related to ACP-009; do not assume implementation equivalence.",
+    "name": "OpenCode Learn",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-009"
+    ],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-010",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md",
+      "fingerprint": "9e01cfbc80ae123f6602824685975aa1d6d84634d752372761bfca37a95d981e",
+      "inventory_evidence": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md | The Skills Book v1.0 ACP-010",
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/garyblankenship/SKILL.md/examples/opencode-learn/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Extracts transferable methods from articles, prompts, conversations and procedures; chooses whether a skill is warranted."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Convert a piece of content — an article, notes, a prompt, a workflow/SOP, a tutorial, a debugging session, an expert explanation, a failure case, or a conversation trace — into a reusable, scoped, testable Agent Skill. Use this WHENEVER the user says \"turn this into a skill\", \"make this repeatable\", \"codify this process\", \"extract a reusable workflow\", \"把這個變成 skill\", \"沉澱成能力\", or pastes content and asks how to capture the *method* behind it as a skill. Also use it to judge whether something is even worth skill-ifying, or to decide between a Skill, a prompt, a checklist, a Workflow, or an Agent.",
+      "name": "content-to-skill",
+      "title": "Content to Skill"
+    },
+    "description": "Extracts transferable methods from articles, prompts, conversations and procedures; chooses whether a skill is warranted.",
+    "direct_boundary_references": [],
+    "editorial_theme": "III. Discovery & human capability",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Turn a successful project handoff into a repeatable capability.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-013",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing",
+      "agent-systems"
+    ],
+    "limitations": "A one-off task may be better served by a prompt or checklist.",
+    "name": "Content to Skill",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-038",
+      "ACP-044",
+      "ACP-175",
+      "ACP-176"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-04"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-013",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "fingerprint": "53b7b433d3ef2a53017a6e184426a638270969d879597d61bb2775edd60c58a2",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md | The Skills Book v1.0 ACP-013",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Discovers a person’s actual workflows and packages recurring phases as triggered skill bundles."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Discover your actual workflow through conversation or observation, then generate a tailored skills bundle that encodes it as loadable agent skills with trigger conditions. Use when you want to understand your own process, formalize it, or share it with collaborators. Also use when a session feels aimless — this skill gives it structure. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "workflow-architect",
+      "title": "Workflow Architect"
+    },
+    "description": "Discovers a person’s actual workflows and packages recurring phases as triggered skill bundles.",
+    "direct_boundary_references": [],
+    "editorial_theme": "IX. Knowledge & workflow design",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Turn a recurring editorial workflow into a set of reusable skills.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-044",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [
+      "unreadable metadata"
+    ],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Upstream implementation targets Hermes Agent; portability needs review.",
+    "name": "Workflow Architect",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-013",
+      "ACP-038",
+      "ACP-175",
+      "ACP-176"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-04",
+      "cross_reference-04"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-044",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "fingerprint": "2e243b8017f7ad5a1de6e1d86d528817c6e7fb605df1fd66a8aed3469be5d87d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md | The Skills Book v1.0 ACP-044",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Converts accumulated workflow observations into a skill bundle with a manifest and decision map."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Render accumulated workflow state from memory into a valid Agent Skills bundle directory for workflow-architect, with sub-skills, manifest, decision map, and optional kanban board. Loaded after the interviewer or observer achieves convergence.",
+      "license": "MIT",
+      "name": "bundle-builder",
+      "title": "Bundle Builder — Workflow Synthesis Engine"
+    },
+    "description": "Converts accumulated workflow observations into a skill bundle with a manifest and decision map.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXV. Agent integration & workflow synthesis",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Package a confirmed editorial workflow into related reusable skills.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-175",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "A nested Workflow Architect component; uses Hermes-specific memory and file tools and requires confirmed workflow state.",
+    "name": "Workflow Architect: Bundle Builder",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-013",
+      "ACP-038",
+      "ACP-044",
+      "ACP-176"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-04",
+      "cross_reference-04"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-175",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/bundle-builder/SKILL.md",
+      "fingerprint": "be1653872589e82f3142edd114d898150ab5de68d500f4202ab8e170b6e7acc4",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/bundle-builder/SKILL.md | The Skills Book v1.0 ACP-175",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/bundle-builder/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/bundle-builder/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Infers workflow patterns from authorized session history after a designated trigger."
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Monitor a session passively to infer the user's workflow from what actually happened, staying dormant until a trigger phrase activates observation for workflow-architect.",
+      "license": "MIT",
+      "name": "observer",
+      "title": "Observer — Passive Workflow Discovery"
+    },
+    "description": "Infers workflow patterns from authorized session history after a designated trigger.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXV. Agent integration & workflow synthesis",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review a consented work session to identify recurring handoff steps.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-176",
+    "inventory_category": "Independent / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Nested component with Hermes-specific session access; no covert monitoring or unsupported claims about user behavior.",
+    "name": "Workflow Architect: Observer",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-013",
+      "ACP-038",
+      "ACP-044",
+      "ACP-175"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-04",
+      "cross_reference-04"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-176",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/observer/SKILL.md",
+      "fingerprint": "abbc339cf435239de99c9ccd3699f4d691dd7c055e91fc93fb8d710b11484fd3",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/observer/SKILL.md | The Skills Book v1.0 ACP-176",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/observer/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/skills/observer/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_chat golden build",
+      "name": "golden-chat",
+      "title": "Golden_Chat Slack Chat Skill"
+    },
+    "description": "Baseline Slack chat conversion output.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-001",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Slack export",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [
+      "ACP-118",
+      "ACP-119",
+      "ACP-258",
+      "APP-024"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-001",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat/SKILL.md",
+      "fingerprint": "e54d82748c122c5d31082a08bd5c9f602658d3fba88986222413b155fce1f1dc",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat/SKILL.md | The Skills Book v1.0 APP-001",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_chat_empty golden build",
+      "name": "golden-chat-empty",
+      "title": "Golden_Chat_Empty Slack Chat Skill"
+    },
+    "description": "Checks the generated structure for an export with no content.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-002",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Empty Slack export",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-002",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_empty/SKILL.md",
+      "fingerprint": "311ae44fe34658a9b7fbc5ede00b443b42d28a5ba8e1665efe6336d6da54a10b",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_empty/SKILL.md | The Skills Book v1.0 APP-002",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_empty/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_empty/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_chat_single golden build",
+      "name": "golden-chat-single",
+      "title": "Golden_Chat_Single Slack Chat Skill"
+    },
+    "description": "Separate golden output for the single-chat case; exact input granularity requires the test harness.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-003",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Single Slack export variant",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-003",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_single/SKILL.md",
+      "fingerprint": "34f6c41f30f275d17ae54e7d3a7c0c54f9e91f27c49441a15ffe04ba06876cf5",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_single/SKILL.md | The Skills Book v1.0 APP-003",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_single/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_single/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_chat_topics golden build",
+      "name": "golden-chat-topics",
+      "title": "Golden_Chat_Topics Discord Chat Skill"
+    },
+    "description": "Golden Discord-export output for the topic-oriented chat case.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-004",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Discord topic variant",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-004",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_topics/SKILL.md",
+      "fingerprint": "70e0d9d9b7aec886a45dd6afc4e1b1d69c72def0f03ed1893d01c9db8d60917a",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_topics/SKILL.md | The Skills Book v1.0 APP-004",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_topics/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/chat_topics/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the epub golden build",
+      "name": "golden-epub",
+      "title": "Golden_Epub Documentation Skill"
+    },
+    "description": "Handbook ebook conversion reference, including document metadata.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-005",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "EPUB baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-005",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md",
+      "fingerprint": "c25080ad226328e69d6a73ad6eb219702de0a8eb68e8597714ec7c3a23d9d202",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md | The Skills Book v1.0 APP-005",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing keyword categorization",
+      "name": "golden-epub-kw",
+      "title": "Golden_Epub_Kw Documentation Skill"
+    },
+    "description": "Expected topic headings for the keyword-categorized ebook case.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-006",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "EPUB keyword categorization",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-006",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md",
+      "fingerprint": "cfa8ac6c8e4ae9551b0f46a0f2708697394307be8c7164586904e42dfba14a15",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md | The Skills Book v1.0 APP-006",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/epub_kw/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the html golden build",
+      "name": "golden-html",
+      "title": "Golden_Html Documentation Skill"
+    },
+    "description": "Web handbook conversion reference with title and author metadata.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-007",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "HTML baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-007",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html/SKILL.md",
+      "fingerprint": "eb3ac003af7badfe84198c4984902c363567856dc8965790278afbf40cfc45c2",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html/SKILL.md | The Skills Book v1.0 APP-007",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing keyword categorization",
+      "name": "golden-html-kw",
+      "title": "Golden_Html_Kw Documentation Skill"
+    },
+    "description": "Expected topic organization for keyword-based HTML conversion.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.1 — Golden fixtures: chat & ebooks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-008",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "HTML keyword categorization",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-008",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_kw/SKILL.md",
+      "fingerprint": "299230b6ef561f0e4ffa36fe7c71a6c119381ded213b8315d8c6a03fe5db10c3",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_kw/SKILL.md | The Skills Book v1.0 APP-008",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_kw/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_kw/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the multi-file html build",
+      "name": "golden-html-multi",
+      "title": "Golden_Html_Multi Documentation Skill"
+    },
+    "description": "Expected conversion output from two HTML source files.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-009",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Multi-file HTML",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-009",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_multi/SKILL.md",
+      "fingerprint": "0347e9e06add8569f6ffd263f0352fb8b32c0c17ac5977be1a60e2686ca96e54",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_multi/SKILL.md | The Skills Book v1.0 APP-009",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_multi/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/html_multi/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_jupyter golden build",
+      "name": "golden-jupyter",
+      "title": "Golden_Jupyter Notebook Skill"
+    },
+    "description": "Notebook conversion reference with Python kernel and language metadata.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-010",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Jupyter notebook baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-010",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter/SKILL.md",
+      "fingerprint": "1b86e7174b098befec468967b2c7f5d3f68481ef7d1d87dcd624e7e59993ccc6",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter/SKILL.md | The Skills Book v1.0 APP-010",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_jupyter_dir golden build",
+      "name": "golden-jupyter-dir",
+      "title": "Golden_Jupyter_Dir Notebook Skill"
+    },
+    "description": "Golden output for the directory-oriented notebook case.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-011",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Notebook directory variant",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-011",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_dir/SKILL.md",
+      "fingerprint": "4937b1f1a5a13d3f241903d3db984279550d021beeed5655b51a794a9ba8161e",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_dir/SKILL.md | The Skills Book v1.0 APP-011",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_dir/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_dir/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_jupyter_kw golden build",
+      "name": "golden-jupyter-kw",
+      "title": "Golden_Jupyter_Kw Notebook Skill"
+    },
+    "description": "Expected notebook skill output for the keyword-oriented case; exact categorization checks require the tests.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-012",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Notebook keyword variant",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-012",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_kw/SKILL.md",
+      "fingerprint": "f6691ea208ad183a7c9ed1b527ceeeff9f9c6666ed897753ed7195b198ad7e1e",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_kw/SKILL.md | The Skills Book v1.0 APP-012",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_kw/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_kw/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the golden_jupyter_topics golden build",
+      "name": "golden-jupyter-topics",
+      "title": "Golden_Jupyter_Topics Notebook Skill"
+    },
+    "description": "Reference output for the topic-oriented notebook case.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-013",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Notebook topics variant",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-013",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_topics/SKILL.md",
+      "fingerprint": "30502a438b02ba916c88ea2b5252be6f0783f98759fd03e251ea3903fad70394",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_topics/SKILL.md | The Skills Book v1.0 APP-013",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_topics/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/jupyter_topics/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the man golden build",
+      "name": "golden-man",
+      "title": "Golden_Man Man Pages Skill"
+    },
+    "description": "Expected command reference, syntax, examples and related-command navigation.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-014",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Manual pages baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-014",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man/SKILL.md",
+      "fingerprint": "6305b9025ab2d5a8132f60cff8064d16b44ea20e2d7e338cca93cd7d0b666d43",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man/SKILL.md | The Skills Book v1.0 APP-014",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the man golden build",
+      "name": "golden-man-kw",
+      "title": "Golden_Man_Kw Man Pages Skill"
+    },
+    "description": "Separate keyword-named manual-page golden output; exact assertions require the tests.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-015",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Manual pages keyword variant",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-015",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_kw/SKILL.md",
+      "fingerprint": "19cea191dd680d745ef2340a6973a147e31d19b96bc1e2398740b4da824c5808",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_kw/SKILL.md | The Skills Book v1.0 APP-015",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_kw/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_kw/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the man golden build",
+      "name": "golden-man-single",
+      "title": "Golden_Man_Single Man Pages Skill"
+    },
+    "description": "Expected output for the single manual-page case.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.2 — Golden fixtures: HTML, notebooks & manuals",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-016",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Single manual-page variant",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-016",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_single/SKILL.md",
+      "fingerprint": "550e81bd33dffe9f2c42684525abe69e025896a04ea5fa4bdba90168729d0e2f",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_single/SKILL.md | The Skills Book v1.0 APP-016",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_single/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/man_single/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the pdf golden build",
+      "name": "golden-pdf",
+      "title": "Golden_Pdf Documentation Skill"
+    },
+    "description": "Expected documentation topics and chapter overview from PDF extraction.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-017",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "PDF baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-017",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf/SKILL.md",
+      "fingerprint": "09c76ba97c1e6391423b48f72a6beda8bab4b19d0ce0d4e3bd4a7ced803fc727",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf/SKILL.md | The Skills Book v1.0 APP-017",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing chapter categorization",
+      "name": "golden-pdf-ch",
+      "title": "Golden_Pdf_Ch Documentation Skill"
+    },
+    "description": "Expected separation of a four-page sample into basic and advanced chapters.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-018",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "PDF chapter categorization",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-018",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_chapters/SKILL.md",
+      "fingerprint": "0a9f641afae8697d2a0c364039df601968588883f5aaaf649701cc620114a1eb",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_chapters/SKILL.md | The Skills Book v1.0 APP-018",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_chapters/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_chapters/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing keyword categorization",
+      "name": "golden-pdf-kw",
+      "title": "Golden_Pdf_Kw Documentation Skill"
+    },
+    "description": "Expected setup/API topic organization in a three-page sample.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-019",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "PDF keyword categorization",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-019",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_kw/SKILL.md",
+      "fingerprint": "a3a5deff66443442d59b70a5c241e91e3a1ec25cd2778b579e9f3a049c4c0a42",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_kw/SKILL.md | The Skills Book v1.0 APP-019",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_kw/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pdf_kw/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the pptx golden build",
+      "name": "golden-pptx",
+      "title": "Golden_Pptx Presentation Skill"
+    },
+    "description": "Expected presentation metadata, including subject and category.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-020",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "PowerPoint baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-020",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx/SKILL.md",
+      "fingerprint": "9bc4aa67a0612bc08fd88612083e91dd28af192a7cf43021ca549633b33cf963",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx/SKILL.md | The Skills Book v1.0 APP-020",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing keyword categorization",
+      "name": "golden-pptx-kw",
+      "title": "Golden_Pptx_Kw Presentation Skill"
+    },
+    "description": "Expected presentation topics, notes, code and tabular-content references.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-021",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "PowerPoint keyword categorization",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-021",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx_kw/SKILL.md",
+      "fingerprint": "9ed44c8709a176f99ff8e1429f0e4771e12dd0ec0a6de117ab79d8be3b2fffbb",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx_kw/SKILL.md | The Skills Book v1.0 APP-021",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx_kw/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/pptx_kw/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the rss golden build",
+      "name": "golden-rss",
+      "title": "Example Engineering Blog Feed Skill"
+    },
+    "description": "Expected feed metadata for the example engineering blog.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-022",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "RSS baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-022",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss/SKILL.md",
+      "fingerprint": "75a4db3384284d334ccd77a4fb3b61ebd185866eecfcd32ecbf1e643e526fbdb",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss/SKILL.md | The Skills Book v1.0 APP-022",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the empty rss golden build",
+      "name": "golden-rss-empty",
+      "title": "Quiet Feed Feed Skill"
+    },
+    "description": "Expected handling of a feed without entries.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-023",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Empty Atom feed",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-023",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss_empty/SKILL.md",
+      "fingerprint": "b61dcb4630484a46b431aa61df6b532690b3fd29188b21275324409465d1dbbd",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss_empty/SKILL.md | The Skills Book v1.0 APP-023",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss_empty/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/rss_empty/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Skill Seekers",
+    "collection_id": "seekers",
+    "declared_metadata": {
+      "description": "Use when testing the word golden build",
+      "name": "golden-word",
+      "title": "Golden_Word Documentation Skill"
+    },
+    "description": "Expected document metadata, including author and created/modified dates.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.3 — Golden fixtures: documents & feeds",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-024",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Golden reference only; not an independent production skill. Test not run.",
+    "name": "Word baseline",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [
+      "ACP-118",
+      "ACP-119",
+      "ACP-258",
+      "APP-001"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-024",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md",
+      "fingerprint": "eda05970dd3041b5f40982682b4844198653fa30319b6ce1ae40cbfff30b7c60",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md | The Skills Book v1.0 APP-024",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/tests/golden/phase2/word/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "将 GEO 内容访谈、关键词笔记、竞品线索和渠道约束整理成可执行的中文内容简报。用于团队复用、选题规划、内容生产交接和质量评审；不用于直接代写完整长文或替代品牌策略判断。",
+      "name": "geo-content-brief-skill",
+      "title": "Geo Content Brief Skill"
+    },
+    "description": "Chinese-language brief from interviews, keywords and channel constraints; includes trigger and output evaluation cases.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.4 — Generated examples & early evolution",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-025",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing",
+      "agent-systems"
+    ],
+    "limitations": "Demonstrates bounded editorial handoffs and evidence requirements. Example only; not qualified.",
+    "name": "GEO Content Brief (preview)",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-025",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md",
+      "fingerprint": "64824b237616399e907ff9cab390e4355de6ba64db7b5a499678a546291ad86b",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md | The Skills Book v1.0 APP-025",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/.previews/yao-meta-skill-v2-report-demo/geo-content-brief-skill/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Coordinate software release preparation, rollout readiness, migration notes, rollback planning, stakeholder communication, and final go/no-go release packets. Use when asked to prepare a release packet, review release readiness, or turn scattered launch notes into one reusable release workflow. Do not use for generic project planning, one-off announcement drafting, or high-level release theory.",
+      "name": "release-orchestrator",
+      "title": "Release Orchestrator"
+    },
+    "description": "Assembles release scope, migration, rollout, rollback, stakeholder communication and go/no-go packets.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.4 — Generated examples & early evolution",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-026",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Demonstrates coordination of multiple inputs into one release artifact. Example only; not qualified.",
+    "name": "Release Orchestrator",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-026",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md",
+      "fingerprint": "79364a3ffa73b0510135d9b23736574f0ff7d7f34b5e54ee3dd71d7821cf7fac",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md | The Skills Book v1.0 APP-026",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/complex-release-orchestrator/generated-skill/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Review frontend code before merge.",
+      "name": "frontend-review",
+      "title": "Frontend Review"
+    },
+    "description": "Minimal instruction to review code and report issues.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.4 — Generated examples & early evolution",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-027",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Preserve as the starting point for comparison; sparse routing and output requirements. Example only; not qualified.",
+    "name": "Frontend Review — v0",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [
+      "ACP-111",
+      "ACP-117",
+      "APP-028",
+      "APP-029",
+      "APP-030"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-027",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v0/SKILL.md",
+      "fingerprint": "41e79c0bdfedb71e02e6585329affca0f859300e1596e6c07c9c157d6db1ccc5",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v0/SKILL.md | The Skills Book v1.0 APP-027",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v0/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v0/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Review frontend code for accessibility, risky UI security issues, missing loading and error states, and pre-merge regressions. Use when asked to review React, UI, forms, frontend components, or merge-readiness for the frontend.",
+      "name": "frontend-review",
+      "title": "Frontend Review"
+    },
+    "description": "Adds trigger specificity, accessibility, UI security, missing states and severity-ranked code references.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.4 — Generated examples & early evolution",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-028",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Shows expanded review criteria relative to v0. Example only; not qualified.",
+    "name": "Frontend Review — v1",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [
+      "ACP-111",
+      "ACP-117",
+      "APP-027",
+      "APP-029",
+      "APP-030"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-028",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v1/SKILL.md",
+      "fingerprint": "4d9513c318c13466e598ed19b44673dcf0a2236450ebe0ea314bad31c8696fa2",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v1/SKILL.md | The Skills Book v1.0 APP-028",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v1/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/v1/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Review frontend code for accessibility, risky UI security issues, missing states, and common UX regressions. Use when asked to review React, UI, frontend components, forms, a11y, or pre-merge frontend quality.",
+      "name": "frontend-review",
+      "title": "Frontend Review"
+    },
+    "description": "Adds an explicit findings-first output contract, actionable fixes, separate questions and residual-risk reporting.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.5 — Mature examples & governed workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-029",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Shows a more explicit review contract; comparative performance remains untested. Example only; not qualified.",
+    "name": "Frontend Review — final",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [
+      "ACP-111",
+      "ACP-117",
+      "APP-027",
+      "APP-028",
+      "APP-030"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-029",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/final/SKILL.md",
+      "fingerprint": "4c6e4557331ca6b30ebde7eb2835a36fbb9384734c192d024e8212d6926726f0",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/final/SKILL.md | The Skills Book v1.0 APP-029",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/final/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/evolution-frontend-review/final/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Review frontend code for accessibility, UI security, missing states, and UX regressions. Use when asked to review React components, run a pre-merge frontend review, or check a11y and unsafe rendering.",
+      "name": "frontend-review",
+      "title": "Frontend Review"
+    },
+    "description": "Shares the findings-first review pattern and points to a separate checklist reference.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.5 — Mature examples & governed workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-030",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Demonstrates a team-oriented variant; retain separately from the evolution snapshots. Example only; not qualified.",
+    "name": "Team Frontend Review",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [
+      "ACP-111",
+      "ACP-117",
+      "APP-027",
+      "APP-028",
+      "APP-029"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-030",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/team-frontend-review/generated-skill/SKILL.md",
+      "fingerprint": "8e6ef1db538f1e40bc9c5080312d18f08b0a038ed554e2d5f93afb224ba58bdb",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/team-frontend-review/generated-skill/SKILL.md | The Skills Book v1.0 APP-030",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/team-frontend-review/generated-skill/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/team-frontend-review/generated-skill/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Build governed incident command packets. Use when asked to standardize incident review, run severity assessment, or assemble incident communication.",
+      "name": "incident-command-governor",
+      "title": "Incident Command Governor"
+    },
+    "description": "Structures incident evidence, severity, communications and action ownership into a governed packet.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.5 — Mature examples & governed workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-031",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Demonstrates accountable handoff design; not live incident authority. Example only; not qualified.",
+    "name": "Incident Command Governor",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-031",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md",
+      "fingerprint": "ea49de50d8327e6730230a2ee5c83f407ed9075d87d3781a5ce1745a7582a472",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md | The Skills Book v1.0 APP-031",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/governed-incident-command/generated-skill/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Example",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Clean messy meeting notes into structured markdown summaries. Use when asked to organize meeting notes, extract action items, separate decisions from open questions, or turn rough notes into a clean recap.",
+      "name": "note-cleanup",
+      "title": "Note Cleanup"
+    },
+    "description": "Organizes notes into summary, decisions, actions and open questions, preserving names, dates and owners.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.5 — Mature examples & governed workflows",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Example",
+    "id": "APP-032",
+    "inventory_category": "Examples / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Demonstrates a compact single-purpose skill. Example only; not qualified.",
+    "name": "Note Cleanup",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-032",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/simple-note-cleanup/generated-skill/SKILL.md",
+      "fingerprint": "fc34602fdab0aeee8f235410a948956abffd2a31c77785e2d1486a50089ea6d8",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/simple-note-cleanup/generated-skill/SKILL.md | The Skills Book v1.0 APP-032",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/simple-note-cleanup/generated-skill/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/examples/simple-note-cleanup/generated-skill/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Test fixture for governance validation.",
+      "name": "invalid-governance-skill",
+      "title": "Invalid Governance Skill"
+    },
+    "description": "Intended to test governance-validation failures. The defect may be in companion metadata rather than this entrypoint.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.6 — Negative fixtures & audio template",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-033",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Negative-test asset; never load as a production capability. Test not run.",
+    "name": "Invalid governance manifest",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-033",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/governance_invalid_manifest/SKILL.md",
+      "fingerprint": "310ad057cd37a0283afd501a84bcbf8d761bb1ef1072979d24b03f6526a3cc81",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/governance_invalid_manifest/SKILL.md | The Skills Book v1.0 APP-033",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/governance_invalid_manifest/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/governance_invalid_manifest/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Broken YAML fixture for packager failure testing.",
+      "name": "broken-yaml-skill",
+      "title": "Broken YAML Skill"
+    },
+    "description": "Intended to test package-validation failures. Opening frontmatter appears readable; inspect the package/test harness before identifying the exact malformed file.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.6 — Negative fixtures & audio template",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-034",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Negative-test asset; never load as a production capability. Test not run.",
+    "name": "Invalid YAML package",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-034",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_invalid_yaml/SKILL.md",
+      "fingerprint": "b4bb39addd6d8eff4425cbc63e62744d2450551c25ebf2b3770276950ac834c6",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_invalid_yaml/SKILL.md | The Skills Book v1.0 APP-034",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_invalid_yaml/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_invalid_yaml/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Skill creation, learning and evaluation",
+    "classification": "Fixture",
+    "collection": "Yao / Skill OS",
+    "collection_id": "yao",
+    "declared_metadata": {
+      "description": "Broken fixture for packager failure testing.",
+      "name": "broken-skill",
+      "title": "Broken Skill"
+    },
+    "description": "Intended to test packager rejection of incomplete interface metadata; the exact missing field is not established by the entrypoint.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.6 — Negative fixtures & audio template",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Fixture",
+    "id": "APP-035",
+    "inventory_category": "Fixtures / Skill creation, learning and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Negative-test asset; never load as a production capability. Test not run.",
+    "name": "Missing interface field",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-035",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_missing_interface_field/SKILL.md",
+      "fingerprint": "ebda85a94944a70e1c57c0dbe2aa20ff5293ad659b08f07eb48c583cc15a16cb",
+      "inventory_evidence": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_missing_interface_field/SKILL.md | The Skills Book v1.0 APP-035",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_missing_interface_field/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/tests/fixtures/package_missing_interface_field/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "knowledge ingestion",
+      "skill packaging",
+      "documentation processing"
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "declared_metadata": {
+      "version": "3.11.0"
+    },
+    "description": "Converts supported documents and source repositories into AI skill packages; complements the separately documented skills that guide its use.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Turn an authorized game API reference into a compact reusable knowledge package.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Toolkit",
+    "id": "res-9eb9885efb0c5c8de7c4",
+    "limitations": "Beta-classified snapshot; extraction fidelity, exclusions, licensing and target format need validation. It is not an exhaustive Git inventory engine.",
+    "name": "Skill Seekers",
+    "related_ids": [
+      "ACP-006",
+      "ACP-007",
+      "ACP-041",
+      "ACP-171"
+    ],
+    "requirements": "Python >=3.10, declared dependencies and access to the input source; snapshot 3.11.0.",
+    "source": {
+      "fingerprint": "9d61bd39a9aef9c2d60e45fe7f3c933615540bab62f551529399dcd170f77ff4",
+      "inventory_evidence": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/pyproject.toml | extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/pyproject.toml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/pyproject.toml"
+    },
+    "tested": false
+  }
+]

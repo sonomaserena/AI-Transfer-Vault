@@ -1,0 +1,397 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides database diagnostics, indexing, vacuum, WAL recovery, replication, failover and upgrades."
+    ],
+    "category": "Databases, synchronization and storage",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate PostgreSQL instances safely: configuration review, index and query-plan analysis, vacuum and bloat management, WAL archiving and point-in-time recovery, replication and failover, extensions, major-version upgrades, and evidence-based diagnostics with the bundled read-only pgdiag script. Use when running or inspecting a PostgreSQL server, diagnosing performance or backup health, or planning an upgrade or failover. Do not use for application-level data access patterns (that's backend-engineering) or schema design (that's data-architect/data-engineering).",
+      "license": "MIT",
+      "name": "postgres",
+      "title": "PostgreSQL Operations"
+    },
+    "description": "Guides database diagnostics, indexing, vacuum, WAL recovery, replication, failover and upgrades.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIX. Automation & service tooling",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate slow queries or verify database backup health.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-145",
+    "inventory_category": "Independent / Databases, synchronization and storage",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Live diagnostics require appropriate access; application schema and data design are separate.",
+    "name": "PostgreSQL Operations",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-145",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/postgres/SKILL.md",
+      "fingerprint": "0809bdf844aab0aeeae3600042330b1db972317968d0eb8470241e9488b48ba7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/postgres/SKILL.md | The Skills Book v1.0 ACP-145",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/postgres/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/postgres/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides managed and self-hosted Supabase development, migrations, row-level security and service administration."
+    ],
+    "category": "Databases, synchronization and storage",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill when developing applications with Supabase, running the Supabase CLI, designing migrations and RLS policies, testing database behavior, generating client types, deploying the official self-hosted Docker stack, or administering its Postgres, Auth, Storage, Realtime, Functions, API gateway, backups, upgrades, and security. Use it for managed and self-hosted projects. Do not use for generic PostgreSQL work with no Supabase services or conventions.",
+      "license": "MIT",
+      "name": "supabase",
+      "title": "Supabase"
+    },
+    "description": "Guides managed and self-hosted Supabase development, migrations, row-level security and service administration.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIX. Automation & service tooling",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Test access policies and migration replay in a local project.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-146",
+    "inventory_category": "Independent / Databases, synchronization and storage",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires matching environment and permissions; keep service secrets server-side.",
+    "name": "Supabase",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-146",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/supabase/SKILL.md",
+      "fingerprint": "469f7b27f56aae525d3d9c71de04e7bc2a778f913718e54ac15471685dd859a4",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/supabase/SKILL.md | The Skills Book v1.0 ACP-146",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/supabase/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/supabase/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "database observation",
+      "cross-window changes"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "homepage": "https://dexie.org",
+      "license": "Apache-2.0",
+      "version": "4.0.1-beta.13"
+    },
+    "description": "Observe changes made through other database instances or browser windows.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Keep a review panel informed when a second tab edits an asset record.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Dexie extension",
+    "id": "res-025b5584dfb7623a0508",
+    "limitations": "Beta snapshot; verify behavior and compatibility. Observation does not itself transfer changes to a server.",
+    "name": "Dexie.Observable",
+    "related_ids": [
+      "res-116bab15cd26b8e05120",
+      "res-a2dbc552613f05cfa529",
+      "ACP-108"
+    ],
+    "requirements": "Dexie and a compatible browser. Snapshot manifest: 4.0.1-beta.13.",
+    "source": {
+      "fingerprint": "a816f83f0a4aafbba17135097228fe98640cda29f1c054fd85c2293979c87934",
+      "inventory_evidence": "extracted/Dexie.js/addons/Dexie.Observable/package.json",
+      "path": "extracted/Dexie.js/addons/Dexie.Observable/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/addons/Dexie.Observable/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "reactive queries",
+      "React integration"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "homepage": "https://dexie.org",
+      "license": "Apache-2.0",
+      "version": "4.4.0"
+    },
+    "description": "Provides React hooks for reactive queries over Dexie records.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Refresh an asset queue when approval records change without manually reloading the page.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "JavaScript library",
+    "id": "res-0bbfabb8079672845f1b",
+    "limitations": "React-specific; validate query behavior and rendering performance in the application.",
+    "name": "Dexie React Hooks",
+    "related_ids": [
+      "res-116bab15cd26b8e05120",
+      "ACP-108",
+      "ACP-070"
+    ],
+    "requirements": "React >=16 and compatible Dexie per manifest; snapshot 4.4.0.",
+    "source": {
+      "fingerprint": "51de75df51e3a0af314ce194ed6d90a200b72fd5b2f7a566daf76fd62e564a30",
+      "inventory_evidence": "extracted/Dexie.js/libs/dexie-react-hooks/package.json",
+      "path": "extracted/Dexie.js/libs/dexie-react-hooks/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/libs/dexie-react-hooks/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "browser database",
+      "local persistence",
+      "IndexedDB"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "homepage": "https://dexie.org",
+      "license": "Apache-2.0",
+      "version": "4.4.7"
+    },
+    "description": "Wrap IndexedDB in a higher-level JavaScript interface for storing application records locally.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Store drafts, asset ratings or offline catalog entries in a browser-based studio.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "JavaScript library",
+    "id": "res-116bab15cd26b8e05120",
+    "limitations": "Browser storage can be cleared or quota-limited; a local database alone provides no remote backup or synchronization.",
+    "name": "Dexie.js",
+    "related_ids": [
+      "ACP-108",
+      "ACP-112",
+      "res-d12abff449f5a589de48"
+    ],
+    "requirements": "Browser with IndexedDB; compatible JavaScript build environment. Snapshot manifest: 4.4.7.",
+    "source": {
+      "fingerprint": "85750019927f4e67eed8ab91bdfeb72541205ff76a58606ea33f5d86ee8c6c82",
+      "inventory_evidence": "extracted/Dexie.js/package.json | extracted/Dexie.js/README.md",
+      "path": "extracted/Dexie.js/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "remote synchronization",
+      "local-first persistence"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "homepage": "https://dexie.org",
+      "license": "Apache-2.0",
+      "version": "4.0.1-beta.13"
+    },
+    "description": "Provides a synchronization extension for connecting an IndexedDB database to a remote database.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Prototype offline edits to a resource list that synchronize after reconnecting.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Dexie extension",
+    "id": "res-a2dbc552613f05cfa529",
+    "limitations": "Beta snapshot; conflict resolution, security and backend integration require separate verification.",
+    "name": "Dexie.Syncable",
+    "related_ids": [
+      "res-116bab15cd26b8e05120",
+      "res-025b5584dfb7623a0508",
+      "res-cce3015516f2422ebc78"
+    ],
+    "requirements": "Dexie, compatible sync implementation and remote backend. Snapshot manifest: 4.0.1-beta.13.",
+    "source": {
+      "fingerprint": "a4c74f059ea4526af8c5c9d25859df786f30d1f5fe5e1e851b8e0e13911e7e85",
+      "inventory_evidence": "extracted/Dexie.js/addons/Dexie.Syncable/package.json",
+      "path": "extracted/Dexie.js/addons/Dexie.Syncable/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/addons/Dexie.Syncable/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "reactive queries",
+      "Svelte integration"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "version": "1.0.0"
+    },
+    "description": "Provides a Svelte-oriented reactive state query interface for Dexie.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Build a local-first Svelte browsing interface for a sound catalog.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "JavaScript library",
+    "id": "res-a61f8bc705f749ad6388",
+    "limitations": "Exact peer requirements and license need inspection before adoption; choose this only for a Svelte interface.",
+    "name": "Dexie Svelte Query",
+    "related_ids": [
+      "res-116bab15cd26b8e05120",
+      "res-0bbfabb8079672845f1b",
+      "ACP-108"
+    ],
+    "requirements": "Compatible Svelte and Dexie environment; snapshot manifest 1.0.0.",
+    "source": {
+      "fingerprint": "f033a1f073efb6fd14c041315663ae6fc81d9c44b57c641a1157785e6adec475",
+      "inventory_evidence": "extracted/Dexie.js/libs/dexie-svelte-query/package.json",
+      "path": "extracted/Dexie.js/libs/dexie-svelte-query/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/libs/dexie-svelte-query/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "collaborative data",
+      "Yjs integration"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "homepage": "https://dexie.org",
+      "license": "Apache-2.0",
+      "version": "4.4.0"
+    },
+    "description": "Integrates Yjs collaborative data with Dexie persistence.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Prototype shared annotations that can be retained locally while users collaborate.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Dexie extension",
+    "id": "res-c07a28b01d2f6b54cf18",
+    "limitations": "Integration alone does not establish a network transport, authorization or reliable conflict handling for every data type.",
+    "name": "y-dexie",
+    "related_ids": [
+      "res-116bab15cd26b8e05120",
+      "ACP-108",
+      "ACP-104"
+    ],
+    "requirements": "Dexie, Yjs-compatible integration, JavaScript environment; snapshot manifest 4.4.0, Node >=18 declared.",
+    "source": {
+      "fingerprint": "7f6395bd92214e4d838afdc03345b5350e75b860e37b3b2616d793889a18c585",
+      "inventory_evidence": "extracted/Dexie.js/addons/y-dexie/package.json",
+      "path": "extracted/Dexie.js/addons/y-dexie/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/addons/y-dexie/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "cloud synchronization",
+      "remote persistence"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "homepage": "https://dexie.org/cloud/docs/dexie-cloud-addon",
+      "license": "Apache-2.0",
+      "version": "4.4.16"
+    },
+    "description": "Connects a Dexie database to the Dexie Cloud service.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Evaluate synchronized studio ratings across phone and computer.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Dexie extension",
+    "id": "res-cce3015516f2422ebc78",
+    "limitations": "Service terms, costs, access control and offline behavior need independent review; no service account is included.",
+    "name": "Dexie Cloud add-on",
+    "related_ids": [
+      "res-116bab15cd26b8e05120",
+      "res-a2dbc552613f05cfa529",
+      "ACP-122"
+    ],
+    "requirements": "Dexie, a Dexie Cloud configuration and authorized service access. Snapshot manifest: 4.4.16; Node >=14 declared.",
+    "source": {
+      "fingerprint": "5a4d71021977fefdc73df25b82265b434254f48e3e860ccbc7fd5a4715ecb8ea",
+      "inventory_evidence": "extracted/Dexie.js/addons/dexie-cloud/package.json",
+      "path": "extracted/Dexie.js/addons/dexie-cloud/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/addons/dexie-cloud/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "database export",
+      "import",
+      "portability"
+    ],
+    "category": "Databases, synchronization and storage",
+    "declared_metadata": {
+      "license": "Apache-2.0",
+      "version": "4.4.2"
+    },
+    "description": "Adds export and import functions to Dexie databases.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Create a portable backup of a studio's local ratings before a device migration.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Dexie extension",
+    "id": "res-d12abff449f5a589de48",
+    "limitations": "Test restoration and schema compatibility; exported records may contain private information.",
+    "name": "Dexie Export/Import",
+    "related_ids": [
+      "res-116bab15cd26b8e05120",
+      "ACP-144",
+      "ACP-123"
+    ],
+    "requirements": "Dexie and an appropriate browser/runtime. Snapshot manifest: 4.4.2.",
+    "source": {
+      "fingerprint": "bf2fcc0e04c1550d6d2ed5384c98bc22a7d92bb7709ff6aabf11923bddd91d54",
+      "inventory_evidence": "extracted/Dexie.js/addons/dexie-export-import/package.json",
+      "path": "extracted/Dexie.js/addons/dexie-export-import/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/Dexie.js/addons/dexie-export-import/package.json"
+    },
+    "tested": false
+  }
+]

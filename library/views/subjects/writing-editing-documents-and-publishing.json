@@ -1,0 +1,893 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Supports fiction and nonfiction from premise, worldbuilding and drafting through revision, habits and publishing."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Guide any writer, fiction or nonfiction, through the whole writing lifecycle: premise and planning, outlining and worldbuilding, research, drafting and finishing, editing and revision, breaking creative blocks, generating position-aware prompts and exercises, building sustainable writing habits, and the business of publishing — book proposals, query letters, synopses, agents, publishers, and book deals. Do not use for formatting deliverables into document files (see word-document, pdf-document, epub), for technical or business documentation (see technical-documentation), or for pure grammar an",
+      "license": "MIT",
+      "name": "writers-helper",
+      "title": "Writing — The Writer's Personal Skill"
+    },
+    "description": "Supports fiction and nonfiction from premise, worldbuilding and drafting through revision, habits and publishing.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XI. Writing craft & editorial judgment",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan a novel’s next structural milestone and diagnose a blocked scene.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-051",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Author retains creative judgment; formatting and pure grammar reference are separate.",
+    "name": "Writer’s Helper",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-052",
+      "ACP-053",
+      "ACP-054",
+      "ACP-057",
+      "ACP-058"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-051",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "fingerprint": "c76b6fd7769083422d8e8590c11e1513afbac979613792479975a906eceb1bfd",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md | The Skills Book v1.0 ACP-051",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/writers-helper/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Edits for clarity, consistency, accuracy of expression and authorial voice using style sheets and queries."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Edit manuscripts, articles, reports, fiction, technical and scholarly text, and digital content for correctness, consistency, clarity, completeness, and faithful meaning. Use for grammar, usage, house style, style sheets, author queries, references, and coordinated copyediting passes. Do not use for developmental rewriting, translation, independent fact-checking, final-layout proofreading alone, or editorial production management.",
+      "license": "MIT",
+      "name": "copy-editor",
+      "title": "Copy Editor"
+    },
+    "description": "Edits for clarity, consistency, accuracy of expression and authorial voice using style sheets and queries.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XI. Writing craft & editorial judgment",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Copyedit an essay while retaining its rhetorical character.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-052",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Independent fact-checking, structural rewriting and production management are distinct.",
+    "name": "Copy Editor",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-051",
+      "ACP-053",
+      "ACP-054",
+      "ACP-057",
+      "ACP-058"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-052",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "fingerprint": "8264e50c5aa113ba77fe9bf5529ffb892a099a71a7c5114fdf290de173098da1",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md | The Skills Book v1.0 ACP-052",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Coordinates editorial intake, contributors, schedules, review gates and publication readiness."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill to plan, assign, coordinate, edit, verify, produce, and improve editorial work across newsrooms, magazines, books, journals, digital content, and organizational publishing, especially when coordinating contributors or delegating bounded work to subagents. Do not use it for a single copyedit or a specialized research, legal, design, or publishing-platform task; use the relevant discipline or tool skill and involve the accountable editor.",
+      "license": "MIT",
+      "name": "managing-editor",
+      "title": "Managing Editor"
+    },
+    "description": "Coordinates editorial intake, contributors, schedules, review gates and publication readiness.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XI. Writing craft & editorial judgment",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create an editorial calendar and sign-off workflow for a newsletter.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-053",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Establish who owns editorial decisions and publication authority first.",
+    "name": "Managing Editor",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-051",
+      "ACP-052",
+      "ACP-054",
+      "ACP-057",
+      "ACP-058"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-053",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+      "fingerprint": "23c0b59cf8e57891c55128a7016df388d0faf89e5b80db5e26a6ad20ce87b02a",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md | The Skills Book v1.0 ACP-053",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/managing-editor/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Applies a reference-driven method for generating and refining memorable titles."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "Create impactful, memorable titles for talks, blog posts, and content. Use when the user asks for an impactful title, a catchy title, help naming a talk or blog post, or improving a title. Do NOT use for general writing or content creation tasks.",
+      "license": "Complete terms in LICENSE.md",
+      "name": "impactful-titles",
+      "title": "Impactful Titles"
+    },
+    "description": "Applies a reference-driven method for generating and refining memorable titles.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XI. Writing craft & editorial judgment",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Develop title options for an essay or talk.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-054",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Focused on titles; its detailed technique lives in a separate reference.",
+    "name": "Impactful Titles",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-051",
+      "ACP-052",
+      "ACP-053",
+      "ACP-057",
+      "ACP-058"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-054",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "fingerprint": "6314eb6c64017826c2d63d784a68892265f86f11fa282dad176da15183634bac",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md | The Skills Book v1.0 ACP-054",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/impactful-titles/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures narrative decision memos, six-pagers, PR/FAQs and shorter evidence-led briefs."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create, adapt, or revise Amazon-style narrative decision memos, six-pagers, PR/FAQs, and short decision briefs, including reading meetings and async review. Use for choosing the right memo form, evidence-led reasoning, and revising mechanical AI prose for human readers. Do not use for general copywriting, document rendering, or replacing incident reports and technical design records.",
+      "license": "MIT",
+      "name": "amazon-memo",
+      "title": "Amazon Memo"
+    },
+    "description": "Structures narrative decision memos, six-pagers, PR/FAQs and shorter evidence-led briefs.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XI. Writing craft & editorial judgment",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Write a clear decision memo for a proposed creative project.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-055",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Scaffolds are adaptations, not official Amazon templates; not a substitute for technical records.",
+    "name": "Amazon Memo",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-055",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md",
+      "fingerprint": "49dde4acc41b0e380246ca99df8a88b0b124c53f3f9e3cb4014f47a7b73cf48d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md | The Skills Book v1.0 ACP-055",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/amazon-memo/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Writes maintainable READMEs, API references, CLI help, runbooks and agent-facing guidance."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create and review technical documentation, including READMEs, agent-facing instructions, API references, and CLI help. Use when documentation must help someone complete real work. Do not use for marketing copy, brand messaging, or long-form editorial content.",
+      "license": "MIT",
+      "name": "technical-documentation",
+      "title": "Technical Documentation Methodology"
+    },
+    "description": "Writes maintainable READMEs, API references, CLI help, runbooks and agent-facing guidance.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XII. Voice, style & documentation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create an installation and troubleshooting guide for a plugin.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-056",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Focuses on technical use; editorial and brand writing belong elsewhere.",
+    "name": "Technical Documentation",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-056",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md",
+      "fingerprint": "7eaf7fa7b61cf05c2fb9dbb6e5561b68166108ff32b46dea89d2e684544e6830",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md | The Skills Book v1.0 ACP-056",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/technical-documentation/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Models restrained, sensory, place-centered luxury travel prose from an analyzed brand corpus."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Write editorial and marketing copy in the house voice of Aman Resorts — restrained, sensory, place-first luxury travel writing. Use when the user asks for content in \"Aman style\", \"Aman voice\", \"Aman tone\", or wants quiet-luxury / understated-premium editorial: hotel and resort features, destination essays, wellness and spa copy, property portraits, travel journeys, seasonal campaigns, destination cards, or brand storytelling for a high-end hospitality, property, wellness, or lifestyle brand. Also use when copy needs to sound premium without hype, or when asked to fix marketing copy that reads",
+      "name": "aman-style-writer",
+      "title": "Aman style writer"
+    },
+    "description": "Models restrained, sensory, place-centered luxury travel prose from an analyzed brand corpus.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XII. Voice, style & documentation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Study how concrete setting details communicate atmosphere in original prose.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-057",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Corpus measurements are upstream claims; use transferable craft principles and respect source rights.",
+    "name": "Aman Style Writer",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-051",
+      "ACP-052",
+      "ACP-053",
+      "ACP-054",
+      "ACP-058"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-057",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md",
+      "fingerprint": "229d91e3e9bec5e5ef2ee60100a2884932171ea7471b701cb990f3e52fadd67a",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md | The Skills Book v1.0 ACP-057",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/content/aman-style-writer/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Produces Traditional Chinese design and architecture features using voice and rhythm heuristics."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "以 Kura Yang／MOT TIMES 風格撰寫繁體中文設計、建築、旅宿、產品、人物深度長文，並在生成階段直接內建「不可預測節奏、不均語意密度、控制性不完美」三大人類寫作指紋，產出 publish-ready 完稿。當使用者說「用 Kura Yang 風格寫」、「MOT TIMES 風格」、「設計長文」、「寫一篇建築／旅宿／店鋪／設計師報導」、「介紹這個空間」、「以 MOT 的口吻」、「publish-ready 版本」、「最終稿」、「給我能直接刊登的版本」時觸發。也適用於使用者貼上一個建築、空間、產品、人物的基本資料，要求以中高知識份子讀者為對象的深度報導。產出 1200–3500 字繁體中文長文，含 H2 模組化結構、非對稱對偶升華、文末資訊框，並通過量化的 burstiness、密度、不完美三道內建檢查。即使使用者只是提供一份建築或店鋪資料說「幫我寫一篇」並暗示要設計感長文時也應觸發。",
+      "name": "kura-yang-content-pipeline",
+      "title": "Kura Yang Content Pipeline — 設計長文一體化生產系統"
+    },
+    "description": "Produces Traditional Chinese design and architecture features using voice and rhythm heuristics.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XII. Voice, style & documentation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Study sentence-length variation and semantic density in an editorial draft.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-058",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Language- and style-specific; statistical heuristics cannot establish human authorship.",
+    "name": "Kura Yang Content Pipeline",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-051",
+      "ACP-052",
+      "ACP-053",
+      "ACP-054",
+      "ACP-057"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-058",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md",
+      "fingerprint": "95c7169dad83af5eff76bb96629502e13e587e10219884b8257ff111b72aebf7",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md | The Skills Book v1.0 ACP-058",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/content/kura-yang-content-pipeline/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Produces Traditional Chinese and English editorial packages with localization, editing and search visibility checks."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Write a Tenten-style blog article from a topic brief, raw draft, pasted text, or a social/article URL (X/Twitter, Threads, LinkedIn, Medium, Substack, Facebook, Instagram, YouTube). Produces a zh-TW long-form article plus a natively written English version, with Taiwan publishing conventions, AI-tell removal, 8-category /30-item AI trace cleanup, Taiwanization (zero Mainland/HK vocabulary), depth standards, SEO/AEO/GEO optimization, soul check, and Nano Banana Pro infographic prompts. Internal links come from the live Tenten Content Index MCP (index.tenten.dev) rather than any CSV. Triggers - ",
+      "name": "tenten-blog-writer",
+      "title": "Tenten Blog Writer (v7.0-lite)"
+    },
+    "description": "Produces Traditional Chinese and English editorial packages with localization, editing and search visibility checks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XII. Voice, style & documentation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a bilingual publishing workflow with separate language-specific revisions.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-059",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Internal linking needs its configured index; it does not publish content.",
+    "name": "Tenten Blog Writer",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-059",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md",
+      "fingerprint": "ba40d737750c9ddde9b6782f98ae6c5f795e57dccd2aac1ecf8d8e0e10ac6afd",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md | The Skills Book v1.0 ACP-059",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/content/tenten-blog-writer/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Creates, inspects and validates PDF, Word, spreadsheet and presentation artifacts."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Generate, inspect, validate, and fix PDF, Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) documents: turn structured content into render-ready artifacts, verify structural and output quality before delivery, and repair broken files. Use when a task involves creating, editing, converting, or validating office documents and PDFs. Do not use for ebook packaging (use epub), for images, video, or other media production, for API or code documentation, or for data pipelines (use data-engineering).",
+      "license": "MIT",
+      "name": "documents",
+      "title": "Documents — PDF, Word, Excel & PowerPoint Skill"
+    },
+    "description": "Creates, inspects and validates PDF, Word, spreadsheet and presentation artifacts.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIII. Publishing & source libraries",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a formatted reference book and check its rendered pages.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-061",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Rendering depends on available tools; EPUB packaging has a separate skill.",
+    "name": "Documents",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-062",
+      "ACP-063",
+      "ACP-202",
+      "ACP-206"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-18",
+      "cross_reference-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-061",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md",
+      "fingerprint": "c856c6c63cf67637c799e4ffa7064333539fc5b812faf218a9095c805e4bbdcf",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md | The Skills Book v1.0 ACP-061",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/documents/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Creates, reads, extracts, edits and validates EPUB2 and EPUB3 ebooks."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Read, write, and edit EPUB2/EPUB3 ebooks as an EPUB file format expert. Extract text, metadata, structure, and knowledge from EPUB files for enrichment or memory. Create valid EPUBs from scratch. Validate against the EPUB specification. Use when the user mentions epub, ebook, EPUB file, ebook format, read epub, write epub, create ebook, extract from epub, epub to text, or ebook structure. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "epub",
+      "title": "EPUB — Ebook Creation, Extraction & Enrichment"
+    },
+    "description": "Creates, reads, extracts, edits and validates EPUB2 and EPUB3 ebooks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XIII. Publishing & source libraries",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Package a manuscript or reference guide as a navigable ebook.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-062",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "writing-publishing"
+    ],
+    "limitations": "Core scripts require libraries; authoritative validation may require EPUBCheck.",
+    "name": "EPUB",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-061",
+      "ACP-063",
+      "ACP-202",
+      "ACP-206"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-18",
+      "cross_reference-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-062",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/epub/SKILL.md",
+      "fingerprint": "741ba0c66c28657fd8f6cf64503302f6e3f80cb726074cd0e60e9992af119aa6",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/epub/SKILL.md | The Skills Book v1.0 ACP-062",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/epub/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/epub/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Converts supported office files, PDFs and ebooks into structured Markdown locally."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Convert Word (.doc/.docx/.docm), PowerPoint (.ppt/.pps/.pot/.pptx/.pptm/.ppsx/.ppsm), Excel (.xls/.xlsx/.xlsm/.xlsb), OpenDocument (.odt/.ods/.odp), RTF, EPUB, CSV, and PDF documents to clean GitHub-Flavored Markdown locally with the Any Doc CLI (npx -y @firecrawl/anydoc@0.2.4): headings, GFM tables, slide structure, and footnotes in one pass. Use when a task needs the contents of an office document, spreadsheet, presentation, ebook, or PDF you cannot read directly. Do not use for generating, editing, or validating documents (use documents), for ebook packaging (use epub). For scanned or image",
+      "license": "MIT",
+      "name": "anydoc",
+      "title": "Any Doc — office documents to GitHub-Flavored Markdown"
+    },
+    "description": "Converts supported office files, PDFs and ebooks into structured Markdown locally.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLI. Document, visual & cinematic tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Extract a reference report into Markdown for a searchable knowledge library.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-202",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires Node.js and the pinned CLI; hosted OCR requires explicit whole-document upload permission.",
+    "name": "AnyDoc",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-061",
+      "ACP-062",
+      "ACP-063",
+      "ACP-206"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-18",
+      "cross_reference-11"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-202",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/anydoc/SKILL.md",
+      "fingerprint": "273fd39b86d4cb6b7af672ab4762e223b5cc01157faa46cf8486c3966ea95692",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/anydoc/SKILL.md | The Skills Book v1.0 ACP-202",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/anydoc/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/anydoc/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Analyzes a project and creates or revises its root README with appropriate structure and validation."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "Create or update a root README.md file for any project repository. Use when a user asks to create a README, generate a README for a project, write project documentation, update an existing README, or improve a README. Also use when setting up a new project and the user wants a polished README file.",
+      "license": "Complete terms in LICENSE.md",
+      "name": "readme",
+      "title": "README Creator"
+    },
+    "description": "Analyzes a project and creates or revises its root README with appropriate structure and validation.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLI. Document, visual & cinematic tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Give a library a clear overview, quickstart and navigation guide.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-206",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires access to relevant project files; does not establish that documented commands work without testing.",
+    "name": "README Creator",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-061",
+      "ACP-062",
+      "ACP-063",
+      "ACP-202"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-18"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-206",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/readme/SKILL.md",
+      "fingerprint": "a4a19a2794bca0d00f9b3b9b15c060e215a6ecaeb7e5fa14569b11079304f7f9",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/readme/SKILL.md | The Skills Book v1.0 ACP-206",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/readme/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/readme/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Explores literary cyberpunk through social pressures, infrastructure, technology and inhabited environments."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create or analyze settings, scenes, world operations, and image direction in the literary cyberpunk mode of William Gibson's Sprawl fiction: dense, accreted urban systems; uneven high technology; corporate power; mediated culture; and human-scale survival inside global networks. Use for Gibson-informed creative work, setting design, or visual briefs, not for generic neon cyberpunk, faithful continuation of named canon, or imitation of Gibson's prose.",
+      "license": "MIT",
+      "name": "cyberpunk",
+      "title": "Cyberpunk"
+    },
+    "description": "Explores literary cyberpunk through social pressures, infrastructure, technology and inhabited environments.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVIII. Creative worlds & personal knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a fictional city’s layered systems and their effects on everyday inhabitants.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-238",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Inspired by literary worldbuilding principles; does not imitate an author’s prose or continue named canon.",
+    "name": "Cyberpunk",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-073",
+      "ACP-076",
+      "ACP-221",
+      "ACP-239"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-238",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md",
+      "fingerprint": "293d84b3619607d16b53383743d92eca8b0b5bd4d576ec4ebddea54164408b9b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md | The Skills Book v1.0 ACP-238",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/cyberpunk/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Explores equitable ecological futures across speculative fiction, art, games and everyday practice."
+    ],
+    "category": "Writing, editing, documents and publishing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Create, explore, critique, and practice solarpunk across visual art and image prompts, fiction and worldbuilding, fashion, games, education, everyday living, adaptive reuse, ecological design, parklets, guerrilla gardening, urban and rural planning, community infrastructure, and hopeful collective futures. Use for solarpunk aesthetics, stories, values, or practical paths toward equitable ecological flourishing. Do not use for generic sustainability tasks with no solarpunk intent, certified engineering, jurisdiction-specific legal advice, or operating an image or infrastructure tool; pair with ",
+      "license": "MIT",
+      "name": "solarpunk",
+      "title": "Solarpunk"
+    },
+    "description": "Explores equitable ecological futures across speculative fiction, art, games and everyday practice.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVIII. Creative worlds & personal knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Develop a community-centered fictional settlement with plausible ecological infrastructure.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-239",
+    "inventory_category": "Independent / Writing, editing, documents and publishing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Does not replace specialist engineering or legal advice; practical claims need local evidence.",
+    "name": "Solarpunk",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-073",
+      "ACP-076",
+      "ACP-221",
+      "ACP-238"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-239",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/solarpunk/SKILL.md",
+      "fingerprint": "d1cf52fe11447221292c25854be1b4b2548eb786ffbfc7fe9344df24e9a075d9",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/solarpunk/SKILL.md | The Skills Book v1.0 ACP-239",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/solarpunk/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/solarpunk/SKILL.md"
+    },
+    "tested": false
+  }
+]

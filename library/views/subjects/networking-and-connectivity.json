@@ -1,0 +1,618 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines primary, alternate, contingency and emergency communications paths, ownership and exercises."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build, coordinate, operate, troubleshoot, exercise, and improve an authorized Primary, Alternate, Contingency, and Emergency communications plan. Use for resilient emergency-communications paths and their ownership, triggers, check-ins, tests, and corrective actions. Do not use for generic incident status messaging, frequency or channel planning, radio programming, or unauthorized transmission and activation.",
+      "license": "MIT",
+      "name": "pace-plan",
+      "title": "PACE Plan"
+    },
+    "description": "Defines primary, alternate, contingency and emergency communications paths, ownership and exercises.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XL. Communications & audience operations",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Draft backup communications arrangements for a community project.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-201",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires user-supplied local procedures and authority; live activation or transmission requires explicit authorization.",
+    "name": "PACE Communications Plan",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-201",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/pace-plan/SKILL.md",
+      "fingerprint": "0691e24e2ba3752f5531ed1e1ef7d0c0c3e85b2db201926c90a4c8450090f470",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/pace-plan/SKILL.md | The Skills Book v1.0 ACP-201",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/pace-plan/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/pace-plan/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Documents temporary public exposure of a locally running application for sharing or demonstrations."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "Create temporary public tunnels to expose local application ports for demos or sharing work in progress. Use when the user asks to share a local app, create a public URL for a port, set up a tunnel, or make a local server temporarily accessible from the internet.",
+      "license": "Complete terms in LICENSE.md",
+      "name": "public-tunnel",
+      "title": "Public Tunnel (tunnelmole)"
+    },
+    "description": "Documents temporary public exposure of a locally running application for sharing or demonstrations.",
+    "direct_boundary_references": [],
+    "editorial_theme": "L. Network access & recovery tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess whether a sanitized demo needs a temporary public preview.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-249",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Public endpoints can expose private data; require explicit authorization and verified access controls before use.",
+    "name": "Public Tunnel",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-249",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/public-tunnel/SKILL.md",
+      "fingerprint": "d956cab3d9c6106933b71de8a9ca77e3368c4e5d8bc02c33a968fc487519e01a",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/public-tunnel/SKILL.md | The Skills Book v1.0 ACP-249",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/public-tunnel/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/public-tunnel/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Routes mesh VPN administration across control server, client, routing, policy, relay and recovery sub-skills."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Deploy and manage the self-hosted Tailscale/Headscale ecosystem: a Headscale control server, tailscale clients, ACL policies, node lifecycle, subnet routing, DERP relays, backup/migration, and Tailworm security exposure triage. Use when the user mentions Tailscale, Headscale, tailnet, mesh VPN, WireGuard mesh, or self-hosted VPN infrastructure. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "tailscale",
+      "title": "Tailscale + Headscale Skill Bundle"
+    },
+    "description": "Routes mesh VPN administration across control server, client, routing, policy, relay and recovery sub-skills.",
+    "direct_boundary_references": [],
+    "editorial_theme": "L. Network access & recovery tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Identify the appropriate specialist for an authorized private-network maintenance request.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-250",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires matching infrastructure, credentials and tools; changes must preserve access and recovery.",
+    "name": "Tailscale + Headscale",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-102",
+      "ACP-121",
+      "ACP-122",
+      "ACP-251",
+      "ACP-252",
+      "ACP-253",
+      "ACP-254",
+      "ACP-255",
+      "ACP-256",
+      "ACP-257"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-16",
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-250",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/SKILL.md",
+      "fingerprint": "d5ccb52866352852e5875b071091b933d54f2233ac9a544dcc2906e1d02ed80f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/SKILL.md | The Skills Book v1.0 ACP-250",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides backup, restoration and migration of Headscale’s SQLite-backed server state."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Manage Headscale backups, restores, or migrations with a verified SQLite snapshot and explicit recovery paths before upgrades, host moves, or disaster recovery; do not use for server deployment, routine node management, or PostgreSQL backups.",
+      "name": "headscale-backup",
+      "title": "headscale-backup"
+    },
+    "description": "Guides backup, restoration and migration of Headscale’s SQLite-backed server state.",
+    "direct_boundary_references": [],
+    "editorial_theme": "L. Network access & recovery tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan a verified backup before an authorized server upgrade.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-251",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Archives may contain sensitive credentials; requires protected storage, target confirmation and restore evidence.",
+    "name": "Headscale Backup",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-102",
+      "ACP-121",
+      "ACP-122",
+      "ACP-250",
+      "ACP-252",
+      "ACP-253",
+      "ACP-254",
+      "ACP-255",
+      "ACP-256",
+      "ACP-257"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-16",
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-251",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-backup/SKILL.md",
+      "fingerprint": "85e9edaab8c5dceb3147093be4be14417a170c1d13810f3fb71492fb09bd3ede",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-backup/SKILL.md | The Skills Book v1.0 ACP-251",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-backup/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-backup/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides installation, configuration and maintenance of a self-hosted Headscale control server on Linux or Docker."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Deploy, configure, and maintain a self-hosted Headscale control server on Linux or Docker. Use when setting up a new Headscale instance, troubleshooting deployment issues, or configuring server settings.",
+      "license": "MIT",
+      "name": "headscale-deploy",
+      "title": "headscale-deploy"
+    },
+    "description": "Guides installation, configuration and maintenance of a self-hosted Headscale control server on Linux or Docker.",
+    "direct_boundary_references": [],
+    "editorial_theme": "LI. Mesh network administration",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan a private mesh-network control server for an authorized lab.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-252",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires compatible hosting, DNS, network access and administrator authority; verify current deployment requirements.",
+    "name": "Headscale Deployment",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-250",
+      "ACP-251",
+      "ACP-253",
+      "ACP-254",
+      "ACP-255",
+      "ACP-256",
+      "ACP-257"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-252",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-deploy/SKILL.md",
+      "fingerprint": "8ab6647efcf118115dc11cc729f762c093f1ec794dfd8a00454b356450bf5e18",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-deploy/SKILL.md | The Skills Book v1.0 ACP-252",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-deploy/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-deploy/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Covers encrypted relay infrastructure, fallback connectivity, latency testing and custom relay regions."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Configure and manage DERP relay servers for Tailscale/Headscale — embedded and standalone DERP deployment, latency testing, and connectivity diagnostics. Use when direct peer connections fail, traffic is routed through DERP relays, or setting up custom relay regions.",
+      "name": "headscale-derp",
+      "title": "headscale-derp Skill"
+    },
+    "description": "Covers encrypted relay infrastructure, fallback connectivity, latency testing and custom relay regions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "LI. Mesh network administration",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate why authorized mesh peers rely on a relay rather than direct connections.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-253",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires access to the network and relevant relay infrastructure; relay availability does not establish end-to-end performance.",
+    "name": "Headscale DERP Relays",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-250",
+      "ACP-251",
+      "ACP-252",
+      "ACP-254",
+      "ACP-255",
+      "ACP-256",
+      "ACP-257"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-253",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-derp/SKILL.md",
+      "fingerprint": "daaaaa0e62743f68f655aae057eb7508e621a67ddbf58664f1a4d0cd76d22cfb",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-derp/SKILL.md | The Skills Book v1.0 ACP-253",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-derp/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-derp/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Manages device enrollment, identity tags, authentication keys, inventory and retirement in a Headscale network."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Manage the full lifecycle of nodes in a Headscale tailnet — generate pre-authenticated keys, register, approve, tag, list, and decommission nodes. Use when adding new devices, generating auth keys for automation, or managing node inventory.",
+      "name": "headscale-node-lifecycle",
+      "title": "headscale-node-lifecycle"
+    },
+    "description": "Manages device enrollment, identity tags, authentication keys, inventory and retirement in a Headscale network.",
+    "direct_boundary_references": [],
+    "editorial_theme": "LI. Mesh network administration",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan enrollment and eventual removal of a test device.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-254",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires authorized administration; keys and device identities must be protected and changes verified.",
+    "name": "Headscale Node Lifecycle",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-250",
+      "ACP-251",
+      "ACP-252",
+      "ACP-253",
+      "ACP-255",
+      "ACP-256",
+      "ACP-257"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-254",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-node-lifecycle/SKILL.md",
+      "fingerprint": "71c5b4ec365b9a2d39b453e415b9dab7b3efed1ad68dc4bb69ced07fb17ed940",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-node-lifecycle/SKILL.md | The Skills Book v1.0 ACP-254",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-node-lifecycle/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-node-lifecycle/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides subnet routing and exit-node configuration, extending mesh connectivity to other approved network destinations."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Configure subnet routers and exit nodes in a Headscale tailnet to extend mesh access to non-Tailscale devices and route internet traffic. Use when setting up subnet routing for LAN devices or configuring exit nodes for privacy.",
+      "name": "headscale-routing",
+      "title": "headscale-routing"
+    },
+    "description": "Guides subnet routing and exit-node configuration, extending mesh connectivity to other approved network destinations.",
+    "direct_boundary_references": [],
+    "editorial_theme": "LI. Mesh network administration",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review a proposed route to a lab’s internal storage server.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-255",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires authorized gateway and control-server access; avoid unintended exposure or loss of access.",
+    "name": "Headscale Routing",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-250",
+      "ACP-251",
+      "ACP-252",
+      "ACP-253",
+      "ACP-254",
+      "ACP-256",
+      "ACP-257"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-255",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-routing/SKILL.md",
+      "fingerprint": "cc0639204cd9a43c482584468247f5433e0d864e66f6f14e2b3f3418738eda42",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-routing/SKILL.md | The Skills Book v1.0 ACP-255",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-routing/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/headscale-routing/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Authors, tests and deploys access policies for Headscale networks, including grants, tags and SSH rules."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Author, test, and deploy Tailscale-compatible huJSON policy files for Headscale tailnets — ACLs, Grants, Tags, Auto Approvers, Tailscale SSH rules. Use when configuring access control, writing policy files, or troubleshooting connectivity issues caused by ACLs.",
+      "name": "tailnet-policy",
+      "title": "tailnet-policy"
+    },
+    "description": "Authors, tests and deploys access policies for Headscale networks, including grants, tags and SSH rules.",
+    "direct_boundary_references": [],
+    "editorial_theme": "LI. Mesh network administration",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review whether a development device can access only its intended services.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-256",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires version-specific policy validation, authorization and a tested recovery path before changes.",
+    "name": "Tailnet Policy",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-102",
+      "ACP-121",
+      "ACP-122",
+      "ACP-250",
+      "ACP-251",
+      "ACP-252",
+      "ACP-253",
+      "ACP-254",
+      "ACP-255",
+      "ACP-257"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-16",
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-256",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailnet-policy/SKILL.md",
+      "fingerprint": "57b3fcd6e5d4dd854d9fc1068917cf530124701dbcea4184f4cf0915008bdf61",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailnet-policy/SKILL.md | The Skills Book v1.0 ACP-256",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailnet-policy/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailnet-policy/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Covers installation, authentication, peer status and connectivity diagnostics for clients attached to Headscale."
+    ],
+    "category": "Networking and connectivity",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Install, configure, and troubleshoot the official Tailscale client when connected to a Headscale self-hosted control server. Use when connecting a new device, diagnosing connectivity, checking peer status, or troubleshooting DERP relay issues.",
+      "name": "tailscale-client",
+      "title": "tailscale-client"
+    },
+    "description": "Covers installation, authentication, peer status and connectivity diagnostics for clients attached to Headscale.",
+    "direct_boundary_references": [],
+    "editorial_theme": "LI. Mesh network administration",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Diagnose a test device that cannot reach an authorized peer.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-257",
+    "inventory_category": "Independent / Networking and connectivity",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires compatible client tools and network access; confirm security settings and recovery access before changes.",
+    "name": "Tailscale Client",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-250",
+      "ACP-251",
+      "ACP-252",
+      "ACP-253",
+      "ACP-254",
+      "ACP-255",
+      "ACP-256"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-10"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-257",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailscale-client/SKILL.md",
+      "fingerprint": "260362018fff177fb84a96b3b6b9bed7f407c748024115afd1b369534b88de83",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailscale-client/SKILL.md | The Skills Book v1.0 ACP-257",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailscale-client/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tailscale/skills/tailscale-client/SKILL.md"
+    },
+    "tested": false
+  }
+]

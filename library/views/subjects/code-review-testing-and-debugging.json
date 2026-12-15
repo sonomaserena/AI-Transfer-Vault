@@ -1,0 +1,767 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Requires root-cause investigation before proposing fixes for bugs, test failures or unexpected behavior."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "name": "systematic-debugging",
+      "title": "Systematic Debugging"
+    },
+    "description": "Requires root-cause investigation before proposing fixes for bugs, test failures or unexpected behavior.",
+    "direct_boundary_references": [],
+    "editorial_theme": "V. Delivery, diagnosis & verification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate a failed validation workflow before changing code.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-022",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Evidence must precede a proposed fix.",
+    "name": "Systematic Debugging",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-023",
+      "ACP-025",
+      "ACP-029",
+      "ACP-030",
+      "ACP-227"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-05",
+      "cross_reference-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-022",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+      "fingerprint": "3df8a20fb1029d3a97cb525b7842dfbfbd3b5d18d606453faa8889ec4488913c",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md | The Skills Book v1.0 ACP-022",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Expands the Superpowers debugging approach for technical issues including production, builds and integrations."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Diagnose root causes with a four-phase debugging protocol. Use for ANY technical issue — test failures, production bugs, unexpected behavior, performance problems, build failures, or integration issues. ESPECIALLY when under time pressure, when \"one quick fix\" seems obvious, or when previous fix attempts have failed. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "systematic-debugging",
+      "title": "Systematic Debugging"
+    },
+    "description": "Expands the Superpowers debugging approach for technical issues including production, builds and integrations.",
+    "direct_boundary_references": [
+      "ACP-022"
+    ],
+    "editorial_theme": "V. Delivery, diagnosis & verification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Trace an integration failure through source, version history and test output.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-023",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Derived from ACP-022; requires appropriate source and testing access.",
+    "name": "Systematic Debugging",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-022",
+      "ACP-025",
+      "ACP-227"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-023",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md",
+      "fingerprint": "a6b9401e8ccce7db0f89aafe1d1676a3fd5f788fd657ec144bbcd9bd67664e0f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md | The Skills Book v1.0 ACP-023",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/systematic-debugging/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Requires fresh verification output before claiming a fix or completed implementation."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "name": "verification-before-completion",
+      "title": "Verification Before Completion"
+    },
+    "description": "Requires fresh verification output before claiming a fix or completed implementation.",
+    "direct_boundary_references": [],
+    "editorial_theme": "V. Delivery, diagnosis & verification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Run the relevant validation command and inspect actual results before reporting success.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-024",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "A plan or previous test result cannot establish current completion.",
+    "name": "Verification Before Completion",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-024",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md",
+      "fingerprint": "60651e42598e1452ed0ab2e37eeb47fd1e18b0dec0b5df0bf28cf0f53fb868e5",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md | The Skills Book v1.0 ACP-024",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Tests explicit acceptance criteria against direct, reproducible evidence and records pass, fail or blocked verdicts."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Verify work against explicit criteria using direct, source-faithful evidence, reproducible checks, and clear verdicts. Use before declaring an artifact, implementation, or claim complete; do not use for exploratory research without pass/fail criteria.",
+      "license": "MIT",
+      "name": "verification-methodology",
+      "title": "Verification Methodology"
+    },
+    "description": "Tests explicit acceptance criteria against direct, reproducible evidence and records pass, fail or blocked verdicts.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VI. Agent architecture & governance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Check whether each required milestone outcome has supporting evidence.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-030",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Needs defined criteria; missing evidence cannot count as a pass.",
+    "name": "Verification Methodology",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-022",
+      "ACP-025",
+      "ACP-029",
+      "ACP-227"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-05"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-030",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/verification-methodology/SKILL.md",
+      "fingerprint": "25911b814343694ba0fb841862cf7a0b0da03d110926a7196fcb543035e86b00",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/verification-methodology/SKILL.md | The Skills Book v1.0 ACP-030",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/verification-methodology/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/verification-methodology/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Reviews diffs for correctness, security, maintainability and test adequacy with risk-aware verdicts."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Review a code change for correctness, security, maintainability, and test adequacy, and reach a defensible verdict. Use when reviewing a pull request, diff, patch, or AI-generated change; when scoping an oversized review into reviewable units; when writing or triaging review comments; when assigning reviewers or setting review policy; or when investigating why a defect escaped review. Covers change sizing and attention budgets, risk-tiered checklists, severity-labeled comments, verdict and residual-risk records, review metrics that resist gaming, and the measured limits of checklists and AI re",
+      "license": "MIT",
+      "name": "code-review",
+      "title": "Code Review"
+    },
+    "description": "Reviews diffs for correctness, security, maintainability and test adequacy with risk-aware verdicts.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIV. Quality, security & performance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess a pull request and identify blocking versus optional changes.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-117",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Not implementation, root-cause debugging or a whole-system security audit.",
+    "name": "Code Review",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-038",
+      "ACP-111",
+      "ACP-119",
+      "ACP-126",
+      "ACP-149",
+      "ACP-231",
+      "APP-027",
+      "APP-028",
+      "APP-029",
+      "APP-030"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-12",
+      "cross_reference-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-117",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/code-review/SKILL.md",
+      "fingerprint": "05f14eba258aad3c3bec39c0031ebb9e5c1a2ef5f93dac8d3033febc88a1866b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/code-review/SKILL.md | The Skills Book v1.0 ACP-117",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/code-review/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/code-review/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs test strategies, regression suites, quality gates, independent verification and mutation-guided test improvements."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and apply QA methodology for software teams: test strategy, regression testing, CI failure triage, test automation, quality gates and metrics, risk-based testing, exploratory testing, test design techniques, AI code quality gates (independent verification, artifact provenance, spec-first oracles, AI-review-comment triage, acceptance-criteria testability for Spec-Driven Development), mutation-guided test hardening and review evidence (surviving mutants, weak assertions, diff-aware mutation testing), agentic eval design (dataset test design, judge-as-system-under-test, flaky-eval discipli",
+      "license": "MIT",
+      "name": "qa-methodology",
+      "title": "QA Methodology"
+    },
+    "description": "Designs test strategies, regression suites, quality gates, independent verification and mutation-guided test improvements.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIV. Quality, security & performance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Define acceptance tests for a new skill-building pipeline.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-118",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Root-cause debugging and formal agent evaluation governance have separate owners.",
+    "name": "QA Methodology",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-108",
+      "ACP-111",
+      "ACP-119",
+      "ACP-120",
+      "ACP-125",
+      "ACP-128",
+      "ACP-129",
+      "ACP-130",
+      "ACP-131",
+      "ACP-151",
+      "ACP-215",
+      "ACP-258",
+      "APP-001",
+      "APP-024"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-13",
+      "practical_pathway-17",
+      "cross_reference-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-118",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/qa-methodology/SKILL.md",
+      "fingerprint": "d3bbaa5c733b7a81abe78c6f65f6d18556c0b5fed9a9b0999ebc6d011814bdab",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/qa-methodology/SKILL.md | The Skills Book v1.0 ACP-118",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/qa-methodology/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/qa-methodology/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses failing tests followed by minimal implementation and refactoring to establish behavior."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "name": "test-driven-development",
+      "title": "Test-Driven Development (TDD)"
+    },
+    "description": "Uses failing tests followed by minimal implementation and refactoring to establish behavior.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIV. Quality, security & performance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Write a failing regression test before repairing a parser.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-119",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires a runnable test environment and meaningful expected behavior.",
+    "name": "Test-Driven Development",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-038",
+      "ACP-117",
+      "ACP-118",
+      "ACP-126",
+      "ACP-149",
+      "ACP-231",
+      "ACP-258",
+      "APP-001",
+      "APP-024"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-12",
+      "cross_reference-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-119",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+      "fingerprint": "3f79ec00d6ea453b5df8cd610435ce10467eb1818124092135f36c6277995b72",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md | The Skills Book v1.0 ACP-119",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides browser automation, end-to-end tests, CI integration and validated extraction workflows."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Playwright for browser automation end to end: author and debug E2E test suites (robust locators, network interception and mocking, parallel workers, accessibility snapshot checks), wire them into CI, and drive headless browsing and scraping with an extract -> validate -> save loop. Use when writing, running, fixing, or scraping with Playwright, when a Playwright CI failure or JSON report needs triage, or when the bundled pwrun script should analyze a run. Do not use for QA strategy or test framework selection (route to qa-methodology), for frontend component or architecture design (rou",
+      "license": "MIT",
+      "name": "playwright",
+      "title": "Playwright Browser Automation"
+    },
+    "description": "Guides browser automation, end-to-end tests, CI integration and validated extraction workflows.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXX. Delivery flow & operational testing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Test a studio's save and reopen behavior in a supported browser.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-151",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Needs a suitable browser runtime and authorized target; not QA strategy or access-control bypass.",
+    "name": "Playwright",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-108",
+      "ACP-111",
+      "ACP-118",
+      "ACP-120",
+      "ACP-215"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-17"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-151",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/playwright/SKILL.md",
+      "fingerprint": "6b6046473952e6b70c6fdb4b7f2acfe0d677aeeec4e982f287f7399d12928692",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/playwright/SKILL.md | The Skills Book v1.0 ACP-151",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/playwright/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/playwright/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Examines session transcripts to produce evidence-linked reports of workflow failures, repeated work or missed skill triggers."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
+      "name": "diagnosing-superpowers",
+      "title": "Diagnosing Superpowers"
+    },
+    "description": "Examines session transcripts to produce evidence-linked reports of workflow failures, repeated work or missed skill triggers.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVI. Development review & workspaces",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate why an implementation session repeatedly ignored an approved plan.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-227",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires authorized transcripts and exact evidence references; reports findings rather than prescribing upstream changes.",
+    "name": "Diagnosing Superpowers",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-022",
+      "ACP-023",
+      "ACP-025",
+      "ACP-029",
+      "ACP-030"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-05",
+      "cross_reference-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-227",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/diagnosing-superpowers/SKILL.md",
+      "fingerprint": "cbf9426f4ad8dceaa3f2c5988c13612d7432693707579d036705599ad8411f14",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/diagnosing-superpowers/SKILL.md | The Skills Book v1.0 ACP-227",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/diagnosing-superpowers/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/diagnosing-superpowers/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Evaluates review suggestions against actual code and tests before accepting or contesting changes."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "name": "receiving-code-review",
+      "title": "Code Review Reception"
+    },
+    "description": "Evaluates review suggestions against actual code and tests before accepting or contesting changes.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVI. Development review & workspaces",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Check whether a suggested refactor conflicts with existing compatibility requirements.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-229",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires access to relevant code and feedback; technical disagreement should be evidenced.",
+    "name": "Receiving Code Review",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-229",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md",
+      "fingerprint": "dc56f7538242cc38976b46ade6fedb6c2ae6471b844fb4b0cae240dc98d454d6",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md | The Skills Book v1.0 ACP-229",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/receiving-code-review/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines review handoffs with focused context and appropriate checkpoints."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "name": "requesting-code-review",
+      "title": "Requesting Code Review"
+    },
+    "description": "Defines review handoffs with focused context and appropriate checkpoints.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVI. Development review & workspaces",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare an independent review brief before merging a completed feature.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-230",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Subagent execution requires a supported host and explicit authority; avoid duplicating existing review gates.",
+    "name": "Requesting Code Review",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-230",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md",
+      "fingerprint": "1a05ba38f1f7a58d5abab94d17aac046131ae904637300ff188707fb921f65b9",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md | The Skills Book v1.0 ACP-230",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/requesting-code-review/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines the MCP Python SDK repository’s test-quality conventions: behavior-oriented names, assertion provenance, public API-level verification, deterministic evidence, test structure and agent-driven test design."
+    ],
+    "category": "Code review, testing and debugging",
+    "classification": "Candidate",
+    "collection": "MCP Python SDK (phonesthetic acquisition)",
+    "collection_id": "phonesthetic",
+    "declared_metadata": {
+      "description": "Test quality bar for this repo. Read when writing, reviewing, or designing tests — covers naming, abstraction level, assertions, determinism, and the process for agent-driven test work.",
+      "name": "test-quality",
+      "title": "Test & code quality guide"
+    },
+    "description": "Defines the MCP Python SDK repository’s test-quality conventions: behavior-oriented names, assertion provenance, public API-level verification, deterministic evidence, test structure and agent-driven test design.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Supplement C — Repository-specific test quality & inventory reconciliation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "For a new MCP client/server feature, distinguish protocol-required behavior from SDK-specific conventions and known gaps; exercise the public API, then assert the actual round-trip result.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-258",
+    "inventory_category": "Independent / Code review, testing and debugging",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Repository-specific contributor guidance, not a general-purpose test framework or a qualified standalone skill. Adapt conventions to the receiving project and verify the companion guidance before reuse. No test executed.",
+    "name": "MCP Python SDK — Test Quality",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "repository-specific contributor guidance"
+    },
+    "related_ids": [
+      "ACP-001",
+      "ACP-002",
+      "ACP-003",
+      "ACP-004",
+      "ACP-008",
+      "ACP-049",
+      "ACP-118",
+      "ACP-119",
+      "APP-001",
+      "APP-024"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-01",
+      "cross_reference-07"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-258",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md",
+      "fingerprint": "a76937fe5ebf0f1cbbcdbf00b1d69532ca475e66171933767cb6fe9a5a968f01",
+      "inventory_evidence": "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md | The Skills Book v1.0 ACP-258",
+      "path": "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/skills/test-quality/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "pull request review",
+      "diff analysis",
+      "review context"
+    ],
+    "category": "Code review, testing and debugging",
+    "declared_metadata": {},
+    "description": "Guides an assistant through resolving a PR, collecting its diff, discussion and linked issues via the GitHub CLI.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Adapt its review sequence to evaluate a change in a plugin repository.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Review command",
+    "id": "res-4e5aecccfb99c6054390",
+    "limitations": "Repository-specific command; review findings remain judgments. Inspect before reuse; no automatic merge or write authority.",
+    "name": "MCP Python SDK pull request review",
+    "related_ids": [
+      "ACP-117",
+      "ACP-024",
+      "res-481dbdb88d62e6282d06"
+    ],
+    "requirements": "GitHub CLI, authorized repository access and a compatible instruction runner.",
+    "source": {
+      "fingerprint": "39cd5c80ddc296c5b85eb82ee9af54498534989298f2c5c6577f8752a1c811fb",
+      "inventory_evidence": "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/commands/review-pr.md",
+      "path": "extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/commands/review-pr.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/modelcontextprotocol/python-sdk/.claude/commands/review-pr.md"
+    },
+    "tested": false
+  }
+]

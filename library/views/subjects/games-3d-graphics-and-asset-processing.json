@@ -1,0 +1,429 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds browser-based 3D scenes, lighting, camera controls, asset loading and animation loops."
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build browser-based Three.js and WebGL scenes, animations, and interactive 3D visualizations with a small vanilla JavaScript starting point. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "name": "three",
+      "title": "Three.js"
+    },
+    "description": "Builds browser-based 3D scenes, lighting, camera controls, asset loading and animation loops.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XV. Image, cinema & interactive media",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype a small interactive environment with GLB assets.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-071",
+    "inventory_category": "Independent / Games, 3D graphics and asset processing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Pin dependencies for production and validate performance on target devices.",
+    "name": "Three.js",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-066",
+      "ACP-067",
+      "ACP-204",
+      "ACP-205",
+      "APP-036"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-071",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md",
+      "fingerprint": "3ef0cc41c708071ebdc9a77d045407f6dddbf42311b47ec54e2d5e626bc524c6",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md | The Skills Book v1.0 ACP-071",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/three/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds portable first-person ASCII city experiences using verified GIS-derived terrain and city packs."
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build portable, first-person colored ASCII city engines and small GIS-derived city packs. Use when designing terrain-following walking, raycast character rendering, city-provider schemas, or reproducible public-GIS ingestion. Do not use for conventional 3D/WebGL games, multi-level interiors, general GIS analysis, or committing full-resolution GIS archives.",
+      "name": "ascii-city-engine",
+      "title": "ASCII City Engine"
+    },
+    "description": "Builds portable first-person ASCII city experiences using verified GIS-derived terrain and city packs.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIV. Hardware, simulation & spatial systems",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype an exploratory text-rendered fictional neighborhood with documented geometry.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-221",
+    "inventory_category": "Independent / Games, 3D graphics and asset processing",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Specialized for ASCII terrain and city packs; conventional 3D games and general GIS analysis are outside scope.",
+    "name": "ASCII City Engine",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-073",
+      "ACP-076",
+      "ACP-238",
+      "ACP-239"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-221",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/ascii-city-engine/SKILL.md",
+      "fingerprint": "1e9545326e058eaea21e90d7ee4efef479388a3242b6c77f00cf18190bae40a3",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/ascii-city-engine/SKILL.md | The Skills Book v1.0 ACP-221",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ascii-city-engine/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/ascii-city-engine/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "procedural material authoring",
+      "texture creation",
+      "3D painting"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {},
+    "description": "An extensible procedural material authoring application with a Godot project configuration.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Develop repeatable felt, wood or parchment materials, then export candidates for art review.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Application",
+    "id": "res-14bc833c5294c01dc24c",
+    "limitations": "Outputs require visual review and renderer compatibility checks; source snapshot does not certify individual presets' rights.",
+    "name": "Material Maker",
+    "related_ids": [
+      "res-8072f10a1427ef7862c6",
+      "ACP-067",
+      "ACP-071"
+    ],
+    "requirements": "Compatible Godot build or packaged application; project declares Godot 4.7 features and release 1.8.",
+    "source": {
+      "fingerprint": "3e2e671d07811b552d62e3fd893093c3df3a8e2e360bfea4fd65fc00a403b2f2",
+      "inventory_evidence": "extracted/material-maker/project.godot | extracted/material-maker/README.md",
+      "path": "extracted/material-maker/project.godot",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/material-maker/project.godot"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "3D web resource discovery",
+      "tutorials",
+      "example projects"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {},
+    "description": "Curates products, tutorials, utilities, demos and projects in the PlayCanvas ecosystem.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Research browser-based 3D editor patterns and compare them with an existing Three.js studio.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Reference index",
+    "id": "res-2b5c3875ee8aa43ecaec",
+    "limitations": "The index does not contain or license all linked projects; PlayCanvas-specific tools may not transfer directly to Three.js.",
+    "name": "Awesome PlayCanvas",
+    "related_ids": [
+      "res-382254fa0f94d7d84659",
+      "ACP-071",
+      "ACP-171"
+    ],
+    "requirements": "Read access to the index; internet access for linked sources.",
+    "source": {
+      "fingerprint": "2a2b5ee986a38c32f2129e191b6318d127ec9c2d3ae57fd37a338c9a27decc84",
+      "inventory_evidence": "extracted/awesome-playcanvas/README.md",
+      "path": "extracted/awesome-playcanvas/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/awesome-playcanvas/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "AI-assisted editor integration",
+      "3D scene tooling"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {
+      "homepage": "https://github.com/playcanvas/editor-mcp-server#readme",
+      "license": "MIT",
+      "version": "0.7.1"
+    },
+    "description": "Packages a command-line MCP server for the PlayCanvas Editor, enabling exploration of editor operations through an AI client.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Evaluate a sandboxed editor-assistance workflow for a prototype scene.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "MCP server",
+    "id": "res-382254fa0f94d7d84659",
+    "limitations": "Tool coverage, editor permissions and connection procedure need source-specific verification; it is not a generic Three.js editor bridge.",
+    "name": "PlayCanvas Editor MCP Server",
+    "related_ids": [
+      "res-2b5c3875ee8aa43ecaec",
+      "res-481dbdb88d62e6282d06",
+      "ACP-026"
+    ],
+    "requirements": "Compatible PlayCanvas Editor and MCP client; Node >=22.18.0 per manifest, version 0.7.1.",
+    "source": {
+      "fingerprint": "616420ceab1f2c650df5973db9aa7a7fe0db7f55e15f100b5f89ce26dd08e32f",
+      "inventory_evidence": "extracted/editor-mcp-server/package.json | extracted/editor-mcp-server/README.md",
+      "path": "extracted/editor-mcp-server/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/editor-mcp-server/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "glTF validation",
+      "asset quality gates"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {},
+    "description": "Loads and validates glTF 2.0 assets against format requirements.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Check a GLB character export before importing it into a game or asset library.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Validation tool",
+    "id": "res-65beb4922a074b6a45f3",
+    "limitations": "Development snapshot; conformance does not establish good rigging, appearance or runtime speed.",
+    "name": "glTF Validator",
+    "related_ids": [
+      "res-f2d91d627238c98b677b",
+      "res-ec39bab00e8e5d82737a",
+      "ACP-030"
+    ],
+    "requirements": "Compatible validator binary or Dart toolchain; manifest 2.0.0-dev.3.11 declares Dart >=2.11.99 and <3.0.0.",
+    "source": {
+      "fingerprint": "85b8c5b91b973a02467deb7cf210e051d1edb4926e8cafd6d65faeed11e3692c",
+      "inventory_evidence": "extracted/glTF-Validator/pubspec.yaml | extracted/glTF-Validator/README.md",
+      "path": "extracted/glTF-Validator/pubspec.yaml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/glTF-Validator/pubspec.yaml"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "texture containers",
+      "texture conversion",
+      "GPU asset preparation"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {},
+    "description": "Provides Khronos KTX library and tools for texture containers, including compressed formats and mipmaps.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Prepare appropriately compressed textures for a browser 3D game and compare load time and visual fidelity.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Texture toolkit",
+    "id": "res-8072f10a1427ef7862c6",
+    "limitations": "Device support, transcoding cost and quality depend on format and pipeline; verify on target hardware.",
+    "name": "KTX-Software",
+    "related_ids": [
+      "res-d03fbe26c6b5cd8f0b95",
+      "res-f2d91d627238c98b677b",
+      "ACP-071"
+    ],
+    "requirements": "Compatible KTX tools or build environment; renderer support for the selected texture format.",
+    "source": {
+      "fingerprint": "9835ca1eb823eda5a66a991b90adfdd0fa5ae07925a7183af4080570ac67b11f",
+      "inventory_evidence": "extracted/KTX-Software/README.md",
+      "path": "extracted/KTX-Software/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/KTX-Software/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "game AI",
+      "simulated behavior",
+      "interactive characters"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {
+      "homepage": "https://mugen87.github.io/yuka",
+      "license": "MIT",
+      "version": "0.7.8"
+    },
+    "description": "Provides JavaScript components for game AI, separate from a language-model service.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Prototype autonomous movement or behavior rules for a cottage resident and integrate with the game's scene.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "JavaScript game AI library",
+    "id": "res-b7797dcfeb83ca7fb23c",
+    "limitations": "Specific components and integration must be checked in examples; not an LLM dialogue system or a full engine.",
+    "name": "Yuka",
+    "related_ids": [
+      "ACP-071",
+      "ACP-106",
+      "ACP-118"
+    ],
+    "requirements": "JavaScript game runtime; manifest 0.7.8.",
+    "source": {
+      "fingerprint": "640fd4a29490061eb0378cf867c2b71eda93fe7cbabb408367c0a7cc5053ec37",
+      "inventory_evidence": "extracted/yuka/package.json | extracted/yuka/README.md",
+      "path": "extracted/yuka/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/yuka/package.json"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "texture CLI testing",
+      "regression testing",
+      "golden outputs"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {},
+    "description": "Uses a Python runner and JSON cases with input fixtures and expected outputs to test KTX command-line behavior.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Validate a texture conversion pipeline against a known suite before using it on game assets.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Conformance suite",
+    "id": "res-d03fbe26c6b5cd8f0b95",
+    "limitations": "A test suite is not a texture authoring tool; passing its cases does not guarantee performance or artistic quality. Fixture and LFS availability need review.",
+    "name": "KTX-Software CTS",
+    "related_ids": [
+      "res-8072f10a1427ef7862c6",
+      "ACP-118",
+      "ACP-030"
+    ],
+    "requirements": "Built KTX CLI tools and Python runner or CTest; relevant fixtures.",
+    "source": {
+      "fingerprint": "d49bf0b27b37f982c4b239b8d280126f070a8c36f4f9e16f9a1ae41ac4c889d2",
+      "inventory_evidence": "extracted/KTX-Software-CTS/README.md",
+      "path": "extracted/KTX-Software-CTS/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/KTX-Software-CTS/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "mesh optimization",
+      "geometry simplification",
+      "storage optimization"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {},
+    "description": "Provides algorithms to optimize triangle geometry for GPU processing and reduce complexity and storage overhead.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Compare an original game mesh with an optimized derivative to reduce mobile rendering cost.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Graphics library",
+    "id": "res-ec39bab00e8e5d82737a",
+    "limitations": "Simplification can change silhouettes, UVs or detail; preserve originals and benchmark target devices.",
+    "name": "meshoptimizer",
+    "related_ids": [
+      "res-f2d91d627238c98b677b",
+      "res-65beb4922a074b6a45f3",
+      "ACP-120"
+    ],
+    "requirements": "C/C++ interface or supported binding; JavaScript offers a subset of algorithms.",
+    "source": {
+      "fingerprint": "2fd8a42caa658e5f1f642cb942018c1d96e3bf3332549f0f7deaadf1deb73159",
+      "inventory_evidence": "extracted/meshoptimizer/README.md",
+      "path": "extracted/meshoptimizer/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meshoptimizer/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "glTF optimization",
+      "delivery size",
+      "rendering efficiency"
+    ],
+    "category": "Games, 3D graphics and asset processing",
+    "declared_metadata": {
+      "homepage": "https://github.com/zeux/meshoptimizer",
+      "license": "MIT",
+      "version": "1.3.0"
+    },
+    "description": "A companion meshoptimizer tool for optimizing glTF files for delivery and rendering.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Produce smaller GLB derivatives of approved character assets and validate each result.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Command-line tool",
+    "id": "res-f2d91d627238c98b677b",
+    "limitations": "Optimization may transform geometry or other asset features; verify animation, materials and visual equivalence.",
+    "name": "gltfpack",
+    "related_ids": [
+      "res-ec39bab00e8e5d82737a",
+      "res-65beb4922a074b6a45f3",
+      "ACP-071"
+    ],
+    "requirements": "Compatible CLI or JavaScript package; manifest 1.3.0 declares Node >=18.",
+    "source": {
+      "fingerprint": "1246353380ee02eae428e23621033c795330a83684ca43b21056250c628325ac",
+      "inventory_evidence": "extracted/meshoptimizer/gltf/package.json",
+      "path": "extracted/meshoptimizer/gltf/package.json",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/meshoptimizer/gltf/package.json"
+    },
+    "tested": false
+  }
+]

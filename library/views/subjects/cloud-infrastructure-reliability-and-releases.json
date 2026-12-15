@@ -1,0 +1,1022 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Converts incident and near-miss evidence into owned, verifiable improvements across engineering, evaluation and governance."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Convert operational incident and near-miss evidence into durable product, engineering, test, evaluation, and governance improvements with verified closure. Separate observed facts from causal hypotheses and unresolved uncertainty; map follow-up work across code, tests, skills, operations, product, and governance; track ownership, verification, and closure for every finding. Do not use to assign blame or produce a generic postmortem template; do not close learning because tickets were created — require evidence the intended change occurred.",
+      "license": "MIT",
+      "name": "incident-learning",
+      "title": "Incident Learning"
+    },
+    "description": "Converts incident and near-miss evidence into owned, verifiable improvements across engineering, evaluation and governance.",
+    "direct_boundary_references": [],
+    "editorial_theme": "V. Delivery, diagnosis & verification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Turn a recurring deployment failure into tracked corrective actions and closure evidence.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-025",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Creating a ticket is insufficient evidence that a corrective action worked.",
+    "name": "Incident Learning",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-022",
+      "ACP-023",
+      "ACP-029",
+      "ACP-030",
+      "ACP-227"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-05",
+      "cross_reference-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-025",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/incident-learning/SKILL.md",
+      "fingerprint": "e34ea3f63222ab5ca6b96f1ac18f383992bcc7095bed6aa7b899f4e89866ecbe",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/incident-learning/SKILL.md | The Skills Book v1.0 ACP-025",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/incident-learning/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/incident-learning/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides internal developer platforms, infrastructure as code, CI/CD, networking, secrets and observability."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill when building or operating internal developer platforms: infrastructure as code, CI/CD, container orchestration, service networking, secrets, and observability, or when shaping platform products, self-service interfaces, adoption evidence, and policy guardrails. Do not use it to define release process, promotion, rollout, or rollback policy; use release-engineering for that delivery model. Route named-tool configuration and troubleshooting to the corresponding operational skill, such as kubernetes or traefik for ingress-controller configuration.",
+      "license": "MIT",
+      "name": "platform-engineering",
+      "title": "Platform Engineering"
+    },
+    "description": "Guides internal developer platforms, infrastructure as code, CI/CD, networking, secrets and observability.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXV. Platform, privacy & delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design reusable infrastructure for several development repositories.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-124",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Named-tool operations and release policy require the appropriate specialist.",
+    "name": "Platform Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-124",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md",
+      "fingerprint": "e46d73039ccc026c5c2fd842d0460cf072e600133f0bbb72002df092211bb210",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md | The Skills Book v1.0 ACP-124",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/platform-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs release pipelines, versioning, artifact provenance, quality gates, progressive rollout and rollback."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, automate, and operate end-to-end software releases: release process models and pipelines (trunk-based development, CD stages, release trains), progressive delivery and feature flags, versioning and artifact management (SemVer, conventional commits, changelogs, SBOM/provenance), readiness and quality gates, rollback and recovery planning, change-management and audit compliance (SOC 2, SOX, PCI), DORA metrics, and multi-team release coordination. Do not use for application feature implementation (backend-engineering/frontend-engineering), production incident root-cause debugging or on-ca",
+      "license": "MIT",
+      "name": "release-engineering",
+      "title": "Release Engineering"
+    },
+    "description": "Designs release pipelines, versioning, artifact provenance, quality gates, progressive rollout and rollback.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXV. Platform, privacy & delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create a reproducible release process for a shared skill library.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-125",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Not feature implementation or live incident response; actual releases require authorization.",
+    "name": "Release Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-118",
+      "ACP-126",
+      "ACP-128",
+      "ACP-129",
+      "ACP-130",
+      "ACP-131",
+      "ACP-232"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-13",
+      "cross_reference-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-125",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/release-engineering/SKILL.md",
+      "fingerprint": "c5bfdded5da9869cd06cc2b6e9cfe4393d4f10f48bac0f3e032f6a18396a0202",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/release-engineering/SKILL.md | The Skills Book v1.0 ACP-125",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/release-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/release-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses service-level objectives, error budgets, incident command and observability to guide reliable production operations."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, operate, and improve reliable production systems with SLOs, incident command, observability, error budgets, and operational practices. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "site-reliability-engineering",
+      "title": "Site Reliability Engineering"
+    },
+    "description": "Uses service-level objectives, error budgets, incident command and observability to guide reliable production operations.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVI. Reliability & launch readiness",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Define a reliability target for a shared API.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-127",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Needs real service evidence; not a substitute for incident-specific authorization.",
+    "name": "Site Reliability Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-127",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md",
+      "fingerprint": "9d863ffc902d5525de93dea8872ba93cce40c6d8c21a57a5169414fed64962c4",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md | The Skills Book v1.0 ACP-127",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/site-reliability-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs graceful degradation, disaster recovery, failover drills and restoration verification."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, exercise, and evidence graceful degradation, disaster recovery, and restoration behavior across systems and dependencies. Covers failure-mode analysis, RTO/RPO decision records, restore testing, game days, failover drills, data integrity verification, and recovery communication. Do not use for live incident command or incident response; route to site-reliability-engineering for those. Do not use for infrastructure implementation details; route to platform-engineering.",
+      "license": "MIT",
+      "name": "resilience-and-recovery",
+      "title": "Resilience and Recovery"
+    },
+    "description": "Designs graceful degradation, disaster recovery, failover drills and restoration verification.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVI. Reliability & launch readiness",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Test whether a saved project can be restored after storage failure.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-128",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Live incident command and infrastructure implementation are separate.",
+    "name": "Resilience & Recovery",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-118",
+      "ACP-125",
+      "ACP-129",
+      "ACP-130",
+      "ACP-131"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-13"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-128",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/resilience-and-recovery/SKILL.md",
+      "fingerprint": "61fea1ee1269ca6510c67d66f36e92fdc17f6294e9d06e076f106e097b58be18",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/resilience-and-recovery/SKILL.md | The Skills Book v1.0 ACP-128",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/resilience-and-recovery/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/resilience-and-recovery/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Assembles risk-scaled evidence into accountable go, no-go, defer or exception launch decisions."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Define risk-scaled evidence packets and go/no-go/defer/exception launch gates with accountable owners. Do not use this skill for cross-domain production composition; use `production-excellence` for assembling migration, recovery, capacity, and incident evidence.",
+      "license": "MIT",
+      "name": "production-readiness",
+      "title": "Production Readiness"
+    },
+    "description": "Assembles risk-scaled evidence into accountable go, no-go, defer or exception launch decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVI. Reliability & launch readiness",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess whether a new plugin is ready for wider use.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-129",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Missing evidence must remain explicit; does not establish readiness by itself.",
+    "name": "Production Readiness",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-118",
+      "ACP-125",
+      "ACP-126",
+      "ACP-128",
+      "ACP-130",
+      "ACP-131",
+      "ACP-232"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-13",
+      "cross_reference-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-129",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/production-readiness/SKILL.md",
+      "fingerprint": "fab3826e5739e2e6ef6e8513aa51c560de6fb3d06e3bc4563ce73446b64c6cc0",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/production-readiness/SKILL.md | The Skills Book v1.0 ACP-129",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/production-readiness/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/production-readiness/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Combines readiness, migration, capacity, recovery and incident evidence into operational acceptance and handoff decisions."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build cross-domain production evidence from readiness, migration, recovery, capacity/cost, and incident learning into launch or operational decisions. Do not use this skill for a single specialist's risk packet and launch gate; use `production-readiness` for that readiness review.",
+      "license": "MIT",
+      "name": "production-excellence",
+      "title": "Production Excellence"
+    },
+    "description": "Combines readiness, migration, capacity, recovery and incident evidence into operational acceptance and handoff decisions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVI. Reliability & launch readiness",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review a coordinated release across several services.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-130",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Composes specialist evidence rather than replacing specialist runbooks.",
+    "name": "Production Excellence",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-118",
+      "ACP-125",
+      "ACP-126",
+      "ACP-128",
+      "ACP-129",
+      "ACP-131",
+      "ACP-232"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-13",
+      "cross_reference-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-130",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/production-excellence/SKILL.md",
+      "fingerprint": "745d174fb013104cbf2897f9c51a44459b65a525b375f10fa4c008aefb9bdf47",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/production-excellence/SKILL.md | The Skills Book v1.0 ACP-130",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/production-excellence/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/production-excellence/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Models demand, capacity, unit costs, budgets and reliability trade-offs."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Model technical capacity, unit cost, and budget constraints connected to demand, performance, and reliability decisions. Use when projecting capacity from growth forecasts, sizing for peak events, designing cost-aware scaling policies, defining budget thresholds or quota/rate-limit enforcement, running or planning load/soak tests as capacity evidence, resolving SLO-cost tradeoffs, or modeling multi-tenant demand distributions, hot-tenant skew, pooled or siloed headroom, fairness evidence, and tenant-variable unit cost. Do NOT use for financial P&L statements, fundraising scenarios, or SaaS met",
+      "license": "MIT",
+      "name": "capacity-and-cost-engineering",
+      "title": "Capacity and Cost Engineering"
+    },
+    "description": "Models demand, capacity, unit costs, budgets and reliability trade-offs.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVI. Reliability & launch readiness",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Estimate infrastructure headroom for increased game traffic.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-131",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations",
+      "engineering"
+    ],
+    "limitations": "Requires credible workload and cost inputs; no universal savings or utilization target.",
+    "name": "Capacity & Cost Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-118",
+      "ACP-125",
+      "ACP-128",
+      "ACP-129",
+      "ACP-130"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-13"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-131",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md",
+      "fingerprint": "424265bce1451c1d3424b3fb4bc2064ebe77838eb8d6cd306dfcff85b3596bbe",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md | The Skills Book v1.0 ACP-131",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/capacity-and-cost-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides Prometheus, OpenTelemetry Collector and Loki configuration, collection, retention and diagnostics."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate the observability stack that deploys as one unit: Prometheus scrape configuration, recording and alerting rules, relabeling, retention, and high availability; OpenTelemetry Collector pipelines (receivers, processors, exporters, sampling, trace/span correlation); and Loki ingest, LogQL, retention, and label design — with a bundled read-only telemetry-check script for Prometheus rule sanity and scrape-target reachability. Use when running, tuning, or troubleshooting a Prometheus, OpenTelemetry Collector, or Loki deployment, or reviewing the collection/ingest/retention layer, including bo",
+      "license": "MIT",
+      "name": "telemetry",
+      "title": "Telemetry Operations"
+    },
+    "description": "Guides Prometheus, OpenTelemetry Collector and Loki configuration, collection, retention and diagnostics.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVII. Operational diagnostics & technology selection",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate gaps in a service's metrics and logs.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-132",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Named-stack operations; requires access for live checks and does not set SLO policy.",
+    "name": "Telemetry",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-132",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/telemetry/SKILL.md",
+      "fingerprint": "b2c564d0079abae941c9b06b381793e66d1512cb4efacfb55982db8c9432c325",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/telemetry/SKILL.md | The Skills Book v1.0 ACP-132",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/telemetry/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/telemetry/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides Grafana dashboards, data sources, alerts, permissions, provisioning and troubleshooting."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate, configure, provision, secure, and troubleshoot Grafana OSS, Enterprise, and Cloud, including dashboards, folders, data sources, annotations, alert rules, contact points, notification policies, silences, mute timings, service accounts, RBAC, plugins, APIs, and as-code workflows. Use for Grafana product work and Grafana-side integrations. Do not use for defining SLOs or paging policy, operating Prometheus/Loki/Tempo/InfluxDB backends, generic Docker/Kubernetes/Terraform/reverse-proxy work, plugin development, or authorized security assessments; use the corresponding specialist skill.",
+      "license": "MIT",
+      "name": "grafana",
+      "title": "Grafana Operations"
+    },
+    "description": "Guides Grafana dashboards, data sources, alerts, permissions, provisioning and troubleshooting.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVII. Operational diagnostics & technology selection",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Create a dashboard for API health and release evidence.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-133",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Live operations require scoped credentials; dashboard appearance does not prove alert delivery.",
+    "name": "Grafana",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-133",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/grafana/SKILL.md",
+      "fingerprint": "a6ffa8a22d77982aff21198f33ad8504c3e54b4b7f86ee673bba1c13106a4aac",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/grafana/SKILL.md | The Skills Book v1.0 ACP-133",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/grafana/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/grafana/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides evidence-led remote Unix-like system administration and safe fleet changes."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Administer and troubleshoot remote Linux, FreeBSD, NetBSD, OpenBSD, and macOS systems safely, one host or a fleet at a time. Use when a task requires SSH, Ansible, Paramiko, POSIX diagnostics, service management, software updates, system configuration, firewall changes, or evidence-led remote operations. Do not use for local-only desktop administration, container or cluster orchestration (route to kubernetes), or cloud consoles that expose no remote shell.",
+      "license": "MIT",
+      "name": "remote-systems-administration",
+      "title": "Remote Systems Administration"
+    },
+    "description": "Guides evidence-led remote Unix-like system administration and safe fleet changes.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVII. Operational diagnostics & technology selection",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Diagnose an authorized server service failure.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-135",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires legitimate remote access and tested recovery paths for consequential changes.",
+    "name": "Remote Systems Administration",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-135",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/remote-systems-administration/SKILL.md",
+      "fingerprint": "e9503c96ce516d6a9fafa4d527f10519fb19b8b54fa2b36c2e23ec99f2ff450b",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/remote-systems-administration/SKILL.md | The Skills Book v1.0 ACP-135",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/remote-systems-administration/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/remote-systems-administration/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines, validates, runs and troubleshoots multi-container applications with networks, volumes and secrets."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use Docker Compose to define, run, debug, and harden multi-container applications. Load for compose.yaml design, networking, volumes, secrets, profiles, overrides, watch mode, lifecycle operations, or troubleshooting. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "docker-compose",
+      "title": "Docker Compose"
+    },
+    "description": "Defines, validates, runs and troubleshoots multi-container applications with networks, volumes and secrets.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVIII. Infrastructure & service platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Configure a local development stack for a web application.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-137",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible Compose runtime; review resolved configuration before execution.",
+    "name": "Docker Compose",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-137",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/docker-compose/SKILL.md",
+      "fingerprint": "1694d2082ca77982a3d8c1c75a49e5dc9fa6ee1eff544d4236a4dc75dc8c8db8",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/docker-compose/SKILL.md | The Skills Book v1.0 ACP-137",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/docker-compose/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/docker-compose/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides cluster and workload operations, networking, storage, security and upgrades across distributions."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate, troubleshoot, secure, upgrade, and automate Kubernetes clusters and workloads safely across upstream Kubernetes, k3s, RKE2, MicroK8s, k0s, Talos, OpenShift/OKD, kind, Minikube, Rancher-managed clusters, EKS, AKS, and GKE. Use when a task involves kubectl, Kubernetes APIs, Pods, Deployments, StatefulSets, Services, Ingress or Gateway API, CRDs, RBAC, NetworkPolicy, storage, scheduling, autoscaling, cluster lifecycle, or the bundled agent-first k8s-cli. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "name": "kubernetes",
+      "title": "Kubernetes"
+    },
+    "description": "Guides cluster and workload operations, networking, storage, security and upgrades across distributions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVIII. Infrastructure & service platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate a failed rollout in an authorized cluster.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-138",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires context-specific access and version-aware checks; destructive changes need authorization.",
+    "name": "Kubernetes",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-138",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/kubernetes/SKILL.md",
+      "fingerprint": "6200913b6a6e83ab120872715a21de559406f0679d8cd9114e2c4b1a6f819f76",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/kubernetes/SKILL.md | The Skills Book v1.0 ACP-138",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/kubernetes/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/kubernetes/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides infrastructure lifecycle operations, state, locking, plans, drift, imports and refactoring."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Terraform and OpenTofu across the whole infrastructure lifecycle: module structure, state backends and locking, plan/apply workflow, drift detection, remote state, upgrade and refactor flows, and evidence-based diagnostics. Use when running or inspecting terraform plans, applies, state files, imports, or state surgery, or when the bundled tfops script should handle the task. Do not use for IaC methodology or cloud design decisions - those route up to platform-engineering.",
+      "license": "MIT",
+      "name": "terraform",
+      "title": "Terraform / OpenTofu Operations"
+    },
+    "description": "Guides infrastructure lifecycle operations, state, locking, plans, drift, imports and refactoring.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVIII. Infrastructure & service platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review an infrastructure change plan before applying it.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-139",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires appropriate CLI and credentials for live operations; architecture decisions belong elsewhere.",
+    "name": "Terraform & OpenTofu",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-139",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/terraform/SKILL.md",
+      "fingerprint": "d48f6894de28c17965cd2a473735e6d559785fc862b3ec1b087e33410c56f9d6",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/terraform/SKILL.md | The Skills Book v1.0 ACP-139",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/terraform/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/terraform/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides Traefik v3 reverse proxy deployment, routing, TLS, middleware and troubleshooting."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Deploy, configure, and troubleshoot Traefik v3 reverse proxy — covers all providers, routing, TLS/ACME, middlewares, and production patterns with YAML examples. Load when setting up or debugging a Traefik instance. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "traefik",
+      "title": "Traefik Agent Skill"
+    },
+    "description": "Guides Traefik v3 reverse proxy deployment, routing, TLS, middleware and troubleshooting.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXVIII. Infrastructure & service platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Route an authorized service behind a reverse proxy.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-140",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Version-specific configuration must be verified in the target environment.",
+    "name": "Traefik",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-140",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/traefik/SKILL.md",
+      "fingerprint": "b958b64809edd2ff18e459c84f496baa271f1a66a0605ab59f67a47e5fa1de23",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/traefik/SKILL.md | The Skills Book v1.0 ACP-140",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/traefik/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/traefik/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides runner deployment, maintenance, autoscaling and troubleshooting on hosts or clusters."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Deploy, manage, and troubleshoot self-hosted GitHub Actions runners. Covers systemd service, Docker containers, Kubernetes (Actions Runner Controller), and the Scale Set Client. Use when setting up a CI runner, debugging registration failures, designing autoscaling, or hardening runner security. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "github-runner",
+      "title": "Self-Hosted GitHub Actions Runner"
+    },
+    "description": "Guides runner deployment, maintenance, autoscaling and troubleshooting on hosts or clusters.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIX. Automation & service tooling",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assess a dedicated runner for an authorized build workflow.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-142",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires host and repository authority; self-hosting introduces maintenance and security responsibilities.",
+    "name": "Self-Hosted GitHub Actions Runner",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-142",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/github-runner/SKILL.md",
+      "fingerprint": "4406e193871f8fa95c2cb39429216a8f74e4802991eb68c43fa8529504155a38",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/github-runner/SKILL.md | The Skills Book v1.0 ACP-142",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/github-runner/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/github-runner/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides CI server and agent operation, forge connections, pipelines, secrets and build diagnostics."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Woodpecker CI from installation through production troubleshooting: configure servers and agents, connect Forgejo/Gitea or another forge, write and validate pipelines, manage secrets and plugins, use Docker or Kubernetes backends, run the CLI, and diagnose failed builds. Use when setting up, administering, or debugging Woodpecker CI. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "woodpecker-ci",
+      "title": "Woodpecker CI"
+    },
+    "description": "Guides CI server and agent operation, forge connections, pipelines, secrets and build diagnostics.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIX. Automation & service tooling",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Investigate a failing pipeline in a configured CI instance.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-143",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires access to Woodpecker; does not administer the connected forge.",
+    "name": "Woodpecker CI",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-143",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/woodpecker-ci/SKILL.md",
+      "fingerprint": "06dc2205ce21d4027b8706bec0bcd9ce069556aa29e9c2842bbda5392df31484",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/woodpecker-ci/SKILL.md | The Skills Book v1.0 ACP-143",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/woodpecker-ci/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/woodpecker-ci/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides encrypted deduplicated snapshots, retention, repository maintenance and verified restores."
+    ],
+    "category": "Cloud infrastructure, reliability and releases",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Install, configure, operate, secure, automate, tune, troubleshoot, and recover restic backups across local, SFTP, S3-compatible, cloud, and REST backends. Use when creating or managing a restic repository, designing backup or retention policy, validating restores, handling repository health or locks, moving repositories, or building safe scheduled backup jobs. Do not use for a generic file-copy task that does not need encrypted, deduplicated snapshots.",
+      "license": "MIT",
+      "name": "restic",
+      "title": "Restic"
+    },
+    "description": "Guides encrypted deduplicated snapshots, retention, repository maintenance and verified restores.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXIX. Automation & service tooling",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Test restoration of archived project data into a separate target.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-144",
+    "inventory_category": "Independent / Cloud infrastructure, reliability and releases",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires restic and repository access; a successful backup alone does not prove recovery.",
+    "name": "Restic",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-144",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/restic/SKILL.md",
+      "fingerprint": "68c978526dce8c01119ae75a80ea014eab1027f3f660033ea0fcdd1272901b46",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/restic/SKILL.md | The Skills Book v1.0 ACP-144",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/restic/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/restic/SKILL.md"
+    },
+    "tested": false
+  }
+]

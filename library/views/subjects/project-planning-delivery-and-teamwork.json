@@ -1,0 +1,1053 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Compares evidenced current and justified target states, characterizes uncertainty and prioritizes interventions."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Analyze gaps by comparing a defined current state with a justified target state, characterizing causes and uncertainty, prioritizing actionable interventions, and producing traceable matrices, roadmaps, and decision records. Use for capability, process, compliance, readiness, maturity, operating-model, or research-evidence gaps. Do not use for a vague list of problems, a standalone root-cause analysis, a generic SWOT, or legal or audit certification advice without a governing standard and qualified owner.",
+      "license": "MIT",
+      "name": "gap-analysis",
+      "title": "Gap Analysis"
+    },
+    "description": "Compares evidenced current and justified target states, characterizes uncertainty and prioritizes interventions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "III. Discovery & human capability",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Map missing capabilities between a current workflow and a desired outcome.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-012",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a justified target; does not replace causal diagnosis or certification.",
+    "name": "Gap Analysis",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-011",
+      "ACP-083",
+      "ACP-187",
+      "ACP-240"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-02"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-012",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/gap-analysis/SKILL.md",
+      "fingerprint": "f36bec277a33fb5301a4a04ddcb8fc6bfaedad3ffe0aa2397fa564503e173e6c",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/gap-analysis/SKILL.md | The Skills Book v1.0 ACP-012",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/gap-analysis/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/gap-analysis/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Reconstructs a spoken brain dump into confirmed intent, testable requirements and an implementation handoff."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Turn a messy spoken product or software idea into a confirmed, testable specification and a clean handoff for a coding agent. Use when the user wants to think aloud, brain-dump, reconstruct intent, create a PRD, or prepare implementation work; do not add this discovery flow to a simple request that is already clear.",
+      "name": "voice-ramble-spec-agent",
+      "title": "Voice Ramble Spec Agent"
+    },
+    "description": "Reconstructs a spoken brain dump into confirmed intent, testable requirements and an implementation handoff.",
+    "direct_boundary_references": [],
+    "editorial_theme": "III. Discovery & human capability",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Dictate an idea for a new creative tool and turn it into a specification.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-014",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "agent-systems"
+    ],
+    "limitations": "Separate facts, user decisions, inferences and transcription uncertainty.",
+    "name": "Voice Ramble Spec Agent",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-014",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "fingerprint": "25e444f36baf742d1995db02d2c572979c7201a74cdb3efeef5658abbd9ac250",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md | The Skills Book v1.0 ACP-014",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Clarifies what a person wants and why before committing to a design or implementation."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "name": "brainstorming",
+      "title": "Brainstorming"
+    },
+    "description": "Clarifies what a person wants and why before committing to a design or implementation.",
+    "direct_boundary_references": [],
+    "editorial_theme": "III. Discovery & human capability",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Explore different approaches to a new game feature before deciding scope.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-015",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Avoid a heavy discovery process for a simple, already clear request.",
+    "name": "Brainstorming",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-015",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/brainstorming/SKILL.md",
+      "fingerprint": "528cfbc74974eef63f927cd747fe79360ecde316f5439e0147eab29db8c39549",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/brainstorming/SKILL.md | The Skills Book v1.0 ACP-015",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/brainstorming/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/brainstorming/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Turns an agreed specification into small implementation tasks with files, interfaces and tests."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "name": "writing-plans",
+      "title": "Writing Plans"
+    },
+    "description": "Turns an agreed specification into small implementation tasks with files, interfaces and tests.",
+    "direct_boundary_references": [],
+    "editorial_theme": "V. Delivery, diagnosis & verification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Translate a milestone specification into a coding-agent handoff.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-021",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Independent subsystems may need separate plans.",
+    "name": "Writing Plans",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-021",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+      "fingerprint": "225051d6f43d16c1df53d11fb905013fc51cb56fab5e546c4f40abe270f45439",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md | The Skills Book v1.0 ACP-021",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Executes an approved plan inline with task-level tests, a ledger and final fresh-context review."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "name": "executing-plans",
+      "title": "Executing Plans"
+    },
+    "description": "Executes an approved plan inline with task-level tests, a ledger and final fresh-context review.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VIII. Execution & specification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Carry out a feature plan in one coding session.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-036",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Final independent review needs a supported, authorized mechanism.",
+    "name": "Executing Plans",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-036",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/executing-plans/SKILL.md",
+      "fingerprint": "3393995b284d025edb26a7e0bbab6018139d3cda52e2f2501a7ff23f979d0f80",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/executing-plans/SKILL.md | The Skills Book v1.0 ACP-036",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/executing-plans/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/executing-plans/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Provides a method for discovering and invoking applicable skills before work begins."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "name": "using-superpowers"
+    },
+    "description": "Provides a method for discovering and invoking applicable skills before work begins.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VIII. Execution & specification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Select the relevant planning or debugging method at task intake.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-037",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Its broad invocation rules require adaptation to the host and task.",
+    "name": "Using Superpowers",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-037",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-superpowers/SKILL.md",
+      "fingerprint": "f346a30ebca46c741e760e987d93a680253e013db051b37238708d881ca4b794",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-superpowers/SKILL.md | The Skills Book v1.0 ACP-037",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-superpowers/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/using-superpowers/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines a software factory pipeline from specification and decomposition through implementation, verification and delivery."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design and run a Spec-Driven Development (SDD) pipeline for AI software factories — where structured specifications are the input, AI agents generate the code, and quality gates enforce correctness at each phase: SPECIFY → DECOMPOSE → IMPLEMENT → VERIFY → DELIVER. Use when building or refining a spec-driven pipeline any AI coding tool (Claude Code, Cursor, Hermes Agent, Devin, OpenHands, droid) can follow, or when you need spec quality gates, phase-gate verdicts, NFR encoding, or format translation. Do not use for a single small change with a clear goal (classify first via bmad), for the contr",
+      "license": "MIT",
+      "name": "spec-driven-development",
+      "title": "Spec-Driven Development for AI Software Factories"
+    },
+    "description": "Defines a software factory pipeline from specification and decomposition through implementation, verification and delivery.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VIII. Execution & specification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Turn approved requirements into gated implementation milestones.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-038",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis"
+    ],
+    "limitations": "Disproportionate for small clear changes; does not replace product discovery.",
+    "name": "Spec-Driven Development",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-013",
+      "ACP-044",
+      "ACP-117",
+      "ACP-119",
+      "ACP-126",
+      "ACP-149",
+      "ACP-175",
+      "ACP-176",
+      "ACP-231"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-04",
+      "practical_pathway-12"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-038",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/spec-driven-development/SKILL.md",
+      "fingerprint": "c329471455125dd69883262ba05d7c99e6c500689989cccda39ea21e8a8abb67",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/spec-driven-development/SKILL.md | The Skills Book v1.0 ACP-038",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/spec-driven-development/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/spec-driven-development/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Coordinates related projects, shared dependencies, capacity, benefits and risks toward a combined outcome."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Manage technical programs made of multiple related projects, products, teams, or vendors: establish the program mandate and benefits, align component work, manage cross-project dependencies and shared capacity, govern risks and decisions, coordinate transformation and adoption, and communicate program health to executives, delivery teams, and partners. Use when the work is a coordinated change larger than one project or when component projects are locally green but the combined outcome is at risk. Do not use for single-project control, detailed implementation planning, product portfolio or cap",
+      "license": "MIT",
+      "name": "technical-program-management",
+      "title": "Technical Program Management"
+    },
+    "description": "Coordinates related projects, shared dependencies, capacity, benefits and risks toward a combined outcome.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XX. Operations & organizational delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Track interdependent milestones across multiple repositories.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-100",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Single-project control, capital allocation and release approval belong to other disciplines.",
+    "name": "Technical Program Management",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-100",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/technical-program-management/SKILL.md",
+      "fingerprint": "2109201a8dac77b57db7cfb87adfd1dd91efd302b84b0fc718d5d6634dc118ad",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/technical-program-management/SKILL.md | The Skills Book v1.0 ACP-100",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/technical-program-management/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/technical-program-management/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Manages individual technical projects through initiation, delivery, risk tracking and closure."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Manage technical projects from initiation through delivery and closure: choose and tailor predictive, iterative, Scrum, flow-based, or hybrid approaches; coordinate teams and vendors; track milestones, risks, issues, dependencies, forecasts, scope changes, and recovery. Use when a team has no project manager, a TPM needs decision-ready analysis, a project is slipping, or commitments and handoffs need coordination. Use `technical-program-management` instead when multiple related projects, teams, vendors, shared capacity, or benefits must be coordinated toward one outcome. Adapt depth to the use",
+      "license": "MIT",
+      "name": "technical-project-management",
+      "title": "Technical Project Management"
+    },
+    "description": "Manages individual technical projects through initiation, delivery, risk tracking and closure.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XX. Operations & organizational delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Maintain a credible milestone plan and dependency register for one build.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-101",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Cross-project benefits and shared capacity need program management; not a coding method.",
+    "name": "Technical Project Management",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-101",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/technical-project-management/SKILL.md",
+      "fingerprint": "196c23ec2d149fd76b16f0bdb09319555ed350a11fcfa224bd6705458e122d2a",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/technical-project-management/SKILL.md | The Skills Book v1.0 ACP-101",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/technical-project-management/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/technical-project-management/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Carries an authorized change through live-state verification, PR, merge and post-merge checks with durable handoffs."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Implement and deliver an authorized change end to end — verify, open the PR, merge, and confirm post-merge state — using live-state gates, durable interruption handoffs, and live-state-first resumption. Use when a user grants end-to-end delivery authority for a specific change and the work may cross tool-call limits, context exhaustion, worker loss, or session interruptions before the delivery boundary is reached. Do not use for plain fixes with no delivery directive, for granting merge or post-merge authority the user did not grant, or for designing release pipelines (use release-engineering ",
+      "license": "MIT",
+      "name": "verified-delivery",
+      "title": "Verified Delivery"
+    },
+    "description": "Carries an authorized change through live-state verification, PR, merge and post-merge checks with durable handoffs.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXV. Platform, privacy & delivery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Confirm that a specific approved patch reached main and passed CI.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-126",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Does not grant merge or deployment authority; verdicts must match the exact revision.",
+    "name": "Verified Delivery",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-038",
+      "ACP-117",
+      "ACP-119",
+      "ACP-125",
+      "ACP-129",
+      "ACP-130",
+      "ACP-149",
+      "ACP-231",
+      "ACP-232"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-12",
+      "cross_reference-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-126",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/verified-delivery/SKILL.md",
+      "fingerprint": "817a95b7eb70460090fec2a238add31e3e8ddd84f577c91aaf34dede5d5c1780",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/verified-delivery/SKILL.md | The Skills Book v1.0 ACP-126",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/verified-delivery/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/verified-delivery/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides adaptive software delivery, work slicing, iterative reviews and evidence-led process improvement."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Guide Agile software delivery, coaching, team adoption, and recovery. Apply the Agile Manifesto and principles to charter teams, choose Scrum or another delivery approach such as Lean, Kanban, Shape Up, or Extreme Programming, slice and order work, plan iterations and releases, forecast with evidence, facilitate reviews and retrospectives, and improve engineering feedback loops. Use for Agile transformations, stuck teams, and cross-team delivery friction, AI-assisted delivery, and human-led product pods. Do not use for dedicated Kanban system design, Shape Up pitches, BMad agent workflows, or ",
+      "license": "MIT",
+      "name": "agile",
+      "title": "Agile"
+    },
+    "description": "Guides adaptive software delivery, work slicing, iterative reviews and evidence-led process improvement.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXX. Delivery flow & operational testing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Organize a small game feature into testable increments.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-147",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Tailor the approach to actual constraints; dedicated Kanban and project governance have separate methods.",
+    "name": "Agile",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-147",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/agile/SKILL.md",
+      "fingerprint": "1b240029aeda8bac78772820a8aafb739d12dbdd858bc8d00ec4dfd7e36d9c2f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/agile/SKILL.md | The Skills Book v1.0 ACP-147",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/agile/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/agile/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Diagnoses flow problems and designs board policies, throughput measures and work-in-progress limits."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Diagnose Kanban flow problems and design board operating models. Load this when your team is struggling with throughput, cycle times are unpredictable, multiple stakeholders compete for the same engineers, or you're wondering if Kanban is right for you. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "name": "kanban-guru",
+      "title": "Kanban Guru — Virtual Expert"
+    },
+    "description": "Diagnoses flow problems and designs board policies, throughput measures and work-in-progress limits.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXX. Delivery flow & operational testing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Identify why approved development tasks keep accumulating.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-148",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Needs actual workflow evidence; does not replace project or portfolio decisions.",
+    "name": "Kanban Guru",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-148",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/kanban-guru/SKILL.md",
+      "fingerprint": "c0adadc7961f555bc1e7b4eaaa824cbe20c23793e9473367fcd8e0227f8071cf",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/kanban-guru/SKILL.md | The Skills Book v1.0 ACP-148",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/kanban-guru/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/kanban-guru/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Turns approved requirements into dependency-aware plans with sequencing, ownership, verification and recovery."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan the implementation of an approved requirement or specification: produce an executable, dependency-aware delivery plan covering work breakdown, dependency mapping, critical path, ownership, parallelism and sequencing, rollout strategy, rollback and recovery paths, and verification against the original requirement. Supports cross-team, cross-repository, migration, and staged-rollout scenarios. Do not use for pre-approval discovery or needs-finding, authoring a specification from scratch, coding or implementation, the neckbeard issue-to-PR delivery flow itself, or any work whose prerequisite",
+      "license": "MIT",
+      "name": "implementation-planning",
+      "title": "Implementation Planning"
+    },
+    "description": "Turns approved requirements into dependency-aware plans with sequencing, ownership, verification and recovery.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXX. Delivery flow & operational testing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan a staged rollout of a new catalog schema.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-149",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "operations"
+    ],
+    "limitations": "Requires an approved prerequisite decision; does not authorize implementation.",
+    "name": "Implementation Planning",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-038",
+      "ACP-117",
+      "ACP-119",
+      "ACP-126",
+      "ACP-231"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-12"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-149",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md",
+      "fingerprint": "d08c8e8b1266e16477667da65c2dbac87f275c2dee779a2707abecb6f1bfde45",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md | The Skills Book v1.0 ACP-149",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/implementation-planning/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Maintains continuity from stakeholder discovery through build, deployment, adoption and measurable field learning."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Guide embedded technical engagements from ambiguous stakeholder need through discovery, framing, hypothesis, build, evaluation, deployment, adoption, measurement, and generalization while preserving evidence, decision rights, and field learning. Use when one accountable technical lead must carry continuity across customer or stakeholder discovery, implementation, production fit, adoption, and measurable outcomes. Do not use for a bounded repository change, product investment governance, ongoing reliability or platform ownership, an isolated specialist task, or advisory work that ends before im",
+      "license": "MIT",
+      "name": "forward-deployed-engineering",
+      "title": "Forward-Deployed Engineering"
+    },
+    "description": "Maintains continuity from stakeholder discovery through build, deployment, adoption and measurable field learning.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXX. Delivery flow & operational testing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Carry an approved customer-facing integration through adoption review.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-150",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Intended for an embedded engagement, not an isolated repository patch.",
+    "name": "Forward-Deployed Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-150",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/forward-deployed-engineering/SKILL.md",
+      "fingerprint": "9d9a47d46ec2bf4c0d3ff689e282170c3f9bd28b6345f3366a6418f20da2056c",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/forward-deployed-engineering/SKILL.md | The Skills Book v1.0 ACP-150",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/forward-deployed-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/forward-deployed-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Explains coordination through voluntary commitments, acceptances, assessments and renegotiation."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Teach promise vocabulary, fundamentals, and coordination diagnosis for promise-based systems. Do not use this skill for Semantic Spacetime models or SST CLI tooling; use `semantic-spacetime` for those model and tool workflows.",
+      "license": "MIT",
+      "name": "promise-theory",
+      "title": "Promise Theory"
+    },
+    "description": "Explains coordination through voluntary commitments, acceptances, assessments and renegotiation.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIV. Intelligence methods & capability discovery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Map what two AI collaborators promise to deliver and how completion is assessed.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-168",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "A commitment cannot expand runtime authority; use Semantic Spacetime for graph modeling.",
+    "name": "Promise Theory",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-168",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/promise-theory/SKILL.md",
+      "fingerprint": "8a9314274f133beb39ef2a326c54b4bc8053a69ca8a1ffdbe4162b19f1ddfade",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/promise-theory/SKILL.md | The Skills Book v1.0 ACP-168",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/promise-theory/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/promise-theory/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Translates intent into bounded work contracts, explicit non-goals, success signals and resumable delivery states."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill to run BMad (Breakthrough Method of Agile AI-Driven Development) as a harness-agnostic control-plane protocol that turns human intent into bounded, inspectable, resumable agent work. Compress intent into a five-field contract (Why, Capabilities, Constraints, Non-goals, Success signal); classify work as direct/bounded/initiative and route to the smallest safe path; carry decisions in durable artifacts; review as triage; route failure to the layer where ambiguity entered; and gate autonomy on observable acceptance with machine-readable status (draft/ready-for-dev/in-progress/in-re",
+      "license": "MIT",
+      "name": "bmad",
+      "title": "BMad: Intent-to-Delivery Control-Plane Protocol"
+    },
+    "description": "Translates intent into bounded work contracts, explicit non-goals, success signals and resumable delivery states.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIV. Intelligence methods & capability discovery",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Turn an approved feature request into a small, inspectable work contract.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-169",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Does not validate product demand or replace formal specification gates; autonomy must remain authorized.",
+    "name": "BMad",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-169",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/bmad/SKILL.md",
+      "fingerprint": "61f8cb6b6b689d5253e0609cf0dfd65fe9c03b4ce7f1f907014a72b852528802",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/bmad/SKILL.md | The Skills Book v1.0 ACP-169",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/bmad/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/bmad/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Coordinates substantial software changes through scoped discovery, design, implementation, review and verified delivery."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use when asked to fix, build, refactor, review, verify, or release software and the work is non-trivial — including delivering a change request through planning, gates, implementation, review, verified PR, and authorized release; continuing work started elsewhere with no packet via evidence-based position assessment; or operating tracked work items in Linear, Jira, or Notion via their tooling skills. neckbeard routes the change through framing, discovery, design, implementation, review, verification, and learning — choosing the smallest *safe* intervention, proving it at the real delivery boun",
+      "license": "MIT",
+      "name": "neckbeard",
+      "title": "neckbeard"
+    },
+    "description": "Coordinates substantial software changes through scoped discovery, design, implementation, review and verified delivery.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVII. Delivery orchestration & specialist engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Resume a partially implemented feature using its evidence ledger and current repository state.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-232",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Composes specialist skills; cannot authorize execution, merge or release on its own.",
+    "name": "Neckbeard",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-125",
+      "ACP-126",
+      "ACP-129",
+      "ACP-130"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-232",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/neckbeard/SKILL.md",
+      "fingerprint": "dc5537b05a1577669815ae0c12eb13eb2a070cb4f3ddffbcc1edfeff095b1bfb",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/neckbeard/SKILL.md | The Skills Book v1.0 ACP-232",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/neckbeard/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/neckbeard/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides respectful contribution practices, project conventions, bug reports and reviewable pull requests."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Make good open source contributions — check CONTRIBUTING.md first, follow project norms, be a good citizen. Covers bug reports, feature requests, and pull requests with a defensible default posture when the project hasn't documented expectations. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "opensource-contributions",
+      "title": "Open Source Contributions"
+    },
+    "description": "Guides respectful contribution practices, project conventions, bug reports and reviewable pull requests.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVII. Delivery orchestration & specialist engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare a reproducible issue report that helps a maintainer investigate a regression.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-233",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires checking the target project’s contribution rules; posting and repository changes require authority.",
+    "name": "Open Source Contributions",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-233",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md",
+      "fingerprint": "bab604bc9b77bb4acdc98eb82626157896cf91474612e539a63d2e91dcbc0346",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md | The Skills Book v1.0 ACP-233",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/opensource-contributions/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Assesses project position and routes explicitly requested technology work to the next evidence-bearing specialist step."
+    ],
+    "category": "Project planning, delivery and teamwork",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Assess and route technology-project work when the user explicitly invokes Magnus Mode. Use it to find the next evidenced step across discovery, planning, delivery, or operations. Do not auto-invoke it for ordinary coding, single-skill requests, or unrelated catalog work.",
+      "license": "MIT",
+      "name": "magnus-mode",
+      "title": "Magnus Mode"
+    },
+    "description": "Assesses project position and routes explicitly requested technology work to the next evidence-bearing specialist step.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLVII. Delivery orchestration & specialist engineering",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Determine which acceptance gate remains open after an interrupted project milestone.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-234",
+    "inventory_category": "Independent / Project planning, delivery and teamwork",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Explicit invocation only; read-only assessment by default and no implied execution authority.",
+    "name": "Magnus Mode",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-234",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/magnus-mode/SKILL.md",
+      "fingerprint": "0fc29791f0abae7497cc9164b5e3883dd3732591bb445098647230afbf36f251",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/magnus-mode/SKILL.md | The Skills Book v1.0 ACP-234",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/magnus-mode/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/magnus-mode/SKILL.md"
+    },
+    "tested": false
+  }
+]

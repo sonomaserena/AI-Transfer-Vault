@@ -1,0 +1,718 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Plans, facilitates and documents meetings with accessible participation and agreed follow-through."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Plan, organize, facilitate, and document meetings and relationship-sensitive one-on-ones, including invitees, decision processes, proactive accessibility, private preference memory, agreed actions, and follow-through. Use for the meeting lifecycle or deciding whether to meet; do not substitute for formal performance procedures, specialist incident response, therapy, or memo writing.",
+      "license": "MIT",
+      "name": "meetings",
+      "title": "Meetings"
+    },
+    "description": "Plans, facilitates and documents meetings with accessible participation and agreed follow-through.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXVIII. Professional development & community",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a short editorial planning meeting with asynchronous input and decision records.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-191",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Respect consent, privacy and actual commitments; no automatic task mutation or therapy.",
+    "name": "Meetings",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-191",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/meetings/SKILL.md",
+      "fingerprint": "e6b0e9dd2cb9f11d5b17325a5915875f7398acf68866bf580ad08b5446d1c50d",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/meetings/SKILL.md | The Skills Book v1.0 ACP-191",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/meetings/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/meetings/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Reads pages, searches databases and updates page properties through a guarded CLI."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Notion from a terminal or agent: retrieve pages, query databases, search pages and databases, and update page properties — with a bundled notion-cli script that is read-only by default and gates every create or update behind a --dry-run/--yes confirmation. Use when an agent needs to read Notion content, answer questions from a team wiki or database, or make a confirmed edit. Do not use for building Notion integrations or block-level page composition beyond property updates (that is Notion API application development), or for other knowledge bases (that is their own tooling).",
+      "license": "MIT",
+      "name": "notion",
+      "title": "Notion Operations"
+    },
+    "description": "Reads pages, searches databases and updates page properties through a guarded CLI.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIX. Collaboration & institutional knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Find existing decisions in an authorized project knowledge base.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-192",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a scoped Notion token; property writes need confirmation and block composition is outside this skill.",
+    "name": "Notion",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-192",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/notion/SKILL.md",
+      "fingerprint": "eebde5ef9620a1cb0c0d348d693489f5bdb3ec74914edbda1321b7c934b01f7f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/notion/SKILL.md | The Skills Book v1.0 ACP-192",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/notion/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/notion/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Searches Confluence spaces and pages, reads content and creates wiki pages."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Interact with Atlassian Confluence from the terminal: list spaces, browse pages, view page content, search with CQL, and create pages. Use when the user mentions Confluence, a space key (e.g. DEV), or asks about documentation, wiki pages, space content, or knowledge base articles. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "confluence-cli",
+      "title": "confluence-cli — Confluence Wiki from the Terminal"
+    },
+    "description": "Searches Confluence spaces and pages, reads content and creates wiki pages.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIX. Collaboration & institutional knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Locate relevant technical documentation in an authorized team wiki.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-193",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires appropriate credentials and network access; confirm any page creation.",
+    "name": "Confluence CLI",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-193",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/confluence-cli/SKILL.md",
+      "fingerprint": "09ebc7fdf94c87d5c756f48782fad979a8429ac32738d22a816d6d6d76231205",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/confluence-cli/SKILL.md | The Skills Book v1.0 ACP-193",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/confluence-cli/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/confluence-cli/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Searches issues with JQL and supports issue creation, comments and valid workflow transitions."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Interact with Atlassian Jira from the terminal: search issues with JQL, view details, create issues, add comments, count matches with fast approximate-count, list projects, discover valid transitions, and change status. Includes a full JQL language reference (functions, operators, history predicates, date expressions, saved filters, performance tuning) plus REST auth/pagination guidance. Use when the user mentions Jira, a ticket key (e.g. PROJ-123), asks about issues, bugs, tasks, projects, or sprint work, or needs to write, debug, or optimize JQL queries. Do not use for GitHub or GitLab issue",
+      "license": "MIT",
+      "name": "jira",
+      "title": "jira — Jira Issue Tracker from the Terminal"
+    },
+    "description": "Searches issues with JQL and supports issue creation, comments and valid workflow transitions.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIX. Collaboration & institutional knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Inspect blockers in an authorized project and propose status updates.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-194",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires Jira Cloud access; writes and transitions need authorization.",
+    "name": "Jira",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-194",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/jira/SKILL.md",
+      "fingerprint": "2c66e1b5c1a27db53a4e278466c1312c4ee2874c9920a7376c2481410d37c4a0",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/jira/SKILL.md | The Skills Book v1.0 ACP-194",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/jira/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/jira/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses the GraphQL API to manage issues, projects, cycles, comments and documents."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Manage Linear teams, projects, cycles, issues, comments, workflow state, and documents from a terminal through Linear's public GraphQL API. Use when a user asks to list, search, inspect, create, update, move, or comment on Linear work, or to find Linear documents. Do not use to embed a live agent inside Linear or to build an MCP integration.",
+      "license": "MIT",
+      "name": "linear",
+      "title": "Linear"
+    },
+    "description": "Uses the GraphQL API to manage issues, projects, cycles, comments and documents.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIX. Collaboration & institutional knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Review an authorized project backlog and identify dependency gaps.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-195",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires an authorized token; does not build a live embedded agent or MCP integration.",
+    "name": "Linear",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-195",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/linear/SKILL.md",
+      "fingerprint": "20af65cc88b4e7151fee51c32bafe9d92a0ce9896a1fb290aa17d4e4bef733a4",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/linear/SKILL.md | The Skills Book v1.0 ACP-195",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/linear/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/linear/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides encrypted collaboration integration, embedded editors, sharing and document import/export."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use CryptPad encrypted collaboration for integration, automation, and diagnosis with its browser integration API, instance discovery, document import/export, and session-key lifecycle. Use for CryptPad API feasibility, embedded editors, sharing, persistence, or self-hosted instance troubleshooting. Do not use for EncryptPad/OpenPGP, generic office-file conversion, or designing an unrelated collaboration service.",
+      "license": "MIT",
+      "name": "cryptpad",
+      "title": "CryptPad"
+    },
+    "description": "Guides encrypted collaboration integration, embedded editors, sharing and document import/export.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXIX. Collaboration & institutional knowledge",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Evaluate a private collaborative editing workflow.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-196",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible instance and browser for editing; verify key handling and integration behavior.",
+    "name": "CryptPad",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-196",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/cryptpad/SKILL.md",
+      "fingerprint": "03515cd24b234a307d237b2046f07ced4fef7def092de531dcf26764909df07e",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/cryptpad/SKILL.md | The Skills Book v1.0 ACP-196",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/cryptpad/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/cryptpad/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Reads channels, threads and files, searches workspace history and supports confirmed sends."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Slack workspaces from a terminal or agent: list channels, read messages, follow threads, search message history, list files, and verify inbound webhook signatures — with a bundled slack-cli script that is read-only by default and gates every send behind a --dry-run/--yes confirmation. Use when an agent needs to read or post Slack data, triage incidents, or answer questions about what was said in a workspace. Do not use for building Slack apps or bots (that is application development) or workspace administration like user provisioning and org settings (that is the Slack admin console).",
+      "license": "MIT",
+      "name": "slack",
+      "title": "Slack Operations"
+    },
+    "description": "Reads channels, threads and files, searches workspace history and supports confirmed sends.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XL. Communications & audience operations",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Summarize authorized project discussions into a decision record.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-197",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires scoped credentials and consented access; no unapproved sends or workspace administration.",
+    "name": "Slack",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-197",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/slack/SKILL.md",
+      "fingerprint": "609235900f1db54ad64d50fe0038f5235271a0a3139d9bfe099ccb882714242f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/slack/SKILL.md | The Skills Book v1.0 ACP-197",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/slack/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/slack/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Queries meeting transcripts, summaries and analytics through the service's GraphQL API."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Query Fireflies.ai meeting transcripts, meeting notes, summaries, contacts, channels, AI meeting analytics, AskFred, audio uploads, and webhook signatures through its GraphQL API. Use when a user mentions Fireflies, Fireflies.ai, meeting transcripts or notes stored in Fireflies, AskFred, or Fireflies webhooks. Do not use for local audio transcription, calendar management, or meetings that are not Fireflies data.",
+      "license": "MIT",
+      "name": "fireflies",
+      "title": "Fireflies.ai"
+    },
+    "description": "Queries meeting transcripts, summaries and analytics through the service's GraphQL API.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XL. Communications & audience operations",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Extract agreed actions from a permitted meeting transcript.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-198",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires API access and appropriate privacy permissions; uploads and other changes need confirmation.",
+    "name": "Fireflies.ai",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-198",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/fireflies/SKILL.md",
+      "fingerprint": "22b685f4cdf67b06e7d7209cc3b6c444c0ba5f4a0e48205f8f6d7d41c9ff18b7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/fireflies/SKILL.md | The Skills Book v1.0 ACP-198",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/fireflies/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/fireflies/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Sends authorized transactional messages and inspects deliverability and webhook authenticity."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Send and diagnose transactional email through Twilio SendGrid from a terminal or agent: send messages, check deliverability (bounces and spam reports), and verify Signed Event Webhook signatures (ECDSA P-256) — with a bundled email-cli script that is read-only by default and gates every send behind a --dry-run/--yes confirmation. Use when an agent needs to send a transactional email, triage bounces or spam complaints, or confirm an inbound SendGrid webhook is authentic. Do not use for marketing or bulk email campaigns (that is SendGrid Marketing Campaigns), building email template systems, or ",
+      "license": "MIT",
+      "name": "email",
+      "title": "Transactional Email Operations (SendGrid)"
+    },
+    "description": "Sends authorized transactional messages and inspects deliverability and webhook authenticity.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XL. Communications & audience operations",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Diagnose why a confirmed account notification bounced.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-199",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires scoped API credentials; no unsolicited bulk campaigns or unapproved sends.",
+    "name": "Transactional Email (SendGrid)",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-199",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/email/SKILL.md",
+      "fingerprint": "6b4f0b46bfb804066fdb3320ae1e8e0fea61319a750ac57311efbf73f453a1f3",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/email/SKILL.md | The Skills Book v1.0 ACP-199",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/email/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/email/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Sends messages and optional media through the Telegram Bot API."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "Send a message to the user via Telegram, optionally with media (images, videos, documents). USE FOR: sending notifications, alerts, status updates, or any message to the user through Telegram.",
+      "license": "Complete terms in LICENSE.md",
+      "name": "telegram-send",
+      "title": "Telegram Send"
+    },
+    "description": "Sends messages and optional media through the Telegram Bot API.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLV. Connectivity & contextual services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Send a confirmed project status update to the user’s own bot chat.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-224",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires bot credentials and a valid chat ID; each external send needs authorization.",
+    "name": "Telegram Send",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-224",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/telegram-send/SKILL.md",
+      "fingerprint": "b272a6a45cfe6ca2e6b0b12d0b8eda359c1fab6621181958f1184ef24ad8101e",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/telegram-send/SKILL.md | The Skills Book v1.0 ACP-224",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/telegram-send/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/telegram-send/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Provides terminal access to Forgejo or Gitea repositories, issues, pull requests and related resources."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use when managing a Forgejo or Gitea server from the terminal: issues, pull requests, repositories, file contents, labels, milestones, releases, webhooks, user settings, or any /api/v1 endpoint through a safe generic API command. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "forgejo-cli",
+      "title": "Forgejo CLI v2"
+    },
+    "description": "Provides terminal access to Forgejo or Gitea repositories, issues, pull requests and related resources.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIX. Everyday systems & network services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Inspect open issues in an authorized self-hosted forge.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-245",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Live calls require credentials and network access; mutations require explicit authorization.",
+    "name": "Forgejo CLI",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-245",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/forgejo-cli/SKILL.md",
+      "fingerprint": "202add2d348ef20342e310bf8ca96f92c165616822171f4de519494de2572c59",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/forgejo-cli/SKILL.md | The Skills Book v1.0 ACP-245",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/forgejo-cli/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/forgejo-cli/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Documents a minimal wrapper for browser-mediated HTTP retrieval and service health checks."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use the minimal FlareSolverr wrapper for a one-off health check or browser-backed GET/POST when ordinary retrieval is blocked by Cloudflare or DDoS-GUARD. Choose flaresolverr-cli instead for named session lifecycle, cookie-only returns, dry-run planning, or the full operational command surface. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "name": "flaresolverr",
+      "title": "FlareSolverr"
+    },
+    "description": "Documents a minimal wrapper for browser-mediated HTTP retrieval and service health checks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "L. Network access & recovery tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Catalog the wrapper as a distinct dependency for authorized retrieval testing.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-247",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a running service; does not confer permission to circumvent access restrictions or site rules.",
+    "name": "FlareSolverr",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-248"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-12"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-247",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/flaresolverr/SKILL.md",
+      "fingerprint": "92d474d0955d0f3e60adb4a742e481a0ce4b6f1dc71521fe7066237dfd555616",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/flaresolverr/SKILL.md | The Skills Book v1.0 ACP-247",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/flaresolverr/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/flaresolverr/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Documents the broader browser-mediated retrieval interface, including session management and readiness checks."
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use a small FlareSolverr JSON CLI for browser-backed GET and POST requests, readiness checks, and session lifecycle management when a site requires Cloudflare or DDoS-GUARD challenge handling. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "flaresolverr-cli",
+      "title": "FlareSolverr CLI"
+    },
+    "description": "Documents the broader browser-mediated retrieval interface, including session management and readiness checks.",
+    "direct_boundary_references": [],
+    "editorial_theme": "L. Network access & recovery tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare the full operational wrapper with its smaller companion for permitted test environments.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-248",
+    "inventory_category": "Independent / Communication, collaboration and service integrations",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Requires the service and Python; use only within authorized access and applicable site restrictions.",
+    "name": "FlareSolverr CLI",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-247"
+    ],
+    "relationship_group_ids": [
+      "cross_reference-12"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-248",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md",
+      "fingerprint": "f17538401200779dfb8865addb3ca0a59d404345f9b273d81a0f9eb195bd07de",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md | The Skills Book v1.0 ACP-248",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md"
+    },
+    "tested": false
+  }
+]

@@ -1,0 +1,1320 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs and diagnoses the runtime around an AI model, including instructions, tools, state, recovery and verification."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, build, diagnose, and evolve agent harnesses: instructions, tools, execution environments, durable state, context management, verification, recovery, bounded autonomous loops, and software factories that repeatedly turn incoming work into accepted deliverables. Use for director/worker production systems, factory steering, unreliable coding agents, cross-session drift, premature completion, harness audits, or changes to the runtime around a model, including bounded typed-decision routing. Do not use for prompt rewriting alone, model training, general application architecture, or operatin",
+      "license": "MIT",
+      "name": "harness-engineering",
+      "title": "Harness Engineering"
+    },
+    "description": "Designs and diagnoses the runtime around an AI model, including instructions, tools, state, recovery and verification.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VI. Agent architecture & governance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Reduce cross-session drift in a coding assistant by fixing its harness.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-026",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems",
+      "engineering"
+    ],
+    "limitations": "Addresses the surrounding system; prompt edits alone may be insufficient.",
+    "name": "Harness Engineering",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-032",
+      "ACP-152",
+      "ACP-153",
+      "ACP-154",
+      "ACP-155",
+      "ACP-161"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-14"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-026",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/harness-engineering/SKILL.md",
+      "fingerprint": "e2b5a84e132b8b7b3d9fdcc36909f048d099a6c3de1b1fc73d552e52f3c9cd7e",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/harness-engineering/SKILL.md | The Skills Book v1.0 ACP-026",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/harness-engineering/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/harness-engineering/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Defines controlled agent rollout, versioning, monitoring, budgets, fallback and disablement."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate an evaluated agent with tools and authority in production through a runtime control plane covering versioning, staged rollout, fallback, cost and latency budgets, tool health, human escalation, disablement, and trace-to-eval feedback. Do not use for building agents, designing evals, or general release, SRE, security, or platform engineering — those methods stay with their specialist skills.",
+      "license": "MIT",
+      "name": "agent-production-operations",
+      "title": "agent-production-operations"
+    },
+    "description": "Defines controlled agent rollout, versioning, monitoring, budgets, fallback and disablement.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VI. Agent architecture & governance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Plan a staged rollout for a tested agent with a rollback route.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-028",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems",
+      "operations"
+    ],
+    "limitations": "Assumes an evaluated agent; operational permission must be granted separately.",
+    "name": "Agent Production Operations",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-028",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/SKILL.md",
+      "fingerprint": "173b812603285052b90b4e47b35cc2922541d0ce56d3beaedf74e1e6b7a937b6",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/SKILL.md | The Skills Book v1.0 ACP-028",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs agent evaluations, grading, trajectory reviews, release gates and privacy-aware monitoring."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, run, review, or release framework- and vendor-neutral evaluations and observability for AI agents. Use when defining agent evals, datasets, graders, trajectory review, monitor independence, oversight quality, regression analysis, release gates, production traces, or privacy-aware telemetry. Covers task and trajectory contracts, statistical comparisons, and incident-to-case learning; route framework implementation to pydanticai or langgraph when needed. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "agent-evals-and-observability",
+      "title": "Agent Evals and Observability"
+    },
+    "description": "Designs agent evaluations, grading, trajectory reviews, release gates and privacy-aware monitoring.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VI. Agent architecture & governance",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Build a regression suite and trace review for a tool-using assistant.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-029",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Telemetry alone does not establish evaluation success.",
+    "name": "Agent Evals and Observability",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-001",
+      "ACP-002",
+      "ACP-003",
+      "ACP-004",
+      "ACP-022",
+      "ACP-025",
+      "ACP-030",
+      "ACP-049",
+      "ACP-227"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-05",
+      "cross_reference-01"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-029",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/agent-evals-and-observability/SKILL.md",
+      "fingerprint": "8111b1a8f9c5a63a68955aa4ac55b9e2d8ec774063eb6011d8924d764692bf05",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/agent-evals-and-observability/SKILL.md | The Skills Book v1.0 ACP-029",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-evals-and-observability/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/agent-evals-and-observability/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures expert-agent debate, cross-examination and synthesis with convergence diagnostics."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Run a structured multi-agent debate by spawning a panel of expert agents on any question, with convergence-aware iteration and typed synthesis output via the `agent-council` CLI. Use when a decision has genuine tradeoffs, high stakes, or hidden assumptions worth adversarial collaboration, or when confidence diagnostics matter more than a single recommendation. Compatible with any AI agent harness that supports agentskills.io skills (Claude Code, Cursor, Hermes Agent, OpenHands, etc.). Do not use for simple factual lookups, tasks with a clear correct answer, routine single-perspective work, or ",
+      "license": "MIT",
+      "name": "agent-council",
+      "title": "Agent Council"
+    },
+    "description": "Structures expert-agent debate, cross-examination and synthesis with convergence diagnostics.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VII. Coordination & deliberation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare competing architectural proposals through a deliberative panel.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-031",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Requires configured agent execution and dependencies; agreement is not proof.",
+    "name": "Agent Council",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-031",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/agent-council/SKILL.md",
+      "fingerprint": "952a7d8a761d6f6e52364b934293cf8930161071fb631736f6aa97656c65d4b0",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/agent-council/SKILL.md | The Skills Book v1.0 ACP-031",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-council/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/agent-council/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Designs task decomposition, ownership, communication, shared state and integration across agents."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, diagnose, and evaluate coordination across multiple AI agents and heterogeneous harnesses: decomposition, topology, ownership, communication, distributed context, shared memory, integration, recovery, and collective failure patterns. Use for persistent agent teams, fleets, swarms, agent handoffs, coordination loops, or extracting portable lessons from OpenRig, HERDR and Block/Buzz. Do not use for a single agent's runtime, a named tool's installation or command manual, debate alone, or operating an evaluated production agent; route those to harness-engineering, the tool's documentation,",
+      "license": "MIT",
+      "name": "multi-agent-coordination",
+      "title": "Multi-agent coordination"
+    },
+    "description": "Designs task decomposition, ownership, communication, shared state and integration across agents.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VII. Coordination & deliberation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Specify handoff responsibilities between a research and implementation agent.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-032",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Actual delegation requires authorization; separate from single-agent harness design.",
+    "name": "Multi-Agent Coordination",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-026",
+      "ACP-152",
+      "ACP-153",
+      "ACP-154",
+      "ACP-155",
+      "ACP-161"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-14"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-032",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/multi-agent-coordination/SKILL.md",
+      "fingerprint": "6ed0d12258245a6a5a3178c0914711747c4723910ff9d7e2a1f9b5f2e47fbbb1",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/multi-agent-coordination/SKILL.md | The Skills Book v1.0 ACP-032",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/multi-agent-coordination/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/multi-agent-coordination/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Separates independent tasks and gives each agent isolated, focused context."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "name": "dispatching-parallel-agents",
+      "title": "Dispatching Parallel Agents"
+    },
+    "description": "Separates independent tasks and gives each agent isolated, focused context.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VII. Coordination & deliberation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Assign independent test-failure investigations to separate authorized workers.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-033",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Avoid parallel dispatch for dependent work or shared-state conflicts.",
+    "name": "Dispatching Parallel Agents",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-033",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/dispatching-parallel-agents/SKILL.md",
+      "fingerprint": "bf37f6a65ab033cd2cd7e8b48f214001b03f44bab7299d361b3e64f6e1acb7b7",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/dispatching-parallel-agents/SKILL.md | The Skills Book v1.0 ACP-033",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/dispatching-parallel-agents/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/dispatching-parallel-agents/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses fresh implementers and task-level reviews, followed by a whole-branch review."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Superpowers",
+    "collection_id": "superpowers",
+    "declared_metadata": {
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "name": "subagent-driven-development",
+      "title": "Subagent-Driven Development"
+    },
+    "description": "Uses fresh implementers and task-level reviews, followed by a whole-branch review.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VII. Coordination & deliberation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Implement independent tasks from an accepted development plan.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-034",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Requires authorized subagents; upstream autonomy rules need local review.",
+    "name": "Subagent-Driven Development",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-034",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/subagent-driven-development/SKILL.md",
+      "fingerprint": "ddae41ba6707583a74dd37a893b413783158616805564dd4c6c419d74b7e9b3a",
+      "inventory_evidence": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/subagent-driven-development/SKILL.md | The Skills Book v1.0 ACP-034",
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/subagent-driven-development/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/subagent-driven-development/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Divides technical work among a lead model, reasoning specialists, mechanical workers and a peer reviewer."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Run complex development tasks as a multi-model orchestration: the main model (Fable 5, max reasoning) acts as tech-lead orchestrator and delegates to three executors — deep-reasoner (Opus) for reasoning-heavy phases, fast-worker (Sonnet) for mechanical work, and Codex CLI as a peer senior engineer with a different perspective. Saves orchestrator (Fable) token usage while keeping quality high. TRIGGER whenever the user asks to \"orchestrate\" a task, says \"用 orchestrator 模式\", \"分派給 subagent\", \"delegate this\", \"當 tech lead\", \"act as tech lead\", \"省 Fable 用量\", \"multi-model\", \"讓 Opus 想、Sonnet 做\", or g",
+      "name": "multi-model-orchestrator",
+      "title": "Multi-Model Orchestrator"
+    },
+    "description": "Divides technical work among a lead model, reasoning specialists, mechanical workers and a peer reviewer.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VII. Coordination & deliberation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Allocate complex architecture and routine code tasks to appropriate models.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-035",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Specific model access and costs must be checked; no delegation is implied.",
+    "name": "Multi-Model Orchestrator",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-035",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/multi-model-orchestrator/SKILL.md",
+      "fingerprint": "b0519feccb703be183de6fbe69fbd4ed37581e5a15115edde35bd90e309bda42",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/multi-model-orchestrator/SKILL.md | The Skills Book v1.0 ACP-035",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/multi-model-orchestrator/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/multi-model-orchestrator/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Selects bounded loop, goal, hook, workflow and worktree mechanisms for recurring or finite agent work."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Design, pilot, run, and improve bounded Claude Code agent harnesses using the right primitive for the job: /loop for recurring checks, /goal for completion conditions, hooks for deterministic lifecycle enforcement, dynamic workflows for large finite fan-out, and worktrees for write isolation. Use when a user asks to automate recurring engineering work, reproduce Boris Cherny-style loop engineering, coordinate many subagents, build a safe agent fleet, or turn an agent workflow into a reusable Skill.",
+      "name": "claude-code-loop-harness",
+      "title": "Claude Code Loop Harness"
+    },
+    "description": "Selects bounded loop, goal, hook, workflow and worktree mechanisms for recurring or finite agent work.",
+    "direct_boundary_references": [],
+    "editorial_theme": "VIII. Execution & specification",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a bounded recurring engineering check with a stop condition.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-040",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems",
+      "engineering"
+    ],
+    "limitations": "Requires supported runtime primitives and explicit authorization for execution.",
+    "name": "Claude Code Loop Harness",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-040",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md",
+      "fingerprint": "25a20a4b21d124a1c1a5968e057d7b6f705b483dd6dce4e71fbd1b40d8c8093d",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md | The Skills Book v1.0 ACP-040",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/claude-code-loop-harness/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Compares answers from multiple AI products using a frozen question, rubric, independent judging and evidence synthesis."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Collect the same question from multiple AI product web interfaces, evaluate the answers with a local frontier judge and adversarial challenge, synthesize the best supported answer, and archive separate standalone HTML scorecard and best-answer reports. Use for AI answer comparisons, model bake-offs, research panels, or best-answer selection; not for ordinary single-site browsing.",
+      "name": "agent-research-eval",
+      "title": "Agent Research Eval"
+    },
+    "description": "Compares answers from multiple AI products using a frozen question, rubric, independent judging and evidence synthesis.",
+    "direct_boundary_references": [],
+    "editorial_theme": "X. Lifecycle, tools & comparative evaluation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a fair comparison of research assistants on the same question.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-049",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "knowledge-analysis",
+      "agent-systems"
+    ],
+    "limitations": "Requires authorized product access and consistent conditions; no quota bypass.",
+    "name": "Agent Research Eval",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-001",
+      "ACP-002",
+      "ACP-003",
+      "ACP-004",
+      "ACP-008",
+      "ACP-029",
+      "ACP-258"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-01",
+      "cross_reference-01"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-049",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md",
+      "fingerprint": "39407e1d3ccf1053eb747245f994a86bd4ef3e7f8a6ef83186d0af5b454fbaa3",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md | The Skills Book v1.0 ACP-049",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/agent-research-eval/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds delegation-oriented prompts for a specific multi-model Claude Code workflow."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Turn a rough idea, a requirements list, or a painful existing prompt into ONE copy-paste-ready \"Enhanced Prompt\" for the token-saving multi-model orchestration workflow in Claude Code (Fable 5 orchestrator + deep-reasoner/Opus + fast-worker/Sonnet + Codex peer). Asks 2-3 clarifying questions in Traditional Chinese, then outputs a decomposition table, token-risk analysis, an English Enhanced Prompt with a delegation plan, and usage notes. TRIGGER when the user says \"幫我設計 prompt\", \"設計 Enhanced Prompt\", \"幫我拆解這個需求\", \"這個 prompt 很燒 token\", \"省 token 的 prompt\", \"幫我把想法變成 prompt\", \"orchestration prompt\"",
+      "name": "token-saving-prompt-enhancer",
+      "title": "Token-Saving Prompt Enhancer"
+    },
+    "description": "Builds delegation-oriented prompts for a specific multi-model Claude Code workflow.",
+    "direct_boundary_references": [],
+    "editorial_theme": "X. Lifecycle, tools & comparative evaluation",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Break a large engineering prompt into specialist tasks and a verification plan.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-050",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Model-specific setup and cost claims require checking; not general prompt editing.",
+    "name": "Token-Saving Prompt Enhancer",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-050",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+      "fingerprint": "cfdaf1069f4dd90b0e88b180fd5bb65ae473d58283d3ecdc3f7d62ade8c9b65e",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md | The Skills Book v1.0 ACP-050",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/token-saving-prompt-enhancer/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds conversational multi-agent systems with structured agent-to-agent chats, tools and human input."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build conversational multi-agent systems with Microsoft AutoGen. AssistantAgent, UserProxyAgent, GroupChat, code execution, nested chats, cancellation tokens, tool integration, and MCP support. Use when building conversation-driven multi-agent systems or comparing agent frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "autogen",
+      "title": "AutoGen Expert Skill"
+    },
+    "description": "Builds conversational multi-agent systems with structured agent-to-agent chats, tools and human input.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXI. Agent application frameworks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype a supervised conversation between two specialist agents.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-152",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires compatible AgentChat dependencies and explicit authority for tool execution or delegation.",
+    "name": "AutoGen",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-026",
+      "ACP-032",
+      "ACP-153",
+      "ACP-154",
+      "ACP-155",
+      "ACP-161"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-14"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-152",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/autogen/SKILL.md",
+      "fingerprint": "79750e3406c0c9e736247cf8c545fedd364bdee9b2dc5bfa3bd48c9140b3d462",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/autogen/SKILL.md | The Skills Book v1.0 ACP-152",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/autogen/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/autogen/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Organizes agents into role-based crews with goals, tasks, tools and sequential or hierarchical workflows."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build role-based multi-agent systems with CrewAI. Agents with Role/Goal/Backstory, task design, crew composition (sequential or hierarchical), tool integration, callbacks, and production deployment. Use when orchestrating multi-agent teams or comparing agent frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "crewai",
+      "title": "CrewAI Expert Skill"
+    },
+    "description": "Organizes agents into role-based crews with goals, tasks, tools and sequential or hierarchical workflows.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXI. Agent application frameworks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare role-based editorial review with a single-agent workflow.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-153",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a supported CrewAI environment; roles alone do not establish expertise or reliable results.",
+    "name": "CrewAI",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-026",
+      "ACP-032",
+      "ACP-152",
+      "ACP-154",
+      "ACP-155",
+      "ACP-161"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-14"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-153",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/crewai/SKILL.md",
+      "fingerprint": "d7c4132e792ac0c857ead15f604e237aea44e3094744bec06295624975ff7378",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/crewai/SKILL.md | The Skills Book v1.0 ACP-153",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/crewai/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/crewai/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Models stateful agent workflows as graphs with branching, cycles, persistence and human review."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build multi-agent AI systems with LangGraph — the low-level orchestration framework for stateful, graph-based agent workflows. Covers supervisor, swarm, and hierarchical multi-agent patterns; subgraph composition; state management (checkpointers/stores); persistence; evals; and production debugging. Reach for this when designing agent architectures that need cycles, conditional branching, parallel execution, or human-in-the-loop patterns. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "langgraph",
+      "title": "LangGraph"
+    },
+    "description": "Models stateful agent workflows as graphs with branching, cycles, persistence and human review.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXI. Agent application frameworks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a research workflow that returns to evidence gathering when review fails.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-154",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible runtime; loops and delegated actions need bounded scope and safeguards.",
+    "name": "LangGraph",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-026",
+      "ACP-032",
+      "ACP-152",
+      "ACP-153",
+      "ACP-155",
+      "ACP-161"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-14"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-154",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/langgraph/SKILL.md",
+      "fingerprint": "2f45e43d47ad197c71169246c5c1e7d364868c85561c0197ea9167a39261b89f",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/langgraph/SKILL.md | The Skills Book v1.0 ACP-154",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/langgraph/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/langgraph/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Builds typed Python agents and graph workflows with structured outputs, dependency injection, tools and evaluations."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build type-safe AI agents and graph-based workflows with PydanticAI and PydanticGraph. Agent creation, function tools, capabilities, dependency injection, structured output, streaming, multi-agent patterns, testing, evals, and graph state machines. Use whenever you are building agents, tool-using LLM workflows, or graph-based state machines in Python. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "pydanticai",
+      "title": "PydanticAI & PydanticGraph Expert Skill"
+    },
+    "description": "Builds typed Python agents and graph workflows with structured outputs, dependency injection, tools and evaluations.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXI. Agent application frameworks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Require a capability recommendation to conform to a declared schema.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-155",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires supported Python packages and provider access; type validation does not establish factual correctness.",
+    "name": "PydanticAI & PydanticGraph",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-026",
+      "ACP-032",
+      "ACP-152",
+      "ACP-153",
+      "ACP-154",
+      "ACP-161"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-14"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-155",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/pydanticai/SKILL.md",
+      "fingerprint": "088b02211cdadc67664126af6b658142e4f421ee355224a7d5b94978755ae85a",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/pydanticai/SKILL.md | The Skills Book v1.0 ACP-155",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/pydanticai/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/pydanticai/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Provides composable LLM application components, tool-using agents and orchestration integrations."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build LLM applications with LangChain. Use when working with LangChain or comparing LLM application frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "langchain",
+      "title": "LangChain Expert Skill"
+    },
+    "description": "Provides composable LLM application components, tool-using agents and orchestration integrations.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXI. Agent application frameworks",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype a document-query assistant with a defined tool interface.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-156",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Version-specific APIs and dependencies must be checked; use LangGraph for detailed graph control.",
+    "name": "LangChain",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-156",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/langchain/SKILL.md",
+      "fingerprint": "c27317d9338457e4865579053bf2a5779c87ec9691c3deb8684cd89135680cf7",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/langchain/SKILL.md | The Skills Book v1.0 ACP-156",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/langchain/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/langchain/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Diagnoses Java Spring AI projects for dependency compatibility, retrieval, memory, tool boundaries and observability."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Diagnose and operate Spring AI projects with version-aware Maven or Gradle checks for ChatClient, advisors, retrieval, conversation memory, tool/MCP boundaries, streaming, configuration, and observability. Use for setup compatibility, local smoke checks, and failure triage; do not use for provider-specific model evaluation, general Java/Spring development, security threat modeling, or production rollout governance.",
+      "license": "MIT",
+      "name": "spring-ai",
+      "title": "Spring AI"
+    },
+    "description": "Diagnoses Java Spring AI projects for dependency compatibility, retrieval, memory, tool boundaries and observability.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXII. Retrieval, prompt programs & decision models",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Inspect a Maven project for configuration and streaming risks.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-157",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "The bundled diagnostic is read-only; live builds require the appropriate tools and version checks.",
+    "name": "Spring AI",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-157",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/spring-ai/SKILL.md",
+      "fingerprint": "5688e1810b55e89c9770917f8bb59672ace3084f3b121d0431f2485f68d3c5e5",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/spring-ai/SKILL.md | The Skills Book v1.0 ACP-157",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/spring-ai/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/spring-ai/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides bounded model judgments such as choices, scores, ranking and escalation within deterministic software."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Design, integrate, evaluate, self-host, and troubleshoot typed System One decision models including TypeSafe Jev, Gemini Decision 1, Convai Innovations Laya, CLM, and experimental Strands Decider. Use for Choice/Score/Noul judgments and experimental Jev image/Box queries inside deterministic software, app-control loops, routing, ranking, guardrails, calibration, semantic code linting and post-edit feedback, DevOps decision support, confidence-based escalation, or private open-model inference. Do not use for syntactic/style linting, exact policy or authorization, open-ended generation, or gener",
+      "license": "MIT",
+      "name": "system-one",
+      "title": "System One decision models"
+    },
+    "description": "Guides bounded model judgments such as choices, scores, ranking and escalation within deterministic software.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXII. Retrieval, prompt programs & decision models",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Classify a skill into a defined taxonomy with an uncertainty route.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-161",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Model judgments cannot grant permissions or replace deterministic policy; provider and calibration evidence must be verified.",
+    "name": "System One Decision Models",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-026",
+      "ACP-032",
+      "ACP-152",
+      "ACP-153",
+      "ACP-154",
+      "ACP-155"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-14"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-161",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/system-one/SKILL.md",
+      "fingerprint": "b11cbfe7fb4a031f21638840db92221aafb1a0f545827c2041255e1bba9eb47a",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/system-one/SKILL.md | The Skills Book v1.0 ACP-161",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/system-one/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/system-one/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides programmatic Copilot clients, sessions, tools, streaming and events in JavaScript or TypeScript."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Sinedied",
+    "collection_id": "sinedied",
+    "declared_metadata": {
+      "description": "Build Node.js/TypeScript applications using the GitHub Copilot SDK (@github/copilot-sdk). Use when the user asks to create, debug, or work with Copilot SDK clients, sessions, tools, streaming, events, BYOK providers, or any programmatic integration with GitHub Copilot in Node.js or TypeScript.",
+      "license": "Complete terms in LICENSE.md",
+      "name": "copilot-sdk-nodejs",
+      "title": "GitHub Copilot SDK — Node.js / TypeScript"
+    },
+    "description": "Guides programmatic Copilot clients, sessions, tools, streaming and events in JavaScript or TypeScript.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXV. Agent integration & workflow synthesis",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype a typed integration that captures session output for inspection.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-172",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "The source describes a preview SDK; verify current APIs, installation and authentication requirements.",
+    "name": "GitHub Copilot SDK (Node.js)",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-172",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/copilot-sdk-nodejs/SKILL.md",
+      "fingerprint": "ce5fc80aa5fffed1622cddeff4ee223d724b8d5b24e8732e17494486578f25bf",
+      "inventory_evidence": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/copilot-sdk-nodejs/SKILL.md | The Skills Book v1.0 ACP-172",
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/copilot-sdk-nodejs/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/copilot-sdk-nodejs/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Describes a two-agent engineering handoff in which Codex retains repository and verification authority while a supported ChatGPT surface supplies analysis."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Use ChatGPT Pro Web as an external senior engineer while Codex remains the repository owner, integrator, and independent QA. Use this skill whenever the user asks Codex to operate ChatGPT Pro, use GPT Pro through the web UI for coding, build a two-agent workflow, connect a local repository to ChatGPT Developer Mode or CodexPro, reduce manual source uploads, delegate a complex engineering task to Pro, or package repository context for a web-only model. It also applies when the user asks to reproduce the Codex-directs-ChatGPT-Pro workflow from the Liu Xiaopai WeChat article or rebel0789/codexpro",
+      "name": "chatgpt-pro-coding-agent",
+      "title": "ChatGPT Pro Coding Agent"
+    },
+    "description": "Describes a two-agent engineering handoff in which Codex retains repository and verification authority while a supported ChatGPT surface supplies analysis.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXV. Agent integration & workflow synthesis",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a manual or authorized MCP handoff for a difficult architecture question.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-173",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems"
+    ],
+    "limitations": "Requires compatible surfaces and account permissions; does not bypass quotas or authorize writes or delegation.",
+    "name": "ChatGPT Pro Coding Agent",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-173",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/chatgpt-pro-coding-agent/SKILL.md",
+      "fingerprint": "b47de83ea71c46c5f8b3f5135681345ef088af97022d5d1420d58d00495a0a74",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/chatgpt-pro-coding-agent/SKILL.md | The Skills Book v1.0 ACP-173",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/chatgpt-pro-coding-agent/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/chatgpt-pro-coding-agent/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Scaffolds a model-specific orchestration configuration with specialized reasoning, implementation and peer roles."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Bootstrap a Claude Code project with the \"Fable 5 orchestrator + Codex executor\" architecture — verify/install the OpenAI Codex plugin, set Fable 5 as the main model, create deep-reasoner (Opus), fast-worker (Sonnet), and codex-executor sub-agents, and write the orchestration workflow into CLAUDE.md. Use when the user wants to set up a new project for token-efficient multi-model orchestration, or says \"fable codex setup\", \"setup orchestrator\", \"初始化 Fable/Codex 專案\", or \"set up this project with Codex sub-agents\".",
+      "license": "MIT",
+      "name": "fable-codex-setup",
+      "title": "Fable + Codex Project Setup"
+    },
+    "description": "Scaffolds a model-specific orchestration configuration with specialized reasoning, implementation and peer roles.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XXXV. Agent integration & workflow synthesis",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Compare the proposed role structure with an existing single-session development process.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-174",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "engineering"
+    ],
+    "limitations": "Depends on named models, plugins and supported runtime features; no cost or availability guarantees, and no automatic agent launch authority.",
+    "name": "Fable + Codex Project Setup",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-174",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md",
+      "fingerprint": "59581f755672ac7f7fb37ecf6ff97fd3a6c1d3cf7e4def1a6b29cd3735ca19f8",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md | The Skills Book v1.0 ACP-174",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/engineering/fable-codex-setup/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Guides filesystem-first durable AI-agent development, deployment and operational verification."
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Build, develop, deploy, self-host, secure, and troubleshoot durable backend AI agents with Vercel Eve. Use when creating an Eve agent, adding tools, skills, subagents, channels, schedules, sandboxing, durable sessions, observability, or deploying Eve on Vercel or a Node host. Do not use for the separate Vercel AI SDK Agent APIs such as ToolLoopAgent or WorkflowAgent; use an AI SDK-specific skill for those.",
+      "license": "MIT",
+      "name": "vercel-eve",
+      "title": "Vercel Eve"
+    },
+    "description": "Guides filesystem-first durable AI-agent development, deployment and operational verification.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIX. Everyday systems & network services",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Design a bounded agent with persistent sessions and explicit tool authority.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-246",
+    "inventory_category": "Independent / AI agents, orchestration and evaluation",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a compatible Node runtime and model access; persistent workflow storage and authenticated verification matter.",
+    "name": "Vercel Eve",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-246",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/vercel-eve/SKILL.md",
+      "fingerprint": "738456f98eb77d15af44e4810b150648bc050ce674de38940c061ce7aa8e7ff5",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/vercel-eve/SKILL.md | The Skills Book v1.0 ACP-246",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/vercel-eve/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/vercel-eve/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "MCP clients",
+      "MCP servers",
+      "tool integration"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {},
+    "description": "Provides Python interfaces for building Model Context Protocol applications and integrations.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Prototype a read-only resource search server that exposes approved catalog records to an AI client.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Python SDK",
+    "id": "res-481dbdb88d62e6282d06",
+    "limitations": "Protocol implementation does not provide application authorization, tool safety or hosting by itself; pin compatible versions.",
+    "name": "MCP Python SDK",
+    "related_ids": [
+      "res-9703716265ae4e2b2c4a",
+      "ACP-104",
+      "ACP-026"
+    ],
+    "requirements": "Python >=3.11; SDK dependencies, compatible host and any required credentials. Version dynamically specified.",
+    "source": {
+      "fingerprint": "4b942d5cd28dcb4fbd5944c3e16b88d162365395e19a4644b35ca13466565f81",
+      "inventory_evidence": "extracted/phonesthetic/modelcontextprotocol/python-sdk/pyproject.toml | extracted/phonesthetic/modelcontextprotocol/python-sdk/README.md",
+      "path": "extracted/phonesthetic/modelcontextprotocol/python-sdk/pyproject.toml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/modelcontextprotocol/python-sdk/pyproject.toml"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "protocol message types",
+      "schema validation",
+      "interoperability"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {},
+    "description": "Separately packages MCP wire types with typed validation dependencies.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Validate a tool-message fixture when testing a plugin's protocol boundary.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Python library",
+    "id": "res-9703716265ae4e2b2c4a",
+    "limitations": "Type validity alone does not establish semantic correctness, authorization or successful transport.",
+    "name": "MCP Types",
+    "related_ids": [
+      "res-481dbdb88d62e6282d06",
+      "ACP-104",
+      "ACP-118"
+    ],
+    "requirements": "Python >=3.11; Pydantic and typing-extensions per manifest; version dynamically specified.",
+    "source": {
+      "fingerprint": "f7c4377e8719eb94287f825a353cb02f2209824d8ff5346c20c6dcace7238504",
+      "inventory_evidence": "extracted/phonesthetic/modelcontextprotocol/python-sdk/src/mcp-types/pyproject.toml | extracted/phonesthetic/modelcontextprotocol/python-sdk/src/mcp-types/README.md",
+      "path": "extracted/phonesthetic/modelcontextprotocol/python-sdk/src/mcp-types/pyproject.toml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/phonesthetic/modelcontextprotocol/python-sdk/src/mcp-types/pyproject.toml"
+    },
+    "tested": false
+  }
+]

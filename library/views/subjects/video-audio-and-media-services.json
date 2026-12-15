@@ -1,0 +1,665 @@
+[
+  {
+    "approved": false,
+    "capabilities": [
+      "Structures Seedance video prompts using shot modes, framing, subject continuity and motion controls."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Universal cinema worldbuilding director for Seedance video prompts with locked compositional rigor. Reads uploaded reference images for wardrobe, hair, makeup, identity, and environment, then composes production-ready Seedance prompts using a five-mode cinematography grammar (M1 Narrative, M2 Studio, M3 Action, M4 Performance, M5 Atmospheric) plus explicit Frame Map, Subject Lock, Movement, and Last Frame controls. Anchors subjects to screen positions, depth layers, contact points, and gaze so characters never drift, swap, or destabilize. Diegetic audio only — never music or lyrics. Use whenev",
+      "name": "cinema-worldbuilder-pro-2.0",
+      "title": "Cinema Worldbuilder Pro 2.0 — Seedance Director"
+    },
+    "description": "Structures Seedance video prompts using shot modes, framing, subject continuity and motion controls.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XV. Image, cinema & interactive media",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Specify an atmospheric forest shot with stable framing and movement.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-073",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "creative-design"
+    ],
+    "limitations": "Video-prompt method, not a general fiction worldbuilding system; rendering results untested.",
+    "name": "Cinema Worldbuilder Pro 2.0",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-016",
+      "ACP-076",
+      "ACP-221",
+      "ACP-238",
+      "ACP-239"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-08"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-073",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md",
+      "fingerprint": "e40c852eaaeb00a24b46bfe6170a980804d01502dd7c339f27621b0c30003aff",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md | The Skills Book v1.0 ACP-073",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/video/cinema-worldbuilder-pro-2.0/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Uses reference shot structure, clip matching, narration and subtitles to assemble editable short-video drafts."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Tenten",
+    "collection_id": "tenten",
+    "declared_metadata": {
+      "description": "Automate short-form video editing by having an AI coding agent (Codex, Claude Code, or similar) clone a reference viral video's shot structure onto your own footage — auto-detecting shot cuts with FFmpeg, visually matching clips from your asset library, generating TTS voiceover + subtitles, and outputting an editable CapCut (剪映 / JianYing) draft. Use WHENEVER the user wants to mass-produce Douyin / TikTok / e-commerce montage videos, \"copy a viral video's structure/rhythm\", batch-edit or auto-edit video with AI, build a reference-based auto-clipping pipeline, or set up an AGENTS.md-driven edit",
+      "name": "codex-auto-clip-workflow",
+      "title": "Codex Auto Clip Workflow"
+    },
+    "description": "Uses reference shot structure, clip matching, narration and subtitles to assemble editable short-video drafts.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XV. Image, cinema & interactive media",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prototype a montage from owned footage and a permitted reference.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-075",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "agent-systems",
+      "engineering"
+    ],
+    "limitations": "Requires editing tools and rights to assets; suitable for templated video rather than original filmmaking.",
+    "name": "Codex Auto Clip Workflow",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-075",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md",
+      "fingerprint": "55ee1ed4642e0825c2738fb013b592c319cc2398ea9777f2f493ea18341ba448",
+      "inventory_evidence": "reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md | The Skills Book v1.0 ACP-075",
+      "path": "reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/tentenco/skills/skills/content/codex-auto-clip-workflow/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Inspects, converts, filters and renders audio and video through measured media pipelines."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Use this skill for local FFmpeg/FFprobe media inspection, remuxing, transcoding, filtering, evidence-bounded video review, transcript-assisted editorial plans, edit decision lists, podcast/audio cleanup, rendering, and output acceptance. It emphasizes explicit stream selection, source preservation, build-aware commands, bounded evidence, and verified new outputs. Do not use it for libav API programming, opaque whole-video understanding, automatic publishing, rights clearance, DRM circumvention, professional broadcast/color certification, or HyperFrames-authored compositions; route those tasks ",
+      "license": "MIT",
+      "name": "ffmpeg",
+      "title": "FFmpeg Expert"
+    },
+    "description": "Inspects, converts, filters and renders audio and video through measured media pipelines.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLI. Document, visual & cinematic tools",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Normalize a collection of original game ambience clips and verify the rendered files.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-204",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "audio-media"
+    ],
+    "limitations": "Requires FFmpeg and FFprobe; codec support varies by build; preserves source media and does not clear rights.",
+    "name": "FFmpeg",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [
+      "ACP-066",
+      "ACP-067",
+      "ACP-071",
+      "ACP-205",
+      "APP-036"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-204",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md",
+      "fingerprint": "21817168b90ddfb9a4ad9407ac384ac0fb9caf70429037023290542e5d6691bb",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md | The Skills Book v1.0 ACP-204",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/ffmpeg/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Retrieves film and television metadata, credits, viewing-provider information and external identifiers."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Query TMDb metadata for films and television, then enrich results with details, credits, providers, and external IDs. Do not use this skill for personal watch history, watchlists, or tracking; use `trakt` for user activity and watch-state workflows.",
+      "license": "MIT",
+      "name": "tmdb",
+      "title": "TMDb metadata from the terminal"
+    },
+    "description": "Retrieves film and television metadata, credits, viewing-provider information and external identifiers.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLII. Media discovery & publishing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Collect credited production designers for a film research dossier.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-208",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires a TMDb API credential; does not manage personal viewing history.",
+    "name": "TMDb",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-208",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/tmdb/SKILL.md",
+      "fingerprint": "3e9cf3ed3fdc3600b6846bc3a3d472904b015e2950173876089d8ad4d0a30d2c",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/tmdb/SKILL.md | The Skills Book v1.0 ACP-208",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/tmdb/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/tmdb/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Compares public trending, popular and anticipated films and television shows."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Discover and compare public Trakt.tv trending, popular, and anticipated movies and shows from the terminal. Do not use this skill for personal history, watchlist, collection, or list management; the bundled CLI has no user-scoped operations. Use `tmdb` for catalog metadata, credits, images, and provider lookups.",
+      "license": "MIT",
+      "name": "trakt",
+      "title": "Trakt media discovery"
+    },
+    "description": "Compares public trending, popular and anticipated films and television shows.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLII. Media discovery & publishing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Survey current public viewing trends for editorial research.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-209",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires an application client ID; the bundled tool does not support personal watchlists or history.",
+    "name": "Trakt",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-209",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/trakt/SKILL.md",
+      "fingerprint": "596c968637a5f5fc288b1fda13fb453607a3839533e18b82975d92c1b4f008c0",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/trakt/SKILL.md | The Skills Book v1.0 ACP-209",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/trakt/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/trakt/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Queries a permitted media server for libraries, titles, series and upcoming episodes."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Query your Jellyfin media server from the terminal — recently added media, search, item details, series navigation, next-up episodes, library browsing, server info, and user login. Use when the user asks about Jellyfin, media servers, movies, TV shows, next episodes, or their media library. Do not use this skill for server installation, library management, playback control, or Emby/Plex servers.",
+      "license": "MIT",
+      "name": "jellyfin",
+      "title": "jellyfin — Jellyfin Media Server from the Terminal"
+    },
+    "description": "Queries a permitted media server for libraries, titles, series and upcoming episodes.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLII. Media discovery & publishing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Find which research films are already in an authorized personal media library.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-210",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires server access and credentials; does not install the server or control playback.",
+    "name": "Jellyfin",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-210",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/jellyfin/SKILL.md",
+      "fingerprint": "acac9ff382ffd69fef1a2897e7fee3324ccdef55b089e9e166aea56793ab3215",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/jellyfin/SKILL.md | The Skills Book v1.0 ACP-210",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/jellyfin/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/jellyfin/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Browses federated video instances, channels, comments and search results."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Browse PeerTube federated video from the terminal — instance stats, latest videos, video detail, comment threads, channels, accounts, instance-local search, and OAuth2 login with per-instance token persistence. Set PEERTUBE_SERVER to any instance; point it at sepiasearch.org for fediverse-wide search. Use when the user mentions PeerTube, federated video, SepiaSearch, or browsing a specific PeerTube instance. Do not use this skill for YouTube/Vimeo uploads, video editing, or installing and administering a PeerTube server.",
+      "license": "MIT",
+      "name": "peertube",
+      "title": "peertube — PeerTube federated video from the terminal"
+    },
+    "description": "Browses federated video instances, channels, comments and search results.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLII. Media discovery & publishing",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Find public educational videos across an authorized discovery surface.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-211",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Instance coverage varies; account-specific commands require authentication; does not upload or administer servers.",
+    "name": "PeerTube",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-211",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/peertube/SKILL.md",
+      "fingerprint": "51cff2427bb8b192e3cd920e0f64171baee4183ce2851de40aff7d3d67769142",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/peertube/SKILL.md | The Skills Book v1.0 ACP-211",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/peertube/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/peertube/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Retrieves listening data, music metadata, similar artists and charts; supports authorized listening-event updates."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Interact with the Last.fm music data API: lookup user listening history, get artist/album/track metadata, discover similar music via collaborative filtering, explore global and per-country charts, search by artist/album/track, manage tags, and scrobble listening events. Use when the user asks about music data, listening statistics, music recommendations, similar artists, charts, or wants to scrobble or love tracks. Do not use this skill for unrelated requests; route to the nearest named specialist.",
+      "license": "MIT",
+      "name": "lastfm",
+      "title": "Last.fm"
+    },
+    "description": "Retrieves listening data, music metadata, similar artists and charts; supports authorized listening-event updates.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIII. Web, audio & messaging platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Research musical associations for an original soundtrack reference board.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-212",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "audio-media"
+    ],
+    "limitations": "Requires an API key and CLI; authenticated write operations require additional credentials and consent.",
+    "name": "Last.fm",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-212",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/lastfm/SKILL.md",
+      "fingerprint": "7777cda6d24df0dbc5afa2482f6f730979bc6c5ef835a94cc9fcebab5970ce6e",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/lastfm/SKILL.md | The Skills Book v1.0 ACP-212",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/lastfm/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/lastfm/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "Manages podcast episode drafts, publishing, download analytics and private subscribers through its API."
+    ],
+    "category": "Video, audio and media services",
+    "classification": "Candidate",
+    "collection": "Magnus919",
+    "collection_id": "magnus",
+    "declared_metadata": {
+      "description": "Operate Transistor.fm podcast hosting from the terminal: verify API access, browse shows and episodes with JSON:API-aware output, run the episode publish lifecycle (create draft, attach audio, publish or schedule via the dedicated publish endpoint), pull download analytics, and manage private podcast subscribers and webhooks. Use when the user mentions Transistor, Transistor.fm, podcast hosting, episode publishing, private podcast subscribers, or podcast download analytics. Do not use this skill for other podcast hosts (Buzzsprout, Libsyn, Megaphone, Spotify for Creators), for editing or produ",
+      "license": "MIT",
+      "name": "transistor",
+      "title": "transistor — Transistor.fm podcast hosting from the terminal"
+    },
+    "description": "Manages podcast episode drafts, publishing, download analytics and private subscribers through its API.",
+    "direct_boundary_references": [],
+    "editorial_theme": "XLIII. Web, audio & messaging platforms",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": "Prepare an authorized podcast episode draft and inspect its publication state.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skill candidate",
+    "id": "ACP-213",
+    "inventory_category": "Independent / Video, audio and media services",
+    "inventory_issues": [
+      "unclassified file format"
+    ],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Requires an API key; publishing and subscriber changes require authorization; audio editing is separate.",
+    "name": "Transistor.fm",
+    "qualification": {
+      "independent_inventory_entry": true,
+      "production_readiness": "unverified",
+      "scope": "candidate"
+    },
+    "related_ids": [],
+    "relationship_group_ids": [],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "acp-213",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/reverse-engineering/upstream/magnus919/agent-skills/transistor/SKILL.md",
+      "fingerprint": "8f97726987a8bae242130d589944bec3f6ec6767adab296f3084098cb25c2f37",
+      "inventory_evidence": "reverse-engineering/upstream/magnus919/agent-skills/transistor/SKILL.md | The Skills Book v1.0 ACP-213",
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/transistor/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/transistor/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [],
+    "category": "Video, audio and media services",
+    "classification": "Template",
+    "collection": "Foleykit",
+    "collection_id": "foley",
+    "declared_metadata": {
+      "description": "Pick, render and place CC0 sound effects synthesised in code - interface sounds (soft, glass and mechanical sets), seamless nature and machine ambience loops, sci-fi and trailer effects - with measured timing to land them on a cut. Use when a video, product demo, game or web app needs a sound effect or a background loop.",
+      "name": "foleykit-sounds",
+      "title": "foleykit sounds"
+    },
+    "description": "Template for finding, synthesizing and placing procedural sound effects; includes unresolved count and repository placeholders.",
+    "direct_boundary_references": [],
+    "editorial_theme": "Appendix B.6 — Negative fixtures & audio template",
+    "evidence_status": "Primary opening section reviewed; untested.",
+    "example": null,
+    "example_status": null,
+    "form": "Template",
+    "id": "APP-036",
+    "inventory_category": "Templates / Video, audio and media services",
+    "inventory_issues": [],
+    "legacy_tags": [
+      "specialist"
+    ],
+    "limitations": "Useful for examining generated audio-library skill documentation. Render placeholders and verify licensing, dependencies and generated output before use.",
+    "name": "Foleykit Sounds — generation template",
+    "qualification": {
+      "independent_inventory_entry": false,
+      "production_readiness": "unverified",
+      "scope": "supporting record; not an independent production skill"
+    },
+    "related_ids": [
+      "ACP-066",
+      "ACP-067",
+      "ACP-071",
+      "ACP-204",
+      "ACP-205"
+    ],
+    "relationship_group_ids": [
+      "practical_pathway-09"
+    ],
+    "relationship_status": "Book co-reference or explicit boundary reference; not dependency or compatibility evidence",
+    "requirements": null,
+    "source": {
+      "book_anchor": "app-036",
+      "book_path": "catalog/skills-book/The_Skills_Book_v1.0.md",
+      "book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+      "book_source_url": "https://github.com/sonomaserena/a-common-place/blob/main/extracted/foleykit/scripts/templates/SKILL.md",
+      "fingerprint": "66ab590e5be090c29051d7c70d13849f661f10f7a1ac9e419e006eee80426e95",
+      "inventory_evidence": "extracted/foleykit/scripts/templates/SKILL.md | The Skills Book v1.0 APP-036",
+      "path": "extracted/foleykit/scripts/templates/SKILL.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/foleykit/scripts/templates/SKILL.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "procedural audio",
+      "synthetic sound effects",
+      "reproducible generation"
+    ],
+    "category": "Video, audio and media services",
+    "declared_metadata": {
+      "license": "MIT",
+      "version": "0.2.0"
+    },
+    "description": "Creates sound effects programmatically from noise and oscillators rather than recorded samples.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Generate placeholder UI chimes or stylized interaction cues for a listening test.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Audio toolkit",
+    "id": "res-0730d821bfe76815bcae",
+    "limitations": "Synthetic sound is unsuitable as evidence of authentic field recordings. Inspect the separate sound license before distributing outputs.",
+    "name": "Foleykit",
+    "related_ids": [
+      "res-f001c808c53a7423050b",
+      "ACP-171"
+    ],
+    "requirements": "Python >=3.10; NumPy, SciPy and SoundFile; manifest 0.2.0.",
+    "source": {
+      "fingerprint": "e5a2fee20cd6ecdf08210450d35c6d2c3ca70d425222388a9f7878793f431c3d",
+      "inventory_evidence": "extracted/foleykit/pyproject.toml | extracted/foleykit/README.md",
+      "path": "extracted/foleykit/pyproject.toml",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/foleykit/pyproject.toml"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "geographic bird soundscapes",
+      "environmental audio discovery"
+    ],
+    "category": "Video, audio and media services",
+    "declared_metadata": {},
+    "description": "A Streamlit application for creating bird soundscapes based on geographic locations; locally preserved source snapshot.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Investigate location-based bird audio for a fictional forest's environmental sound research.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Application",
+    "id": "res-96752b0b2648744f6b8a",
+    "limitations": "Service availability, API terms and individual recording rights need verification. The package manifest contains placeholder author and URL values; use acquisition provenance instead.",
+    "name": "BirdScape",
+    "related_ids": [
+      "res-f001c808c53a7423050b",
+      "ACP-017"
+    ],
+    "requirements": "Python >=3.8; Streamlit and dependencies listed in requirements.txt; external service access may be required.",
+    "source": {
+      "fingerprint": "88c8e5c4c8ed8abae0c1e84584998c32152346fd21b30d5719f8ad477bb3c1e5",
+      "inventory_evidence": "extracted/sound-conservatory/BirdScape/setup.py | extracted/sound-conservatory/BirdScape/README.md",
+      "path": "extracted/sound-conservatory/BirdScape/setup.py",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/sound-conservatory/BirdScape/setup.py"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "sound source discovery",
+      "acquisition tracking",
+      "provenance"
+    ],
+    "category": "Video, audio and media services",
+    "declared_metadata": {},
+    "description": "Indexes 60 primary sources and transfer status, including local BirdScape and Foleykit holdings.",
+    "evidence_status": "Pinned entrypoint or manifest inspected; descriptive only",
+    "example": "Find candidates for authentic birdsong, ambience or game SFX and verify each asset's rights before acquisition.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Reference index",
+    "id": "res-f001c808c53a7423050b",
+    "limitations": "Most linked material is not demonstrated to be locally downloaded or license-cleared; no blanket commercial-use authorization.",
+    "name": "Sound Conservatory source directory",
+    "related_ids": [
+      "res-96752b0b2648744f6b8a",
+      "res-0730d821bfe76815bcae",
+      "ACP-017"
+    ],
+    "requirements": "Access to the index and external sources when required.",
+    "source": {
+      "fingerprint": "50cca1739f184b2751d37232e6caaaa4483a1d947500512fa1ef3d664f704c85",
+      "inventory_evidence": "extracted/sound-conservatory/README.md",
+      "path": "extracted/sound-conservatory/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/extracted/sound-conservatory/README.md"
+    },
+    "tested": false
+  }
+]
