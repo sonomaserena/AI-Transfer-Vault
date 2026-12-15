@@ -65,7 +65,7 @@ def build(registry):
             continue
         elif "enrichment references earlier content" in row["issues"]:
             queue[key] = "changed"
-        elif key not in baseline and key not in books:
+        elif key not in baseline and key not in books and row["basis"] != "enrichment":
             queue[key] = "new"
     files = {}
     subjects = {}
