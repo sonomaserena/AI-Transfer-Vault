@@ -1,0 +1,24 @@
+{
+  "LICENSE": [
+    "src/everything/LICENSE",
+    "src/filesystem/LICENSE",
+    "src/memory/LICENSE",
+    "src/sequentialthinking/LICENSE"
+  ],
+  "src/fetch/LICENSE": [
+    "src/git/LICENSE"
+  ],
+  "src/fetch/tests/__init__.py": [
+    "src/git/src/mcp_server_git/py.typed"
+  ],
+  "src/filesystem/tsconfig.test.json": [
+    "src/memory/tsconfig.test.json",
+    "src/sequentialthinking/tsconfig.test.json"
+  ],
+  "src/git/.python-version": [
+    "src/time/.python-version"
+  ],
+  "src/memory/tsconfig.json": [
+    "src/sequentialthinking/tsconfig.json"
+  ]
+}

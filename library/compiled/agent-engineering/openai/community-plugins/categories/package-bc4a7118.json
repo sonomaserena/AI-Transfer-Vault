@@ -1,0 +1,106 @@
+[
+  {
+    "collection": null,
+    "id": "res-7ae45ad102eab3b6d7e7",
+    "path": "package.json",
+    "status": "extracted",
+    "summary": "Public Codex plugins and their reproducible validation suites.",
+    "title": "community-plugins"
+  },
+  {
+    "collection": null,
+    "id": "res-5744a1dc50f5a030c5d5",
+    "path": "plugins/autodesk-fusion/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Connect Codex to Autodesk Fusion through governed desktop operations, cloud data adapters, reviewed Automation recipes, and engineering evidence workflows.",
+    "title": "autodesk-fusion"
+  },
+  {
+    "collection": null,
+    "id": "res-50414c7a93c70138d078",
+    "path": "plugins/autodesk-fusion/package.json",
+    "status": "review",
+    "summary": "Codex interoperability with Autodesk Fusion desktop, native MCP and APS services.",
+    "title": "@community-plugins/autodesk-fusion"
+  },
+  {
+    "collection": null,
+    "id": "res-c9942323a4fc9594210f",
+    "path": "plugins/autodesk-fusion/native/source/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "napi-keyring"
+  },
+  {
+    "collection": null,
+    "id": "res-40e54cbd87e381c3a6b3",
+    "path": "plugins/grafana-observability/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Inspect administrator-approved Grafana evidence for infrastructure, APM, logs, IoT/edge, and business KPIs.",
+    "title": "grafana-observability"
+  },
+  {
+    "collection": null,
+    "id": "res-8873370b3b63052e1ad2",
+    "path": "plugins/local-review-workbench/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Understand a code change, focus your review, and check findings against requirements and existing callers.",
+    "title": "local-review-workbench"
+  },
+  {
+    "collection": null,
+    "id": "res-34b7d000e7d8267eb866",
+    "path": "plugins/pcba-engineering/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Prepare, reconcile, revise and independently verify local PCBA assembly packages.",
+    "title": "pcba-engineering"
+  },
+  {
+    "collection": null,
+    "id": "res-b65224224424ad4335e0",
+    "path": "plugins/pcba-engineering/plugin.json",
+    "status": "extracted",
+    "summary": "Prepare, reconcile, revise and independently verify local PCBA assembly packages.",
+    "title": "pcba-engineering"
+  },
+  {
+    "collection": null,
+    "id": "res-fead8c2519bee50bd62b",
+    "path": "plugins/physical-engineering/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Design parts and assemblies, check fit and motion, and trace changes across CAD, electronics, simulations and test results.",
+    "title": "physical-engineering"
+  },
+  {
+    "collection": null,
+    "id": "res-f0ec253390ed81cb76bf",
+    "path": "plugins/react-native-to-swiftui/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Plan and port one bounded React Native or Expo feature slice to SwiftUI with parity evidence and iOS readiness checks.",
+    "title": "react-native-to-swiftui"
+  },
+  {
+    "collection": null,
+    "id": "res-4aa09fde8eaa10e9542a",
+    "path": "plugins/reviewops-auditor-benchmark/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Normalize, validate, benchmark, and recommend from declared local review-run evidence offline.",
+    "title": "reviewops-auditor-benchmark"
+  },
+  {
+    "collection": null,
+    "id": "res-63c0869dfe27e6ab1c43",
+    "path": "plugins/reviewops-auditor-benchmark/package.json",
+    "status": "extracted",
+    "summary": "Build and quality tooling for the offline ReviewOps plugin.",
+    "title": "reviewops-auditor-benchmark-build"
+  },
+  {
+    "collection": null,
+    "id": "res-5095ff8eaa1f1d5c1f30",
+    "path": "plugins/siemens-nx/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Inspect an NX part, revise a named dimension on a copy and compare what changed. Check enclosure clearance and material differences with local STEP files.",
+    "title": "siemens-nx"
+  }
+]

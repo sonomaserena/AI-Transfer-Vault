@@ -1,0 +1,106 @@
+[
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "extracted",
+    "summary": "Agent Skills is a small, portable, client-neutral format. Keep the format small: new requirements impose costs on every implementation and should address demonstrated interoperability needs, not hypothetical completeness.",
+    "title": "Agent Instructions"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "Thank you for your interest in contributing to Agent Skills! This document explains how to contribute and where different types of feedback belong.",
+    "title": "Contributing to Agent Skills"
+  },
+  {
+    "collection": null,
+    "id": "res-b60c6a93e9f74ee52e71",
+    "path": "GOVERNANCE.md",
+    "status": "extracted",
+    "summary": "Agent Skills is a lightweight, open format for extending AI agent capabilities with specialized knowledge and workflows. The project maintains the specification, its documentation at agentskills.io, and a reference validation library. This document describes how the project is organized, who makes which decisions,\u2026",
+    "title": "Agent Skills Governance"
+  },
+  {
+    "collection": null,
+    "id": "res-39da3bd6270d44ea37b6",
+    "path": "MAINTAINERS.md",
+    "status": "extracted",
+    "summary": "This document lists the current role holders in the Agent Skills project. Roles and the way people are appointed to them are described in GOVERNANCE.md. Membership belongs to the individual, not the employer.",
+    "title": "Agent Skills Maintainers"
+  },
+  {
+    "collection": null,
+    "id": "res-31b954f982eadc4971dc",
+    "path": "docs/client-implementation/adding-skills-support.mdx",
+    "status": "extracted",
+    "summary": "A guide for adding Agent Skills support to an AI agent or development tool.",
+    "title": "How to add skills support to your agent"
+  },
+  {
+    "collection": null,
+    "id": "res-c300a5867f701b6128fb",
+    "path": "docs/clients.mdx",
+    "status": "extracted",
+    "summary": "Agent products that support the Agent Skills format.",
+    "title": "Client Showcase"
+  },
+  {
+    "collection": null,
+    "id": "res-436e5786873236631d89",
+    "path": "docs/home.mdx",
+    "status": "extracted",
+    "summary": "A standardized way to give AI agents new capabilities and expertise.",
+    "title": "Agent Skills Overview"
+  },
+  {
+    "collection": null,
+    "id": "res-36143ea4c1c8238b19af",
+    "path": "docs/skill-creation/best-practices.mdx",
+    "status": "extracted",
+    "summary": "How to write skills that are well-scoped and calibrated to the task.",
+    "title": "Best practices for skill creators"
+  },
+  {
+    "collection": null,
+    "id": "res-63dc011d2e7a202522d2",
+    "path": "docs/skill-creation/evaluating-skills.mdx",
+    "status": "extracted",
+    "summary": "How to test whether your skill produces good outputs using eval-driven iteration.",
+    "title": "Evaluating skill output quality"
+  },
+  {
+    "collection": null,
+    "id": "res-c9460bf3aa77fb4ac1a7",
+    "path": "docs/skill-creation/optimizing-descriptions.mdx",
+    "status": "extracted",
+    "summary": "How to improve your skill's description so it triggers reliably on relevant prompts.",
+    "title": "Optimizing skill descriptions"
+  },
+  {
+    "collection": null,
+    "id": "res-0f72a086d47a8492bbc9",
+    "path": "docs/skill-creation/quickstart.mdx",
+    "status": "extracted",
+    "summary": "Create your first Agent Skill and see it work in VS Code.",
+    "title": "Quickstart"
+  },
+  {
+    "collection": null,
+    "id": "res-d650e566ed35693f213b",
+    "path": "docs/skill-creation/using-scripts.mdx",
+    "status": "extracted",
+    "summary": "How to run commands and bundle executable scripts in your skills.",
+    "title": "Using scripts in skills"
+  },
+  {
+    "collection": null,
+    "id": "res-b3481060ff4152d15168",
+    "path": "docs/specification.mdx",
+    "status": "extracted",
+    "summary": "The complete format specification for Agent Skills.",
+    "title": "Specification"
+  }
+]

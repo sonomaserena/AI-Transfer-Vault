@@ -1,0 +1,258 @@
+[
+  {
+    "collection": null,
+    "id": "res-c48f4790210d9e56f9c3",
+    "path": "plugins/autodesk-fusion/skills/create-fusion-deliverables/SKILL.md",
+    "status": "review",
+    "summary": "Stage and verify Fusion exports, drawing PDFs, flat-pattern DXF, viewport images and local renders. Use for engineering deliverables, not automatic publication or release.",
+    "title": "create-fusion-deliverables"
+  },
+  {
+    "collection": null,
+    "id": "res-742aef7fe07822fe6afc",
+    "path": "plugins/autodesk-fusion/skills/edit-fusion-design/SKILL.md",
+    "status": "review",
+    "summary": "Prepare, execute and verify authorized Fusion CAD changes using resolved entities, explicit units and state-bound plans. Use for reviewed parameter, sketch, feature, assembly or configuration operations.",
+    "title": "edit-fusion-design"
+  },
+  {
+    "collection": null,
+    "id": "res-ae2a73478a446cad0e51",
+    "path": "plugins/autodesk-fusion/skills/handoff-fusion-engineering/SKILL.md",
+    "status": "review",
+    "summary": "Prepare a traceable local Fusion engineering review draft with source identities, artifacts and unresolved assurance gates. Not for sending, publication or release approval.",
+    "title": "handoff-fusion-engineering"
+  },
+  {
+    "collection": null,
+    "id": "res-a839471372ae52447bd6",
+    "path": "plugins/autodesk-fusion/skills/inspect-fusion-design/SKILL.md",
+    "status": "review",
+    "summary": "Inspect an explicit Fusion design, parameters, geometry, references, configuration and health without editing it. Use for model understanding or engineering audits.",
+    "title": "inspect-fusion-design"
+  },
+  {
+    "collection": null,
+    "id": "res-39ed0ed788364ed6fde1",
+    "path": "plugins/autodesk-fusion/skills/prepare-fusion-manufacturing/SKILL.md",
+    "status": "review",
+    "summary": "Prepare qualified Fusion CAM setups, operations, toolpaths and quarantined NC candidates using explicit manufacturing assets and authority. Never controls physical equipment.",
+    "title": "prepare-fusion-manufacturing"
+  },
+  {
+    "collection": null,
+    "id": "res-9129615065da463117e7",
+    "path": "plugins/autodesk-fusion/skills/reconcile-fusion-data/SKILL.md",
+    "status": "review",
+    "summary": "Inspect scoped Autodesk data, compare versioned BOMs, and prepare ownership-aware drafts or approved custom-property changes. Not for implicit PLM release, membership changes or CAD geometry editing.",
+    "title": "reconcile-fusion-data"
+  },
+  {
+    "collection": null,
+    "id": "res-e0a13a23eb7092bc55a9",
+    "path": "plugins/autodesk-fusion/skills/run-fusion-cloud-recipes/SKILL.md",
+    "status": "review",
+    "summary": "Prepare, submit and reconcile reviewed Fusion Automation jobs with exact sources, scoped authorization and explicit budgets. Not for arbitrary model-generated cloud scripts.",
+    "title": "run-fusion-cloud-recipes"
+  },
+  {
+    "collection": null,
+    "id": "res-0150a20d189c1bf16173",
+    "path": "plugins/autodesk-fusion/skills/setup-autodesk-fusion/SKILL.md",
+    "status": "review",
+    "summary": "Configure and diagnose Fusion interoperability, transport selection, scoped profiles and qualification. Use for setup or connection problems, not design edits.",
+    "title": "setup-autodesk-fusion"
+  },
+  {
+    "collection": null,
+    "id": "res-67aee2cfed716348d981",
+    "path": "plugins/grafana-observability/skills/analyze-log-signals/SKILL.md",
+    "status": "review",
+    "summary": "Analyze reviewed Grafana log evidence for event patterns, error-rate changes, and enrolled security markers. Use when a user needs bounded log analytics for an incident window, error-log comparison, anomaly triage, operational debugging, or a cautious check of approved security signals.",
+    "title": "analyze-log-signals"
+  },
+  {
+    "collection": null,
+    "id": "res-feea5fdbddc85a6a7dc4",
+    "path": "plugins/grafana-observability/skills/inspect-infrastructure-health/SKILL.md",
+    "status": "review",
+    "summary": "Inspect reviewed Grafana infrastructure evidence for host or fleet CPU usage, memory load, disk space, and system load. Use for server-health checks, capacity symptoms, resource saturation, disk pressure, cloud or local host comparisons, and bounded infrastructure triage.",
+    "title": "inspect-infrastructure-health"
+  },
+  {
+    "collection": null,
+    "id": "res-2e12ad318a72b35f64d1",
+    "path": "plugins/grafana-observability/skills/investigate-application-performance/SKILL.md",
+    "status": "review",
+    "summary": "Investigate reviewed Grafana APM evidence for request rate, error rate, and operational latency. Use when an application is slow, erroring, dropping traffic, regressing against a baseline, or needs a bounded request-rate, error, and p95 latency health assessment.",
+    "title": "investigate-application-performance"
+  },
+  {
+    "collection": null,
+    "id": "res-72015c06aade714f178e",
+    "path": "plugins/grafana-observability/skills/monitor-iot-edge/SKILL.md",
+    "status": "review",
+    "summary": "Monitor reviewed Grafana telemetry and freshness evidence for IoT devices and edge fleets. Use for smart devices, home automation sensors, remote equipment, wind turbines, space hardware, device-fleet freshness, missing telemetry, and bounded edge-health comparisons.",
+    "title": "monitor-iot-edge"
+  },
+  {
+    "collection": null,
+    "id": "res-422eacfa5d55cef6e965",
+    "path": "plugins/grafana-observability/skills/review-business-kpis/SKILL.md",
+    "status": "review",
+    "summary": "Review approved Grafana business-intelligence evidence for revenue, conversion, and operational KPIs. Use for bounded KPI scorecards, financial or operational metric checks, baseline comparisons, and business-unit reviews without changing source systems.",
+    "title": "review-business-kpis"
+  },
+  {
+    "collection": null,
+    "id": "res-f3daa51aeb9b0927be36",
+    "path": "plugins/grafana-observability/skills/setup-grafana-observability/SKILL.md",
+    "status": "review",
+    "summary": "Guide setup for and verify a reviewed, read-only Grafana Observability profile and its activated capability packs. Use when a user asks to set up Grafana access, verify profile readiness, discover available infrastructure, APM, log, IoT or business KPI packs, or troubleshoot why a Grafana pack cannot run.",
+    "title": "setup-grafana-observability"
+  },
+  {
+    "collection": null,
+    "id": "res-5517a6b5dcb981f07012",
+    "path": "plugins/local-review-workbench/skills/review-local-changes/SKILL.md",
+    "status": "review",
+    "summary": "Explain a local change, branch diff, patch, or pull request. Review correctness, compatibility, simplicity, and naming; validate findings without editing or posting.",
+    "title": "review-local-changes"
+  },
+  {
+    "collection": null,
+    "id": "res-459e8a8a225b73a4d5c4",
+    "path": "plugins/pcba-engineering/skills/prepare-pcba-handoff/SKILL.md",
+    "status": "review",
+    "summary": "Export a consistent PCBA project into an immutable offline assembly packet and independently re-read its BOM, placements, provenance and artifact hashes before delivery.",
+    "title": "prepare-pcba-handoff"
+  },
+  {
+    "collection": null,
+    "id": "res-bb5018a111feab220794",
+    "path": "plugins/pcba-engineering/skills/review-pcba-package/SKILL.md",
+    "status": "review",
+    "summary": "Review supplied PCB assembly BOM and placement data, reconcile population and geometry evidence, and create a persistent local PCBA project with an offline visual assembly guide.",
+    "title": "review-pcba-package"
+  },
+  {
+    "collection": null,
+    "id": "res-626a1a771309a515c5c0",
+    "path": "plugins/pcba-engineering/skills/revise-pcba-assembly/SKILL.md",
+    "status": "review",
+    "summary": "Preview and apply a bounded, revision-bound PCBA placement or population correction using explicit authoritative geometry, then regenerate and recheck the assembly package.",
+    "title": "revise-pcba-assembly"
+  },
+  {
+    "collection": null,
+    "id": "res-18b3323abdc3ec95446a",
+    "path": "plugins/physical-engineering/skills/engineer-subsystem/SKILL.md",
+    "status": "review",
+    "summary": "Design or revise mechanical parts, assemblies and PCBs. Use existing native projects, test fit and motion, and use simulation results to guide design changes.",
+    "title": "engineer-subsystem"
+  },
+  {
+    "collection": null,
+    "id": "res-d27b528387187d4e9d30",
+    "path": "plugins/physical-engineering/skills/prepare-engineering-handoff/SKILL.md",
+    "status": "review",
+    "summary": "Request, receive or return work between CAD, PCB, simulation and test teams. Preserve revisions and open decisions across sessions. Rebuild deliveries, check exports and reconcile the BOM.",
+    "title": "prepare-engineering-handoff"
+  },
+  {
+    "collection": null,
+    "id": "res-e96fd2fd9776ba4f288c",
+    "path": "plugins/physical-engineering/skills/verify-engineering-design/SKILL.md",
+    "status": "review",
+    "summary": "Check part and assembly fit, CAD and PCB exports, parts lists and simulation results. Trace revision impact, run native analyses where available and independently verify requirements and rebuilds.",
+    "title": "verify-engineering-design"
+  },
+  {
+    "collection": null,
+    "id": "res-ad8d6831f83a51cfc169",
+    "path": "plugins/react-native-to-swiftui/skills/audit-ios-readiness/SKILL.md",
+    "status": "review",
+    "summary": "Run a read-only App Store-readiness preflight for a declared iOS target without claiming approval or submitting anything.",
+    "title": "audit-ios-readiness"
+  },
+  {
+    "collection": null,
+    "id": "res-46663fb819b6efbd3155",
+    "path": "plugins/react-native-to-swiftui/skills/plan-react-native-port/SKILL.md",
+    "status": "review",
+    "summary": "Inspect a declared React Native or Expo feature slice and produce a read-only SwiftUI behavioral parity contract before any implementation.",
+    "title": "plan-react-native-port"
+  },
+  {
+    "collection": null,
+    "id": "res-31607d9fc661f1397f1a",
+    "path": "plugins/react-native-to-swiftui/skills/port-react-native-slice/SKILL.md",
+    "status": "review",
+    "summary": "Port one explicitly approved React Native or Expo feature slice into a declared SwiftUI target while preserving its parity contract.",
+    "title": "port-react-native-slice"
+  },
+  {
+    "collection": null,
+    "id": "res-d659f5aa30785b605774",
+    "path": "plugins/react-native-to-swiftui/skills/verify-swiftui-parity/SKILL.md",
+    "status": "review",
+    "summary": "Verify one approved SwiftUI feature slice against its behavioral parity contract with deterministic and conditional Apple-platform checks.",
+    "title": "verify-swiftui-parity"
+  },
+  {
+    "collection": null,
+    "id": "res-bf2623f45bd064fd4b36",
+    "path": "plugins/reviewops-auditor-benchmark/skills/audit-review-eval-validity/SKILL.md",
+    "status": "review",
+    "summary": "Audit whether a declared local review evaluation can support fair quality claims. Use only when the user explicitly asks to audit review-eval validity or use the bundled synthetic fixture.",
+    "title": "audit-review-eval-validity"
+  },
+  {
+    "collection": null,
+    "id": "res-c077cabed8a4abdd2a2a",
+    "path": "plugins/reviewops-auditor-benchmark/skills/benchmark-review-configs/SKILL.md",
+    "status": "review",
+    "summary": "Deterministically score comparable imported review-run lanes with root-cause metrics and uncertainty. Use only when the user explicitly asks to benchmark normalized local review runs or use the bundled synthetic fixture.",
+    "title": "benchmark-review-configs"
+  },
+  {
+    "collection": null,
+    "id": "res-947bd5f1873626e55311",
+    "path": "plugins/reviewops-auditor-benchmark/skills/normalize-review-runs/SKILL.md",
+    "status": "review",
+    "summary": "Validate and normalize declared local review-run exports into a bounded canonical summary. Use only when the user explicitly asks to normalize review runs or use the bundled synthetic fixture.",
+    "title": "normalize-review-runs"
+  },
+  {
+    "collection": null,
+    "id": "res-dfec0ee6642b163769c8",
+    "path": "plugins/reviewops-auditor-benchmark/skills/recommend-review-reference-architecture/SKILL.md",
+    "status": "review",
+    "summary": "Recommend a conservative shadow-only review reference architecture from valid offline evidence. Use only when the user explicitly asks for a reference-architecture recommendation or uses the bundled synthetic fixture.",
+    "title": "recommend-review-reference-architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-0c9c97be212362f2e094",
+    "path": "plugins/siemens-nx/skills/modify-nx-design/SKILL.md",
+    "status": "review",
+    "summary": "Plan or apply a reviewed change to one existing Siemens NX length expression on a separate native part. Check revision, dependencies, protected geometry and the reopened candidate.",
+    "title": "modify-nx-design"
+  },
+  {
+    "collection": null,
+    "id": "res-a642b61cf670c669d25e",
+    "path": "plugins/siemens-nx/skills/use-nx/SKILL.md",
+    "status": "review",
+    "summary": "Inspect Siemens NX .prt files, dimensions, expressions and setup, stage a STEP export, or walk through the offline 2 mm connector shift. Use when the user means Siemens NX or NXOpen CAD.",
+    "title": "use-nx"
+  },
+  {
+    "collection": null,
+    "id": "res-60be123cb7e761684e6c",
+    "path": "plugins/siemens-nx/skills/verify-nx-design/SKILL.md",
+    "status": "review",
+    "summary": "Check enclosure clearance and interference for a Siemens NX export or Port Shift example. Remeasure STEP solids locally or reconcile Physical Engineering fit reports with the original request.",
+    "title": "verify-nx-design"
+  }
+]

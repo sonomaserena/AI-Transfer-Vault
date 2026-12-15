@@ -1,0 +1,3437 @@
+{
+  "directories": {
+    ".agents": "df25c0023b1ae537402a1eda40bf16d9de057d69",
+    ".agents/plugins": "65d4f4fb6ae061a4e2f9d07000c8af617bdf090e",
+    ".github": "697bba2cddeedf0649edde8a137acb16db7d828a",
+    ".github/ISSUE_TEMPLATE": "041dd8b65fd3d3023461ad03f8b8ba2f4454afba",
+    ".github/scripts": "c3be089559696e6ea8a156ac3425b71b78887ecc",
+    ".github/workflows": "68205f242b0aaf08cf98695ace7a75f6e8899462",
+    "docs": "94789fb467c126688769db5333793e0b4b92537c",
+    "docs/resources": "e1d6bef1d80a2be7535a6d4939ffbd24cb20dcc4",
+    "plugins": "86f8a26d57eb75a9fb13c8f3156b21e456f61f19",
+    "plugins/bits-and-bolts": "d901b01c240b8b8518641beb13a8eba264523063",
+    "plugins/bits-and-bolts/.codex-plugin": "33ab663ecd4673eacab75f0ca98e5fbb38dc6289",
+    "plugins/bits-and-bolts/assets": "71bbc82b3dc7cf2f60aae82636c77005c633d465",
+    "plugins/bits-and-bolts/assets/keycap-legends": "9b25c5dbc13dcf6c7341839701cbdf74ef97398a",
+    "plugins/bits-and-bolts/assets/keycap-legends/meshes": "92b6f4af8e00102bc0693828f819dcd82d015b1d",
+    "plugins/bits-and-bolts/assets/models": "c7cd89377e7b62b893e7463d6614b3c1e524ce0d",
+    "plugins/bits-and-bolts/assets/models/keycaps": "8fa34531a59fbd9d5efb6796cdb23784821d177a",
+    "plugins/bits-and-bolts/scripts": "4d4c5397a787793727ca630e757a13528896f432",
+    "plugins/bits-and-bolts/skills": "0dd0687c358ac69cbdd2af9fc975d6568f8634b5",
+    "plugins/bits-and-bolts/skills/bits-and-bolts": "31ff49749f575f307e4a33e615da4af9df8090ef",
+    "plugins/bits-and-bolts/skills/onboarding": "9e0360ec63394e0ae7ad7cd8038c44444f2795c1",
+    "plugins/bits-and-bolts/src": "efa98db16b0f60ef8bc9cf65f8152abb2b366dfe",
+    "plugins/bits-and-bolts/src/app": "aa85190deb249436c2c1f5021c53fd03eccdde0a",
+    "plugins/bits-and-bolts/src/app/renderers": "ee8cf67aeb79556d6870c492d77bba0a2660d9c1",
+    "plugins/bits-and-bolts/src/app/shared": "f914c6d1d7ca3f5119693f03803f88d84d023f43",
+    "plugins/bits-and-bolts/src/app/viewer": "b2a35f44f89f7d79cea637d3bda052a24fe8cb5c",
+    "plugins/bits-and-bolts/src/server": "df4c3b2afc88bb28f276888569f23097c0721d6c",
+    "plugins/bits-and-bolts/src/server/fixtures": "7428f6b22a2a30d34097913164c3148278618187",
+    "plugins/bits-and-bolts/src/server/remote": "e9ecc564b009ed7f000a1d78bda277f16c519f94",
+    "plugins/bits-and-bolts/src/server/remote/assets": "09d13971099407c9a2ac1eeeecce1902b29dc319",
+    "plugins/bits-and-bolts/src/shared": "8f3e83085ac1af3726df6aaf70976a2b56ffe4fc",
+    "python": "7801ce2180d9ea662172e66684b6582ba3bf57ba",
+    "python/scripts": "b0ec627e97a5d827fd82d2ecd8b260918f810f21",
+    "python/src": "c644a8ecd42a22f806d124626ebea4d5d038a1a4",
+    "python/src/openai_mcp_extensions": "2ebe2de3e6fd3d08c88bc761a5270cf58ea85093",
+    "python/src/openai_mcp_extensions/form": "2edcf90ab18b4d72678d92b23120946af13a0262",
+    "python/src/openai_mcp_form_protocol": "9dfc0ac05f0cb7ddd5b6338be2f652c9d2a783ab",
+    "python/tests": "ebe781849272a64c2357f84fe108f55d83bc5609",
+    "python/tests/fixtures": "29153acf0d77cb54d1c84f62f6236ef0ecd33181",
+    "python/typings": "385786ffcb80bf4f1cb8fc1ddc1b34b112685f0b",
+    "python/typings/rfc3986_validator": "cf61e484eb37e3e69b776efd26ec6ebb11528457",
+    "resources": "5db9f4aded04ce59cc860dcc72449274864808f0",
+    "typescript": "3aa4ef2992e8d10b9e29ece3150a60106f52d8c5",
+    "typescript/scripts": "d983ffb1fb554ac95888a48900521b3b6d65855f",
+    "typescript/src": "a3aa7c52638b615aab37aaa565382118dbc2e111",
+    "typescript/src/app": "845a4037f22bdee15d83d07d7a30d02b008115a1",
+    "typescript/src/server": "45079f9bda73b6ca1f9a9320e7466d76ed0c557c",
+    "typescript/src/server/forms": "08a008c7879678768cdcb432e6d95ca69d3929ea",
+    "typescript/src/shared": "cbf0ea6eb48f8bf28edc32a0d5796ca12d532714",
+    "typescript/src/shared/forms": "e71658dc8168b4388f5ab222e61e588b61246096",
+    "typescript/tests": "a7072901e0863d4734139372ab9a189db9f65436",
+    "typescript/tests/fixtures": "62f8e50406ce48e15eabb4a77fd17c907145683f"
+  },
+  "entries": [
+    {
+      "bytes": 424,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a3946056f8bf39b3ab8f4a6d3e85940813b740a4",
+      "path": ".agents/plugins/marketplace.json",
+      "resource_id": "res-94df20a272b459fd0ed5",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 28,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "3ba13e0cec6cbbfd462e9ebf529dd2093148cd69",
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 763,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "b142fbc2f07488e817b1faf639b5ff38217e37b1",
+      "path": ".github/ISSUE_TEMPLATE/issue.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 232,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "7c9e210469eb372d959d52024ce5d01c141926fe",
+      "path": ".github/dependabot.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3987,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Validate the actual release archives, including version and exported files."
+      },
+      "mode": "100644",
+      "oid": "03ac41e17c8c484c05c7ce505d48c62b142d9d2b",
+      "path": ".github/scripts/check_packages.py",
+      "resource_id": "res-23ebd5f09f9549658c55",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1384,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Package the built marketplace without source dependencies."
+      },
+      "mode": "100644",
+      "oid": "22f48a07c668a78ee235663c3b0193544d263901",
+      "path": ".github/scripts/package_marketplace.py",
+      "resource_id": "res-f99e2277f246b12dead8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6544,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b88170100304d0cfb90b0e0da9df99092ff799e8",
+      "path": ".github/scripts/rehearse_releases.mjs",
+      "resource_id": "res-b1ce9ee15bfb9233a3b5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4722,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Regression checks for package identity, independent versions, and release tags."
+      },
+      "mode": "100644",
+      "oid": "7a682d31f652d404d510c01f247f4cc9d0f3baad",
+      "path": ".github/scripts/test_check_packages.py",
+      "resource_id": "res-56e75c231c8f8b31c784",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5351,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "50c58ae552c9ed6bf6af545c530402e748ac9a25",
+      "path": ".github/workflows/checks.yml",
+      "resource_id": "res-3ea54af4839eb75404d7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2119,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "e8cb5545de154f0726633ef3288618f61fe47e31",
+      "path": ".github/workflows/ci.yml",
+      "resource_id": "res-b803fcb7f17ed9235f1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6417,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "4b0a5b45cb36682c696e34b43e0b4e818d1f13da",
+      "path": ".github/workflows/release.yml",
+      "resource_id": "res-87db21a973eed4fef5f3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 158,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "ff22a498758e7a8fe1c7a351cddf6dc1f923fbc5",
+      "path": ".gitignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 138,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "08a929721c6a10af954ba5f0b15e46e2dd68d6e8",
+      "path": ".prettierignore",
+      "resource_id": "res-b640b344ee7f3f03d2a4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 49,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1d7e879a40bc950cee3817ba7894eb60be1f742c",
+      "path": ".release-please-manifest.json",
+      "resource_id": "res-e38bb01e41ed5baa3c9e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 511,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use this repository as a reference when building MCP apps and servers.",
+        "title": "Building with MCP Extensions"
+      },
+      "mode": "100644",
+      "oid": "6add799ba45eecf9358d59eecc77d0fbf631d559",
+      "path": "AGENTS.md",
+      "resource_id": "res-a54ff182c7e8acf56acf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7332,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This update covers named context groups, mobile message drafts, and app mentions in the Work browser. It also clarifies numeric form answers and marks legacy aliases deprecated.",
+        "title": "Changelog"
+      },
+      "mode": "100644",
+      "oid": "364855db0bf52aefef6f8092a08abe474eba888f",
+      "path": "CHANGELOG.md",
+      "resource_id": "res-06572a96a58dc510037d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11357,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2237,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "OpenAI MCP Extensions adds ChatGPT-specific capabilities to MCP so developers can build plugins that feel like native, first-class features.",
+        "title": "OpenAI MCP Extensions"
+      },
+      "mode": "100644",
+      "oid": "5d878099ef4631fb0517b42ceebd9e0ad0ed0e92",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 261,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "For a more in-depth look at our security policy, please review OpenAI's [Coordinated Vulnerability Disclosure Policy](https://openai.com/security/disclosure/).",
+        "title": "Security Policy"
+      },
+      "mode": "100644",
+      "oid": "3d40fad8b55e1950c0d47f058746cfadcc72b014",
+      "path": "SECURITY.md",
+      "resource_id": "res-f6ed156e4bf5c7916806",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9778,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "These patterns complement [spec.md](spec.md) with optional guidance for building Extensions that provide a good user experience.",
+        "title": "Patterns"
+      },
+      "mode": "100644",
+      "oid": "2360c4258c5d0da15938309566847f29023c6e66",
+      "path": "docs/patterns.md",
+      "resource_id": "res-2fa50811d36e1646c823",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11952,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Python (`openai-mcp-extensions`) and Node (`@openai/mcp-extensions`) have **independent versions and release PRs**. A Python change does not require a Node release, or vice versa. The Early-Access repository's `v0.1.0` GitHub release is historical and is not imported into the fresh destination; new tags are\u2026",
+        "title": "Releasing the Python and Node packages"
+      },
+      "mode": "100644",
+      "oid": "9c88a7d8fc51d2d28c260c884001565d8646e3d7",
+      "path": "docs/publishing.md",
+      "resource_id": "res-84dbb1073803b21c4bad",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1121283,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3a1ea480cfb4d8543bd31adaf8d8c48af8d9931a",
+      "path": "docs/resources/01-global-library.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 939224,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a9adf8843a362635ba8e66b4f09ac7520679deb9",
+      "path": "docs/resources/02-thread-tray.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 789887,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "dbffc53debf24298c8242f11477a2842fa251cf6",
+      "path": "docs/resources/03-file-viewer.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 485467,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ee5354eace3dbeb7cc258e32064cd4ed734c8e3c",
+      "path": "docs/resources/05-composer-mention.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 657577,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d0168b8e68cf5ac046f043f3a988b60598838d27",
+      "path": "docs/resources/07-settings-entrypoint.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1601967,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c7a620e6920709f9e3af8704bcd6b78f8174b1b4",
+      "path": "docs/resources/08-model-context-attachments.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1104184,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9b35679b936b2a8bc1ff0822c2da947280506d21",
+      "path": "docs/resources/11-display-modes.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 671137,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "4acb0414ade9c938e91f03ecef560725bce5073c",
+      "path": "docs/resources/12-plugin-onboarding.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1161214,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5b3e639c55a344941bd506ac87ded912c550affa",
+      "path": "docs/resources/13-form-resource-picker.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 811114,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "af98be56bce768879c99af2b0692ad618feb8986",
+      "path": "docs/resources/14-form-select-thumbnails.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 677982,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a12d710e95702a6368a778b8c4d81e09f1078972",
+      "path": "docs/resources/15-form-suggested-values.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1317535,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "bcd7f010c4823d9f71c95024e1e68d8fcc495f4f",
+      "path": "docs/resources/annotations.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1207630,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9f6430d49f9e784c829a1b0781d38497fefab392",
+      "path": "docs/resources/deep-link-entrypoint.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 853609,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c53d0523ea4a40b7428931309c127ed90722d897",
+      "path": "docs/resources/form-steps.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1027227,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "2b3bae1acdf5df2b77123da4156f214271c9f905",
+      "path": "docs/resources/microphone-permission.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 201547,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "918c33af9dd3208645c47bdde7e06c836a2c073f",
+      "path": "docs/resources/model-context-groups.png",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1048,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "58b8ec29d853dfeb12a3c1cb5ae38110f3717bce",
+      "path": "docs/scheduled-icon.svg",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 62052,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This spec reflects each client\u2019s latest release. Deprecated APIs remain supported. New APIs may require an update.",
+        "title": "OpenAI MCP Extensions Specification"
+      },
+      "mode": "100644",
+      "oid": "1e6445fa26fc496c4b3ac98d545c89177f3702a0",
+      "path": "docs/spec.md",
+      "resource_id": "res-d7d183da3129291ef121",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 758,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "defa0194cb09ce4057a2733fbe9ec68bdbfff04a",
+      "path": "eslint.config.mjs",
+      "resource_id": "res-9601a8f6c734c2001be3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 951,
+      "kind": "package",
+      "metadata": {
+        "name": "mcp-extensions-workspace"
+      },
+      "mode": "100644",
+      "oid": "ae4583a9cf01400ab251e7788019e25afa8bbb6f",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 966,
+      "kind": "package",
+      "metadata": {
+        "description": "Browse, import, inspect, and pick reusable CAD parts in Codex.",
+        "name": "bits-and-bolts",
+        "version": "0.1.11"
+      },
+      "mode": "100644",
+      "oid": "4cee080e0988e1b4b1c3f1d5c8d28680d2446110",
+      "path": "plugins/bits-and-bolts/.codex-plugin/plugin.json",
+      "resource_id": "res-50fe1af2bc17be1fbcdf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "27b98fda57c0687aac384992c3c062c41b378450",
+      "path": "plugins/bits-and-bolts/.gitignore",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 134,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9037cff06cb5d6ebc5541d93a0f658bf199b4514",
+      "path": "plugins/bits-and-bolts/.mcp.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 169,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Bits & Bolts is a kitchen sink showcasing the major MCP extensions. Open its sidebar entry, then choose **Extensions walkthrough** to explore each demo.",
+        "title": "Bits & Bolts"
+      },
+      "mode": "100644",
+      "oid": "96b456267e05abd4c1df15934f8ae2d6925f0b46",
+      "path": "plugins/bits-and-bolts/README.md",
+      "resource_id": "res-ca847519076d5f739e69",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 274,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d38657c3062b05534665a794b0eaef2a935b14b0",
+      "path": "plugins/bits-and-bolts/assets/icon-dark.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 274,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "fae2c2dc0a45770dcfd0d96cc27d8b0092ff91a5",
+      "path": "plugins/bits-and-bolts/assets/icon.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1074,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "e097b3fd29f7ad4363f6d808d23dba5810bb30b2",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/approve.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1778,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "0fca482a459ced143868340054d0efe12183f0d3",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/apps.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 648,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "0546480bd97ed82a987a559a75a24fb4c5c8d864",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/brain-outline.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6020,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "af0806d2b2aa3c5169b878a6f09515c1ad6a0a21",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/brain.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 771,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a5ab83db8b096d66f302482d55dc53186f1b2ae0",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/branch.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3836,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "e620999a891cd507fc3eb19c49cdb084549bb00a",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/bug.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1055,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "96e8e49678ffb51980eadfcfc93a154464960ba1",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/clock.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 827,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "47432209894ddc132c0b0b57ab51152a7d0587d0",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/cloud-upload.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2447,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "fc67cab5302089998b26d6399fca105be445b6b4",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/codex.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1344,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c6d1c6c54b40343a5f8de4a4eb5877069cd2d454",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/compose.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1856,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3b847e75fe415e89c99b115452497eade1342ec9",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/confetti.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1620,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5f282978574d7ab9d91b2ab457a8e6591645ee72",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/diff.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2016,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f3a26fdcaf1bbd6cb5f448eb8c66017405a9174b",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/download.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 601,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "626899ab430dc2faa7267e81d059c86c8de5b81a",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/fast.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1613,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d0ca8daddb0d65c3707238b811836114f4c1df74",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/flask.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3041,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c30b7f4bedffbc03fedb08a9b3f54a82104c5ded",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/folder-plus.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3162,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c7119e617016a1553d273e4f1aba8157e26cfa79",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/keycaps.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1480,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "27ae88709436f2046c3b4aedced153599fafb2a2",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/merge.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7504,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "967e41ac4067cc66d282db9cc55bf25521149d1d",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/approve.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14961,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c50a238e2792a9686ea9356bc19625d95c6b99f8",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/apps.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12237,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "dd232bc726fd1688d5487a84f6fd96b8c84f710b",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/brain-outline.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16835,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3ecdb055d4612dc2dfd83ef302d4e101f758fe27",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/brain.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11482,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "008351ac5303f44f990d256c5c32c19df55c4eb9",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/branch.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15398,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "963fc3dce06601bffda0d63e0c5502517f0535f8",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/bug.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7264,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ab7e47d41b91f33b44dd24da78295cec6aec9f17",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/clock.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9121,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "13c7347a1f868e2b13bf59a3632369bd4e98ddae",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/cloud-upload.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12639,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "dab8bd0860c2c9b678241069b2baa8f9c91eee22",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/codex.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6388,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "83ba1e84039062c43b8e8a285fb8d0ef51a7bf43",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/compose.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8610,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0f186cb3c077bf32e02df1a2765c3b19fb1fd565",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/confetti.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8393,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "f354dc52c7ac95e47da3ece216dfccea25b14d0a",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/diff.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5603,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e71af369816ed93248b47363045226e9098bb6db",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/download.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4944,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "392876cc0b41253c09f975dd911ed3823828a6f1",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/fast.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6216,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8bcbb4740d16a5f666817a0715628f8319ca2b2e",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/flask.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8193,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e67468926192d94a998b79708c58f00b61a3f19e",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/folder-plus.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10321,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "2ee98f89e0979c44225c4fbfa87e00cf704e0a79",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/merge.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8288,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "cd002ec16ee918cea7ff486372900b5ab37fcf21",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/microphone.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13119,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "168bde5459cd41e0f492ea9a4fc9cee9c8943a78",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/openai.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7998,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "21188b611c0e7820c253a85e54500bc6eb3e39ea",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/paint.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2379,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1a6c2f0a19a522e5e980f67860807f405f66e765",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/play.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4210,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c984e954be10e1f33d2ca3b5273d5873dfac4a7f",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/pointer.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11628,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4828903925bb815277d210a00029b8b437bca9c2",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/pull-request-draft.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12249,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "faa9583064589f3cb70164c3256ebdfce240bf8e",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/pull-request.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8597,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "2efbcce408f5129318643bfa73600e9f184d1c0e",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/reject.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11003,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "228a3e41000a8bf933d6a88b31ff4977c47f106d",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/settings.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5342,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ee3a7253f34a5afd6997045d969955893df0768e",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/star.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7230,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "293e99d30c8636f8e6ad55c7c1c850195296b809",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/terminal.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8028,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "aaaa2ac349ca4b5d50f5847924ddd59a759be004",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/trash.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5318,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b11e9137b489401684d303daa27a73544c7113a6",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/meshes/worktree.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1212,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "46b4a9e52d6d38a056715ed0e4919dad70842319",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/microphone.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4072,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5f54ec606556a0f826442a03ba2139b841e06519",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/openai.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2296,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "91ec5c67425a695b92293147cbb6b7823047ff38",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/paint.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 559,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "fa0cb48eeabf360d0dfa35c8896b0372db9d84c5",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/play.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 559,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d2cf6841ece63b6803ca34d386caae019b16eb0b",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/pointer.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1831,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3eac5eca20013f569e90e0456a0d448957c0603f",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/pull-request-draft.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2046,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "39be2a020f8bce317b8a74762dc6fabc4dc666c7",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/pull-request.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 560,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d18907bfbe0c8df0389fbecbb083c3c323fcccef",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/reject.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2745,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "29e1c323b124fa8e6bfc148695c8dc30967f8bf3",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/settings.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 920,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "e6c9d05a3611e03389857fa6c3a6518bb74a76bc",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/star.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2885,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b5b1d51ced914b36c5b71d34dcb6a83495e7b737",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/terminal.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1470,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c30ba3fc0f27058efaf130c88d0c3a1315f9739c",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/trash.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 624,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a48c6d6ef459f491d21b0aad22632009a1319c1d",
+      "path": "plugins/bits-and-bolts/assets/keycap-legends/worktree.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4049,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "These meshes are visual replicas, not manufacturing CAD. Do not use their dimensions to verify fit or order replacement parts.",
+        "title": "Codex Micro reference models"
+      },
+      "mode": "100644",
+      "oid": "a26346dbb70f13bc8af55bd03d2e987023e1937d",
+      "path": "plugins/bits-and-bolts/assets/models/README.md",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 291360,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "1e83ce662f3151a0a7dde0961627da91caa216e9",
+      "path": "plugins/bits-and-bolts/assets/models/agent-dial.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 919178,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "21c4988380691ef967a86c498693b85c2eed94f0",
+      "path": "plugins/bits-and-bolts/assets/models/agent-dial.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7960,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "906342fe7564df6897517714c8b31e26693f4afe",
+      "path": "plugins/bits-and-bolts/assets/models/catalog.json",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 344324,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "75c1b4ce3add94e67c98f5d6dc43b76b59e906b5",
+      "path": "plugins/bits-and-bolts/assets/models/joystick-cap.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 431075,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a7ca8f23dd4ce636f9df4f30fb109ac5db9d12c7",
+      "path": "plugins/bits-and-bolts/assets/models/joystick-cap.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 123576,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "954a8e720faa2b48fd50ede81831236f6f6eeb65",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/agent.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 430047,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ffc52c328594fdf6d91888cb194e4952fe833e94",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/agent.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 381248,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "81824cb2d704f008d70902d77e12a1f0aa939994",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/approve.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 583462,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5d22868a47072754ddd9699f38344e4eb907b7b4",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/approve.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 501632,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9050b6c99992b0bca85f8a151305f04e7ad51bf4",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/apps.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 683020,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5e446b6a7a7eb0d5902405c4cb5acbde0fff8c96",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/apps.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 466260,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9a222c614bd00d7517a425d1cadf168846c8acf5",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/brain-outline.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 636681,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "e832b999992adb2bc11efa1cc10bbac7d96daf0a",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/brain-outline.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 547516,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "e8cb7094df2ad5fe86889597a207c6ab6b5d2c97",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/brain.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 711047,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "81b15fae8425cff8c189abc823c511195b62607e",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/brain.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 437968,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "999d7a05a84f74e7e4082dfedde47c098f5a86c0",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/branch.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 608525,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ac27b4c9a622dc6b9a51c339f93902dde22c03bd",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/branch.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 529524,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8f751d5ace959b37113395459bc6becda4adc1d6",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/bug.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 710052,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "731f8aafa87864975a8e2863a6a057802d5efca5",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/bug.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 379852,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3b733e81e3fc773df96ff7c1ccda240f640b39e7",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/clock.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 572957,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b00bef689afd9cbaaa7ded6276de13be5687c8d8",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/clock.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 411496,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "2e3134dfd3ad987997011d8d2fdb5860f31b5606",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/cloud-upload.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 588123,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b780813d7526371607bf188687612a80a9bfc430",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/cloud-upload.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 471424,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "fa5f766c4441b07b294b68ed24ab88b5ee151b17",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/codex.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 669136,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "51b69ebe44cce805df66affb7c38d777ea1eb369",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/codex.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 384640,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "db6f41dc7fbe467bb8a8e5e0f9d1350c24efdfc9",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/compose.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 584406,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a79df2e5090d598a97ad5761ef9ca0ac4e3fff1b",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/compose.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 417892,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "dba2736a636cbac032224ac8f3a3c16249dd8b8e",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/confetti.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 599697,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "18eb8516d0ce5cbe4350293aa326664705e3dd75",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/confetti.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 427696,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "adde9b2304bfd26848341cd679fc37af022e783f",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/diff.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 600715,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b10aed70efd15a0284f81d8b89226e50b9c0f868",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/diff.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 360448,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "141b2d307835f16238ced1295117f125c75eb97b",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/download.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 540888,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3fb6236d54e9ac9d5f2e6817a813d7bc63d89230",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/download.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 336280,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "301402112231828ee3b859e68fe7e565f2f9689f",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/fast.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 527946,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ac5ebb2031dd92b356b3b5920cc13adc0a020adf",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/fast.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 368720,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c1a9f677aa28981b6cb9eb5b2c40027527728da5",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/flask.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 568521,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9721230ef520f439c5c3ffb0862345b04b4469e9",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/flask.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 405880,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "46b2559597f0c5848b6df091c2e54d90b8e2a567",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/folder-plus.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 594214,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "4bb55fb801b2fb11fe5280a35222482970428563",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/folder-plus.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 424892,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ba959d091d8d609b45e2106c5145554794a7afe3",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/merge.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 611820,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "eb1654c6c26f3d7fbb7ca86354a495afd7d5c071",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/merge.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 398320,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8742a2d89145dbe1abae90935fbf54c535795b0f",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/microphone.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 597451,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "97bfce8acbfc627577165afb8ee1c53cbdf4fc7f",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/microphone.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 533520,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "35efdf418ab46f92a17ebbbcf27c986ea6aca392",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/openai.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 718116,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9425f0c4f1006cd4fc2f55fb1419ae1502297e21",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/openai.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 397760,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "afcde2719feeee51446ab651897dbdabe628bdf0",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/paint.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 565152,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "1834d99b0fb1033fff0de3fe1948fc7676b3ca5a",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/paint.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 284700,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a5b6dd891784d428fa9e53134f60e06104ee80c7",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/play.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 487200,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f0776ab5e6eaf6f8555aede031e8cb798bea664a",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/play.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 317184,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "55c5d15847f6b4bdba1b181041a3cc0896127ccd",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/pointer.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 523734,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5b5b7dc5b551c1beed188791b7a4a564ad6d3fd4",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/pointer.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 434748,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3d7b16f691ec663e85d116c195219b20db72d7b5",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/pull-request-draft.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 617494,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "35dc7135308ee1f430e1ad18a113f5d7efe52f31",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/pull-request-draft.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 461392,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5d6d8f3faf3fcec1683b3f41f23ff8d7e92cc933",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/pull-request.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 635462,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ffd9c579a43689c9cb7860aace38aaf2aee1bc62",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/pull-request.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 411156,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "88209fb931f0228f9c760defb75e3b0c3fdcfca1",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/reject.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 591546,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "544a044053f8b0b44e266bf72fba53831bb91838",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/reject.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 466552,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "6ceca014832052c41aea6a4a05f0f2b4aafbd81f",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/settings.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 669858,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cea147b62b1972e3480d2a66a6fb29c018a83f7c",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/settings.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 338512,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "2b2db70f7e9682b28e9b5233cffaca25f174941b",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/star.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 538424,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cb5621871c878d6e8098b22315b908df4cdcfd91",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/star.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 388344,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "58073e162a252d804b0e33cf67340c7cf54bee0e",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/terminal.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 584132,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d9ca5af4845b91ef086954e4e142b7858f6275d0",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/terminal.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 422164,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "82a048c6bc5a74043f8c54eae7d23abcaf3c8290",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/trash.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 614550,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "1b2f6f6fe4f778446e45578fa0274ec2a16762a9",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/trash.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 339612,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8a76551a8a580edf8d378f705b45f53f43f52c61",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/worktree.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 514317,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "2df423e8787c7ee14520aee67fde6e1d53502b2d",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/worktree.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 649092,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "08493572a359b6399ffb1b46b822a94888aaa98d",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/yeet.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 817804,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "beb06433d984392be72acddd8be05e7b8789e95e",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/yeet.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 587404,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "4649b9c664a786ecd774a6e8c99112bbe2bfb476",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/yolo.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 785061,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "4305e49c91734c83f835060c11bf3260e0135595",
+      "path": "plugins/bits-and-bolts/assets/models/keycaps/yolo.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4446732,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "73c9b8c187f2ea60d029715d7270ab3b72008d05",
+      "path": "plugins/bits-and-bolts/assets/models/micro-controller.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6409767,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5cdf33a02c945bb7acf6e6c8676def2d57b877a0",
+      "path": "plugins/bits-and-bolts/assets/models/micro-controller.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4703,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "212367a3346411880373b57145039b4789fc8c20",
+      "path": "plugins/bits-and-bolts/assets/models/previous-hashes.json",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 62544,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "73c12c53fb41fd020c6108fa1e0b195701061dbd",
+      "path": "plugins/bits-and-bolts/assets/models/studio-microphone.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 137251,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cff1b26f371cb782bce3f2d5f6aa4af1d1f9840f",
+      "path": "plugins/bits-and-bolts/assets/models/studio-microphone.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14772,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a5d959a21ed746510d04e8ea6546c6728aaa016c",
+      "path": "plugins/bits-and-bolts/assets/models/waveform-display.glb",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 24448,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c00a4f4e6fccdb0d82e1465750ae08909de52d6c",
+      "path": "plugins/bits-and-bolts/assets/models/waveform-display.stl",
+      "resource_id": "res-cd922360355b8d3ba830",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1172,
+      "kind": "package",
+      "metadata": {
+        "description": "A CAD library plugin for OpenAI MCP app and server extensions.",
+        "license": "Apache-2.0",
+        "name": "bits-and-bolts",
+        "version": "0.1.0"
+      },
+      "mode": "100644",
+      "oid": "11fd8851165eec034d98f75cde87a4f02925025e",
+      "path": "plugins/bits-and-bolts/package.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 236,
+      "kind": "package",
+      "metadata": {
+        "name": "bits-and-bolts",
+        "version": "0.1.0"
+      },
+      "mode": "100644",
+      "oid": "e824be8eaecca7485b8f5debfe6d163be2c46c5d",
+      "path": "plugins/bits-and-bolts/pyproject.toml",
+      "resource_id": "res-51d37d0bc155aba1e093",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1366,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7264024e02c83205d35dcd24c49224823d97d83d",
+      "path": "plugins/bits-and-bolts/scripts/build-app.mjs",
+      "resource_id": "res-822b99c8ff5130a8c70a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 26770,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Rebuild the photo-referenced Codex Micro meshes with Blender 5.2. Run Blender --background --python scripts/build-models.py from the plugin. Dimensions are estimates, not manufacturing specifications. See assets/models/README.md."
+      },
+      "mode": "100644",
+      "oid": "2cc893138e2356cafb78660a041cc51706ba05eb",
+      "path": "plugins/bits-and-bolts/scripts/build-models.py",
+      "resource_id": "res-532bc2f891d59041753f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2505,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a2c20f64b8851cb9b3ea08483b748fc4fb1cda33",
+      "path": "plugins/bits-and-bolts/scripts/build-remote.mjs",
+      "resource_id": "res-df22d3a925034d9917c0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2139,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "90de01900aac55d4d74222ff708411bb1b3ec87e",
+      "path": "plugins/bits-and-bolts/scripts/build.mjs",
+      "resource_id": "res-85a1aac42a4a43a070d0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1988,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "46db69fe8f3b3bec54f4c156e8862d08badff5a1",
+      "path": "plugins/bits-and-bolts/scripts/dev.mjs",
+      "resource_id": "res-5d56ee17d238cf222dc6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5857,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Portable display companions with baked, shared manufacturing finishes."
+      },
+      "mode": "100644",
+      "oid": "e8f63825d16b607c7c3a46a366795872600feeaf",
+      "path": "plugins/bits-and-bolts/scripts/model_gltf.py",
+      "resource_id": "res-16dd39e21bb07677f8df",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9100,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Editable surface finishes and product lighting for the Codex Micro scene."
+      },
+      "mode": "100644",
+      "oid": "ac4bf6d07237c4b62538b235c58eb27154fef0b3",
+      "path": "plugins/bits-and-bolts/scripts/model_studio.py",
+      "resource_id": "res-e234babc1b8685cf2c30",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3378,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Convert the source SVG fills and strokes into non-overlapping planar meshes. Use the Python environment described in assets/models/README.md."
+      },
+      "mode": "100644",
+      "oid": "68dc3ae4d8525f58a8b285017c1655a45da0d661",
+      "path": "plugins/bits-and-bolts/scripts/prepare-legends.py",
+      "resource_id": "res-73214738a69264a2f289",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 567,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4a6161b875e51ab7148220dc25f2b671f9503a45",
+      "path": "plugins/bits-and-bolts/scripts/test.mjs",
+      "resource_id": "res-94b63c9df900f1d9c114",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 627,
+      "kind": "skill",
+      "metadata": {
+        "description": "Browse, inspect, and pick reusable CAD parts with the Bits & Bolts plugin.",
+        "name": "bits-and-bolts",
+        "title": "Bits & Bolts"
+      },
+      "mode": "100644",
+      "oid": "b3e810a2babe8854e76e6abe38538e111f3b174b",
+      "path": "plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
+      "resource_id": "res-8cc8888cd3f4e90b4473",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1394,
+      "kind": "skill",
+      "metadata": {
+        "description": "Set measurement units and grid preferences, then open the Parts Library when the user chooses Set up for Bits & Bolts or asks for onboarding.",
+        "name": "onboarding",
+        "title": "Set up Bits & Bolts"
+      },
+      "mode": "100644",
+      "oid": "aa650cc19a01d6e49a016ff76a69f2d66d17cf83",
+      "path": "plugins/bits-and-bolts/skills/onboarding/SKILL.md",
+      "resource_id": "res-56970d77fdd706da24df",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 50510,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c25b6d296296c02f88e1e248244afff56f03aeca",
+      "path": "plugins/bits-and-bolts/src/app/controller.ts",
+      "resource_id": "res-1b47d74bac131f3b2cef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10532,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "390740f0bc08e6d4b5057b70e071f61270eff98e",
+      "path": "plugins/bits-and-bolts/src/app/extensions-walkthrough.ts",
+      "resource_id": "res-3a06fec97dfb7224e8a4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 29292,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "57a476f399fa5d4b0cb12a76e4cde8dc396e7df1",
+      "path": "plugins/bits-and-bolts/src/app/index.html",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 56,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "336d7be745d1a3744232cff0f3c19a40edcb7489",
+      "path": "plugins/bits-and-bolts/src/app/index.ts",
+      "resource_id": "res-fe644e23a464541a1ee0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 793,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "072db74db844205df36203fdb70eff44a67c7026",
+      "path": "plugins/bits-and-bolts/src/app/library-cache.ts",
+      "resource_id": "res-1c42f04e2426c1fc215e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7123,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "29e02cd21da342b84643a168bd5537d5af86325b",
+      "path": "plugins/bits-and-bolts/src/app/library.ts",
+      "resource_id": "res-6169fbcd911d6aced3e9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6605,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c767c14598c250c249e59edbc258702840f410c1",
+      "path": "plugins/bits-and-bolts/src/app/microphone.ts",
+      "resource_id": "res-871dd2d26fbc026f4bb1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6804,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a7169ccf86f985d9cd1b29e9489dae69a6792646",
+      "path": "plugins/bits-and-bolts/src/app/renderers/three.ts",
+      "resource_id": "res-9b1e5560895550f55b8d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1159,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "700e11c1455652fd5a38023e9e9548d76487aef8",
+      "path": "plugins/bits-and-bolts/src/app/renderers/types.ts",
+      "resource_id": "res-5657f1d785fa2e218eb3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3055,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5a48e36986b890bc4bfc8fc97029dd89b9345faf",
+      "path": "plugins/bits-and-bolts/src/app/shared/lighting.ts",
+      "resource_id": "res-a73a4c9b155a5a92f7d4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4707,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "78c96b0bcf8f722e388b7665d052141a78a07dd0",
+      "path": "plugins/bits-and-bolts/src/app/shared/model.ts",
+      "resource_id": "res-239fced4ee9e70417b1c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2103,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a39616932f5d5b584c258160a42491c1ae282a6a",
+      "path": "plugins/bits-and-bolts/src/app/shared/preview.ts",
+      "resource_id": "res-cb7023e490288fac1a82",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1400,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "29bde74495e698836715e21d06997eaa24f265cb",
+      "path": "plugins/bits-and-bolts/src/app/shared/stl.ts",
+      "resource_id": "res-9e58324c5bc4c2537faa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8831,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "580b56cc3d15bbb58dedbb503f1fd098c05e7b84",
+      "path": "plugins/bits-and-bolts/src/app/viewer/inspection.test.ts",
+      "resource_id": "res-39bcf76a45bd3c671a50",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2576,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f96989c36b8619a97baad1a08cf7a41f8d221891",
+      "path": "plugins/bits-and-bolts/src/app/viewer/inspection.ts",
+      "resource_id": "res-635d0faae7b43494987a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3171,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "aeab5e2b4369b3d31c43ef6c69a3659eb839df05",
+      "path": "plugins/bits-and-bolts/src/app/viewer/model.ts",
+      "resource_id": "res-772b1ef88452961a6c6c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 640,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "63afca792238d5e2d85693b6c6a86fba4c6ca83d",
+      "path": "plugins/bits-and-bolts/src/app/viewer/occt-import-js.d.ts",
+      "resource_id": "res-bfa6b4086d5a474def84",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19113,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b730c0c4a97ad9669cd789730e601a50a0315a24",
+      "path": "plugins/bits-and-bolts/src/app/viewer/scene.ts",
+      "resource_id": "res-45f5ee8f900b69923b29",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3437,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "13c2ad9afba88799617c96f15ff414680855ac6b",
+      "path": "plugins/bits-and-bolts/src/app/viewer/step-worker.ts",
+      "resource_id": "res-2c67c4eaf459e7e71695",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7785,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e61cc7ed34010c244c5ade2e56a9e3ced29b4e07",
+      "path": "plugins/bits-and-bolts/src/server/catalog-import.test.ts",
+      "resource_id": "res-fd07a18b87650eec8524",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4940,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9c0fb9509b54418da1343c8a90c7f910eb6aea7",
+      "path": "plugins/bits-and-bolts/src/server/catalog.test.ts",
+      "resource_id": "res-772eb108655067da35b2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11406,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e2f2d7ab289a20dfaab1e5d6dc98f5cfa15b90f9",
+      "path": "plugins/bits-and-bolts/src/server/catalog.ts",
+      "resource_id": "res-3ac0c9f222781d8e55e4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7368,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d3d0bab3cebf9271634490d104908d64a412992b",
+      "path": "plugins/bits-and-bolts/src/server/fixtures/legacy-command-keycap.stl",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3063,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2ad82988d93f6cfbfd02a6d035315a066f324785",
+      "path": "plugins/bits-and-bolts/src/server/forms.ts",
+      "resource_id": "res-080d9fcaa807f4d10813",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1840,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1d9a5f0c079b0b9150d6613e3a3d9e1c0bfba344",
+      "path": "plugins/bits-and-bolts/src/server/index.ts",
+      "resource_id": "res-e9c290c7c8aefff16bf1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1544,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f627155b5ec30e50d57c64b2a1ae48c6b66848f4",
+      "path": "plugins/bits-and-bolts/src/server/local-store.ts",
+      "resource_id": "res-29cd4f111cd6e1c9c024",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21148,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1a83551ced8108b04ee14fb8caeab3da6413f7eb",
+      "path": "plugins/bits-and-bolts/src/server/register.ts",
+      "resource_id": "res-80ae09e4cdf858b4bd86",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 255,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c9a7ee411a6511bb5c7caf67efc8eb463274d3bc",
+      "path": "plugins/bits-and-bolts/src/server/remote/assets/icon.svg",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6026,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e449fd487019b9f64e31333e25538cb8d2ca3e13",
+      "path": "plugins/bits-and-bolts/src/server/remote/auth.ts",
+      "resource_id": "res-efe8a284bd2efbc6308e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9360,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9c3e30e70a71924075c0966fc44740aad61106b",
+      "path": "plugins/bits-and-bolts/src/server/remote/index.ts",
+      "resource_id": "res-e1d5ccad9be6fe525eee",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7450,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e5aca64745056bcc72cfb636357beba901c2a082",
+      "path": "plugins/bits-and-bolts/src/server/remote/memory-store.ts",
+      "resource_id": "res-1d3edee9b1110c72f7e2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 834,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8699a36210ef131ab90ba421273dc15ba945c2df",
+      "path": "plugins/bits-and-bolts/src/server/store.ts",
+      "resource_id": "res-cfbbed62e445ec8383cc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2454,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dca83d1105856059488efd62e3394405365ea087",
+      "path": "plugins/bits-and-bolts/src/shared/contracts.ts",
+      "resource_id": "res-0cd9403665fb61696992",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 671,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0c67aea64f7e32c4b13b888cf6616dd06ac06e66",
+      "path": "plugins/bits-and-bolts/src/shared/part-links.ts",
+      "resource_id": "res-6560a25331cf226c27ec",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 398,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8a3b9e3ba1bdb8f4150c31ade5a7ae1632a1e67b",
+      "path": "plugins/bits-and-bolts/src/vite-env.d.ts",
+      "resource_id": "res-602be61d321b9fc24cff",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 328,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "bc0ca4ddd147ae7e897746daea2a20a5d9efd5e4",
+      "path": "plugins/bits-and-bolts/tsconfig.json",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 480,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "471fa3b0396a1955d9ef825ed67e3e4d0c5af07c",
+      "path": "plugins/bits-and-bolts/vite.config.ts",
+      "resource_id": "res-76d7702697a3bdcba20a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 101941,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "f8f6a788a25eb0f1f6659784452d78ac9be24517",
+      "path": "pnpm-lock.yaml",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "0555c01c9be9f4cb0718be0b90e219041a8955fc",
+      "path": "pnpm-workspace.yaml",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11357,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "path": "python/LICENSE",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 698,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Requires Python 3.10+ and MCP SDK 2.x.",
+        "title": "OpenAI MCP Extensions for Python"
+      },
+      "mode": "100644",
+      "oid": "fcaef48c53022153272aae54c08ceb0f77329512",
+      "path": "python/README.md",
+      "resource_id": "res-217ed82f87b78b399e30",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1187,
+      "kind": "package",
+      "metadata": {
+        "description": "OpenAI extensions for MCP Python servers.",
+        "license": "Apache-2.0",
+        "name": "openai-mcp-extensions",
+        "version": "0.3.0"
+      },
+      "mode": "100644",
+      "oid": "e0a7a2f4950c447a4f442901a9865adb61256cf8",
+      "path": "python/pyproject.toml",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1723,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Build the distribution and import its installed public packages."
+      },
+      "mode": "100644",
+      "oid": "7b496566791f514c1043be1fe49b152b5e6d5448",
+      "path": "python/scripts/package_smoke.py",
+      "resource_id": "res-0e5122abf1356a381e18",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2484,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "OpenAI-specific extensions for MCP Python servers."
+      },
+      "mode": "100644",
+      "oid": "5c2d067392819a9bd06740ce21b921690160f933",
+      "path": "python/src/openai_mcp_extensions/__init__.py",
+      "resource_id": "res-5eb9e2c46789a3a64349",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2516,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Shared middleware for OpenAI server extensions."
+      },
+      "mode": "100644",
+      "oid": "d4a7088be87e0b7f3aa68525b9d09ea1dbc94a96",
+      "path": "python/src/openai_mcp_extensions/_middleware.py",
+      "resource_id": "res-03139da5541662e94e3e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 640,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Shared Pydantic models and string validation."
+      },
+      "mode": "100644",
+      "oid": "d78e89bda856b195eccc0b97448b0095c5d6c91b",
+      "path": "python/src/openai_mcp_extensions/_models.py",
+      "resource_id": "res-5d24677a173346a40b5a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1843,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Native MCP Python SDK integration for OpenAI server extensions."
+      },
+      "mode": "100644",
+      "oid": "79243100a3f3834e36dd531170571b2610a6c19e",
+      "path": "python/src/openai_mcp_extensions/extensions.py",
+      "resource_id": "res-cf93424c43952fdb951d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 586,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "OpenAI form elicitation with validated MCP responses."
+      },
+      "mode": "100644",
+      "oid": "480cb3f90fed72de55f22b931fc9a88f0f2c5eed",
+      "path": "python/src/openai_mcp_extensions/form/__init__.py",
+      "resource_id": "res-b5e072d314e5c76e1c89",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3805,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "OpenAI form elicitation with validated MCP responses."
+      },
+      "mode": "100644",
+      "oid": "0f3ef560c9e3e3427471353e8b6a617370bab756",
+      "path": "python/src/openai_mcp_extensions/form/_elicitation.py",
+      "resource_id": "res-3c1745996dd11d8ae4b4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2743,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "74472390b0c642a35c0124fae32d55628fabb37c",
+      "path": "python/src/openai_mcp_extensions/form/_mrtr.py",
+      "resource_id": "res-ec4c5578407c77f1ffe1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1370,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Resource-picker metadata for Pydantic fields."
+      },
+      "mode": "100644",
+      "oid": "0844536f12487c372f729937f1405736fe868cc6",
+      "path": "python/src/openai_mcp_extensions/form/_resource_picker.py",
+      "resource_id": "res-8749b4eed11ffa1787e4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3838,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Schema generation and validation for OpenAI forms."
+      },
+      "mode": "100644",
+      "oid": "213b19dcc2a03b313180cf0b48433b11f0249723",
+      "path": "python/src/openai_mcp_extensions/form/_schema.py",
+      "resource_id": "res-9acc8125d148bfb801db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2996,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Composer mention search."
+      },
+      "mode": "100644",
+      "oid": "00ebe3a7ff0e3d6914078a75fe5e2b277baf8c19",
+      "path": "python/src/openai_mcp_extensions/mentions.py",
+      "resource_id": "res-72bd71c0b3e6aa0ff27e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 0,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "path": "python/src/openai_mcp_extensions/py.typed",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1333,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Host-owned file entrypoint and resource metadata."
+      },
+      "mode": "100644",
+      "oid": "6a3a15178e8ab473759690553405538c486fcaea",
+      "path": "python/src/openai_mcp_extensions/resources.py",
+      "resource_id": "res-0ee7af6e5e71716d3b62",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11626,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Structured settings over ordinary MCP tools."
+      },
+      "mode": "100644",
+      "oid": "25b15c624d398bebd474dc9761391a9978720494",
+      "path": "python/src/openai_mcp_extensions/settings.py",
+      "resource_id": "res-7313d0962df4561f12f1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2472,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "OpenAI MCP App entrypoint and display metadata."
+      },
+      "mode": "100644",
+      "oid": "b4c4693ea1b21a1de6077a017472a8fc60447468",
+      "path": "python/src/openai_mcp_extensions/ui.py",
+      "resource_id": "res-a45eda2046dd895578c3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 17832,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Shared OpenAI form schemas and validation of unchanged JSON answers."
+      },
+      "mode": "100644",
+      "oid": "ac1c2c445e253b42649ec472916c6e95617ebf68",
+      "path": "python/src/openai_mcp_form_protocol/__init__.py",
+      "resource_id": "res-7f0db54261bf9f99270b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 0,
+      "duplicate_of": "python/src/openai_mcp_extensions/py.typed",
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "path": "python/src/openai_mcp_form_protocol/py.typed",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2634,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Stdio server for cross-SDK form elicitation tests."
+      },
+      "mode": "100644",
+      "oid": "7297ee0ac0c9e1d0411bc2b476e7d853081fc453",
+      "path": "python/tests/fixtures/mrtr_server.py",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8284,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b3e85faccb8ff73033145ecdd412e2ca650b6cd4",
+      "path": "python/tests/form_test.py",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4383,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "066518a5d75f96e5b5d75a5d93f4a80531298069",
+      "path": "python/tests/mentions_test.py",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4135,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "22a0b7bafc57d18b7bf5867f49345c054e4f1de4",
+      "path": "python/tests/mrtr_test.py",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18006,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cc81507f84fda07dd93d06436780d41d45cb652c",
+      "path": "python/tests/settings_test.py",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18600,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Public SDK behavior exercised with explicit requests and controlled peers."
+      },
+      "mode": "100644",
+      "oid": "ac5884bdc64b937aef17acb759465d968ea40c7d",
+      "path": "python/tests/test_sdk_contract.py",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1007,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b17eb93a9dcad4e3b0b8a45f752cd5dacfbdcc17",
+      "path": "python/tests/ui_test.py",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 98,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e65a2deea15ee1de5461452f5e6c992017d38923",
+      "path": "python/typings/rfc3986_validator/__init__.pyi",
+      "resource_id": "res-1a45bd938160f7761769",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 552,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "2b3e5f98d8a20ce2034a549def1ceac9ae8b4327",
+      "path": "release-please-config.json",
+      "resource_id": "res-c55d4dcb68c348b2c06d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 882833,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8fb92b25263b28177cb92ec40d44e6229e6c7242",
+      "path": "resources/01-global-library.png",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 69337,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c4a114815245abe25d39d2cba8be1bfbc214b925",
+      "path": "resources/02-thread-tray.png",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 93281,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "6f896dcdfaf335e8e26a273449e53485bdeb7d41",
+      "path": "resources/03-file-viewer.png",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 77732,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "2686169c94e74134cb1c4987a69fe656072b25dc",
+      "path": "resources/07-settings-entrypoint.png",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8718716,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "16096cf188ed0740d030b0c50f45f51b9708a3e6",
+      "path": "resources/composer-mentions.gif",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13744779,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c2d03c5d4e68460fbe05361e6ac4d52242463e7a",
+      "path": "resources/file-viewer.gif",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14948334,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8874f0be17d70d85e125760b35bbbd9c41f4483b",
+      "path": "resources/image-picker.gif",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13380439,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cb453a91ed18ebf2d8a1eecbb080462577f60445",
+      "path": "resources/sidebar-entrypoint.gif",
+      "resource_id": "res-8e2bec4cb214ffb14f71",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 328,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9874e29821b0d8a0eabd5786b90bdfdaeede47cb",
+      "path": "tsconfig.base.json",
+      "resource_id": "res-0b280a445be167f54cd9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11357,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "path": "typescript/LICENSE",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1560,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Build the `_meta` for a tool that opens a notes app from the sidebar.",
+        "title": "OpenAI MCP Extensions for TypeScript and JavaScript"
+      },
+      "mode": "100644",
+      "oid": "8defa5088ce6c4247ba842759c8698d50ec45695",
+      "path": "typescript/README.md",
+      "resource_id": "res-65d4f0efeab8ea5a4ef1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1996,
+      "kind": "package",
+      "metadata": {
+        "description": "OpenAI extensions for MCP servers and apps.",
+        "license": "Apache-2.0",
+        "name": "@openai/mcp-extensions",
+        "version": "0.3.0"
+      },
+      "mode": "100644",
+      "oid": "491e48b97eb4cee00c0eaa8e763bb1f3855a56c9",
+      "path": "typescript/package.json",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3678,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b47a37fdde088745759773689947ce976c1f9eb8",
+      "path": "typescript/scripts/package-smoke.mjs",
+      "resource_id": "res-645429174da471bd6654",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1151,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3bf8fd668e3625bbd349f1c0dfecc6767764b3f9",
+      "path": "typescript/scripts/package.mjs",
+      "resource_id": "res-2a6040c133efcec5aab2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1272,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5e00f3a9ba44796290f2126d85ccee8d5319691d",
+      "path": "typescript/src/app/annotations.ts",
+      "resource_id": "res-28b03b8bf3783ea8c278",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2830,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b3b0915985299fdd41ea9ac932954846397fec85",
+      "path": "typescript/src/app/deep-link.ts",
+      "resource_id": "res-3c0e2f00e17d422a0d25",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3960,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7fc81d7ef2af5102ed2de481c45aeea0a2a7b17e",
+      "path": "typescript/src/app/extensions.ts",
+      "resource_id": "res-35d90aa63edb8b509f29",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1061,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ea78ba8ade81b9bdb8e8c4f361e1b826c10e2f57",
+      "path": "typescript/src/app/files.ts",
+      "resource_id": "res-1a61a3ee14a3fe6c5ce3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2243,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e8e897817bdbdc569577fe10b1dd683426de0ada",
+      "path": "typescript/src/app/index.ts",
+      "resource_id": "res-9fb69e1d1904b1d12fa0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1560,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d39dc794b322ad14e949a0ee59ce9b718c52fc9c",
+      "path": "typescript/src/app/message.ts",
+      "resource_id": "res-8695e211fb44af0a6715",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1899,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c17e6ff0e079177fb37139aed3c289b9fe0de2ba",
+      "path": "typescript/src/app/model-context.ts",
+      "resource_id": "res-1188f7aa096653af9b56",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 481,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1624e1c587e1bee60e9487a95af3aa8c140f502c",
+      "path": "typescript/src/app/protocol.ts",
+      "resource_id": "res-18782e56829d514c9f13",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7189,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5c32b1791f4e7aadb07be51ffc75d59cf7c5f250",
+      "path": "typescript/src/app/resources.ts",
+      "resource_id": "res-b8f367a14feab48be00a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1884,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0a114c02e4ebb6b82673101dbce2adb3738c5538",
+      "path": "typescript/src/app/tool-call-logger.ts",
+      "resource_id": "res-858c280c6d2d23224021",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2159,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "603dcb519aedb297231742f4f7d4d19eeb42660d",
+      "path": "typescript/src/index.ts",
+      "resource_id": "res-95dcb9955cc8dc220ba5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 875,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9c292cfe769e1c9d82268d7875b7bf73cda555c9",
+      "path": "typescript/src/server/extensions.ts",
+      "resource_id": "res-3e5329a7d4ebfd2a2b21",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2369,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "78e1c3e25e5d3a2bd9eb4957f7e08af36fadb850",
+      "path": "typescript/src/server/forms/elicitation.ts",
+      "resource_id": "res-a86c4a3596a268881b3d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2256,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4f0e03d4bf6fc7e9698f6ad5fa4847575568ee64",
+      "path": "typescript/src/server/forms/mrtr.ts",
+      "resource_id": "res-188ca7077c3996844b1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 606,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5d8b674a8f934d3f91d9f8eccffc269e4570b09d",
+      "path": "typescript/src/server/index.ts",
+      "resource_id": "res-547b02c17726398b4ce7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2116,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6065d740b31422963837aad0eee8897ac2d411f7",
+      "path": "typescript/src/server/mentions.ts",
+      "resource_id": "res-4e067198aa6b81cea2e9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8332,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "de18f6245c9d048fda8536199d23192937988873",
+      "path": "typescript/src/server/settings.ts",
+      "resource_id": "res-701ea7b836b4e04dbc5c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 345,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4f28682a5d3e19c78e1b21408ef2457c9065e9cf",
+      "path": "typescript/src/shared/deep-link-entrypoint.ts",
+      "resource_id": "res-19575fd2063141a40604",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 404,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0d3b19750322d4ac73e3a8696fbbf3922d2230b7",
+      "path": "typescript/src/shared/file-entrypoint.ts",
+      "resource_id": "res-e581b33d114260a6a778",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2510,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8875e4e7a54d7f275181df94c2d9212db7f3a6c6",
+      "path": "typescript/src/shared/forms/fields.ts",
+      "resource_id": "res-de740cb1fe5cf3b61b6c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1777,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "62e19a78718cb13ecb8576c2f1616bc02ad76c54",
+      "path": "typescript/src/shared/forms/resource-picker.ts",
+      "resource_id": "res-f0f6dba48481b9008931",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5453,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "86a1c0e9495d2339a4f083f6a3c8c0472df8ca32",
+      "path": "typescript/src/shared/forms/schema.ts",
+      "resource_id": "res-0a9d5b5a3390e69b4885",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1105,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b7af3325da292ddbd7af089e97d6b09355d02494",
+      "path": "typescript/src/shared/mentions.ts",
+      "resource_id": "res-7e225f2d6a319701173b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 540,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dcff52719cf9ecfaef4577849cdc2448e93c82b9",
+      "path": "typescript/src/shared/preview-target.ts",
+      "resource_id": "res-c980f427022c66e835c4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 834,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ed7eb216ec8c77c4fb1a7f51483cca6f8dcea40d",
+      "path": "typescript/src/shared/resources.ts",
+      "resource_id": "res-a394e86dc53692164542",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4978,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "46a495be69515152bd7db3ccb2ca4b2f65b85eba",
+      "path": "typescript/src/shared/settings.ts",
+      "resource_id": "res-35df943f5996bfef34f9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 86,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "40a0bcfad78b75819f2e8c664db0162a731be309",
+      "path": "typescript/src/shared/strings.ts",
+      "resource_id": "res-05e3e15294a54a1d3fba",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1465,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7a9ce8d071f9ca6049ff46c837b69664605b837f",
+      "path": "typescript/src/shared/ui.ts",
+      "resource_id": "res-f4ee8568922dac6c1d80",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7577,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ef5a7bed7b1f96ff13b25148a98e8a708ab41ca1",
+      "path": "typescript/styles.css",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2724,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "424fe5e7e1b5d6fb194268f33808cb530ad1c181",
+      "path": "typescript/tests/fixtures/mrtr-server.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2733,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8360b42b6b1bfa5d3f6c25be07de947adc9aadb4",
+      "path": "typescript/tests/mentions.test.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6724,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "42414e6e11cb7671c72a9843bb965a1760839414",
+      "path": "typescript/tests/mrtr.test.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14222,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1fef774cf364bb285e298acfb274bc9606690033",
+      "path": "typescript/tests/sdk-app.test.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6842,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6a73eb295ada9520cbf4bc0f6eafc4a4d4071aec",
+      "path": "typescript/tests/sdk-schemas.test.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10685,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3090508520b6260eae5ef85bec79392631898a22",
+      "path": "typescript/tests/sdk-server.test.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18319,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4ed65b3b5f12976d9a415416ad36e5e74705e014",
+      "path": "typescript/tests/settings.test.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2555,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f276d10282c57eb2ed5257485934ebc8533dfa78",
+      "path": "typescript/tests/settings.types.ts",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 152,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "771e7dd99901e77d1ba651935e1476bc3fe34528",
+      "path": "typescript/tsconfig.build.json",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 142,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "11082a5edc10e47fc441b57094fef38238d44825",
+      "path": "typescript/tsconfig.json",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 238,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "7e087266f4ddc06ef5c4d073ab430b7760a9361f",
+      "path": "typescript/tsconfig.test.json",
+      "resource_id": "res-cf5fccf96a15ae53f237",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+    "tree": "807e62094969f05fe29672da02bbae46754b71ed"
+  }
+}

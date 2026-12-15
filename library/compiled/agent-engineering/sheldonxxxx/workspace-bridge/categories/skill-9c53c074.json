@@ -1,0 +1,34 @@
+[
+  {
+    "collection": null,
+    "id": "res-4fb235f6882c37fecb0f",
+    "path": ".agents/skills/frontend-design/SKILL.md",
+    "status": "review",
+    "summary": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+    "title": "frontend-design"
+  },
+  {
+    "collection": null,
+    "id": "res-0c06571b1f4d8193380a",
+    "path": ".agents/skills/shadcn-ui/SKILL.md",
+    "status": "review",
+    "summary": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices.",
+    "title": "shadcn-ui"
+  },
+  {
+    "collection": null,
+    "id": "res-6f8ac1fe91f882dca096",
+    "path": ".agents/skills/web-design-guidelines/SKILL.md",
+    "status": "review",
+    "summary": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+    "title": "web-design-guidelines"
+  },
+  {
+    "collection": null,
+    "id": "res-aa1eebf813229f94ffcb",
+    "path": "hashi/skills/project-lead/SKILL.md",
+    "status": "review",
+    "summary": "Use only in ChatGPT web sessions connected to the Hashi app to plan coding tasks in mapped workspaces, delegate to a less-capable coding model, and audit the results. Do not use in local Codex, Codex CLI, IDE agents, or direct local repository work, including after context loss; use native local tools there.",
+    "title": "project-lead"
+  }
+]

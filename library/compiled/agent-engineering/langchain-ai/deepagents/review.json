@@ -1,0 +1,986 @@
+[
+  {
+    "fingerprint": "64ba181b64cb081c62e255ec0d643f58e71d4784307dbbd9b735026b0e97662c",
+    "id": "res-3bac30d72f1c6984a041",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": ".agents/skills/textual-screenshot/SKILL.md",
+    "title": "textual-screenshot"
+  },
+  {
+    "fingerprint": "1ee00d699e9774841199f9784e45bc1d92faa9079ac7f254058cafef2ef6471e",
+    "id": "res-b6a289a19e3ffe7765fe",
+    "issues": [
+      "needs description",
+      "unclassified file format"
+    ],
+    "path": ".githooks/",
+    "title": ".githooks"
+  },
+  {
+    "fingerprint": "1f89e70f9507c6c6e78e3cd4bcf73e488aa6cdfa800c171bed1ac57dd7d6a6fd",
+    "id": "res-dbee63d83d3fce3bd787",
+    "issues": [
+      "needs description",
+      "unclassified file format"
+    ],
+    "path": ".github/",
+    "title": ".github"
+  },
+  {
+    "fingerprint": "9cb6772b274883bb57d6a8c81cdd925aeb4feaa82a75ea02406ac5b2244a67cf",
+    "id": "res-b686b75b86397f2d869a",
+    "issues": [
+      "unclassified file format"
+    ],
+    "path": ".github/release-please/package.json",
+    "title": "deepagents-release-please"
+  },
+  {
+    "fingerprint": "4be6aebdf54372531c8fef6fe0a6f06bd91703027e395e4bbbf5ebd14ab5cea3",
+    "id": "res-192eaf582643b7e07958",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/scripts/prepare_local_dataset.py",
+    "title": "prepare_local_dataset.py"
+  },
+  {
+    "fingerprint": "5d110a2c1a2ec8a0c04deb9eec091fb59ec07876ea3500b90905eedbdbc7dffd",
+    "id": "res-c1ba3f31928d206371b6",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/_benchmark.yml",
+    "title": "_benchmark.yml"
+  },
+  {
+    "fingerprint": "f2ab9b52947717b2ddc73db8af878f05e0a99af3e54341ac5af12e63f2e28771",
+    "id": "res-3fb29728f9bce274aee9",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/_benchmark_nightly.yml",
+    "title": "_benchmark_nightly.yml"
+  },
+  {
+    "fingerprint": "b8991363caf27dc14272822f60ba6c1e6a2da6893edb1664ac675f0fbb681561",
+    "id": "res-491c45bebc1e49db2d2f",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/_eval.yml",
+    "title": "_eval.yml"
+  },
+  {
+    "fingerprint": "dc2783dd69a7d172008a4d3585b667ee332a7aeb76ca247e5989f57bf85eee85",
+    "id": "res-66cc473f49a77c9e1d09",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/_harbor_run.yml",
+    "title": "_harbor_run.yml"
+  },
+  {
+    "fingerprint": "8b94c201945e4acece41ccde9b594abe41749f5595cee4ef29167f9a016fb37a",
+    "id": "res-bd36eefe702ebcd6e641",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/_lint.yml",
+    "title": "_lint.yml"
+  },
+  {
+    "fingerprint": "a6489438272c720c3939cedcf5c09cba24c4e3672202ccfce4cfe67a31c95a46",
+    "id": "res-d30e144e1a94b9125c97",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/_test.yml",
+    "title": "_test.yml"
+  },
+  {
+    "fingerprint": "951e39195b6524635f96faa7b51dd31af5f22b4207236436ac0c6978f806149c",
+    "id": "res-c56a7d5c74fdfdcc6400",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/auto-label-by-package.yml",
+    "title": "auto-label-by-package.yml"
+  },
+  {
+    "fingerprint": "ac421f8442f407f57f8721e543e780f18bf072d924e0fe710aa8ee6e84877db2",
+    "id": "res-669598875f34c7d4bab5",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/block_fork_main_prs.yml",
+    "title": "block_fork_main_prs.yml"
+  },
+  {
+    "fingerprint": "894e366781fc36d0d8acc93dc441ffe483923b8731b57629609ecc007735687f",
+    "id": "res-6b9f1668a8be93f998f2",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/branch_name_check.yml",
+    "title": "branch_name_check.yml"
+  },
+  {
+    "fingerprint": "06080100cd7e44ad898f1859d2cd75c5f2e60d92090c7ba24e863ce32f2e5c6b",
+    "id": "res-586e254e044caa81eda6",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/bump_code_sdk_pin.yml",
+    "title": "bump_code_sdk_pin.yml"
+  },
+  {
+    "fingerprint": "7baec635ad3c1e3cb92a80e3436162ce91b4302a4fcd251aa54aeb799059eed5",
+    "id": "res-9e09951f8f45acae2534",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/bump_genai_prices.yml",
+    "title": "bump_genai_prices.yml"
+  },
+  {
+    "fingerprint": "e639ceb5241ddf71941816144ea1138004e282e9979a3866e4411b5760a9c1f1",
+    "id": "res-fb5d677524951116b0e7",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/bump_uv_pin.yml",
+    "title": "bump_uv_pin.yml"
+  },
+  {
+    "fingerprint": "4de7cca3b5b57bb51ed24841887a1a6b14b8224b2fa0b593f23f0b8e23420a4d",
+    "id": "res-3ebe4355d87d5de2cc2d",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/check_dep_freshness.yml",
+    "title": "check_dep_freshness.yml"
+  },
+  {
+    "fingerprint": "7c99b6873c36e4a00311ac777669a0a003fe3e1f8a5b5a00c6fa5917955c03a1",
+    "id": "res-8f11e5684803f7234195",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/check_extras_sync.yml",
+    "title": "check_extras_sync.yml"
+  },
+  {
+    "fingerprint": "59865a74c39cc22a4dcea2740521576ad0723957556b8975beaab3eb4a92e4a4",
+    "id": "res-f591babaa92a5d6c4738",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/check_lockfiles.yml",
+    "title": "check_lockfiles.yml"
+  },
+  {
+    "fingerprint": "f7a5ba930b10f38f44179c9a4efa74733123b9f0f51ee8f4f4daf6f5a33fd359",
+    "id": "res-9bc4b7f4d2afcd2d65d9",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/check_partner_bounds.yml",
+    "title": "check_partner_bounds.yml"
+  },
+  {
+    "fingerprint": "1103d1d4efa22f40ef2c28fff6438380908c3479ddfc0e101e4e15725fb70dad",
+    "id": "res-2f294f5ca99324a3c214",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/check_release_deps.yml",
+    "title": "check_release_deps.yml"
+  },
+  {
+    "fingerprint": "f619cb652ba83929e6772461187c70a8a4de8e637e33c115a8d08edc9ec49788",
+    "id": "res-c633d2b2db2a5c49736d",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/check_sdk_pin.yml",
+    "title": "check_sdk_pin.yml"
+  },
+  {
+    "fingerprint": "659a6d1ea53a4e5de9bfbceda0357e2cbc6f8d4d79d754d2321721f022e57884",
+    "id": "res-4e48a6ae833e2e109515",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/check_versions.yml",
+    "title": "check_versions.yml"
+  },
+  {
+    "fingerprint": "bc1dd980dbb89471510055d13d9edbce2a5f95dcd34c203007917b6ce5ebf5ea",
+    "id": "res-b803fcb7f17ed9235f1e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/ci.yml",
+    "title": "ci.yml"
+  },
+  {
+    "fingerprint": "0dcd7559abfa027a73e13f588fcd17e73869633afa54366de434142aaeb35be0",
+    "id": "res-0be73b5f6f7cf3ed066a",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/clbench.yml",
+    "title": "clbench.yml"
+  },
+  {
+    "fingerprint": "393f44c3e046bbc4a5a3f21d7f0320440bcd64fe91688daaeaf646b0b6c43e6e",
+    "id": "res-c80a8a96fe13b735eb6b",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/clear_pending_deletion.yml",
+    "title": "clear_pending_deletion.yml"
+  },
+  {
+    "fingerprint": "cc4e192577ddb088a334bac9138080febf41a2aec0fcb529e513b2a3771fd875",
+    "id": "res-a50bab47f05fae214299",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/close_old_prs.yml",
+    "title": "close_old_prs.yml"
+  },
+  {
+    "fingerprint": "b0fe7f15583fe804bed1bf49f487fad86f311e35f39e3aeb8bfb1f47a6ad1d46",
+    "id": "res-e473d430ea4a6146cba8",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/close_unchecked_issues.yml",
+    "title": "close_unchecked_issues.yml"
+  },
+  {
+    "fingerprint": "4e2e76b30e374749f758194c635856db038ff99473b34e4aabf59c8acf6ef85b",
+    "id": "res-cdf0b479ccdd7458f538",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/deepagents-example.yml.example",
+    "title": "deepagents-example.yml.example"
+  },
+  {
+    "fingerprint": "5792e652e8692a07e7f2001a9c3cbbbeca6e92a0f0b7e18d1f619fd5400eb03f",
+    "id": "res-d4c8b23128eb85c72729",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/dependabot_lockfile_fix.yml",
+    "title": "dependabot_lockfile_fix.yml"
+  },
+  {
+    "fingerprint": "3bc24d368e8fa2894f2364b1644203a520d2ae0792603ab8cedddd8ec446fb1d",
+    "id": "res-80b6b89d76f1df57e68c",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/evals.yml",
+    "title": "evals.yml"
+  },
+  {
+    "fingerprint": "a64c4ea1795558e9cf1294445cceace70f0801bc78c98eb91f3e3f7e0f99a1a3",
+    "id": "res-177c396de7ae4b5282be",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/evals_trials.yml",
+    "title": "evals_trials.yml"
+  },
+  {
+    "fingerprint": "e81fbfa81e0b052b2488ad58ff714fafa520f94e2f130e90ddd3c13192e0dafc",
+    "id": "res-09683c1b1c472a4c42c0",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/harbor.yml",
+    "title": "harbor.yml"
+  },
+  {
+    "fingerprint": "2ae7fee2a27f9aa14d1eace53680bf827bc2b9fb78d94548f6e6e5d3e10370ce",
+    "id": "res-d917339141f036bb9e9a",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/integration_tests.yml",
+    "title": "integration_tests.yml"
+  },
+  {
+    "fingerprint": "4502f9e6cc3cb9fde55712a03735b2cdeb6442b758434282d26fb9da23f1ccaf",
+    "id": "res-a46d083a3eb7ef88e0fc",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/keep_open_on_comment.yml",
+    "title": "keep_open_on_comment.yml"
+  },
+  {
+    "fingerprint": "10e3b32954bfe39228cf67598557775f45c6101a65ba072b0fd425a20a121372",
+    "id": "res-339b11010a443e81828d",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/markdown_file_check.yml",
+    "title": "markdown_file_check.yml"
+  },
+  {
+    "fingerprint": "990ee34cc0e5e9395a961a182420edab2a6642a94a1d1532ef8a8c8b23c6afdc",
+    "id": "res-585e8f43f967f0ead4be",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/pr_labeler.yml",
+    "title": "pr_labeler.yml"
+  },
+  {
+    "fingerprint": "30970e61b4c2a7567f9898cca4e40b58239c460ebb145ce2f216124e4b7d14a8",
+    "id": "res-0e1f37f40b413a674b04",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/pr_labeler_backfill.yml",
+    "title": "pr_labeler_backfill.yml"
+  },
+  {
+    "fingerprint": "5da8eee916cdd340f7f5e8a3bd6a217360a5cfdfb586911f24c7b959f1c988b6",
+    "id": "res-72c14d9e87458df5f291",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/pr_lint.yml",
+    "title": "pr_lint.yml"
+  },
+  {
+    "fingerprint": "895d845b2661f56c21a49474825d340425a4f9a7f5c2965f6a5156aec6fc9f82",
+    "id": "res-68c8743fd8a421ce5827",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/pr_lint_trailer.yml",
+    "title": "pr_lint_trailer.yml"
+  },
+  {
+    "fingerprint": "e776c6eb6ea7f9a25d6d2eb20774f472f43526594f8eb42bb59d60c4d87d1787",
+    "id": "res-b0455aff54b5f7498e57",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/pr_scope_file_check.yml",
+    "title": "pr_scope_file_check.yml"
+  },
+  {
+    "fingerprint": "ae7f11371b229333bfda18618320a330a12d109349ac3be24c00993f090e11d3",
+    "id": "res-c86ee5081d8384522133",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/project_readme_check.yml",
+    "title": "project_readme_check.yml"
+  },
+  {
+    "fingerprint": "07be9ccae2ebc4fd1a06245d5e6e1d4df94d87e56a3f41579a1981332518e445",
+    "id": "res-7c9d07584264e97428ad",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/raise_langchain_minimums.yml",
+    "title": "raise_langchain_minimums.yml"
+  },
+  {
+    "fingerprint": "92ab403f96244e58da6d9f24fedf17a306707fa5eb65c436349e550a01a90a0c",
+    "id": "res-40937e88876b71128c3a",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/refresh_shard_weights.yml",
+    "title": "refresh_shard_weights.yml"
+  },
+  {
+    "fingerprint": "fa7bae6f3940943d4936b223c975accfd2998b9cfefc14620746f55d6bcfe41d",
+    "id": "res-2c84033033d49186c63e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release-please.yml",
+    "title": "release-please.yml"
+  },
+  {
+    "fingerprint": "25911228ec1373cd3b9daee4852717f0c63b4d5be3f805d108428b0608dd76c2",
+    "id": "res-87db21a973eed4fef5f3",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release.yml",
+    "title": "release.yml"
+  },
+  {
+    "fingerprint": "6f6eb79927e9f979aea7c5383ac8422157b4e43e2e928cd0317e2626959d9b4a",
+    "id": "res-9ee9bfda9246c3b2f449",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_comment_update.yml",
+    "title": "release_comment_update.yml"
+  },
+  {
+    "fingerprint": "ab95df843f671b03e32d296dfcd8bd918d1b3cb88129cc173212a755dc2ca878",
+    "id": "res-f379dc3e4d47e187f9db",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_fanout_bypass_warn.yml",
+    "title": "release_fanout_bypass_warn.yml"
+  },
+  {
+    "fingerprint": "b28920a77373239c42db60b3ee817459f3c5e47e81a06860d7448453680380dd",
+    "id": "res-457e0d14fc3a56866d7e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_notes.yml",
+    "title": "release_notes.yml"
+  },
+  {
+    "fingerprint": "9f7183dec870475538e9715273c32d7e7d6fb33a37b3bf63ddcff80206fdff60",
+    "id": "res-17dc83689ee1611a4ee0",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_notes_check.yml",
+    "title": "release_notes_check.yml"
+  },
+  {
+    "fingerprint": "4e731fecccb8f5cce120b9c872f500079658451c33845d6790bce3cdeabe7958",
+    "id": "res-6dd104328d3458dc03ea",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_please_fanout_watch.yml",
+    "title": "release_please_fanout_watch.yml"
+  },
+  {
+    "fingerprint": "151fb8fc2e0c01f5627a1de5f40149bd2205b0c465215aa58986e18a74f3b7fc",
+    "id": "res-fe0c26762f086d5264fa",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_please_initial_baseline_check.yml",
+    "title": "release_please_initial_baseline_check.yml"
+  },
+  {
+    "fingerprint": "cbe11a91c3e9b428f3f3adf78c91ee614355e651c3f88e57fd2ef2b80cdd8a2f",
+    "id": "res-b75982757de813c95e42",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_please_parse_check.yml",
+    "title": "release_please_parse_check.yml"
+  },
+  {
+    "fingerprint": "06dd03fbffa365e1e01d65f8940728f3f28382d6c1a76b1b39e140b1e5a66835",
+    "id": "res-0d212d8e098bf5a59c66",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release_please_scope_check.yml",
+    "title": "release_please_scope_check.yml"
+  },
+  {
+    "fingerprint": "217228356dd07b3f24e71591b83b9fb974d17e75080024ca577d67fc7908cfca",
+    "id": "res-c243bbcbb6a64ff5ad7a",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/reopen_on_assignment.yml",
+    "title": "reopen_on_assignment.yml"
+  },
+  {
+    "fingerprint": "4e96d3bb1640de44ed2b17248a7dbfeee2a8c145d12827611608f8183e11e5da",
+    "id": "res-1b98d52663ae9bde837c",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/require_issue_link.yml",
+    "title": "require_issue_link.yml"
+  },
+  {
+    "fingerprint": "750914759a065b6ad5fdf7547687e856a2eadeb2a024b95bae6b56caf88bbb57",
+    "id": "res-a2f0dbedbd28420b528f",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/ripgrep_timeout_comment.yml",
+    "title": "ripgrep_timeout_comment.yml"
+  },
+  {
+    "fingerprint": "a46ee8dbc40f8325932393ca191c6068ab7e4413107fce75431d74442b899e85",
+    "id": "res-d7775f2d0ea8e0a5fc80",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/sync_priority_labels.yml",
+    "title": "sync_priority_labels.yml"
+  },
+  {
+    "fingerprint": "0b9bf8cb62ffa9abb0f2e4263ae480cbd0c46df58273f30e44bea2b3d99ae553",
+    "id": "res-86a1c6c2704a7051331d",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/sync_topic_labels.yml",
+    "title": "sync_topic_labels.yml"
+  },
+  {
+    "fingerprint": "21eeca08671e739524be3ed9087dc5046d046f508e11202617e47d5c8223b952",
+    "id": "res-edd584c14b78f87d784e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/tag-external-issues.yml",
+    "title": "tag-external-issues.yml"
+  },
+  {
+    "fingerprint": "6a6ed43ee21f63829878886ef8482b6e9d4dabd5e5f33b001d8dffc253280f7d",
+    "id": "res-e29377e6541b8f84ec30",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/unified_evals.yml",
+    "title": "unified_evals.yml"
+  },
+  {
+    "fingerprint": "f1016fbe76d329ac67f6223952c3fd888ebdb76e1c8dfff51d404f2c95353bbf",
+    "id": "res-c74411091d2163b4161a",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/waiting_on_author.yml",
+    "title": "waiting_on_author.yml"
+  },
+  {
+    "fingerprint": "39f9a67aff0de1b0ab29c967d793fae605bcfb7ea45c29d752f85015f2b11f59",
+    "id": "res-4296cf2116ff3f4c6be5",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/waiting_on_author_reply.yml",
+    "title": "waiting_on_author_reply.yml"
+  },
+  {
+    "fingerprint": "d5efdb38a424ba0c2cae9b6eab9818f2cae25bbcd462bc68c5a1f3607aa4d4ff",
+    "id": "res-7acf5910ecddb0a88c58",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".markdownlint.json",
+    "title": ".markdownlint.json"
+  },
+  {
+    "fingerprint": "19ee9beea0bd3cc4f463ce89a1d2d37ae41c9a45d2616a07441e38a6e7859261",
+    "id": "res-d5d3368a61f8d02e085f",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".mcp.json",
+    "title": ".mcp.json"
+  },
+  {
+    "fingerprint": "3d4bb6710622ca44c0bf53e4fbca1598aeaf129a76132857ce17a342a98d4ac2",
+    "id": "res-e38bb01e41ed5baa3c9e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".release-please-manifest.json",
+    "title": ".release-please-manifest.json"
+  },
+  {
+    "fingerprint": "d8a53c797a8f1d3030f605278d59d04ee63ee4050e18264b2aab0eef103d787e",
+    "id": "res-05fc8c3fb8b69fd7a660",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".robin/",
+    "title": ".robin"
+  },
+  {
+    "fingerprint": "ebd5fba66b54191e7cf9339720f710bab36e379325d49e14484766af639144c2",
+    "id": "res-79f5cbbb1f9d9911c93b",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".vscode/",
+    "title": ".vscode"
+  },
+  {
+    "fingerprint": "390d96b86eb23849307f06045a5c82446cdeeeb59dbf43e54bbf1a0382631897",
+    "id": "res-de771954befe71618bed",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/content-builder-agent/skills/blog-post/SKILL.md",
+    "title": "blog-post"
+  },
+  {
+    "fingerprint": "8a4b3d04434ce5f170edc8999727e07806c8f868197de739f30a90146366eaee",
+    "id": "res-9769403dfaa220ad20e9",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/content-builder-agent/skills/social-media/SKILL.md",
+    "title": "social-media"
+  },
+  {
+    "fingerprint": "9335f9e2cc3a44205347389d799b1c7ecb2b2c6ad1f1ba118d588d8cb9e42911",
+    "id": "res-5c6737165886568b5c29",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/deploy-coding-agent/skills/code-review/SKILL.md",
+    "title": "code-review"
+  },
+  {
+    "fingerprint": "75ea52e7a0edf3f4366a544f9a8f88a9d9a8f09533dd5a6e83eca85c1776630c",
+    "id": "res-cdde3c6b9a4f7979a4ef",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/deploy-coding-agent/skills/coding-prefs/SKILL.md",
+    "title": "coding-prefs"
+  },
+  {
+    "fingerprint": "b475b6b4972f1d2f34e6307375e38abcd20c00e005ddd47f6f43a812813335d6",
+    "id": "res-8e85b3ed2b78287a7f01",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/deploy-coding-agent/skills/planning/SKILL.md",
+    "title": "planning"
+  },
+  {
+    "fingerprint": "ace26240cf7d5c90f032bd4b06799231a0ef6bedc53d5cc38736d518e7717c1e",
+    "id": "res-2acf135f61f48a7a9963",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/deploy-content-writer/skills/blog-post/SKILL.md",
+    "title": "blog-post"
+  },
+  {
+    "fingerprint": "cc4b0fc82bada36936ed5b2e5abeacd8350e519c90f189d02e1525b8d45a2216",
+    "id": "res-809942628ecf2bfe63b3",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/deploy-content-writer/skills/social-media/SKILL.md",
+    "title": "social-media"
+  },
+  {
+    "fingerprint": "d3191370924bd691ce61a6d3832890250d370e1d16ad8f56ef81ab5cc5d61c88",
+    "id": "res-651fc0f6d33af197b4c1",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/deploy-gtm-agent/skills/competitor-analysis/SKILL.md",
+    "title": "competitor-analysis"
+  },
+  {
+    "fingerprint": "04bd38172d45f000fb7b7ccb077cc2b5e2375eeca3ff6790db7266bd59ad1ab2",
+    "id": "res-39f5fe75d768f54d039b",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/deploy-gtm-agent/subagents/market-researcher/skills/analyze-market/SKILL.md",
+    "title": "analyze-market"
+  },
+  {
+    "fingerprint": "c6d0745d98719e9df4a657888dfbee429450559c3871b906f2543ad95980140a",
+    "id": "res-fb5b31ac9416293eca9c",
+    "issues": [
+      "contents not inspected",
+      "needs description"
+    ],
+    "path": "examples/downloading_agents/content-writer.zip",
+    "title": "content-writer.zip"
+  },
+  {
+    "fingerprint": "5e4cb267b39110e617d16e1bb8913b9022c7b412ad41ff9090bd2cced6c77d7a",
+    "id": "res-ec9c586dfe607d94ed60",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/nvidia_deep_agent/skills/cudf-analytics/SKILL.md",
+    "title": "cudf-analytics"
+  },
+  {
+    "fingerprint": "eca6b155f1f698487d924aafd1890c0776c596b7a4399a78f9f643623c5585d5",
+    "id": "res-47cfded50e0b2afb8021",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/nvidia_deep_agent/skills/cuml-machine-learning/SKILL.md",
+    "title": "cuml-machine-learning"
+  },
+  {
+    "fingerprint": "32439b33624a0696b54f0530d25dd77baf0f0fa0f6e363c28fd586569480b5fb",
+    "id": "res-050b9ce97f983f69cfae",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/nvidia_deep_agent/skills/data-visualization/SKILL.md",
+    "title": "data-visualization"
+  },
+  {
+    "fingerprint": "aa97b35622b4d4a9064d731b616a2af3ffa55b075a3aaa9a97ebdd0ca6ed30ea",
+    "id": "res-b5e43051190efdbb91f8",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/nvidia_deep_agent/skills/gpu-document-processing/SKILL.md",
+    "title": "gpu-document-processing"
+  },
+  {
+    "fingerprint": "2a16017daeff2662759d510fbfc57fddda8ded5800345df4f8a00219f0c1919e",
+    "id": "res-fffd0b79b2996f3de44d",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/text-to-sql-agent/skills/query-writing/SKILL.md",
+    "title": "query-writing"
+  },
+  {
+    "fingerprint": "282c3cf7c64568b04c2d908e39854db8218cf2a0a733f426ebf89bf0d02fefaf",
+    "id": "res-63f1d599618ea5624329",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "examples/text-to-sql-agent/skills/schema-exploration/SKILL.md",
+    "title": "schema-exploration"
+  },
+  {
+    "fingerprint": "5208d0dffc2c547966aef0a65438e9e385cc190c666e29fd47d487ecc59118c6",
+    "id": "res-16ae27f58c10d5c67b87",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/code/CHANGELOG.md",
+    "title": "Deep Agents Code Changelog"
+  },
+  {
+    "fingerprint": "9bb4a075b39e2e7d6be054ab4eca51f6b1d3e71dc0a449b7d1fb389b6bb49029",
+    "id": "res-046bbead7059bb7e34c6",
+    "issues": [
+      "unclassified file format"
+    ],
+    "path": "libs/code/pyproject.toml",
+    "title": "deepagents-code"
+  },
+  {
+    "fingerprint": "0c7b0285cc045833d48940b8f675e9191823e463f8cbba3bfdf9d71b47cd4bd3",
+    "id": "res-2033ddd0afc254fab44b",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/deepagents_code/built_in_skills/deepagents-plugin-discovery/SKILL.md",
+    "title": "deepagents-plugin-discovery"
+  },
+  {
+    "fingerprint": "0c956b14e75827a5e5932e89bfbda0035d388fa335d66d6b3210bece401595eb",
+    "id": "res-57da46d331990a38c187",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/deepagents_code/built_in_skills/deepagents-thread-inspector/SKILL.md",
+    "title": "deepagents-thread-inspector"
+  },
+  {
+    "fingerprint": "42b0bc8ea98d19ddb669ffccd0479bd7e16d17391491919fef28b5b489918cbc",
+    "id": "res-55d35a688d65db8ac498",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/deepagents_code/built_in_skills/remember/SKILL.md",
+    "title": "remember"
+  },
+  {
+    "fingerprint": "b6c985fd4608a753d69ae8f2e091e6a01d1852af204e6b683435dec5f4dff595",
+    "id": "res-cf5cd948e21d29e022e9",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/deepagents_code/built_in_skills/skill-creator/SKILL.md",
+    "title": "skill-creator"
+  },
+  {
+    "fingerprint": "616fd764ccada6f4becfb5c0b96a1dfd7a825537efc0ae3024793eeda591121f",
+    "id": "res-ecb01c4f61049d6f82da",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/examples/skills/arxiv-search/SKILL.md",
+    "title": "arxiv-search"
+  },
+  {
+    "fingerprint": "5a3ee28dd61e22adf5bc811e70216d2e3cfa56a88a17c3436de6636f8bf9c4d2",
+    "id": "res-9fd8fd4962e6fda3fdc8",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/examples/skills/langgraph-docs/SKILL.md",
+    "title": "langgraph-docs"
+  },
+  {
+    "fingerprint": "9dbc25c7175d945009e33a7694ad9b3f9db32b096359e5a9ca8d9bfc37a50d2b",
+    "id": "res-d3e22c89c815fb8a82cf",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/examples/skills/skill-creator/SKILL.md",
+    "title": "skill-creator"
+  },
+  {
+    "fingerprint": "8bc5f134563a28c99c884c7d8e6452e11b72d43d2257cecbe7b041e3b7595240",
+    "id": "res-04930f4dccbfdeaa0fb2",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/code/examples/skills/web-research/SKILL.md",
+    "title": "web-research"
+  },
+  {
+    "fingerprint": "f2825a53bf07360918a3b47575ab459dae5b2c434164157b2ae36fcdfbc2aa81",
+    "id": "res-67485e4373d3d0bf907a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/code/scripts/check_process_cwd.py",
+    "title": "check_process_cwd.py"
+  },
+  {
+    "fingerprint": "2d5060f9eecc31c4224eede7506964521daba99d15903e633c8f8513973dbbdc",
+    "id": "res-ea07ca223996705c4102",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/code/scripts/debug_server.sh",
+    "title": "debug_server.sh"
+  },
+  {
+    "fingerprint": "3712fc863a185df95d74fb4f051ea96e3fa6d67a7a90464de186826d77e0c0e2",
+    "id": "res-ef7d408df225dbf76a5f",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/code/scripts/install.sh",
+    "title": "install.sh"
+  },
+  {
+    "fingerprint": "780722e110924e82f58d84ba4b26a4b86525fc3a7118773293b0d32ac39cb4d7",
+    "id": "res-42af7570426fc266a6be",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/code/tests/README.md",
+    "title": "Deep Agents Code Tests"
+  },
+  {
+    "fingerprint": "1c7fb6075a8e60b4cd77e5ecea5cb7889e40a3788313c35405d7d275f3d70f63",
+    "id": "res-b9f168a064fb93d07316",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/deepagents/CHANGELOG.md",
+    "title": "Deep Agents Changelog"
+  },
+  {
+    "fingerprint": "46fd98fe1e39c83a2beaea695af8954df7f08c96a7d8428e3c187f614cddafd9",
+    "id": "res-18d8c12925e578e4f85d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/evals/scripts/composite_radar.py",
+    "title": "composite_radar.py"
+  },
+  {
+    "fingerprint": "890e2e3f223a1d537b051c4d535616811dc3079615e2c102231e787e0ee9f2f0",
+    "id": "res-138d7cefddc54bba2f17",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/evals/scripts/generate_radar.py",
+    "title": "generate_radar.py"
+  },
+  {
+    "fingerprint": "dc8170cd5fee2abb1052d739855b3dcba01d2b44cef98cc259653f63f30d4267",
+    "id": "res-44d1e029696e228890d0",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/partners/vercel/CHANGELOG.md",
+    "title": "Changelog"
+  },
+  {
+    "fingerprint": "0e8bad2953368b0a0755082dd3fa7ea2aba6e3dbb11d4da16ee35572b753e561",
+    "id": "res-f2bc3ff6e4832c995448",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/talon/CHANGELOG.md",
+    "title": "Changelog"
+  },
+  {
+    "fingerprint": "5df51807d591e7155f333ebc58086c16264a0721d07f731ccda0812a8464508b",
+    "id": "res-604aec461b1ea74f58b4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "libs/talon/deepagents_talon/channels/whatsapp_bridge/package.json",
+    "title": "deepagents-talon-whatsapp-bridge"
+  },
+  {
+    "fingerprint": "1dd0ae94cfca7be85f002e16d35a44988c27d4596b5c827607bfbd5f7a5ceb4b",
+    "id": "res-6a2e1338a1f3fa93faf0",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/talon/deepagents_talon/defaults/skills/configuration-hardening/SKILL.md",
+    "title": "configuration-hardening"
+  },
+  {
+    "fingerprint": "d2cf857ec98164bdf41b81f5a1ca45b1cfa8bb8b6ad538e85b47198f759f819e",
+    "id": "res-2dc8629b81f9fd19e9bb",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "libs/talon/deepagents_talon/defaults/skills/safety/SKILL.md",
+    "title": "safety"
+  },
+  {
+    "fingerprint": "be37430f69f6d93977481d44c955b7793f05c4824a076e64fcb6d162ed76bb94",
+    "id": "res-c55d4dcb68c348b2c06d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "release-please-config.json",
+    "title": "release-please-config.json"
+  },
+  {
+    "fingerprint": "abbde2d18019766c6a7346a87f812e9089a688a3b75722a275886eb8e290ca4a",
+    "id": "ref-fba27af3ca1e86002859",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/langchain-ai/deepagentsjs",
+    "title": "https://github.com/langchain-ai/deepagentsjs"
+  }
+]

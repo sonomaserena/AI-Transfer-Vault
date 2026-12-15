@@ -1,0 +1,14 @@
+{
+  "res-0db16276644fc4f21eae": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "deploy/README.md",
+    "fingerprint": "027ef04aafd278eb09b7f9e99894ee81d4b17ee86edd3b36c315a5e605dcfc44",
+    "summary": "Pulumi code that deploys the MCP Registry to Kubernetes, either locally with an existing kubeconfig such as minikube or on Google Cloud."
+  },
+  "res-b335630551682c19a781": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "README.md",
+    "fingerprint": "7d62988ef3abd9ec01d5d34fa6033e8c3a9b3a22803210fc06b08fd2fc3febd2",
+    "summary": "Source of the official MCP Registry, an app-store-style Go service that lists MCP servers for clients; its API entered a v0.1 freeze in October 2025."
+  }
+}

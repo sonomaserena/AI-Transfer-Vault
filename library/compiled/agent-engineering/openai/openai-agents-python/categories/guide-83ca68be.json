@@ -1,0 +1,34 @@
+[
+  {
+    "collection": null,
+    "id": "res-465b21683f917c685cbe",
+    "path": ".agents/references/README.md",
+    "status": "extracted",
+    "summary": "This directory captures long-lived implementation contracts of the OpenAI Agents Python SDK that are not replaceable by OpenAI API or platform facts from the Developer Docs MCP. The repo's `docs/` remain an SDK-specific behavioral contract; these references distill the ownership, compatibility, ordering, and\u2026",
+    "title": "SDK Maintainer References"
+  },
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "OpenAI's provider-agnostic Python framework for multi-agent workflows: agents with instructions, tools, guardrails and handoffs, plus sandbox, realtime and voice agents, sessions, human-in-the-loop controls and built-in tracing.",
+    "title": "OpenAI Agents SDK [![PyPI](https://img.shields.io/pypi/v/openai-agents?label=pypi%20package)](https://pypi.org/project/openai-agents/)"
+  },
+  {
+    "collection": null,
+    "id": "res-2fd87c8f6ba9eceb00af",
+    "path": "integration_tests/README.md",
+    "status": "extracted",
+    "summary": "These tests exercise the exact wheel produced by `uv build` after installing it into clean virtual environments. The `integration_tests/` directory, repository automation metadata, and local dependency/type-checking caches are excluded from published distributions.",
+    "title": "Packaged integration tests"
+  },
+  {
+    "collection": null,
+    "id": "res-533043e858b331dfc374",
+    "path": "src/agents/realtime/README.md",
+    "status": "extracted",
+    "summary": "Realtime agents are in beta: expect some breaking changes over the next few weeks as we find issues and fix them.",
+    "title": "Realtime"
+  }
+]

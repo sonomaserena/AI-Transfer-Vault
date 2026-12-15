@@ -1,0 +1,1498 @@
+[
+  {
+    "collection": null,
+    "id": "res-7ae45ad102eab3b6d7e7",
+    "path": "package.json",
+    "status": "extracted",
+    "summary": "Tools for repo-wide maintenance.",
+    "title": "codex-monorepo"
+  },
+  {
+    "collection": null,
+    "id": "res-3a1bb0fb94f11955c044",
+    "path": ".github/actions/setup-python-release-tools/pyproject.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-python-release-tools"
+  },
+  {
+    "collection": null,
+    "id": "res-cd98b8410183b1f1ecbe",
+    "path": "codex-cli/package.json",
+    "status": "extracted",
+    "summary": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+    "title": "@openai/codex"
+  },
+  {
+    "collection": null,
+    "id": "res-0bdae88bd97e81cd4538",
+    "path": "codex-rs/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "Cargo.toml"
+  },
+  {
+    "collection": null,
+    "id": "res-f26c334d9e6b20b41851",
+    "path": "codex-rs/agent-graph-store/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-agent-graph-store"
+  },
+  {
+    "collection": null,
+    "id": "res-1cac98430e4a554a0c0a",
+    "path": "codex-rs/agent-identity/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-agent-identity"
+  },
+  {
+    "collection": null,
+    "id": "res-8f1bfcaf52ec33a8bf3d",
+    "path": "codex-rs/agent-message-board-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-agent-message-board-client"
+  },
+  {
+    "collection": null,
+    "id": "res-3a61fdf35f513bfc542f",
+    "path": "codex-rs/agent-message-board-host/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-agent-message-board-host"
+  },
+  {
+    "collection": null,
+    "id": "res-8f56edc8e02012e4b6a2",
+    "path": "codex-rs/agent-roles/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-agent-roles"
+  },
+  {
+    "collection": null,
+    "id": "res-e61494de76c6d7cfcffd",
+    "path": "codex-rs/analytics/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-analytics"
+  },
+  {
+    "collection": null,
+    "id": "res-4e295720127b025078e1",
+    "path": "codex-rs/ansi-escape/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-ansi-escape"
+  },
+  {
+    "collection": null,
+    "id": "res-942b010566bed0867597",
+    "path": "codex-rs/app-server-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server-client"
+  },
+  {
+    "collection": null,
+    "id": "res-05404d0dffd85045851e",
+    "path": "codex-rs/app-server-daemon/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server-daemon"
+  },
+  {
+    "collection": null,
+    "id": "res-f2ec70d0645f66c414f5",
+    "path": "codex-rs/app-server-protocol-noop-macros/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server-protocol-noop-macros"
+  },
+  {
+    "collection": null,
+    "id": "res-315bed2f0951d10a7f0a",
+    "path": "codex-rs/app-server-protocol/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server-protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-512f39727489335e1193",
+    "path": "codex-rs/app-server-remote-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server-remote-client"
+  },
+  {
+    "collection": null,
+    "id": "res-cf17378b158a3b5d2405",
+    "path": "codex-rs/app-server-test-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server-test-client"
+  },
+  {
+    "collection": null,
+    "id": "res-8a0aff43556ab2a4d7cc",
+    "path": "codex-rs/app-server-transport/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server-transport"
+  },
+  {
+    "collection": null,
+    "id": "res-e0a07ca4075c2d500126",
+    "path": "codex-rs/app-server/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-app-server"
+  },
+  {
+    "collection": null,
+    "id": "res-e49227a9eee6ac9ec103",
+    "path": "codex-rs/apply-patch/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-apply-patch"
+  },
+  {
+    "collection": null,
+    "id": "res-b5594450c8cb559609f4",
+    "path": "codex-rs/arg0/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-arg0"
+  },
+  {
+    "collection": null,
+    "id": "res-ff04f8751db8629ce593",
+    "path": "codex-rs/async-utils/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-async-utils"
+  },
+  {
+    "collection": null,
+    "id": "res-9cff99065fd45318e8cb",
+    "path": "codex-rs/attachment-store/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-attachment-store"
+  },
+  {
+    "collection": null,
+    "id": "res-c509769482f69a0278ac",
+    "path": "codex-rs/aws-auth/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-aws-auth"
+  },
+  {
+    "collection": null,
+    "id": "res-72523c4055e962de1d03",
+    "path": "codex-rs/backend-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-backend-client"
+  },
+  {
+    "collection": null,
+    "id": "res-0306f9ac5b2fb0f5f177",
+    "path": "codex-rs/build-info/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-build-info"
+  },
+  {
+    "collection": null,
+    "id": "res-8da4acfa8a5d7e1fe0ce",
+    "path": "codex-rs/bwrap/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-bwrap"
+  },
+  {
+    "collection": null,
+    "id": "res-4f39593690543b34a5b3",
+    "path": "codex-rs/chatgpt/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-chatgpt"
+  },
+  {
+    "collection": null,
+    "id": "res-afae0a01078ebe057f78",
+    "path": "codex-rs/cli/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-cli"
+  },
+  {
+    "collection": null,
+    "id": "res-dffb6ac0f587776511c6",
+    "path": "codex-rs/cloud-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-cloud-client"
+  },
+  {
+    "collection": null,
+    "id": "res-556b12e9f88a7fd0ae55",
+    "path": "codex-rs/cloud-config/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-cloud-config"
+  },
+  {
+    "collection": null,
+    "id": "res-337d5eff491864606b33",
+    "path": "codex-rs/code-mode-host/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-code-mode-host"
+  },
+  {
+    "collection": null,
+    "id": "res-f71cab2fc2d0d4c1664d",
+    "path": "codex-rs/code-mode-protocol/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-code-mode-protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-b74e9f9376f3b75a87bc",
+    "path": "codex-rs/code-mode-runtime/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-code-mode-runtime"
+  },
+  {
+    "collection": null,
+    "id": "res-cb6cf6a95a01159913d2",
+    "path": "codex-rs/code-mode/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-code-mode"
+  },
+  {
+    "collection": null,
+    "id": "res-0a9451d28fb664f46d05",
+    "path": "codex-rs/codex-api/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-api"
+  },
+  {
+    "collection": null,
+    "id": "res-3761f7465418bb6ac46c",
+    "path": "codex-rs/codex-backend-openapi-models/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-backend-openapi-models"
+  },
+  {
+    "collection": null,
+    "id": "res-eb8e687fe6494bca6657",
+    "path": "codex-rs/codex-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-client"
+  },
+  {
+    "collection": null,
+    "id": "res-c159f85522a281590327",
+    "path": "codex-rs/codex-experimental-api-macros/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-experimental-api-macros"
+  },
+  {
+    "collection": null,
+    "id": "res-d19d59970a45f844a482",
+    "path": "codex-rs/codex-home/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-home"
+  },
+  {
+    "collection": null,
+    "id": "res-f8d2af63c8de3ddb9357",
+    "path": "codex-rs/codex-mcp/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-mcp"
+  },
+  {
+    "collection": null,
+    "id": "res-bf3b624d25db93af22a7",
+    "path": "codex-rs/collaboration-mode-templates/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-collaboration-mode-templates"
+  },
+  {
+    "collection": null,
+    "id": "res-e22d5d34a1f537d3113f",
+    "path": "codex-rs/config-schema/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-config-schema"
+  },
+  {
+    "collection": null,
+    "id": "res-91355bc084f0c49cf76c",
+    "path": "codex-rs/config/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-config"
+  },
+  {
+    "collection": null,
+    "id": "res-52f03ff003a9a648b0a9",
+    "path": "codex-rs/connectors/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-connectors"
+  },
+  {
+    "collection": null,
+    "id": "res-d765c3e70b2ba744d61f",
+    "path": "codex-rs/context-fragments/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-context-fragments"
+  },
+  {
+    "collection": null,
+    "id": "res-462cbf8a7e4291e30e46",
+    "path": "codex-rs/core-api/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-core-api"
+  },
+  {
+    "collection": null,
+    "id": "res-f971d1f5836d6e53b04b",
+    "path": "codex-rs/core-plugin-common/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-core-plugin-common"
+  },
+  {
+    "collection": null,
+    "id": "res-510986fb511a95bc657d",
+    "path": "codex-rs/core-plugins/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-core-plugins"
+  },
+  {
+    "collection": null,
+    "id": "res-a12cf92f52a5975be4ff",
+    "path": "codex-rs/core/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-core"
+  },
+  {
+    "collection": null,
+    "id": "res-cbdcc9a3ccc35c90ccea",
+    "path": "codex-rs/diagnostics/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-diagnostics"
+  },
+  {
+    "collection": null,
+    "id": "res-a41e9422d778dda68b7f",
+    "path": "codex-rs/direct-tool-timing/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-direct-tool-timing"
+  },
+  {
+    "collection": null,
+    "id": "res-d3d83cd19f90f8294793",
+    "path": "codex-rs/environment-id/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-environment-id"
+  },
+  {
+    "collection": null,
+    "id": "res-5a9b637bd5e9c11238db",
+    "path": "codex-rs/exec-server-cli/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-exec-server-cli"
+  },
+  {
+    "collection": null,
+    "id": "res-6fd64456a98637f8e16b",
+    "path": "codex-rs/exec-server-protocol/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-exec-server-protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-bdd9e76b21ebda80f9ae",
+    "path": "codex-rs/exec-server/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-exec-server"
+  },
+  {
+    "collection": null,
+    "id": "res-b151182ad49fd48454b3",
+    "path": "codex-rs/exec/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-exec"
+  },
+  {
+    "collection": null,
+    "id": "res-979d1f0e422c64e7bb4f",
+    "path": "codex-rs/execpolicy-rules/Cargo.toml",
+    "status": "extracted",
+    "summary": "In-memory execution policy rules and evaluation.",
+    "title": "codex-execpolicy-rules"
+  },
+  {
+    "collection": null,
+    "id": "res-41529a024c35a0f00acd",
+    "path": "codex-rs/execpolicy/Cargo.toml",
+    "status": "review",
+    "summary": "Codex exec policy: prefix-based Starlark rules for command decisions.",
+    "title": "codex-execpolicy"
+  },
+  {
+    "collection": null,
+    "id": "res-5ace213d566a2a3d7cf9",
+    "path": "codex-rs/ext/agent-message-board/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-agent-message-board-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-371da8624f143cb031dd",
+    "path": "codex-rs/ext/connectors/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-connectors-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-a86331aebb89f174f2e2",
+    "path": "codex-rs/ext/extension-api/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-extension-api"
+  },
+  {
+    "collection": null,
+    "id": "res-3944873007e1a3efb00a",
+    "path": "codex-rs/ext/git-attribution/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-git-attribution"
+  },
+  {
+    "collection": null,
+    "id": "res-f5a34b17f5bc05e460e1",
+    "path": "codex-rs/ext/goal/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-goal-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-c283a8908a7c2aa07800",
+    "path": "codex-rs/ext/guardian-reviewer/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-guardian-reviewer"
+  },
+  {
+    "collection": null,
+    "id": "res-1d7a3a7a478bb255c0ad",
+    "path": "codex-rs/ext/guardian-v2/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-guardian-v2"
+  },
+  {
+    "collection": null,
+    "id": "res-b902033cf56739dc1ce8",
+    "path": "codex-rs/ext/guardian-v3/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-guardian-v3"
+  },
+  {
+    "collection": null,
+    "id": "res-9b0b7523c20981bca40e",
+    "path": "codex-rs/ext/history-notes/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-history-notes-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-3500dcf780832988ce8d",
+    "path": "codex-rs/ext/image-generation/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-image-generation-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-8ba83d71acb7ab9c26ec",
+    "path": "codex-rs/ext/items/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-extension-items"
+  },
+  {
+    "collection": null,
+    "id": "res-0b90db31cbb94919dbde",
+    "path": "codex-rs/ext/mcp/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-mcp-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-35fb7004be08ce070535",
+    "path": "codex-rs/ext/memories/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-memories-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-b1e2f9efcf5f1670f64d",
+    "path": "codex-rs/ext/multi-env-copy-file/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-multi-env-copy-file"
+  },
+  {
+    "collection": null,
+    "id": "res-b5d3a10435aafe745db4",
+    "path": "codex-rs/ext/queue/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-queue-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-8d339da401f92125637a",
+    "path": "codex-rs/ext/skills/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-skills-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-04052ad726317d89b6b2",
+    "path": "codex-rs/ext/web-search/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-web-search-extension"
+  },
+  {
+    "collection": null,
+    "id": "res-18206bc44c9a9ee3eac9",
+    "path": "codex-rs/external-agent-migration/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-external-agent-migration"
+  },
+  {
+    "collection": null,
+    "id": "res-866bcf4aeb6875026ad3",
+    "path": "codex-rs/features/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-features"
+  },
+  {
+    "collection": null,
+    "id": "res-50e97ac923502c937fff",
+    "path": "codex-rs/feedback/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-feedback"
+  },
+  {
+    "collection": null,
+    "id": "res-7eb9b72e728513183057",
+    "path": "codex-rs/file-search/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-file-search"
+  },
+  {
+    "collection": null,
+    "id": "res-620216539bdb2087afcc",
+    "path": "codex-rs/file-system/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-file-system"
+  },
+  {
+    "collection": null,
+    "id": "res-8c4a883061fdbb004b93",
+    "path": "codex-rs/file-watcher/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-file-watcher"
+  },
+  {
+    "collection": null,
+    "id": "res-a8e1d0c57eed060f9905",
+    "path": "codex-rs/git-utils/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-git-utils"
+  },
+  {
+    "collection": null,
+    "id": "res-bde04006b2f02f22d9d8",
+    "path": "codex-rs/guardian-context/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-guardian-context"
+  },
+  {
+    "collection": null,
+    "id": "res-c1d691c9232efe7156c9",
+    "path": "codex-rs/history/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-history"
+  },
+  {
+    "collection": null,
+    "id": "res-96bf34f6f25756f44f17",
+    "path": "codex-rs/hooks/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-hooks"
+  },
+  {
+    "collection": null,
+    "id": "res-ea0519aae67c59774db1",
+    "path": "codex-rs/http-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-http-client"
+  },
+  {
+    "collection": null,
+    "id": "res-970561992118ddef4a71",
+    "path": "codex-rs/http-headers-helper/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-http-headers-helper"
+  },
+  {
+    "collection": null,
+    "id": "res-5f015464a208cef01462",
+    "path": "codex-rs/install-context/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-install-context"
+  },
+  {
+    "collection": null,
+    "id": "res-1c0894ea491fa7e70e2c",
+    "path": "codex-rs/keyring-store/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-keyring-store"
+  },
+  {
+    "collection": null,
+    "id": "res-727fb91fa0556fc2744a",
+    "path": "codex-rs/linux-sandbox/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-linux-sandbox"
+  },
+  {
+    "collection": null,
+    "id": "res-599fd5a58ff4ad23f8cc",
+    "path": "codex-rs/lmstudio/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-lmstudio"
+  },
+  {
+    "collection": null,
+    "id": "res-6bb3125a9ba56cf46e33",
+    "path": "codex-rs/login/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-login"
+  },
+  {
+    "collection": null,
+    "id": "res-906ee267e81176b7c391",
+    "path": "codex-rs/memories/read/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-memories-read"
+  },
+  {
+    "collection": null,
+    "id": "res-0cdca1c8062714a24485",
+    "path": "codex-rs/memories/write/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-memories-write"
+  },
+  {
+    "collection": null,
+    "id": "res-984d184fb2a23334f060",
+    "path": "codex-rs/mermaid/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-mermaid"
+  },
+  {
+    "collection": null,
+    "id": "res-e61d8ab7cb0c6c502462",
+    "path": "codex-rs/message-board-mcp/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-message-board-mcp"
+  },
+  {
+    "collection": null,
+    "id": "res-6a369fda2673baf1ff8e",
+    "path": "codex-rs/message-board-mcp/plugin/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Shared agent discussion boards through MCP.",
+    "title": "message-board"
+  },
+  {
+    "collection": null,
+    "id": "res-bd808b88adbf6c40d986",
+    "path": "codex-rs/message-board/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-message-board"
+  },
+  {
+    "collection": null,
+    "id": "res-48befac95ff9a8111c6b",
+    "path": "codex-rs/message-history/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-message-history"
+  },
+  {
+    "collection": null,
+    "id": "res-dfc03333e69b8bba228a",
+    "path": "codex-rs/model-provider-info/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-model-provider-info"
+  },
+  {
+    "collection": null,
+    "id": "res-6aca6140c12fb59aa286",
+    "path": "codex-rs/model-provider/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-model-provider"
+  },
+  {
+    "collection": null,
+    "id": "res-a0bdd8b687999f6303f0",
+    "path": "codex-rs/models-manager/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-models-manager"
+  },
+  {
+    "collection": null,
+    "id": "res-8f2131d7279e1ce11fae",
+    "path": "codex-rs/mxc-sandbox/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-mxc-sandbox"
+  },
+  {
+    "collection": null,
+    "id": "res-0495878dcfd07e61cfc0",
+    "path": "codex-rs/network-policy-types/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-network-policy-types"
+  },
+  {
+    "collection": null,
+    "id": "res-7c96424d941ef4dee643",
+    "path": "codex-rs/network-proxy/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-network-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-04fe746bed8bcec19c2e",
+    "path": "codex-rs/ollama/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-ollama"
+  },
+  {
+    "collection": null,
+    "id": "res-2a49349b27ed66cf68b8",
+    "path": "codex-rs/otel-trace-websocket/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-otel-trace-websocket"
+  },
+  {
+    "collection": null,
+    "id": "res-6f2d38b7860e6aaf632c",
+    "path": "codex-rs/otel/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-otel"
+  },
+  {
+    "collection": null,
+    "id": "res-76dd10320de241d811b7",
+    "path": "codex-rs/plugin-archive-verification/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-plugin-archive-verification"
+  },
+  {
+    "collection": null,
+    "id": "res-6ba732dc087071516ac3",
+    "path": "codex-rs/plugin-host/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-plugin-host"
+  },
+  {
+    "collection": null,
+    "id": "res-aa08e9dd9b7e6847947f",
+    "path": "codex-rs/plugin-materialization/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-plugin-materialization"
+  },
+  {
+    "collection": null,
+    "id": "res-98da71fdb648cb4f852c",
+    "path": "codex-rs/plugin/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-plugin"
+  },
+  {
+    "collection": null,
+    "id": "res-bbc202080b2d07ee1193",
+    "path": "codex-rs/process-hardening/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-process-hardening"
+  },
+  {
+    "collection": null,
+    "id": "res-368cefe337bfc42d52b2",
+    "path": "codex-rs/prompts/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-prompts"
+  },
+  {
+    "collection": null,
+    "id": "res-7f5cad0410b440f52161",
+    "path": "codex-rs/protocol/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-f9ce4d85a9da414b5c53",
+    "path": "codex-rs/realtime-webrtc/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-realtime-webrtc"
+  },
+  {
+    "collection": null,
+    "id": "res-9ec2154a8553c5ac041a",
+    "path": "codex-rs/response-debug-context/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-response-debug-context"
+  },
+  {
+    "collection": null,
+    "id": "res-a819c4e5577b2175be86",
+    "path": "codex-rs/responses-api-proxy/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-responses-api-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-2eaee80f030f581a1b9e",
+    "path": "codex-rs/responses-api-proxy/npm/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "@openai/codex-responses-api-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-65990d0609b28cabf7f4",
+    "path": "codex-rs/rmcp-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-rmcp-client"
+  },
+  {
+    "collection": null,
+    "id": "res-8efdd30582fba3c48b87",
+    "path": "codex-rs/rollout-trace/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-rollout-trace"
+  },
+  {
+    "collection": null,
+    "id": "res-05fecf22af296be95db1",
+    "path": "codex-rs/rollout/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-rollout"
+  },
+  {
+    "collection": null,
+    "id": "res-4deef8092585c4e6702f",
+    "path": "codex-rs/runtime-agent-instance/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-runtime-agent-instance"
+  },
+  {
+    "collection": null,
+    "id": "res-314f3ce5da3e49b05523",
+    "path": "codex-rs/sandboxing/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-sandboxing"
+  },
+  {
+    "collection": null,
+    "id": "res-28bb692c1465a3e5f523",
+    "path": "codex-rs/secrets/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-secrets"
+  },
+  {
+    "collection": null,
+    "id": "res-f8204ffbe415e63d1d0a",
+    "path": "codex-rs/shell-command/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-shell-command"
+  },
+  {
+    "collection": null,
+    "id": "res-d0890df6a44ca3b148ec",
+    "path": "codex-rs/skills/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-skills"
+  },
+  {
+    "collection": null,
+    "id": "res-3f473762f0062d102c6d",
+    "path": "codex-rs/state/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-state"
+  },
+  {
+    "collection": null,
+    "id": "res-2e60e209325dc14e482b",
+    "path": "codex-rs/statsig/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-statsig"
+  },
+  {
+    "collection": null,
+    "id": "res-fb3d406322a407c621e8",
+    "path": "codex-rs/tcp-tunnel/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-tcp-tunnel"
+  },
+  {
+    "collection": null,
+    "id": "res-04142bb6cfbb0e5a53ab",
+    "path": "codex-rs/terminal-detection/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-terminal-detection"
+  },
+  {
+    "collection": null,
+    "id": "res-0fc9d4caa4bad10e7bb4",
+    "path": "codex-rs/test-binary-support/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-test-binary-support"
+  },
+  {
+    "collection": null,
+    "id": "res-0289878cf26e57bec409",
+    "path": "codex-rs/thread-context-ids/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-thread-context-ids"
+  },
+  {
+    "collection": null,
+    "id": "res-2ae3582f5850d3f2f80c",
+    "path": "codex-rs/thread-manager-sample/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-thread-manager-sample"
+  },
+  {
+    "collection": null,
+    "id": "res-a90d228e509931cf0b0f",
+    "path": "codex-rs/thread-store/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-thread-store"
+  },
+  {
+    "collection": null,
+    "id": "res-9b7134e9521d889c1466",
+    "path": "codex-rs/tool-call-id/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-tool-call-id"
+  },
+  {
+    "collection": null,
+    "id": "res-1cbe01a8a6d8e6a8fa56",
+    "path": "codex-rs/tools/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-tools"
+  },
+  {
+    "collection": null,
+    "id": "res-00da5ec4dbb4bfb8f077",
+    "path": "codex-rs/tui/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-tui"
+  },
+  {
+    "collection": null,
+    "id": "res-7210fbc12122180194c8",
+    "path": "codex-rs/turn-milestones/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-turn-milestones"
+  },
+  {
+    "collection": null,
+    "id": "res-43ed4fadc0d2a7d2ac1d",
+    "path": "codex-rs/uds/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-uds"
+  },
+  {
+    "collection": null,
+    "id": "res-0928bb3870853ef2c309",
+    "path": "codex-rs/user-input/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-user-input"
+  },
+  {
+    "collection": null,
+    "id": "res-d2ab468f7458af98f526",
+    "path": "codex-rs/user-verification/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-user-verification"
+  },
+  {
+    "collection": null,
+    "id": "res-349dfb62785820d9c4eb",
+    "path": "codex-rs/utils/absolute-path/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-absolute-path"
+  },
+  {
+    "collection": null,
+    "id": "res-e43315e87289ff64325d",
+    "path": "codex-rs/utils/approval-presets/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-approval-presets"
+  },
+  {
+    "collection": null,
+    "id": "res-b1db2e456de80dcc6f62",
+    "path": "codex-rs/utils/audio/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-audio"
+  },
+  {
+    "collection": null,
+    "id": "res-bf374d903813f43a5b28",
+    "path": "codex-rs/utils/cache/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-cache"
+  },
+  {
+    "collection": null,
+    "id": "res-74e2bfda39a33731412b",
+    "path": "codex-rs/utils/cached-str/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-cached-str"
+  },
+  {
+    "collection": null,
+    "id": "res-97ab9e49b14832a9386f",
+    "path": "codex-rs/utils/cargo-bin/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-cargo-bin"
+  },
+  {
+    "collection": null,
+    "id": "res-438f0d3b57cd690112a5",
+    "path": "codex-rs/utils/cli/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-cli"
+  },
+  {
+    "collection": null,
+    "id": "res-411446edb6db285ed93f",
+    "path": "codex-rs/utils/critical-path/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-critical-path"
+  },
+  {
+    "collection": null,
+    "id": "res-e9470efec7156da03cdc",
+    "path": "codex-rs/utils/elapsed/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-elapsed"
+  },
+  {
+    "collection": null,
+    "id": "res-eed03a08bd4a1859e703",
+    "path": "codex-rs/utils/fuzzy-match/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-fuzzy-match"
+  },
+  {
+    "collection": null,
+    "id": "res-dbf98f3a2cb336867b28",
+    "path": "codex-rs/utils/git-discovery/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-git-discovery"
+  },
+  {
+    "collection": null,
+    "id": "res-0b02e5b2780981ba6403",
+    "path": "codex-rs/utils/head-tail-buffer/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-head-tail-buffer"
+  },
+  {
+    "collection": null,
+    "id": "res-8d45fdec83896b06e1d4",
+    "path": "codex-rs/utils/home-dir/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-home-dir"
+  },
+  {
+    "collection": null,
+    "id": "res-d07139997e435ec4141f",
+    "path": "codex-rs/utils/image/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-image"
+  },
+  {
+    "collection": null,
+    "id": "res-16c8aecfe4575d441ce6",
+    "path": "codex-rs/utils/json-to-toml/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-json-to-toml"
+  },
+  {
+    "collection": null,
+    "id": "res-7fb35e7e10baba5a6b05",
+    "path": "codex-rs/utils/model-facing-id/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-model-facing-id"
+  },
+  {
+    "collection": null,
+    "id": "res-b0133316e4e568155c50",
+    "path": "codex-rs/utils/oss/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-oss"
+  },
+  {
+    "collection": null,
+    "id": "res-0c32be17c6cbb0113b18",
+    "path": "codex-rs/utils/output-truncation/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-output-truncation"
+  },
+  {
+    "collection": null,
+    "id": "res-384bcccddb5c2a2618d5",
+    "path": "codex-rs/utils/path-uri/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-path-uri"
+  },
+  {
+    "collection": null,
+    "id": "res-2c856b0efd72719fd37e",
+    "path": "codex-rs/utils/path-utils/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-path"
+  },
+  {
+    "collection": null,
+    "id": "res-26ba1c120ffebd0357b6",
+    "path": "codex-rs/utils/plugins/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-plugins"
+  },
+  {
+    "collection": null,
+    "id": "res-6c11360c530c96fb4062",
+    "path": "codex-rs/utils/process/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-process"
+  },
+  {
+    "collection": null,
+    "id": "res-1e444960e85983512fe9",
+    "path": "codex-rs/utils/pty/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-pty"
+  },
+  {
+    "collection": null,
+    "id": "res-5127cf2dff158d85caa6",
+    "path": "codex-rs/utils/redacted-string/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-redacted-string"
+  },
+  {
+    "collection": null,
+    "id": "res-79d9300b40489149506a",
+    "path": "codex-rs/utils/rustls-provider/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-rustls-provider"
+  },
+  {
+    "collection": null,
+    "id": "res-7e986ba939ed1b3a2831",
+    "path": "codex-rs/utils/sandbox-summary/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-sandbox-summary"
+  },
+  {
+    "collection": null,
+    "id": "res-9e5a08ba137923a40d75",
+    "path": "codex-rs/utils/sleep-inhibitor/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-sleep-inhibitor"
+  },
+  {
+    "collection": null,
+    "id": "res-6ea079c1b76594e8be4b",
+    "path": "codex-rs/utils/stream-parser/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-stream-parser"
+  },
+  {
+    "collection": null,
+    "id": "res-4b18362149964f2565ee",
+    "path": "codex-rs/utils/string/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-string"
+  },
+  {
+    "collection": null,
+    "id": "res-1e1302573a8c2de46852",
+    "path": "codex-rs/utils/template/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-utils-template"
+  },
+  {
+    "collection": null,
+    "id": "res-203a0fe6fcb5d7295036",
+    "path": "codex-rs/v8-poc/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-v8-poc"
+  },
+  {
+    "collection": null,
+    "id": "res-fc7daecfda4641600748",
+    "path": "codex-rs/voice-host/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-voice-host"
+  },
+  {
+    "collection": null,
+    "id": "res-359d4dbe175edab7ff72",
+    "path": "codex-rs/websocket-auth/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-websocket-auth"
+  },
+  {
+    "collection": null,
+    "id": "res-5496331f71538b076ed3",
+    "path": "codex-rs/websocket-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-websocket-client"
+  },
+  {
+    "collection": null,
+    "id": "res-98fe717a48e7d6ce13c5",
+    "path": "codex-rs/windows-sandbox-rs/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-windows-sandbox"
+  },
+  {
+    "collection": null,
+    "id": "res-6fa913788b08076c4631",
+    "path": "codex-rs/windows-sandbox-service/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-windows-sandbox-service"
+  },
+  {
+    "collection": null,
+    "id": "res-98e1fa0edbdf914109ac",
+    "path": "codex-rs/workload-identity/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-workload-identity"
+  },
+  {
+    "collection": null,
+    "id": "res-e9c1411fc3118f345281",
+    "path": "codex-rs/worktree/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-worktree"
+  },
+  {
+    "collection": null,
+    "id": "res-6b9a0916e19b39517dcc",
+    "path": "scripts/codex_package/smoke_tests/pyproject.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-package-smoke-tests"
+  },
+  {
+    "collection": null,
+    "id": "res-dcbe97359bb32312a4a6",
+    "path": "scripts/pyproject.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-scripts"
+  },
+  {
+    "collection": null,
+    "id": "res-3b434e1a6bf110670887",
+    "path": "sdk/python-runtime/pyproject.toml",
+    "status": "extracted",
+    "summary": "Pinned Codex CLI runtime for the Python SDK",
+    "title": "openai-codex-cli-bin"
+  },
+  {
+    "collection": null,
+    "id": "res-0cba00bc8967d0c3e4a4",
+    "path": "sdk/python/pyproject.toml",
+    "status": "extracted",
+    "summary": "Python SDK for Codex",
+    "title": "openai-codex"
+  },
+  {
+    "collection": null,
+    "id": "res-1097377c78d22400c918",
+    "path": "sdk/typescript/package.json",
+    "status": "review",
+    "summary": "TypeScript SDK for Codex APIs.",
+    "title": "@openai/codex-sdk"
+  },
+  {
+    "collection": null,
+    "id": "res-74095437914ca208d9de",
+    "path": "tools/argument-comment-lint/Cargo.toml",
+    "status": "review",
+    "summary": "Dylint lints for Rust /*param*/ argument comments",
+    "title": "argument_comment_lint"
+  }
+]

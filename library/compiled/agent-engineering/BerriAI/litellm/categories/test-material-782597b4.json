@@ -1,0 +1,114 @@
+[
+  {
+    "collection": null,
+    "id": "res-dacf179cab1e9a0bfa63",
+    "path": "tests/README.MD",
+    "status": "review",
+    "summary": "To make it easier to contribute and map what behavior is tested,",
+    "title": "README.MD"
+  },
+  {
+    "collection": null,
+    "id": "res-264f54e893e2ea0ecc04",
+    "path": "tests/e2e/claude_code/cron_vm/README.md",
+    "status": "extracted",
+    "summary": "The populator runs daily as the Render cron job `litellm-compat-matrix` (Docker runtime; the image recipe is in [Image](#image) below) rather than as a GitHub Action or on a dedicated VM. Trade-offs:",
+    "title": "Render cron job for the Claude Code compatibility-matrix populator"
+  },
+  {
+    "collection": null,
+    "id": "res-8630217841103557a61e",
+    "path": "tests/e2e/codex/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-codex-e2e"
+  },
+  {
+    "collection": null,
+    "id": "res-71f3a4ef9ba8244fc40e",
+    "path": "tests/e2e/coverage_registry/README.md",
+    "status": "extracted",
+    "summary": "This directory is the **denominator** for e2e test coverage: the set of behaviors we want covered, one row per behavior, checked into the repo so coverage is a number we can track instead of a guess. It implements the plan in the \"E2E Coverage Tracking\" note; the naming grammar lives in `tests/e2e/AGENTS.md`.",
+    "title": "e2e coverage registry"
+  },
+  {
+    "collection": null,
+    "id": "res-cf1295a6f8df4faff81c",
+    "path": "tests/e2e/ui/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-ui-e2e"
+  },
+  {
+    "collection": null,
+    "id": "res-781f2ffd8aef2a52f4bd",
+    "path": "tests/e2e/ui/tests/migration/README.md",
+    "status": "extracted",
+    "summary": "A growing E2E smoke for pages migrated from the legacy `?page=` switch to App Router path routes. For each page it clicks the sidebar link by its accessible name, verifies the destination's content, reloads it, then visits Virtual Keys and returns. It runs at the default mount and a non-root `SERVER_ROOT_PATH` mount",
+    "title": "App Router migration smoke"
+  },
+  {
+    "collection": null,
+    "id": "res-a3fdc939eba6bf3f6c81",
+    "path": "tests/integration/README.md",
+    "status": "extracted",
+    "summary": "These tests exercise a running gateway, PostgreSQL and Redis with an owned local upstream. `.github/workflows/test-integration.yml` runs the groups through `.github/scripts/ci/run_integration.sh` for `run-ci` pull requests and scheduled main runs. Tests are grouped by behavior, with no automatic test retries or\u2026",
+    "title": "Integration contracts"
+  },
+  {
+    "collection": null,
+    "id": "res-3263045ccfdbdf8cd00c",
+    "path": "tests/integration/translation/README.md",
+    "status": "extracted",
+    "summary": "These tests check one request through the proxy as literals on a `TranslationTestCase`: the `litellm_endpoint` and `litellm_request` the test sends, the `expected_provider_endpoint`, `expected_provider_headers` and `expected_provider_request` the fake provider must receive, the `mock_provider_response` it answers\u2026",
+    "title": "Translation tests"
+  },
+  {
+    "collection": null,
+    "id": "res-a6e0bb6533707bb47ed2",
+    "path": "tests/integration/translation/chat_completions/cross_model/README.md",
+    "status": "extracted",
+    "summary": "Every row sends `CODING_AGENT_REQUEST` to `/v1/chat/completions`, changing only `model`. Initial and follow-up responses must satisfy the independently defined public contract and match the standard response structure of the OpenAI reference in their tier. OpenAI rows compare with Anthropic instead, so no row\u2026",
+    "title": "Cross-model response contracts"
+  },
+  {
+    "collection": null,
+    "id": "res-4a5d96b8f92b962f0658",
+    "path": "tests/rust-python-harness/shared/parity/README.md",
+    "status": "extracted",
+    "summary": "The invocation callback passed to `run_in_process` must consume the stream before returning its `StreamOutcome`. Use `consume_sync_stream` inside that callback, or await `consume_async_stream` inside the callback passed to `run_in_process_async`. Provider requests are collected only after the callback completes.\u2026",
+    "title": "Implementation parity testing through the SDK interface"
+  },
+  {
+    "collection": null,
+    "id": "res-501c970727b51e202521",
+    "path": "tests/unit/llms/openai/realtime/README.md",
+    "status": "extracted",
+    "summary": "There was confusion about the correct parameter name for passing headers to `websockets.connect()`. This README documents the resolution for future maintainers.",
+    "title": "OpenAI Realtime Handler Tests"
+  },
+  {
+    "collection": null,
+    "id": "res-93d30204893ee2f5864e",
+    "path": "tests/unit/skills/test_skills_data/slack-gif-creator/SKILL.md",
+    "status": "review",
+    "summary": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.\"",
+    "title": "slack-gif-creator"
+  },
+  {
+    "collection": null,
+    "id": "res-cde1b78e7b7b0cfad74f",
+    "path": "tests/unit/skills/test_skills_data/test-delete-skill/SKILL.md",
+    "status": "review",
+    "summary": "A test skill created specifically for deletion testing",
+    "title": "test-delete-skill"
+  },
+  {
+    "collection": null,
+    "id": "res-d68697fb0a5a67aa9dc4",
+    "path": "tests/unit/skills/test_skills_data/test-skill-litellm/SKILL.md",
+    "status": "review",
+    "summary": "A test skill created by LiteLLM automated tests",
+    "title": "test-skill-litellm"
+  }
+]

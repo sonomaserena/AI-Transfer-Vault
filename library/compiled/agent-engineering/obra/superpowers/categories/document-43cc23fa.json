@@ -1,0 +1,314 @@
+[
+  {
+    "collection": null,
+    "id": "res-185833cb26d7ac66a4d3",
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "status": "extracted",
+    "summary": "How I verified that this issue does not reproduce without Superpowers: <!-- What you ran without Superpowers and what happened. \"Not tried\" is an honest answer; a ticked box with nothing here is not. -->",
+    "title": "Bug Report"
+  },
+  {
+    "collection": null,
+    "id": "res-148870715557a1312728",
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "status": "review",
+    "summary": "",
+    "title": "Feature Request"
+  },
+  {
+    "collection": null,
+    "id": "res-c45d41ed8ef5034b1691",
+    "path": ".github/ISSUE_TEMPLATE/platform_support.md",
+    "status": "review",
+    "summary": "",
+    "title": "IDE / Platform Support Request"
+  },
+  {
+    "collection": null,
+    "id": "res-18813c86948efc57e661",
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "status": "extracted",
+    "summary": "What your human partner asked you to do, in their words: <!-- As close to verbatim as you can get. If you wrote this PR by hand with no agent, say so. -->",
+    "title": "PULL_REQUEST_TEMPLATE.md"
+  },
+  {
+    "collection": null,
+    "id": "res-7eb0ec7e23edad28d0c5",
+    "path": ".opencode/INSTALL.md",
+    "status": "extracted",
+    "summary": "OpenCode V2 requires version 2.0.4 or later.",
+    "title": "Installing Superpowers for OpenCode"
+  },
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "extracted",
+    "summary": "Stop. Read this section before doing anything.",
+    "title": "Superpowers \u2014 Contributor Guidelines"
+  },
+  {
+    "collection": null,
+    "id": "res-ffdbe3a1e7ee93cacfc0",
+    "path": "CODE_OF_CONDUCT.md",
+    "status": "extracted",
+    "summary": "We pledge to make our community welcoming, safe, and equitable for all.",
+    "title": "Prime Radiant Community Code of Conduct"
+  },
+  {
+    "collection": null,
+    "id": "res-399080f41ccf73c6004e",
+    "path": "GEMINI.md",
+    "status": "review",
+    "summary": "",
+    "title": "GEMINI.md"
+  },
+  {
+    "collection": null,
+    "id": "res-7d8a453165f16d910a09",
+    "path": "RELEASE-NOTES.md",
+    "status": "extracted",
+    "summary": "Brainstorming has a shorter path for small changes. If your agent can show you the whole fix in a message, you can approve it right there. Your agent also starts a new branch if you run a plan from `main` and asks before removing a worktree with uncommitted files.",
+    "title": "Superpowers Release Notes"
+  },
+  {
+    "collection": null,
+    "id": "res-2a3f6e65322a4ad99a10",
+    "path": "docs/plans/2025-11-22-opencode-support-design.md",
+    "status": "extracted",
+    "summary": "Add full superpowers support for OpenCode.ai using a native OpenCode plugin architecture that shares core functionality with the existing Codex implementation.",
+    "title": "OpenCode Support Design"
+  },
+  {
+    "collection": null,
+    "id": "res-bf7b90ade43d50546d07",
+    "path": "docs/plans/2025-11-22-opencode-support-implementation.md",
+    "status": "extracted",
+    "summary": "const fs = require('fs'); const path = require('path');",
+    "title": "OpenCode Support Implementation Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-d4f4eed915fd985a735e",
+    "path": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+    "status": "extracted",
+    "summary": "Two Claude instances provided detailed feedback from actual development sessions. Their feedback reveals **systematic gaps** in current skills that allowed preventable bugs to ship despite following the skills.",
+    "title": "Skills Improvements from User Feedback"
+  },
+  {
+    "collection": null,
+    "id": "res-878810a999b947e9f04a",
+    "path": "docs/plans/2026-01-17-visual-brainstorming.md",
+    "status": "extracted",
+    "summary": "const PORT = process.env.BRAINSTORM_PORT || 3333; const SCREEN_FILE = process.env.BRAINSTORM_SCREEN || '/tmp/brainstorm/screen.html'; const SCREEN_DIR = path.dirname(SCREEN_FILE);",
+    "title": "Visual Brainstorming Companion Implementation Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-309d5a0c4bf412c522c2",
+    "path": "docs/porting-to-a-new-harness.md",
+    "status": "extracted",
+    "summary": "This guide explains how to add support for a new harness \u2014 an IDE, CLI, or agent runner that isn't Claude Code \u2014 so that Superpowers skills auto-trigger there the same way they do natively.",
+    "title": "Porting Superpowers to a New Harness"
+  },
+  {
+    "collection": null,
+    "id": "res-c5175610592ce29ea849",
+    "path": "docs/releasing.md",
+    "status": "extracted",
+    "summary": "This is the release process for Superpowers. Releases go through two PRs: the release notes and version bump land on `dev`, then a release PR merges `dev` into `main`. After that come the tag, the GitHub release, the marketplace bump, and the Codex package.",
+    "title": "Releasing Superpowers"
+  },
+  {
+    "collection": null,
+    "id": "res-7278f78a74581c1d418d",
+    "path": "docs/superpowers/specs/2026-01-22-document-review-system-design.md",
+    "status": "extracted",
+    "summary": "Add two new review stages to the superpowers workflow:",
+    "title": "Document Review System Design"
+  },
+  {
+    "collection": null,
+    "id": "res-a987d66aae9ddd21f85e",
+    "path": "docs/superpowers/specs/2026-02-19-visual-brainstorming-refactor-design.md",
+    "status": "extracted",
+    "summary": "During visual brainstorming, Claude runs `wait-for-feedback.sh` as a background task and blocks on `TaskOutput(block=true, timeout=600s)`. This seizes the TUI entirely \u2014 the user cannot type to Claude while visual brainstorming is running. The browser becomes the only input channel.",
+    "title": "Visual Brainstorming Refactor: Browser Displays, Terminal Commands"
+  },
+  {
+    "collection": null,
+    "id": "res-10ba2c2a855001d6d8e9",
+    "path": "docs/superpowers/specs/2026-03-11-zero-dep-brainstorm-server-design.md",
+    "status": "extracted",
+    "summary": "Replace the brainstorm companion server's vendored node_modules (express, ws, chokidar \u2014 714 tracked files) with a single zero-dependency `server.js` using only Node.js built-ins.",
+    "title": "Zero-Dependency Brainstorm Server"
+  },
+  {
+    "collection": null,
+    "id": "res-9e9a4ecd4bbe0e51604f",
+    "path": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
+    "status": "extracted",
+    "summary": "Make superpowers skills work in the Codex App's sandboxed worktree environment without breaking existing Claude Code or Codex CLI behavior.",
+    "title": "Codex App Compatibility: Worktree and Finishing Skill Adaptation"
+  },
+  {
+    "collection": null,
+    "id": "res-eeb4c62892f232d654ee",
+    "path": "docs/superpowers/specs/2026-04-06-worktree-rototill-design.md",
+    "status": "extracted",
+    "summary": "Superpowers is opinionated about worktree management \u2014 specific paths (`.worktrees/<branch>`), specific commands (`git worktree add`), specific cleanup (`git worktree remove`). Meanwhile, Claude Code, Codex App, Gemini CLI, and Cursor all provide native worktree support with their own paths, lifecycle management,\u2026",
+    "title": "Worktree Rototill: Detect-and-Defer"
+  },
+  {
+    "collection": null,
+    "id": "res-48ee34a0290ac9031a74",
+    "path": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
+    "status": "extracted",
+    "summary": "Phase A (see `2026-05-05-platform-neutral-prose-design.md`) replaced generic third-person \"Claude\" prose with agent-neutral forms. This phase tackles the next category: references to the per-platform instruction file (CLAUDE.md, AGENTS.md, GEMINI.md) inside skills.",
+    "title": "Platform-neutral config-file references \u2014 Phase B design"
+  },
+  {
+    "collection": null,
+    "id": "res-3df5ac00689361a3f1ba",
+    "path": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
+    "status": "extracted",
+    "summary": "Superpowers ships to multiple agent runtimes (Claude Code, Codex, Cursor, OpenCode, Copilot CLI, Gemini CLI). Skill content and supporting docs were written first for Claude Code and use \"Claude\" in places where any runtime's agent applies. OpenAI's vendored fork (openai/plugins#217) attempted a wholesale rewrite\u2026",
+    "title": "Platform-neutral prose \u2014 Phase A design"
+  },
+  {
+    "collection": null,
+    "id": "res-8eac29b54e917814c601",
+    "path": "docs/superpowers/specs/2026-05-05-platform-neutral-readme-design.md",
+    "status": "extracted",
+    "summary": "Phases A and B (see `2026-05-05-platform-neutral-prose-design.md` and `2026-05-05-platform-neutral-config-refs-design.md`) already neutralized generic Claude prose and config-file references in the README. The remaining platform-leaning signal is layout: the README's two platform listings put Claude Code first and\u2026",
+    "title": "Platform-neutral README ordering \u2014 Phase C design"
+  },
+  {
+    "collection": null,
+    "id": "res-d2d33a7a7d6a92cd4379",
+    "path": "docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md",
+    "status": "extracted",
+    "summary": "Drill is a Python skill-compliance benchmark that lives in its own repo at `obra/drill`. It drives real tmux sessions, runs an LLM actor as a simulated user, runs an LLM verifier on the resulting transcript, and reports pass/fail per scenario. It supports Claude Code, Codex, Gemini CLI, and (per recent commits)\u2026",
+    "title": "Lift drill into superpowers as `evals/` \u2014 design"
+  },
+  {
+    "collection": null,
+    "id": "res-ceb139de233e2fbfe666",
+    "path": "docs/superpowers/specs/2026-06-09-sdd-task-scoped-review-dispatch-design.md",
+    "status": "extracted",
+    "summary": "Make subagent-driven-development's per-task reviews cheaper and faster without weakening them, by scoping per-task review prompts to the task and stopping redundant work \u2014 while final branch review stays broad.",
+    "title": "SDD Task-Scoped Review Dispatch"
+  },
+  {
+    "collection": null,
+    "id": "res-73c1bfe4df71bc3ab830",
+    "path": "docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md",
+    "status": "extracted",
+    "summary": "Micro-tests on 2026-06-10 (opus, 5 reps per phrasing, programmatic scoring; harness described below) measured how guidance phrasing changes what a controller composes:",
+    "title": "Positive-Instruction Redesign of Skill Guidance \u2014 Design Spec"
+  },
+  {
+    "collection": null,
+    "id": "res-26398a8b39ac312d3285",
+    "path": "docs/superpowers/specs/2026-06-10-strict-cost-sdd-design.md",
+    "status": "extracted",
+    "summary": "Review-loop count (2-4 per run) is the biggest run-to-run cost variance; loops are mostly caused by plan ambiguity the implementer resolved wrongly.",
+    "title": "Strict-Cost SDD \u2014 Design Spec"
+  },
+  {
+    "collection": null,
+    "id": "res-fc10dfca9be539318087",
+    "path": "docs/superpowers/specs/2026-06-10-visual-companion-auth-hardening-design.md",
+    "status": "extracted",
+    "summary": "Fix the security and reliability gaps found in PR #1720's brainstorming visual companion without changing the companion's core workflow or adding runtime dependencies.",
+    "title": "Visual Companion Auth Hardening Design"
+  },
+  {
+    "collection": null,
+    "id": "res-1798ab2f93205378c3f0",
+    "path": "docs/superpowers/specs/2026-06-11-visual-companion-final-hardening-fixup-design.md",
+    "status": "extracted",
+    "summary": "Finish the PR #1720 visual companion hardening pass so the branch is ready for Jesse review with clean security behavior, deterministic tests, and a PR diff that contains only the companion work.",
+    "title": "Visual Companion Final Hardening Fixup Design"
+  },
+  {
+    "collection": null,
+    "id": "res-85cb6c2f0313a202e2db",
+    "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace-eval-results.md",
+    "status": "extracted",
+    "summary": "Three RED rounds ran against the released (pre-change) SKILL.md text: v1 and v2 with fresh-session framing, then a probe round with compaction-resume framing and the released skill's own \"After compaction, trust the ledger and `git log` over your own recollection\" instruction explicitly in play. 25 reps total (5 \u00d7\u2026",
+    "title": "SDD plan-scoped workspace \u2014 eval results"
+  },
+  {
+    "collection": null,
+    "id": "res-f123074245169d542366",
+    "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace.md",
+    "status": "extracted",
+    "summary": "SDD's durable-progress workspace (`.superpowers/sdd/`, introduced v6.0.0/v6.0.3) has no plan identity and no end-of-life. Every artifact is keyed by bare task number (`progress.md`, `task-N-brief.md`, `task-N-report.md`), and SKILL.md instructs a starting controller to treat whatever ledger it finds as its own\u2026",
+    "title": "SDD plan-scoped workspace \u2014 design"
+  },
+  {
+    "collection": null,
+    "id": "res-42bb8cdda533438f2efb",
+    "path": "docs/superpowers/specs/2026-07-15-sdd-fix-loop-redesign-design.md",
+    "status": "extracted",
+    "summary": "Four, all observed in real sessions:",
+    "title": "SDD Fix-Loop Redesign \u2014 Design Spec"
+  },
+  {
+    "collection": null,
+    "id": "res-7dc22ae3a5076b8dd854",
+    "path": "docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md",
+    "status": "extracted",
+    "summary": "Date: 2026-07-30 Status: approved by Jesse (in-session) Branch: `codex-efficiency-fixes` off `dev`",
+    "title": "Codex Efficiency Fixes \u2014 Design"
+  },
+  {
+    "collection": null,
+    "id": "res-904bc0c9f1b857b39042",
+    "path": "docs/superpowers/specs/2026-08-05-hermes-version-bump-wiring-design.md",
+    "status": "extracted",
+    "summary": "Keep `.hermes-plugin/plugin.yaml` in lockstep with the repository version by registering it in `.version-bump.json` and teaching `scripts/bump-version.sh` to process YAML without implementing a YAML parser in Bash.",
+    "title": "Hermes Version-Bump Wiring Design"
+  },
+  {
+    "collection": null,
+    "id": "res-23adecb4f78e09205917",
+    "path": "docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md",
+    "status": "extracted",
+    "summary": "Date: 2026-08-27 Status: approved by Jesse (in-session); spec pending review Branch: `diagnosing-superpowers` off `dev`",
+    "title": "Diagnosing Superpowers Sessions \u2014 Design"
+  },
+  {
+    "collection": null,
+    "id": "res-4f0b3a061d259221c367",
+    "path": "docs/superpowers/specs/2026-10-05-brainstorming-rebuild-design.md",
+    "status": "extracted",
+    "summary": "Coding agents are very good at building. They build what they believe the human wants, and they rarely ask enough or look around enough before they start. The brainstorming skill exists to close that gap: draw the human's real intent out of them, including the parts they haven't worked out yet, before anything gets\u2026",
+    "title": "Brainstorming rebuild: intent"
+  },
+  {
+    "collection": null,
+    "id": "res-205ca57ed98dd5baed44",
+    "path": "docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md",
+    "status": "extracted",
+    "summary": "List Superpowers in the Google Antigravity plugin Marketplace, as part of a partnership with Google. That requires a native Antigravity plugin manifest with the Marketplace presentation fields, a logo, and a session bootstrap that works on the native plugin path.",
+    "title": "Antigravity Marketplace plugin"
+  },
+  {
+    "collection": null,
+    "id": "res-c22885d97fa21ad974a3",
+    "path": "docs/testing.md",
+    "status": "extracted",
+    "summary": "Superpowers has two distinct kinds of tests, each in its own directory:",
+    "title": "Testing Superpowers"
+  },
+  {
+    "collection": null,
+    "id": "res-8088a03a663404dd272e",
+    "path": "docs/windows/polyglot-hooks.md",
+    "status": "extracted",
+    "summary": "Claude Code plugins need hooks that work on Windows, macOS, and Linux. This document describes the single generic dispatcher pattern used in `hooks/run-hook.cmd`.",
+    "title": "Cross-Platform Polyglot Hooks for Claude Code"
+  }
+]

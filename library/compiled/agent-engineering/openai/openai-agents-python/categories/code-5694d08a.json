@@ -1,0 +1,2698 @@
+[
+  {
+    "collection": null,
+    "id": "res-9cba4594e207131b5e1b",
+    "path": ".github/scripts/check_optional_truthiness.py",
+    "status": "review",
+    "summary": "",
+    "title": "check_optional_truthiness.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1829745d90667f32c9d4",
+    "path": ".github/scripts/detect-changes.sh",
+    "status": "review",
+    "summary": "",
+    "title": "detect-changes.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-3a3419c94f04930bf11b",
+    "path": ".github/scripts/release_automation.py",
+    "status": "extracted",
+    "summary": "Trusted release orchestration. Never import the candidate in a credentialed process.",
+    "title": "release_automation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4e1297bc516e22bbaf10",
+    "path": ".github/scripts/run-asyncio-teardown-stability.sh",
+    "status": "review",
+    "summary": "",
+    "title": "run-asyncio-teardown-stability.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-983561b9213bbb992c99",
+    "path": ".github/scripts/run_examples.sh",
+    "status": "review",
+    "summary": "",
+    "title": "run_examples.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-647945067e6e720ff61f",
+    "path": ".github/scripts/run_integration_tests.py",
+    "status": "review",
+    "summary": "",
+    "title": "run_integration_tests.py"
+  },
+  {
+    "collection": null,
+    "id": "res-19232667ad434847ffc3",
+    "path": ".github/scripts/run_repo_skill_tests.py",
+    "status": "extracted",
+    "summary": "Run repository skill unittest modules without collecting the SDK suite.",
+    "title": "run_repo_skill_tests.py"
+  },
+  {
+    "collection": null,
+    "id": "res-64f3ba719095102b543c",
+    "path": ".github/scripts/run_serial_tests.py",
+    "status": "review",
+    "summary": "",
+    "title": "run_serial_tests.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a90e0483d4328fb7a6e9",
+    "path": ".github/scripts/select-release-milestone.py",
+    "status": "review",
+    "summary": "",
+    "title": "select-release-milestone.py"
+  },
+  {
+    "collection": null,
+    "id": "res-896d4c9df3676bba3217",
+    "path": ".github/scripts/test_run_repo_skill_tests.py",
+    "status": "extracted",
+    "summary": "Exercise the runner CLI in disposable repositories without loading the SDK.",
+    "title": "test_run_repo_skill_tests.py"
+  },
+  {
+    "collection": null,
+    "id": "res-0c3cd24a9058f042c07d",
+    "path": ".github/scripts/update_rclone_pin.py",
+    "status": "review",
+    "summary": "",
+    "title": "update_rclone_pin.py"
+  },
+  {
+    "collection": null,
+    "id": "res-298b8bb037e585ad6574",
+    "path": ".github/scripts/update_released_api_contract.py",
+    "status": "review",
+    "summary": "",
+    "title": "update_released_api_contract.py"
+  },
+  {
+    "collection": null,
+    "id": "res-354a3d29055d607fff4d",
+    "path": ".github/scripts/verify_release.py",
+    "status": "extracted",
+    "summary": "Check release metadata without executing code from the release commit.",
+    "title": "verify_release.py"
+  },
+  {
+    "collection": null,
+    "id": "res-76ed074a9305c04054cd",
+    "path": "Makefile",
+    "status": "review",
+    "summary": "",
+    "title": "Makefile"
+  },
+  {
+    "collection": null,
+    "id": "res-756dcfcddff993c7fd6c",
+    "path": "docs/",
+    "status": "review",
+    "summary": "",
+    "title": "docs"
+  },
+  {
+    "collection": null,
+    "id": "res-5f080724a84a7aaed02b",
+    "path": "docs/scripts/generate_ref_files.py",
+    "status": "extracted",
+    "summary": "generate_ref_files.py Create missing Markdown reference stubs for mkdocstrings. Usage: python scripts/generate_ref_files.py",
+    "title": "generate_ref_files.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a7fc429fc21942e6440d",
+    "path": "docs/scripts/translate_docs.py",
+    "status": "review",
+    "summary": "",
+    "title": "translate_docs.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ccd33f67ad98acd29914",
+    "path": "src/agents/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-11779fa6889678c538e2",
+    "path": "src/agents/_config.py",
+    "status": "review",
+    "summary": "",
+    "title": "_config.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f5e82276a07aed79fea9",
+    "path": "src/agents/_config_coercion.py",
+    "status": "review",
+    "summary": "",
+    "title": "_config_coercion.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b018fdaa14929a72db6a",
+    "path": "src/agents/_debug.py",
+    "status": "review",
+    "summary": "",
+    "title": "_debug.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ab834aa12e3ab2c53831",
+    "path": "src/agents/_function_tool_arguments.py",
+    "status": "extracted",
+    "summary": "Private, per-invocation preparation and conservative approval inspection.",
+    "title": "_function_tool_arguments.py"
+  },
+  {
+    "collection": null,
+    "id": "res-083d52f4ac23194b6d18",
+    "path": "src/agents/_httpx_compat.py",
+    "status": "review",
+    "summary": "",
+    "title": "_httpx_compat.py"
+  },
+  {
+    "collection": null,
+    "id": "res-dcf6bf38ad33df5b2ea6",
+    "path": "src/agents/_mcp_tool_metadata.py",
+    "status": "review",
+    "summary": "",
+    "title": "_mcp_tool_metadata.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9a32b5802b9cfe755e2c",
+    "path": "src/agents/_public_agent.py",
+    "status": "extracted",
+    "summary": "Helpers for preserving the user-visible agent identity during execution rewrites.",
+    "title": "_public_agent.py"
+  },
+  {
+    "collection": null,
+    "id": "res-78850faeb2b029eae1c4",
+    "path": "src/agents/_run_state_agent_identity.py",
+    "status": "extracted",
+    "summary": "Stable agent graph identities shared by RunState, tool tracking, and sandbox resume.",
+    "title": "_run_state_agent_identity.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bf2a67e290893c173670",
+    "path": "src/agents/_tool_identity.py",
+    "status": "review",
+    "summary": "",
+    "title": "_tool_identity.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5fffa1014979d43ae03a",
+    "path": "src/agents/_tool_invocation.py",
+    "status": "review",
+    "summary": "",
+    "title": "_tool_invocation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-de031b116b0ee9252d25",
+    "path": "src/agents/agent.py",
+    "status": "review",
+    "summary": "",
+    "title": "agent.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a6603793981fbfe3b673",
+    "path": "src/agents/agent_output.py",
+    "status": "review",
+    "summary": "",
+    "title": "agent_output.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e6ee3ee832299e1fc03b",
+    "path": "src/agents/agent_tool_input.py",
+    "status": "review",
+    "summary": "",
+    "title": "agent_tool_input.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8f03cd9b17ad9bd915be",
+    "path": "src/agents/agent_tool_state.py",
+    "status": "review",
+    "summary": "",
+    "title": "agent_tool_state.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d1cffeb79b262f3c3008",
+    "path": "src/agents/apply_diff.py",
+    "status": "extracted",
+    "summary": "Utility for applying V4A diffs against text inputs.",
+    "title": "apply_diff.py"
+  },
+  {
+    "collection": null,
+    "id": "res-df9203bc679b3bad74c1",
+    "path": "src/agents/computer.py",
+    "status": "review",
+    "summary": "",
+    "title": "computer.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8e916fe81087248057a8",
+    "path": "src/agents/decorators.py",
+    "status": "extracted",
+    "summary": "Public decorators for defining Agents SDK components. `tool` is an alias for `function_tool`.",
+    "title": "decorators.py"
+  },
+  {
+    "collection": null,
+    "id": "res-69e349966f605990ae77",
+    "path": "src/agents/editor.py",
+    "status": "review",
+    "summary": "",
+    "title": "editor.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8f22d9f9176dbe4831c4",
+    "path": "src/agents/exceptions.py",
+    "status": "review",
+    "summary": "",
+    "title": "exceptions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-12007c7ed85cb14a881a",
+    "path": "src/agents/extensions/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bab44fe3c7198a6ec782",
+    "path": "src/agents/extensions/a2a/__init__.py",
+    "status": "extracted",
+    "summary": "Optional A2A 1.0 client. Install openai-agents[a2a] to use it.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a493bd5afd4e9169d6b9",
+    "path": "src/agents/extensions/a2a/client.py",
+    "status": "extracted",
+    "summary": "Explicit calls to an application-approved A2A 1.0 JSON-RPC endpoint.",
+    "title": "client.py"
+  },
+  {
+    "collection": null,
+    "id": "res-42e87795afa707d0ad28",
+    "path": "src/agents/extensions/experimental/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-50983d37cdbefaabbb30",
+    "path": "src/agents/extensions/experimental/codex/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b63608b7d201ae82e291",
+    "path": "src/agents/extensions/experimental/codex/codex.py",
+    "status": "review",
+    "summary": "",
+    "title": "codex.py"
+  },
+  {
+    "collection": null,
+    "id": "res-33bd38bbed4fe986a247",
+    "path": "src/agents/extensions/experimental/codex/codex_options.py",
+    "status": "review",
+    "summary": "",
+    "title": "codex_options.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e883c12aa868b40a3590",
+    "path": "src/agents/extensions/experimental/codex/codex_tool.py",
+    "status": "review",
+    "summary": "",
+    "title": "codex_tool.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b20c76a24af3e445cf8e",
+    "path": "src/agents/extensions/experimental/codex/events.py",
+    "status": "review",
+    "summary": "",
+    "title": "events.py"
+  },
+  {
+    "collection": null,
+    "id": "res-933a4afd5db4552a3bb3",
+    "path": "src/agents/extensions/experimental/codex/exec.py",
+    "status": "review",
+    "summary": "",
+    "title": "exec.py"
+  },
+  {
+    "collection": null,
+    "id": "res-50c16594eb4eac8d476d",
+    "path": "src/agents/extensions/experimental/codex/items.py",
+    "status": "review",
+    "summary": "",
+    "title": "items.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3949ff550534ab8330a7",
+    "path": "src/agents/extensions/experimental/codex/output_schema_file.py",
+    "status": "review",
+    "summary": "",
+    "title": "output_schema_file.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f86d4cda21326d8ca9ff",
+    "path": "src/agents/extensions/experimental/codex/payloads.py",
+    "status": "review",
+    "summary": "",
+    "title": "payloads.py"
+  },
+  {
+    "collection": null,
+    "id": "res-92b7ca7890b7790081e5",
+    "path": "src/agents/extensions/experimental/codex/thread.py",
+    "status": "review",
+    "summary": "",
+    "title": "thread.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9b1080e0fb459bc0e2c2",
+    "path": "src/agents/extensions/experimental/codex/thread_options.py",
+    "status": "review",
+    "summary": "",
+    "title": "thread_options.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d8e6d5288fe0159b7cf4",
+    "path": "src/agents/extensions/experimental/codex/turn_options.py",
+    "status": "review",
+    "summary": "",
+    "title": "turn_options.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c2d024b462191e828f83",
+    "path": "src/agents/extensions/experimental/hosted_multi_agent/__init__.py",
+    "status": "extracted",
+    "summary": "Experimental OpenAI Responses hosted multi-agent support.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bddfb2409465f99b7e55",
+    "path": "src/agents/extensions/experimental/hosted_multi_agent/model.py",
+    "status": "review",
+    "summary": "",
+    "title": "model.py"
+  },
+  {
+    "collection": null,
+    "id": "res-06a989c41e24094e85f7",
+    "path": "src/agents/extensions/handoff_filters.py",
+    "status": "extracted",
+    "summary": "Contains common handoff input filters, for convenience.",
+    "title": "handoff_filters.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9a62e8281d19f57dd926",
+    "path": "src/agents/extensions/handoff_prompt.py",
+    "status": "review",
+    "summary": "",
+    "title": "handoff_prompt.py"
+  },
+  {
+    "collection": null,
+    "id": "res-dcc683a4c363dc5fa856",
+    "path": "src/agents/extensions/memory/__init__.py",
+    "status": "extracted",
+    "summary": "Session memory backends living in the extensions namespace. This package contains optional, production-grade session implementations that introduce extra third-party dependencies (database drivers, ORMs, etc.). They conform to the [`Session`][agents.memory.session.Session] protocol so they can be used as a drop-in repl",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c0461e23425206e0c616",
+    "path": "src/agents/extensions/memory/_optional_imports.py",
+    "status": "review",
+    "summary": "",
+    "title": "_optional_imports.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f3434ea4f1d3b936c7da",
+    "path": "src/agents/extensions/memory/advanced_sqlite_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "advanced_sqlite_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-696bcf866878a59f2d55",
+    "path": "src/agents/extensions/memory/async_sqlite_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "async_sqlite_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-733cff6bb3872ee2ba08",
+    "path": "src/agents/extensions/memory/dapr_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "dapr_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bee63faa12f1981adf02",
+    "path": "src/agents/extensions/memory/encrypt_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "encrypt_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9c1aba7bdf6ed874800a",
+    "path": "src/agents/extensions/memory/mongodb_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "mongodb_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-46f1c84077171e6f386f",
+    "path": "src/agents/extensions/memory/redis_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "redis_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-82dcda970e2a0c3ecfaf",
+    "path": "src/agents/extensions/memory/sqlalchemy_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "sqlalchemy_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bc1ee54aceed61ef5c09",
+    "path": "src/agents/extensions/models/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8de769800be63c8edb82",
+    "path": "src/agents/extensions/models/any_llm_model.py",
+    "status": "review",
+    "summary": "",
+    "title": "any_llm_model.py"
+  },
+  {
+    "collection": null,
+    "id": "res-10c343891a0973954130",
+    "path": "src/agents/extensions/models/any_llm_provider.py",
+    "status": "review",
+    "summary": "",
+    "title": "any_llm_provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1fb444dfdd933e951020",
+    "path": "src/agents/extensions/models/litellm_model.py",
+    "status": "review",
+    "summary": "",
+    "title": "litellm_model.py"
+  },
+  {
+    "collection": null,
+    "id": "res-40d27b834cb60476713b",
+    "path": "src/agents/extensions/models/litellm_provider.py",
+    "status": "review",
+    "summary": "",
+    "title": "litellm_provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d0a05e98f275b34d52ae",
+    "path": "src/agents/extensions/sandbox/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-55dca32fcc449292a524",
+    "path": "src/agents/extensions/sandbox/_rclone.py",
+    "status": "review",
+    "summary": "",
+    "title": "_rclone.py"
+  },
+  {
+    "collection": null,
+    "id": "res-015039213c61e178c321",
+    "path": "src/agents/extensions/sandbox/blaxel/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7e537ea604284c685f4e",
+    "path": "src/agents/extensions/sandbox/blaxel/mounts.py",
+    "status": "extracted",
+    "summary": "Mount strategies for Blaxel sandboxes. Two strategies are provided: * **BlaxelCloudBucketMountStrategy** -- mounts S3, R2, and GCS buckets via FUSE tools (``s3fs``, ``gcsfuse``) executed inside the sandbox. Credential-bearing mounts require an exact-path runtime acknowledgement on the trusted manifest. * **BlaxelDriveM",
+    "title": "mounts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d23c019203bc19437941",
+    "path": "src/agents/extensions/sandbox/blaxel/sandbox.py",
+    "status": "extracted",
+    "summary": "Blaxel sandbox (https://blaxel.ai) implementation. This module provides a Blaxel-backed sandbox client/session implementation backed by ``blaxel.core.sandbox.SandboxInstance``. The ``blaxel`` dependency is optional, so package-level exports should guard imports of this module. Within this module, Blaxel SDK imports are",
+    "title": "sandbox.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d256bb8ad88a0e691a47",
+    "path": "src/agents/extensions/sandbox/cloudflare/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-698e52e44be6ee9e4b0e",
+    "path": "src/agents/extensions/sandbox/cloudflare/mounts.py",
+    "status": "review",
+    "summary": "",
+    "title": "mounts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4085ab83d9a2e1a93304",
+    "path": "src/agents/extensions/sandbox/cloudflare/sandbox.py",
+    "status": "extracted",
+    "summary": "Cloudflare sandbox (https://developers.cloudflare.com/sandbox/) implementation. This module provides a Cloudflare Worker-backed sandbox client/session implementation. The sandbox communicates with a Cloudflare Worker service over HTTP and WebSocket. Note: The `aiohttp` dependency is intended to be optional (installed v",
+    "title": "sandbox.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d7f9decc3c9093f5baaf",
+    "path": "src/agents/extensions/sandbox/daytona/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d6e92cb78231b246b605",
+    "path": "src/agents/extensions/sandbox/daytona/mounts.py",
+    "status": "extracted",
+    "summary": "Mount strategy for Daytona sandboxes. Provides ``DaytonaCloudBucketMountStrategy``, a wrapper around the generic :class:`InContainerMountStrategy` that ensures ``rclone`` is installed inside the sandbox before delegating to :class:`RcloneMountPattern`. Supports credentialless S3, R2, GCS, and Azure Blob mounts through ",
+    "title": "mounts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-47a2a5134180b845fcd7",
+    "path": "src/agents/extensions/sandbox/daytona/sandbox.py",
+    "status": "extracted",
+    "summary": "Daytona sandbox (https://daytona.io) implementation. This module provides a Daytona-backed sandbox client/session implementation backed by `daytona.Sandbox` via the AsyncDaytona client. The `daytona` dependency is optional, so package-level exports should guard imports of this module. Within this module, Daytona SDK im",
+    "title": "sandbox.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8943342f404e1cf7ad05",
+    "path": "src/agents/extensions/sandbox/e2b/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3629f54045a6916aa81e",
+    "path": "src/agents/extensions/sandbox/e2b/mounts.py",
+    "status": "extracted",
+    "summary": "Mount strategy for E2B sandboxes.",
+    "title": "mounts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ac62e4ff26028e0ecfe3",
+    "path": "src/agents/extensions/sandbox/e2b/sandbox.py",
+    "status": "extracted",
+    "summary": "E2B sandbox (https://e2b.dev) implementation. Create an E2B account and export `E2B_API_KEY` to configure E2B locally. This module provides an E2B-backed sandbox client/session implementation backed by the E2B SDK sandbox classes. Note: The `e2b` and `e2b-code-interpreter` dependencies are intended to be optional (inst",
+    "title": "sandbox.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2a76afd6474be67713f6",
+    "path": "src/agents/extensions/sandbox/modal/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a8a21b0eb27b1f58c2c2",
+    "path": "src/agents/extensions/sandbox/modal/mounts.py",
+    "status": "review",
+    "summary": "",
+    "title": "mounts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ce666273bf2ca8cde7cb",
+    "path": "src/agents/extensions/sandbox/modal/sandbox.py",
+    "status": "extracted",
+    "summary": "Modal sandbox (https://modal.com) implementation. Run `python -m modal setup` to configure Modal locally. This module provides a Modal-backed sandbox client/session implementation backed by `modal.Sandbox`. Note: The `modal` dependency is intended to be optional (installed via an extra), so package-level exports should",
+    "title": "sandbox.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3479c89d07fb830d3501",
+    "path": "src/agents/extensions/sandbox/vercel/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b1167271415b2f0aa7fc",
+    "path": "src/agents/extensions/sandbox/vercel/_network_policy.py",
+    "status": "extracted",
+    "summary": "Keep the released Agents policy JSON independent of provider value-type changes.",
+    "title": "_network_policy.py"
+  },
+  {
+    "collection": null,
+    "id": "res-598d008846d2d2cfad94",
+    "path": "src/agents/extensions/sandbox/vercel/_provider.py",
+    "status": "extracted",
+    "summary": "Translate the Agents sandbox operations to an owned Vercel service client. Execution always uses the captured runtime session. A named Vercel handle can resume implicitly, which must not preserve the Agents workspace-ready flag.",
+    "title": "_provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bf7730fee5e6ff85de8a",
+    "path": "src/agents/extensions/sandbox/vercel/mounts.py",
+    "status": "extracted",
+    "summary": "Create-time-only S3 mounts for Vercel sandboxes.",
+    "title": "mounts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-46f906d6a9cc6d760546",
+    "path": "src/agents/extensions/sandbox/vercel/sandbox.py",
+    "status": "extracted",
+    "summary": "Vercel sandbox (https://vercel.com) implementation. This module provides a Vercel-backed sandbox client/session implementation backed by `vercel.sandbox.SandboxClient`. The `vercel` dependency is optional, so package-level exports should guard imports of this module. Within this module, Vercel SDK imports are normal so",
+    "title": "sandbox.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ea9db2435e8432b46549",
+    "path": "src/agents/extensions/tool_output_trimmer.py",
+    "status": "review",
+    "summary": "",
+    "title": "tool_output_trimmer.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6b04e1a56ebc36c5e64b",
+    "path": "src/agents/extensions/visualization.py",
+    "status": "review",
+    "summary": "",
+    "title": "visualization.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c7443af096a17e220af2",
+    "path": "src/agents/function_schema.py",
+    "status": "review",
+    "summary": "",
+    "title": "function_schema.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9c286403fb894e7d2981",
+    "path": "src/agents/guardrail.py",
+    "status": "review",
+    "summary": "",
+    "title": "guardrail.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4f8b66f7890b916a46d9",
+    "path": "src/agents/handoffs/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b1ba4632e2059e315a9e",
+    "path": "src/agents/handoffs/history.py",
+    "status": "review",
+    "summary": "",
+    "title": "history.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b47121511bcb0dbcd692",
+    "path": "src/agents/items.py",
+    "status": "review",
+    "summary": "",
+    "title": "items.py"
+  },
+  {
+    "collection": null,
+    "id": "res-763f108295d8b61346a0",
+    "path": "src/agents/lifecycle.py",
+    "status": "review",
+    "summary": "",
+    "title": "lifecycle.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5fd932d8929b0c26d88b",
+    "path": "src/agents/logger.py",
+    "status": "review",
+    "summary": "",
+    "title": "logger.py"
+  },
+  {
+    "collection": null,
+    "id": "res-aae935c874b07bc5e8b7",
+    "path": "src/agents/mcp/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bcc1d6fdb5f400ec1228",
+    "path": "src/agents/mcp/_compat.py",
+    "status": "review",
+    "summary": "",
+    "title": "_compat.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1d17e490f899657d579b",
+    "path": "src/agents/mcp/_logging.py",
+    "status": "review",
+    "summary": "",
+    "title": "_logging.py"
+  },
+  {
+    "collection": null,
+    "id": "res-70c7abd43d01febdb168",
+    "path": "src/agents/mcp/manager.py",
+    "status": "review",
+    "summary": "",
+    "title": "manager.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2432430f74d90a790e07",
+    "path": "src/agents/mcp/server.py",
+    "status": "review",
+    "summary": "",
+    "title": "server.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a65b0fd50d119d5c1df8",
+    "path": "src/agents/mcp/util.py",
+    "status": "review",
+    "summary": "",
+    "title": "util.py"
+  },
+  {
+    "collection": null,
+    "id": "res-046c6cfeb7e9465f5310",
+    "path": "src/agents/memory/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a5b32677ed5240b36374",
+    "path": "src/agents/memory/openai_conversations_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_conversations_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3f45fe3f322d10753be6",
+    "path": "src/agents/memory/openai_responses_compaction_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_responses_compaction_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-06bceea2f36f4e2e3ca1",
+    "path": "src/agents/memory/session.py",
+    "status": "review",
+    "summary": "",
+    "title": "session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a4194a4cc7f858714a53",
+    "path": "src/agents/memory/session_settings.py",
+    "status": "extracted",
+    "summary": "Session configuration settings.",
+    "title": "session_settings.py"
+  },
+  {
+    "collection": null,
+    "id": "res-dfbe8ac45b99037fb3c5",
+    "path": "src/agents/memory/sqlite_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "sqlite_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-663c3c07917693573605",
+    "path": "src/agents/memory/util.py",
+    "status": "review",
+    "summary": "",
+    "title": "util.py"
+  },
+  {
+    "collection": null,
+    "id": "res-245f2b0a2c9b8cbfdf0f",
+    "path": "src/agents/model_settings.py",
+    "status": "review",
+    "summary": "",
+    "title": "model_settings.py"
+  },
+  {
+    "collection": null,
+    "id": "res-fe01e90168b7ecc3913c",
+    "path": "src/agents/models/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e109d399749afef148b5",
+    "path": "src/agents/models/_openai_retry.py",
+    "status": "review",
+    "summary": "",
+    "title": "_openai_retry.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5e6c90947e398d5e3383",
+    "path": "src/agents/models/_openai_shared.py",
+    "status": "review",
+    "summary": "",
+    "title": "_openai_shared.py"
+  },
+  {
+    "collection": null,
+    "id": "res-97c7b3a9792a639a01ce",
+    "path": "src/agents/models/_openai_websocket.py",
+    "status": "review",
+    "summary": "",
+    "title": "_openai_websocket.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5d3f43a80785bd401c38",
+    "path": "src/agents/models/_response_terminal.py",
+    "status": "review",
+    "summary": "",
+    "title": "_response_terminal.py"
+  },
+  {
+    "collection": null,
+    "id": "res-0359a2090dbd18600d22",
+    "path": "src/agents/models/_retry_runtime.py",
+    "status": "review",
+    "summary": "",
+    "title": "_retry_runtime.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3b351bcc080807f14b3b",
+    "path": "src/agents/models/_run_context.py",
+    "status": "review",
+    "summary": "",
+    "title": "_run_context.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e50a2092669099b4ca73",
+    "path": "src/agents/models/_trace.py",
+    "status": "review",
+    "summary": "",
+    "title": "_trace.py"
+  },
+  {
+    "collection": null,
+    "id": "res-20f1042e45fa17b04406",
+    "path": "src/agents/models/chatcmpl_converter.py",
+    "status": "review",
+    "summary": "",
+    "title": "chatcmpl_converter.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5f94ae5ffec2a41d1718",
+    "path": "src/agents/models/chatcmpl_helpers.py",
+    "status": "review",
+    "summary": "",
+    "title": "chatcmpl_helpers.py"
+  },
+  {
+    "collection": null,
+    "id": "res-db6bca142924ef05a903",
+    "path": "src/agents/models/chatcmpl_stream_handler.py",
+    "status": "review",
+    "summary": "",
+    "title": "chatcmpl_stream_handler.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f5439a3bcc6018940dca",
+    "path": "src/agents/models/default_models.py",
+    "status": "review",
+    "summary": "",
+    "title": "default_models.py"
+  },
+  {
+    "collection": null,
+    "id": "res-92f9c640d644594c2b35",
+    "path": "src/agents/models/fake_id.py",
+    "status": "review",
+    "summary": "",
+    "title": "fake_id.py"
+  },
+  {
+    "collection": null,
+    "id": "res-22f4d7a7a8fe4f930354",
+    "path": "src/agents/models/interface.py",
+    "status": "review",
+    "summary": "",
+    "title": "interface.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2af709b023bd832c7557",
+    "path": "src/agents/models/multi_provider.py",
+    "status": "review",
+    "summary": "",
+    "title": "multi_provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f393c57b0aeb473f7bbd",
+    "path": "src/agents/models/openai_agent_registration.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_agent_registration.py"
+  },
+  {
+    "collection": null,
+    "id": "res-23e844aaf696a6e979a0",
+    "path": "src/agents/models/openai_chatcompletions.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_chatcompletions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8de8278cf5b65c8348b4",
+    "path": "src/agents/models/openai_client_utils.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_client_utils.py"
+  },
+  {
+    "collection": null,
+    "id": "res-866d7d3f13d3bdda342d",
+    "path": "src/agents/models/openai_provider.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-04a7f12918ee1f397715",
+    "path": "src/agents/models/openai_responses.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_responses.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6c836e3a2edcc6401bee",
+    "path": "src/agents/models/reasoning_content_replay.py",
+    "status": "review",
+    "summary": "",
+    "title": "reasoning_content_replay.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5e46c63a1a21438804d3",
+    "path": "src/agents/prompts.py",
+    "status": "review",
+    "summary": "",
+    "title": "prompts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-49aaf13520bf49d9b373",
+    "path": "src/agents/realtime/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ebca0ad94a1aa02ade4c",
+    "path": "src/agents/realtime/_default_tracker.py",
+    "status": "review",
+    "summary": "",
+    "title": "_default_tracker.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ecc649159c616e9bb107",
+    "path": "src/agents/realtime/_tool_filtering.py",
+    "status": "review",
+    "summary": "",
+    "title": "_tool_filtering.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8f48a1ac168e448076f2",
+    "path": "src/agents/realtime/_tool_validation.py",
+    "status": "review",
+    "summary": "",
+    "title": "_tool_validation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-fc3cad7d3d7b56179170",
+    "path": "src/agents/realtime/_util.py",
+    "status": "review",
+    "summary": "",
+    "title": "_util.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c35456e66d841451fdec",
+    "path": "src/agents/realtime/agent.py",
+    "status": "review",
+    "summary": "",
+    "title": "agent.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b7c68eec98283d6adbce",
+    "path": "src/agents/realtime/audio_formats.py",
+    "status": "review",
+    "summary": "",
+    "title": "audio_formats.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4160e5825a8055af335d",
+    "path": "src/agents/realtime/config.py",
+    "status": "review",
+    "summary": "",
+    "title": "config.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1d1f9ac416e238aabd09",
+    "path": "src/agents/realtime/events.py",
+    "status": "review",
+    "summary": "",
+    "title": "events.py"
+  },
+  {
+    "collection": null,
+    "id": "res-383f97be5350d02a76a0",
+    "path": "src/agents/realtime/handoffs.py",
+    "status": "review",
+    "summary": "",
+    "title": "handoffs.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e6116e3eedb5ef958ef8",
+    "path": "src/agents/realtime/items.py",
+    "status": "review",
+    "summary": "",
+    "title": "items.py"
+  },
+  {
+    "collection": null,
+    "id": "res-833d14bdc13af788dcb3",
+    "path": "src/agents/realtime/model.py",
+    "status": "review",
+    "summary": "",
+    "title": "model.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c8eda57ced8e16300dda",
+    "path": "src/agents/realtime/model_events.py",
+    "status": "review",
+    "summary": "",
+    "title": "model_events.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c44c4634898519b977ab",
+    "path": "src/agents/realtime/model_inputs.py",
+    "status": "review",
+    "summary": "",
+    "title": "model_inputs.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2081382b93b5b3972c61",
+    "path": "src/agents/realtime/openai_realtime.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_realtime.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ec0fc8befdb0df416e8a",
+    "path": "src/agents/realtime/runner.py",
+    "status": "extracted",
+    "summary": "Minimal realtime session implementation for voice agents.",
+    "title": "runner.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a007a8f0cfa36083c110",
+    "path": "src/agents/realtime/session.py",
+    "status": "review",
+    "summary": "",
+    "title": "session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e942feeb1f867b5d2e89",
+    "path": "src/agents/realtime/testing.py",
+    "status": "extracted",
+    "summary": "Deterministic Realtime model transport for session tests.",
+    "title": "testing.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cf9f3a1d3fc6e40be8f1",
+    "path": "src/agents/repl.py",
+    "status": "review",
+    "summary": "",
+    "title": "repl.py"
+  },
+  {
+    "collection": null,
+    "id": "res-951ab5ead8ea40f93c68",
+    "path": "src/agents/responses_websocket_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "responses_websocket_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-db14990d1cf28119976a",
+    "path": "src/agents/result.py",
+    "status": "review",
+    "summary": "",
+    "title": "result.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d0cbe6e547393e8b5a22",
+    "path": "src/agents/retry.py",
+    "status": "review",
+    "summary": "",
+    "title": "retry.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7470b3a5c5cbe2fcbb27",
+    "path": "src/agents/run.py",
+    "status": "review",
+    "summary": "",
+    "title": "run.py"
+  },
+  {
+    "collection": null,
+    "id": "res-36f6fc11d240cd357438",
+    "path": "src/agents/run_config.py",
+    "status": "review",
+    "summary": "",
+    "title": "run_config.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d0c8d55029289dc21258",
+    "path": "src/agents/run_context.py",
+    "status": "review",
+    "summary": "",
+    "title": "run_context.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e5bfbd261efe0b678485",
+    "path": "src/agents/run_error_handlers.py",
+    "status": "review",
+    "summary": "",
+    "title": "run_error_handlers.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cd0c8edb7a668585dc07",
+    "path": "src/agents/run_internal/__init__.py",
+    "status": "extracted",
+    "summary": "Internal helpers shared by the agent run pipeline. Public-facing APIs (e.g., RunConfig, RunOptions) belong at the top-level; only execution-time utilities that are not part of the surface area should live under run_internal.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-97b13f1c9b9779e1ba8e",
+    "path": "src/agents/run_internal/_asyncio_progress.py",
+    "status": "extracted",
+    "summary": "Best-effort progress inspection for cancelled function-tool tasks. These helpers prefer public coroutine introspection first, then fall back to a small set of private asyncio attributes for patterns that still hide their driving tasks or deadlines (`Task._fut_waiter`, gather `_children`, shield callbacks, and loop `_sc",
+    "title": "_asyncio_progress.py"
+  },
+  {
+    "collection": null,
+    "id": "res-eef3febf43bced760697",
+    "path": "src/agents/run_internal/agent_bindings.py",
+    "status": "review",
+    "summary": "",
+    "title": "agent_bindings.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e0e87416824190960c73",
+    "path": "src/agents/run_internal/agent_runner_helpers.py",
+    "status": "extracted",
+    "summary": "Internal helpers for AgentRunner.run.",
+    "title": "agent_runner_helpers.py"
+  },
+  {
+    "collection": null,
+    "id": "res-626399bcdf730fbda649",
+    "path": "src/agents/run_internal/agent_tool_configuration.py",
+    "status": "review",
+    "summary": "",
+    "title": "agent_tool_configuration.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c0da527a7c2324631ab4",
+    "path": "src/agents/run_internal/approvals.py",
+    "status": "extracted",
+    "summary": "Helpers for approval handling within the run loop. Keep only execution-time utilities that coordinate approval placeholders and normalization; public APIs should stay in run.py or peer modules.",
+    "title": "approvals.py"
+  },
+  {
+    "collection": null,
+    "id": "res-39b0e8ca0fa17c19bc32",
+    "path": "src/agents/run_internal/blocked_output.py",
+    "status": "extracted",
+    "summary": "Canonical data-free function-tool payloads rejected by an output guardrail.",
+    "title": "blocked_output.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8e4ad61712200e8510aa",
+    "path": "src/agents/run_internal/error_handlers.py",
+    "status": "review",
+    "summary": "",
+    "title": "error_handlers.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9694cbe1009baeb8b11f",
+    "path": "src/agents/run_internal/guardrails.py",
+    "status": "review",
+    "summary": "",
+    "title": "guardrails.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ed795b63129a4a082583",
+    "path": "src/agents/run_internal/items.py",
+    "status": "extracted",
+    "summary": "Item utilities for the run pipeline. Hosts input normalization helpers and lightweight builders for synthetic run items or IDs used during tool execution. Internal use only.",
+    "title": "items.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b69894256920cb0007f1",
+    "path": "src/agents/run_internal/model_provider_lifecycle.py",
+    "status": "review",
+    "summary": "",
+    "title": "model_provider_lifecycle.py"
+  },
+  {
+    "collection": null,
+    "id": "res-300d06111c8ae2900c7b",
+    "path": "src/agents/run_internal/model_retry.py",
+    "status": "review",
+    "summary": "",
+    "title": "model_retry.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1cb9bfa870c4d1c980d4",
+    "path": "src/agents/run_internal/oai_conversation.py",
+    "status": "extracted",
+    "summary": "Conversation-state helpers used during agent runs. This module should only host internal tracking and normalization logic for conversation-aware execution, not public-facing APIs.",
+    "title": "oai_conversation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ede82c2497e63ef8c35a",
+    "path": "src/agents/run_internal/prompt_cache_key.py",
+    "status": "review",
+    "summary": "",
+    "title": "prompt_cache_key.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bd3c3915f8af05fa0828",
+    "path": "src/agents/run_internal/run_grouping.py",
+    "status": "review",
+    "summary": "",
+    "title": "run_grouping.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bea17106380fe12e62de",
+    "path": "src/agents/run_internal/run_loop.py",
+    "status": "extracted",
+    "summary": "Run-loop orchestration helpers used by the Agent runner. This module coordinates tool execution, approvals, and turn processing; all symbols here are internal and not part of the public SDK.",
+    "title": "run_loop.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b4a4703307b24787d118",
+    "path": "src/agents/run_internal/run_steps.py",
+    "status": "extracted",
+    "summary": "Internal step/result data structures used by the run loop orchestration. These types are not part of the public SDK surface.",
+    "title": "run_steps.py"
+  },
+  {
+    "collection": null,
+    "id": "res-793f20e33267bc79da6e",
+    "path": "src/agents/run_internal/session_persistence.py",
+    "status": "extracted",
+    "summary": "Session persistence helpers for the run pipeline. Only internal persistence/retry helpers live here; public session interfaces stay in higher-level modules.",
+    "title": "session_persistence.py"
+  },
+  {
+    "collection": null,
+    "id": "res-dde47b3c6d9442dcc824",
+    "path": "src/agents/run_internal/streaming.py",
+    "status": "review",
+    "summary": "",
+    "title": "streaming.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2b8800b9279cbe56493c",
+    "path": "src/agents/run_internal/tool_actions.py",
+    "status": "extracted",
+    "summary": "Action executors used by the run loop. This module only houses XXXAction classes; helper functions and approval plumbing live in tool_execution.py.",
+    "title": "tool_actions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cee6ac6fe550312ddde7",
+    "path": "src/agents/run_internal/tool_caller.py",
+    "status": "review",
+    "summary": "",
+    "title": "tool_caller.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8ad32699cd2defc17bef",
+    "path": "src/agents/run_internal/tool_execution.py",
+    "status": "extracted",
+    "summary": "Tool execution helpers for the run pipeline. This module hosts execution-time helpers, approval plumbing, and payload coercion. Action classes live in tool_actions.py.",
+    "title": "tool_execution.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5926ed215904ab3b134f",
+    "path": "src/agents/run_internal/tool_planning.py",
+    "status": "review",
+    "summary": "",
+    "title": "tool_planning.py"
+  },
+  {
+    "collection": null,
+    "id": "res-19860a483769cd05ca31",
+    "path": "src/agents/run_internal/tool_use_tracker.py",
+    "status": "extracted",
+    "summary": "Tool-use tracking utilities. Hosts AgentToolUseTracker and helpers to serialize/deserialize its state plus lightweight tool-call type utilities. Internal use only.",
+    "title": "tool_use_tracker.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3796e9a4eb7f10ac08b8",
+    "path": "src/agents/run_internal/turn_preparation.py",
+    "status": "review",
+    "summary": "",
+    "title": "turn_preparation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b934f352678753e22ca0",
+    "path": "src/agents/run_internal/turn_resolution.py",
+    "status": "review",
+    "summary": "",
+    "title": "turn_resolution.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6ef1cb3a5d2abe0b2310",
+    "path": "src/agents/run_state.py",
+    "status": "extracted",
+    "summary": "RunState class for serializing and resuming agent runs with human-in-the-loop support.",
+    "title": "run_state.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7bd385efdc7d99ef5f44",
+    "path": "src/agents/sandbox/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-806d450d0b3df41c57ef",
+    "path": "src/agents/sandbox/_mount_security.py",
+    "status": "review",
+    "summary": "",
+    "title": "_mount_security.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2be8cf9d8eee742ee64f",
+    "path": "src/agents/sandbox/apply_patch.py",
+    "status": "review",
+    "summary": "",
+    "title": "apply_patch.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ea65524ef495a6f0ba52",
+    "path": "src/agents/sandbox/capabilities/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-905f9cc57e409d2c1b88",
+    "path": "src/agents/sandbox/capabilities/capabilities.py",
+    "status": "review",
+    "summary": "",
+    "title": "capabilities.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ff56800ea75dd7a06d82",
+    "path": "src/agents/sandbox/capabilities/capability.py",
+    "status": "review",
+    "summary": "",
+    "title": "capability.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4850219b47dea58474db",
+    "path": "src/agents/sandbox/capabilities/compaction.py",
+    "status": "review",
+    "summary": "",
+    "title": "compaction.py"
+  },
+  {
+    "collection": null,
+    "id": "res-166bf4bc200b5de1ce96",
+    "path": "src/agents/sandbox/capabilities/filesystem.py",
+    "status": "review",
+    "summary": "",
+    "title": "filesystem.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6a41aa3c43e5f23ff0b2",
+    "path": "src/agents/sandbox/capabilities/memory.py",
+    "status": "review",
+    "summary": "",
+    "title": "memory.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ed217436681fa6483e27",
+    "path": "src/agents/sandbox/capabilities/shell.py",
+    "status": "review",
+    "summary": "",
+    "title": "shell.py"
+  },
+  {
+    "collection": null,
+    "id": "res-68621d8ca9958712f0d4",
+    "path": "src/agents/sandbox/capabilities/skills.py",
+    "status": "review",
+    "summary": "",
+    "title": "skills.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b2acdaf28ad4f0c3cbc2",
+    "path": "src/agents/sandbox/capabilities/tools/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6fedbd7686253f5c0239",
+    "path": "src/agents/sandbox/capabilities/tools/_input_errors.py",
+    "status": "review",
+    "summary": "",
+    "title": "_input_errors.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c4c2203c7a80c924c11e",
+    "path": "src/agents/sandbox/capabilities/tools/apply_patch_tool.py",
+    "status": "review",
+    "summary": "",
+    "title": "apply_patch_tool.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2868e5989847a686a11a",
+    "path": "src/agents/sandbox/capabilities/tools/shell_tool.py",
+    "status": "review",
+    "summary": "",
+    "title": "shell_tool.py"
+  },
+  {
+    "collection": null,
+    "id": "res-02858d1cc0af9c028dfe",
+    "path": "src/agents/sandbox/capabilities/tools/view_image.py",
+    "status": "review",
+    "summary": "",
+    "title": "view_image.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7114cc59d399e53e584b",
+    "path": "src/agents/sandbox/config.py",
+    "status": "review",
+    "summary": "",
+    "title": "config.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ab1f4312246c8d65058a",
+    "path": "src/agents/sandbox/entries/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7084f265a96b18d16b2f",
+    "path": "src/agents/sandbox/entries/artifacts.py",
+    "status": "review",
+    "summary": "",
+    "title": "artifacts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-551c4bb4996d370c27b3",
+    "path": "src/agents/sandbox/entries/base.py",
+    "status": "review",
+    "summary": "",
+    "title": "base.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b0656eef3f4db1564c39",
+    "path": "src/agents/sandbox/entries/mounts/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3d75e7af2c6b5c91c576",
+    "path": "src/agents/sandbox/entries/mounts/_redaction.py",
+    "status": "review",
+    "summary": "",
+    "title": "_redaction.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d7646151af34759f5e72",
+    "path": "src/agents/sandbox/entries/mounts/base.py",
+    "status": "review",
+    "summary": "",
+    "title": "base.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9134c4a05830c92d0f88",
+    "path": "src/agents/sandbox/entries/mounts/patterns.py",
+    "status": "review",
+    "summary": "",
+    "title": "patterns.py"
+  },
+  {
+    "collection": null,
+    "id": "res-86f3f2c08622c3c35139",
+    "path": "src/agents/sandbox/entries/mounts/providers/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-eab871bbe2121fa2b30b",
+    "path": "src/agents/sandbox/entries/mounts/providers/azure_blob.py",
+    "status": "review",
+    "summary": "",
+    "title": "azure_blob.py"
+  },
+  {
+    "collection": null,
+    "id": "res-66f8bcbcee371d39df20",
+    "path": "src/agents/sandbox/entries/mounts/providers/base.py",
+    "status": "review",
+    "summary": "",
+    "title": "base.py"
+  },
+  {
+    "collection": null,
+    "id": "res-388f5f7074140e21e4dd",
+    "path": "src/agents/sandbox/entries/mounts/providers/box.py",
+    "status": "review",
+    "summary": "",
+    "title": "box.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e5c034983f0493052de8",
+    "path": "src/agents/sandbox/entries/mounts/providers/gcs.py",
+    "status": "review",
+    "summary": "",
+    "title": "gcs.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6894cd665ad030b40b30",
+    "path": "src/agents/sandbox/entries/mounts/providers/r2.py",
+    "status": "review",
+    "summary": "",
+    "title": "r2.py"
+  },
+  {
+    "collection": null,
+    "id": "res-19dd8f83471224f1fa48",
+    "path": "src/agents/sandbox/entries/mounts/providers/s3.py",
+    "status": "review",
+    "summary": "",
+    "title": "s3.py"
+  },
+  {
+    "collection": null,
+    "id": "res-db25b3b5f41c3364c4a8",
+    "path": "src/agents/sandbox/entries/mounts/providers/s3_files.py",
+    "status": "review",
+    "summary": "",
+    "title": "s3_files.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5276adccae19abb2342e",
+    "path": "src/agents/sandbox/errors.py",
+    "status": "review",
+    "summary": "",
+    "title": "errors.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5fb5c82f2df2ac2e2746",
+    "path": "src/agents/sandbox/files.py",
+    "status": "review",
+    "summary": "",
+    "title": "files.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c2daa32bb9ea8c8fecd1",
+    "path": "src/agents/sandbox/manifest.py",
+    "status": "review",
+    "summary": "",
+    "title": "manifest.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b6ce3fcaf04343d1f5d7",
+    "path": "src/agents/sandbox/manifest_render.py",
+    "status": "review",
+    "summary": "",
+    "title": "manifest_render.py"
+  },
+  {
+    "collection": null,
+    "id": "res-624754f53fb4d6609a42",
+    "path": "src/agents/sandbox/materialization.py",
+    "status": "review",
+    "summary": "",
+    "title": "materialization.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b0e75499bd685ac19e48",
+    "path": "src/agents/sandbox/memory/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1d7ecc98f7ba7c21a708",
+    "path": "src/agents/sandbox/memory/interface.py",
+    "status": "review",
+    "summary": "",
+    "title": "interface.py"
+  },
+  {
+    "collection": null,
+    "id": "res-040e802d50cbdc448077",
+    "path": "src/agents/sandbox/memory/manager.py",
+    "status": "review",
+    "summary": "",
+    "title": "manager.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e2990da20ca5ecda7341",
+    "path": "src/agents/sandbox/memory/phase_one.py",
+    "status": "review",
+    "summary": "",
+    "title": "phase_one.py"
+  },
+  {
+    "collection": null,
+    "id": "res-06a75f2213b7b884a135",
+    "path": "src/agents/sandbox/memory/phase_two.py",
+    "status": "review",
+    "summary": "",
+    "title": "phase_two.py"
+  },
+  {
+    "collection": null,
+    "id": "res-da8f6f14a0f64f9ca4e8",
+    "path": "src/agents/sandbox/memory/prompts.py",
+    "status": "review",
+    "summary": "",
+    "title": "prompts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c93b04777fe59d1ae65c",
+    "path": "src/agents/sandbox/memory/rollouts.py",
+    "status": "review",
+    "summary": "",
+    "title": "rollouts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ba4fbca7a2830ad87b87",
+    "path": "src/agents/sandbox/memory/storage.py",
+    "status": "review",
+    "summary": "",
+    "title": "storage.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3e63dfa4c12df9bf66f3",
+    "path": "src/agents/sandbox/remote_mount_policy.py",
+    "status": "review",
+    "summary": "",
+    "title": "remote_mount_policy.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4010640b52de8f268358",
+    "path": "src/agents/sandbox/runtime.py",
+    "status": "review",
+    "summary": "",
+    "title": "runtime.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8aefd0e157329ac29598",
+    "path": "src/agents/sandbox/runtime_agent_preparation.py",
+    "status": "review",
+    "summary": "",
+    "title": "runtime_agent_preparation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a80448a9426ce131ab0a",
+    "path": "src/agents/sandbox/runtime_session_manager.py",
+    "status": "review",
+    "summary": "",
+    "title": "runtime_session_manager.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1e6c8c474bf44bad5ced",
+    "path": "src/agents/sandbox/sandbox_agent.py",
+    "status": "review",
+    "summary": "",
+    "title": "sandbox_agent.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d25b92b8e7480b2787d5",
+    "path": "src/agents/sandbox/sandboxes/__init__.py",
+    "status": "extracted",
+    "summary": "Sandbox implementations for the sandbox package. This subpackage contains concrete session/client implementations for different execution environments (e.g. Docker, local Unix).",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d644b674353acc8df812",
+    "path": "src/agents/sandbox/sandboxes/_docker_directory_listing.py",
+    "status": "review",
+    "summary": "",
+    "title": "_docker_directory_listing.py"
+  },
+  {
+    "collection": null,
+    "id": "res-656406e061474fdfc8e5",
+    "path": "src/agents/sandbox/sandboxes/_docker_removal_worker.py",
+    "status": "extracted",
+    "summary": "Trusted host worker. Run by DockerRemovalService, never through container exec. Only standard-library code loaded before entering the container is used. The parent holds the workload paused for each request. A transport failure must leave it paused.",
+    "title": "_docker_removal_worker.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a5e4a4edf64523edb50d",
+    "path": "src/agents/sandbox/sandboxes/_unix_local_file_ops.py",
+    "status": "extracted",
+    "summary": "Standard-library file operations for trusted UnixLocal callers and its user worker.",
+    "title": "_unix_local_file_ops.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1512acff312b522d06e0",
+    "path": "src/agents/sandbox/sandboxes/_unix_local_files.py",
+    "status": "extracted",
+    "summary": "Descriptor-relative host I/O for the UnixLocal workspace boundary.",
+    "title": "_unix_local_files.py"
+  },
+  {
+    "collection": null,
+    "id": "res-03e3df991347d68e4d6b",
+    "path": "src/agents/sandbox/sandboxes/docker.py",
+    "status": "review",
+    "summary": "",
+    "title": "docker.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c85bc3ef404ef497bee6",
+    "path": "src/agents/sandbox/sandboxes/docker_removal.py",
+    "status": "extracted",
+    "summary": "Opt-in, host-side removal for private, rootful Linux Docker containers. Run this service in a trusted process on the Docker daemon host, as root. It uses host Python workers, not binaries supplied by the container. It does not listen on a network socket. Give its Docker client only to trusted application code. Only Doc",
+    "title": "docker_removal.py"
+  },
+  {
+    "collection": null,
+    "id": "res-0b40f52a74be0b8718ff",
+    "path": "src/agents/sandbox/sandboxes/unix_local.py",
+    "status": "review",
+    "summary": "",
+    "title": "unix_local.py"
+  },
+  {
+    "collection": null,
+    "id": "res-33bcf62be910c600fc49",
+    "path": "src/agents/sandbox/session/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-fd8f047d2ba240ff6d30",
+    "path": "src/agents/sandbox/session/archive_extraction.py",
+    "status": "review",
+    "summary": "",
+    "title": "archive_extraction.py"
+  },
+  {
+    "collection": null,
+    "id": "res-97b4d933cd83e2465725",
+    "path": "src/agents/sandbox/session/archive_ops.py",
+    "status": "review",
+    "summary": "",
+    "title": "archive_ops.py"
+  },
+  {
+    "collection": null,
+    "id": "res-fd2d51eb3ca09837c03c",
+    "path": "src/agents/sandbox/session/base_sandbox_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "base_sandbox_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e04aeb0a19080adea30f",
+    "path": "src/agents/sandbox/session/bounded_read.py",
+    "status": "review",
+    "summary": "",
+    "title": "bounded_read.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6a3c0676ca720d954668",
+    "path": "src/agents/sandbox/session/dependencies.py",
+    "status": "review",
+    "summary": "",
+    "title": "dependencies.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4965e97b7bd7f2f835bf",
+    "path": "src/agents/sandbox/session/events.py",
+    "status": "review",
+    "summary": "",
+    "title": "events.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a6f5813f65cfd7974999",
+    "path": "src/agents/sandbox/session/manager.py",
+    "status": "review",
+    "summary": "",
+    "title": "manager.py"
+  },
+  {
+    "collection": null,
+    "id": "res-63e58d35cc2db666884f",
+    "path": "src/agents/sandbox/session/manifest_application.py",
+    "status": "review",
+    "summary": "",
+    "title": "manifest_application.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8e30caa173b2dd0fa552",
+    "path": "src/agents/sandbox/session/manifest_ops.py",
+    "status": "review",
+    "summary": "",
+    "title": "manifest_ops.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cbf0d3b7519873598bc4",
+    "path": "src/agents/sandbox/session/mount_lifecycle.py",
+    "status": "review",
+    "summary": "",
+    "title": "mount_lifecycle.py"
+  },
+  {
+    "collection": null,
+    "id": "res-85fc3f28d8a1881f67b0",
+    "path": "src/agents/sandbox/session/pty_output.py",
+    "status": "review",
+    "summary": "",
+    "title": "pty_output.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d33025dfe87e9202fc76",
+    "path": "src/agents/sandbox/session/pty_types.py",
+    "status": "review",
+    "summary": "",
+    "title": "pty_types.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f2987cca6e7ad84ce587",
+    "path": "src/agents/sandbox/session/runtime_helpers.py",
+    "status": "review",
+    "summary": "",
+    "title": "runtime_helpers.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8e9af46e41bf49026741",
+    "path": "src/agents/sandbox/session/sandbox_client.py",
+    "status": "review",
+    "summary": "",
+    "title": "sandbox_client.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c64e9ca709dcf581af8f",
+    "path": "src/agents/sandbox/session/sandbox_session.py",
+    "status": "review",
+    "summary": "",
+    "title": "sandbox_session.py"
+  },
+  {
+    "collection": null,
+    "id": "res-69b6a0deea3fa4b6c77a",
+    "path": "src/agents/sandbox/session/sandbox_session_state.py",
+    "status": "review",
+    "summary": "",
+    "title": "sandbox_session_state.py"
+  },
+  {
+    "collection": null,
+    "id": "res-89c23e62bf96833cc16b",
+    "path": "src/agents/sandbox/session/sinks.py",
+    "status": "review",
+    "summary": "",
+    "title": "sinks.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2d11327f58218c849448",
+    "path": "src/agents/sandbox/session/snapshot_lifecycle.py",
+    "status": "review",
+    "summary": "",
+    "title": "snapshot_lifecycle.py"
+  },
+  {
+    "collection": null,
+    "id": "res-08453a1fc57268058069",
+    "path": "src/agents/sandbox/session/tar_workspace.py",
+    "status": "review",
+    "summary": "",
+    "title": "tar_workspace.py"
+  },
+  {
+    "collection": null,
+    "id": "res-29e57bb67ae7a0c5b8d4",
+    "path": "src/agents/sandbox/session/utils.py",
+    "status": "review",
+    "summary": "",
+    "title": "utils.py"
+  },
+  {
+    "collection": null,
+    "id": "res-820fc124ee4078d1ffdd",
+    "path": "src/agents/sandbox/session/workspace_payloads.py",
+    "status": "review",
+    "summary": "",
+    "title": "workspace_payloads.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5dc5f4a121538405702b",
+    "path": "src/agents/sandbox/snapshot.py",
+    "status": "review",
+    "summary": "",
+    "title": "snapshot.py"
+  },
+  {
+    "collection": null,
+    "id": "res-91a4e5bb0c83205e676a",
+    "path": "src/agents/sandbox/snapshot_defaults.py",
+    "status": "review",
+    "summary": "",
+    "title": "snapshot_defaults.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cec188b285b3e2c6a747",
+    "path": "src/agents/sandbox/types.py",
+    "status": "review",
+    "summary": "",
+    "title": "types.py"
+  },
+  {
+    "collection": null,
+    "id": "res-be95ef4f5a7073b82f56",
+    "path": "src/agents/sandbox/util/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8a45309e22a1dcc7b0e1",
+    "path": "src/agents/sandbox/util/blocking_io.py",
+    "status": "extracted",
+    "summary": "Run unbounded blocking workspace I/O off the event loop without abandoning it. `asyncio.to_thread()` does not stop its worker when the awaiting task is cancelled, so a cancelled caller can return while the thread is still writing. Snapshot resume closes the archive stream and clears the workspace root as soon as its aw",
+    "title": "blocking_io.py"
+  },
+  {
+    "collection": null,
+    "id": "res-92cb4171427f2f3a95ae",
+    "path": "src/agents/sandbox/util/checksums.py",
+    "status": "review",
+    "summary": "",
+    "title": "checksums.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3ce34f1f96b129b26528",
+    "path": "src/agents/sandbox/util/deep_merge.py",
+    "status": "review",
+    "summary": "",
+    "title": "deep_merge.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b0b36ac3435c2020c195",
+    "path": "src/agents/sandbox/util/github.py",
+    "status": "review",
+    "summary": "",
+    "title": "github.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a450322caebd06eaab7d",
+    "path": "src/agents/sandbox/util/iterator_io.py",
+    "status": "review",
+    "summary": "",
+    "title": "iterator_io.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6878ad1c371c891bc47c",
+    "path": "src/agents/sandbox/util/parse_utils.py",
+    "status": "review",
+    "summary": "",
+    "title": "parse_utils.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d38c1bb339b00520c778",
+    "path": "src/agents/sandbox/util/retry.py",
+    "status": "review",
+    "summary": "",
+    "title": "retry.py"
+  },
+  {
+    "collection": null,
+    "id": "res-788db3abf30200166869",
+    "path": "src/agents/sandbox/util/tar_utils.py",
+    "status": "review",
+    "summary": "",
+    "title": "tar_utils.py"
+  },
+  {
+    "collection": null,
+    "id": "res-dd396db76c22f34eacc5",
+    "path": "src/agents/sandbox/util/token_truncation.py",
+    "status": "review",
+    "summary": "",
+    "title": "token_truncation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4e886e6b517e100d9fa7",
+    "path": "src/agents/sandbox/workspace_paths.py",
+    "status": "review",
+    "summary": "",
+    "title": "workspace_paths.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e5988cc6c04323c9d5ab",
+    "path": "src/agents/stream_events.py",
+    "status": "review",
+    "summary": "",
+    "title": "stream_events.py"
+  },
+  {
+    "collection": null,
+    "id": "res-71562e2c9abacd229cfc",
+    "path": "src/agents/strict_schema.py",
+    "status": "review",
+    "summary": "",
+    "title": "strict_schema.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9a2b628164c56ead6513",
+    "path": "src/agents/testing/__init__.py",
+    "status": "extracted",
+    "summary": "Deterministic test doubles for Agents SDK workflows.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-040415f51476e8327895",
+    "path": "src/agents/testing/model.py",
+    "status": "review",
+    "summary": "",
+    "title": "model.py"
+  },
+  {
+    "collection": null,
+    "id": "res-0698bc5474f284064028",
+    "path": "src/agents/testing/sandbox.py",
+    "status": "review",
+    "summary": "",
+    "title": "sandbox.py"
+  },
+  {
+    "collection": null,
+    "id": "res-aba0138fa4cf97145683",
+    "path": "src/agents/tool.py",
+    "status": "review",
+    "summary": "",
+    "title": "tool.py"
+  },
+  {
+    "collection": null,
+    "id": "res-45257051d84101a7b931",
+    "path": "src/agents/tool_context.py",
+    "status": "review",
+    "summary": "",
+    "title": "tool_context.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8978221edc82665dc066",
+    "path": "src/agents/tool_guardrails.py",
+    "status": "review",
+    "summary": "",
+    "title": "tool_guardrails.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8f2484e712dd6512e88f",
+    "path": "src/agents/tracing/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-db6e790b2974ca7e5ad8",
+    "path": "src/agents/tracing/config.py",
+    "status": "review",
+    "summary": "",
+    "title": "config.py"
+  },
+  {
+    "collection": null,
+    "id": "res-870d073d778340b4c422",
+    "path": "src/agents/tracing/context.py",
+    "status": "review",
+    "summary": "",
+    "title": "context.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2b02007fdfe058fa60b9",
+    "path": "src/agents/tracing/create.py",
+    "status": "review",
+    "summary": "",
+    "title": "create.py"
+  },
+  {
+    "collection": null,
+    "id": "res-395e071e6a8ff2227d08",
+    "path": "src/agents/tracing/logger.py",
+    "status": "review",
+    "summary": "",
+    "title": "logger.py"
+  },
+  {
+    "collection": null,
+    "id": "res-28dc697b5728e7f80dd0",
+    "path": "src/agents/tracing/model_tracing.py",
+    "status": "review",
+    "summary": "",
+    "title": "model_tracing.py"
+  },
+  {
+    "collection": null,
+    "id": "res-88dd9de5a85294ebb53e",
+    "path": "src/agents/tracing/processor_interface.py",
+    "status": "review",
+    "summary": "",
+    "title": "processor_interface.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1eea9761d5c56d17dab0",
+    "path": "src/agents/tracing/processors.py",
+    "status": "review",
+    "summary": "",
+    "title": "processors.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7862615c7f96353bd0dd",
+    "path": "src/agents/tracing/provider.py",
+    "status": "review",
+    "summary": "",
+    "title": "provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-91765c908ccddc03c17f",
+    "path": "src/agents/tracing/scope.py",
+    "status": "review",
+    "summary": "",
+    "title": "scope.py"
+  },
+  {
+    "collection": null,
+    "id": "res-04f768011a3e85edda3a",
+    "path": "src/agents/tracing/span_data.py",
+    "status": "review",
+    "summary": "",
+    "title": "span_data.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c2e20be71933e11c0a20",
+    "path": "src/agents/tracing/spans.py",
+    "status": "review",
+    "summary": "",
+    "title": "spans.py"
+  },
+  {
+    "collection": null,
+    "id": "res-41abdaad6c44f4111812",
+    "path": "src/agents/tracing/traces.py",
+    "status": "review",
+    "summary": "",
+    "title": "traces.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3dc6d94c7868e184919b",
+    "path": "src/agents/tracing/util.py",
+    "status": "review",
+    "summary": "",
+    "title": "util.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f634b65725e03ecf384c",
+    "path": "src/agents/usage.py",
+    "status": "review",
+    "summary": "",
+    "title": "usage.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c2960f14f0279571a9c8",
+    "path": "src/agents/util/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cc8ac8bcfa36ee28682c",
+    "path": "src/agents/util/_approvals.py",
+    "status": "review",
+    "summary": "",
+    "title": "_approvals.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7b20cf70855efd0241b9",
+    "path": "src/agents/util/_asyncio_tasks.py",
+    "status": "review",
+    "summary": "",
+    "title": "_asyncio_tasks.py"
+  },
+  {
+    "collection": null,
+    "id": "res-09eef9bc55c555408131",
+    "path": "src/agents/util/_callable.py",
+    "status": "review",
+    "summary": "",
+    "title": "_callable.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a3a1cd0804f96e75fbed",
+    "path": "src/agents/util/_coro.py",
+    "status": "review",
+    "summary": "",
+    "title": "_coro.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bd27acbe661ccaf73f8f",
+    "path": "src/agents/util/_custom_data.py",
+    "status": "review",
+    "summary": "",
+    "title": "_custom_data.py"
+  },
+  {
+    "collection": null,
+    "id": "res-80af0a8d3514464ba32c",
+    "path": "src/agents/util/_error_tracing.py",
+    "status": "review",
+    "summary": "",
+    "title": "_error_tracing.py"
+  },
+  {
+    "collection": null,
+    "id": "res-964d322222e1b1ba94dd",
+    "path": "src/agents/util/_json.py",
+    "status": "review",
+    "summary": "",
+    "title": "_json.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ef2deeed2f181b3be58d",
+    "path": "src/agents/util/_pretty_print.py",
+    "status": "review",
+    "summary": "",
+    "title": "_pretty_print.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7bb709729d89c81604ef",
+    "path": "src/agents/util/_tool_errors.py",
+    "status": "extracted",
+    "summary": "Helpers for rendering tool errors in trace-safe form.",
+    "title": "_tool_errors.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b9bbb82c195115269e61",
+    "path": "src/agents/util/_transforms.py",
+    "status": "review",
+    "summary": "",
+    "title": "_transforms.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b6961ab0777a8ab2bab6",
+    "path": "src/agents/util/_types.py",
+    "status": "review",
+    "summary": "",
+    "title": "_types.py"
+  },
+  {
+    "collection": null,
+    "id": "res-11d9aaca2354223d789c",
+    "path": "src/agents/version.py",
+    "status": "review",
+    "summary": "",
+    "title": "version.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f3f0b305174621d83663",
+    "path": "src/agents/voice/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c95bf8c0451073ff18f2",
+    "path": "src/agents/voice/events.py",
+    "status": "review",
+    "summary": "",
+    "title": "events.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9cb67a8dc8982cbe9e1a",
+    "path": "src/agents/voice/exceptions.py",
+    "status": "review",
+    "summary": "",
+    "title": "exceptions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e4e1ac2fd10c631198f1",
+    "path": "src/agents/voice/imports.py",
+    "status": "review",
+    "summary": "",
+    "title": "imports.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b9571e18537007db4ade",
+    "path": "src/agents/voice/input.py",
+    "status": "review",
+    "summary": "",
+    "title": "input.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d3fad099a14da3500ce3",
+    "path": "src/agents/voice/model.py",
+    "status": "review",
+    "summary": "",
+    "title": "model.py"
+  },
+  {
+    "collection": null,
+    "id": "res-eac17372cb7be22b3d00",
+    "path": "src/agents/voice/models/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e019f96a76701205d6bd",
+    "path": "src/agents/voice/models/openai_model_provider.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_model_provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-413887fa0a7e9edf200d",
+    "path": "src/agents/voice/models/openai_stt.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_stt.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b658f897fe82c949be72",
+    "path": "src/agents/voice/models/openai_tts.py",
+    "status": "review",
+    "summary": "",
+    "title": "openai_tts.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bd8da22a576976bfc271",
+    "path": "src/agents/voice/pipeline.py",
+    "status": "review",
+    "summary": "",
+    "title": "pipeline.py"
+  },
+  {
+    "collection": null,
+    "id": "res-69dadcf578874ed7cbe9",
+    "path": "src/agents/voice/pipeline_config.py",
+    "status": "review",
+    "summary": "",
+    "title": "pipeline_config.py"
+  },
+  {
+    "collection": null,
+    "id": "res-70107e0b237f08c99069",
+    "path": "src/agents/voice/result.py",
+    "status": "review",
+    "summary": "",
+    "title": "result.py"
+  },
+  {
+    "collection": null,
+    "id": "res-776e7462e3086966a3b9",
+    "path": "src/agents/voice/testing.py",
+    "status": "extracted",
+    "summary": "Deterministic speech and workflow components for Voice pipeline tests.",
+    "title": "testing.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ac2fd5c84ce57c45848c",
+    "path": "src/agents/voice/utils.py",
+    "status": "review",
+    "summary": "",
+    "title": "utils.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3fe706294d4c541cc54a",
+    "path": "src/agents/voice/workflow.py",
+    "status": "review",
+    "summary": "",
+    "title": "workflow.py"
+  }
+]

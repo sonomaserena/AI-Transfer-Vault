@@ -1,0 +1,50 @@
+[
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "extracted",
+    "summary": "Use this repository as a reference when building MCP apps and servers.",
+    "title": "Building with MCP Extensions"
+  },
+  {
+    "collection": null,
+    "id": "res-06572a96a58dc510037d",
+    "path": "CHANGELOG.md",
+    "status": "extracted",
+    "summary": "This update covers named context groups, mobile message drafts, and app mentions in the Work browser. It also clarifies numeric form answers and marks legacy aliases deprecated.",
+    "title": "Changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ed156e4bf5c7916806",
+    "path": "SECURITY.md",
+    "status": "extracted",
+    "summary": "For a more in-depth look at our security policy, please review OpenAI's [Coordinated Vulnerability Disclosure Policy](https://openai.com/security/disclosure/).",
+    "title": "Security Policy"
+  },
+  {
+    "collection": null,
+    "id": "res-2fa50811d36e1646c823",
+    "path": "docs/patterns.md",
+    "status": "extracted",
+    "summary": "These patterns complement [spec.md](spec.md) with optional guidance for building Extensions that provide a good user experience.",
+    "title": "Patterns"
+  },
+  {
+    "collection": null,
+    "id": "res-84dbb1073803b21c4bad",
+    "path": "docs/publishing.md",
+    "status": "extracted",
+    "summary": "Python (`openai-mcp-extensions`) and Node (`@openai/mcp-extensions`) have **independent versions and release PRs**. A Python change does not require a Node release, or vice versa. The Early-Access repository's `v0.1.0` GitHub release is historical and is not imported into the fresh destination; new tags are\u2026",
+    "title": "Releasing the Python and Node packages"
+  },
+  {
+    "collection": null,
+    "id": "res-d7d183da3129291ef121",
+    "path": "docs/spec.md",
+    "status": "extracted",
+    "summary": "This spec reflects each client\u2019s latest release. Deprecated APIs remain supported. New APIs may require an update.",
+    "title": "OpenAI MCP Extensions Specification"
+  }
+]

@@ -1,0 +1,1018 @@
+[
+  {
+    "collection": null,
+    "id": "res-29f1c97f6fbad0525d03",
+    "path": "plugins/boltz-api-cli/skills/boltz-check-status/SKILL.md",
+    "status": "review",
+    "summary": "Boltz job status and result recovery. Use when listing jobs, checking progress, resuming downloads, recovering results, or downloading an existing job ID. Not for starting new jobs.",
+    "title": "boltz-check-status"
+  },
+  {
+    "collection": null,
+    "id": "res-ce9f86dc9bfe085fe8de",
+    "path": "plugins/boltz-api-cli/skills/boltz-cli-setup/SKILL.md",
+    "status": "review",
+    "summary": "Boltz CLI setup and auth. Use when installing, updating, verifying, or authenticating `boltz-api`, or fixing missing CLI, PATH, sandbox, browser login, or auth errors.",
+    "title": "boltz-cli-setup"
+  },
+  {
+    "collection": null,
+    "id": "res-1b962d0fd470ba992159",
+    "path": "plugins/boltz-api-cli/skills/boltz-protein-design/SKILL.md",
+    "status": "review",
+    "summary": "Design new protein binders with Boltz. Use when generating protein, peptide, antibody, nanobody, or custom binder candidates for a target. Not for screening existing proteins or small molecules.",
+    "title": "boltz-protein-design"
+  },
+  {
+    "collection": null,
+    "id": "res-fcdc20802d05814425ff",
+    "path": "plugins/boltz-api-cli/skills/boltz-protein-screen/SKILL.md",
+    "status": "review",
+    "summary": "Screen existing protein binders with Boltz. Use when ranking a supplied protein, peptide, antibody, nanobody, or binder library against a target. Not for designing new proteins or screening small molecules.",
+    "title": "boltz-protein-screen"
+  },
+  {
+    "collection": null,
+    "id": "res-fe3e561fc7a3d7edd6e6",
+    "path": "plugins/boltz-api-cli/skills/boltz-small-molecule-adme/SKILL.md",
+    "status": "review",
+    "summary": "Predict Tier-1 ADME/ADMET for small molecules with Boltz from bare SMILES \u2014 no target, no docking. Use when the user wants solubility, permeability, or lipophilicity/logD for a molecule or list of molecules. Not for ranking molecules against a protein target (use boltz-small-molecule-screen, which already returns ADME free).",
+    "title": "boltz-small-molecule-adme"
+  },
+  {
+    "collection": null,
+    "id": "res-7076caa7b6710ba0574b",
+    "path": "plugins/boltz-api-cli/skills/boltz-small-molecule-design/SKILL.md",
+    "status": "review",
+    "summary": "Design new small-molecule binders with Boltz. Use when generating novel ligands or hits for a target without a fixed compound library. Not for screening existing molecules or one-off docking.",
+    "title": "boltz-small-molecule-design"
+  },
+  {
+    "collection": null,
+    "id": "res-3df25810717bd4ad0f78",
+    "path": "plugins/boltz-api-cli/skills/boltz-small-molecule-screen/SKILL.md",
+    "status": "review",
+    "summary": "Screen existing small-molecule libraries with Boltz. Use when docking, scoring, or ranking a supplied SMILES or compound library against a target; also returns free Tier-1 ADME/ADMET (solubility, permeability, lipophilicity/logD) per molecule. Not for de novo molecule design, one-off docking, or ADME on bare SMILES with no target (use boltz-small-molecule-adme).",
+    "title": "boltz-small-molecule-screen"
+  },
+  {
+    "collection": null,
+    "id": "res-292efb44a24e0fb57566",
+    "path": "plugins/boltz-api-cli/skills/boltz-structure-and-binding/SKILL.md",
+    "status": "review",
+    "summary": "Predict structures and binding for one defined complex with Boltz. Use when folding a protein, RNA, DNA, or ligand complex, docking one ligand, predicting an interface, or scoring binding. Not for screening libraries or design.",
+    "title": "boltz-structure-and-binding"
+  },
+  {
+    "collection": null,
+    "id": "res-90fd1ade4b72ff5410a0",
+    "path": "plugins/cloudflare/skills/agents-sdk/SKILL.md",
+    "status": "review",
+    "summary": "Build AI agents on Cloudflare Workers using the Agents SDK. Load when creating stateful agents, durable workflows, real-time WebSocket apps, scheduled tasks, MCP servers, or chat applications. Covers Agent class, state management, callable RPC, Workflows integration, and React hooks. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+    "title": "agents-sdk"
+  },
+  {
+    "collection": null,
+    "id": "res-0248bffbd997ae5f054e",
+    "path": "plugins/cloudflare/skills/cloudflare/SKILL.md",
+    "status": "review",
+    "summary": "Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), networking (Tunnel, Spectrum), security (WAF, DDoS), and infrastructure-as-code (Terraform, Pulumi). Use for any Cloudflare development task. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+    "title": "cloudflare"
+  },
+  {
+    "collection": null,
+    "id": "res-87cb6f90c71612ae0b28",
+    "path": "plugins/cloudflare/skills/wrangler/SKILL.md",
+    "status": "review",
+    "summary": "Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflows, Pipelines, and Secrets Store. Load before running wrangler commands to ensure correct syntax and best practices. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+    "title": "wrangler"
+  },
+  {
+    "collection": null,
+    "id": "res-b07b671e871f22416de4",
+    "path": "plugins/defense-factory/skills/assess-patch-risk/SKILL.md",
+    "status": "review",
+    "summary": "Assess an immutable patch artifact's program impact, regression risk, and auto-merge eligibility. Use for generated patch files, provider pull-request diffs, or commit ranges when reviewers need evidence about affected runtime paths, contracts, tests, and recoverability. This skill is read-only and does not generate, edit, apply, push, or merge the patch.",
+    "title": "assess-patch-risk"
+  },
+  {
+    "collection": null,
+    "id": "res-96924cac0050d44c3517",
+    "path": "plugins/defense-factory/skills/attack-path-analysis/SKILL.md",
+    "status": "review",
+    "summary": "Use when Codex is already in the attack-path-analysis phase of a security scan or the user explicitly asks to trace a security finding from source to sink and calibrate severity. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans.",
+    "title": "attack-path-analysis"
+  },
+  {
+    "collection": null,
+    "id": "res-7d494c832ef2bf90ed7f",
+    "path": "plugins/defense-factory/skills/check-skills/SKILL.md",
+    "status": "review",
+    "summary": "Review agent skills before installation or use. Use when a user or security team wants to check a skill file, bundle, or collection for unsafe instructions, scripts, permissions, or external dependencies.",
+    "title": "check-skills"
+  },
+  {
+    "collection": null,
+    "id": "res-a33dcd3108dbf9ea43b5",
+    "path": "plugins/defense-factory/skills/deep-security-scan/SKILL.md",
+    "status": "review",
+    "summary": "Run repeated Standard security scans of a repository or scoped path when the user requests a deep, exhaustive, or multi-pass audit. For changes to a PR, commit, branch or working tree, use security-diff-scan.",
+    "title": "deep-security-scan"
+  },
+  {
+    "collection": null,
+    "id": "res-537f0f2dadccf37f9ecb",
+    "path": "plugins/defense-factory/skills/define-security-policy/SKILL.md",
+    "status": "review",
+    "summary": "Define, review, or update SECURITY.md guidance for a repository or component. Use when the user wants to clarify what Daybreak should review, what is out of scope, which security properties must hold, or whether existing guidance still matches the code.",
+    "title": "define-security-policy"
+  },
+  {
+    "collection": null,
+    "id": "res-36b9a4d8507a8f2674f1",
+    "path": "plugins/defense-factory/skills/finding-discovery/SKILL.md",
+    "status": "review",
+    "summary": "Use when Codex is already in the finding-discovery phase of a security scan or the user explicitly asks to discover candidate security findings in a repository or code change. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans.",
+    "title": "finding-discovery"
+  },
+  {
+    "collection": null,
+    "id": "res-6e620fa0369fe240bf52",
+    "path": "plugins/defense-factory/skills/fix-finding/SKILL.md",
+    "status": "review",
+    "summary": "Use only when the user explicitly asks to fix and verify a validated or plausible security vulnerability. Do not use for ordinary bug fixes, correctness or design review findings, general validation, or full PR, commit, branch, patch, or repository scans.",
+    "title": "fix-finding"
+  },
+  {
+    "collection": null,
+    "id": "res-ba06c6dd3285a36d9d97",
+    "path": "plugins/defense-factory/skills/propose-security-hardening/SKILL.md",
+    "status": "review",
+    "summary": "Develop evidence-backed structural security hardening proposals from disclosures, findings, source code, or scan results. Use for systemic improvements, alternatives beyond individual patches, architectural tradeoffs, or implementation planning. Also use when a top-level scan requests final-report hardening guidance.",
+    "title": "propose-security-hardening"
+  },
+  {
+    "collection": null,
+    "id": "res-477d9e555a870a91fead",
+    "path": "plugins/defense-factory/skills/resolve-dependency-alert/SKILL.md",
+    "status": "review",
+    "summary": "Investigate a vulnerable dependency from a scanner alert, advisory, or SBOM match. Trace what pulls it in and determine whether it can be upgraded.",
+    "title": "resolve-dependency-alert"
+  },
+  {
+    "collection": null,
+    "id": "res-c9e4ecb981283fe4ab25",
+    "path": "plugins/defense-factory/skills/security-diff-scan/SKILL.md",
+    "status": "review",
+    "summary": "Review a pull request, commit, branch diff, or working-tree patch for security vulnerabilities.",
+    "title": "security-diff-scan"
+  },
+  {
+    "collection": null,
+    "id": "res-b91a42a6d6bf4b35ae67",
+    "path": "plugins/defense-factory/skills/security-scan/SKILL.md",
+    "status": "review",
+    "summary": "Find vulnerabilities in the current source of a whole repository or selected paths. This is the default single-pass audit. Use the diff skill for PR, commit, branch, or working-tree changes and the deep skill for an explicitly requested deep scan.",
+    "title": "security-scan"
+  },
+  {
+    "collection": null,
+    "id": "res-d927412af2738049f75f",
+    "path": "plugins/defense-factory/skills/threat-model-visualize/SKILL.md",
+    "status": "review",
+    "summary": "Turn an existing threat model into an interactive architecture and threat-path explorer. Resolve simple requests for a target's last scan; do not perform a new assessment.",
+    "title": "threat-model-visualize"
+  },
+  {
+    "collection": null,
+    "id": "res-a91cb7b8b0a6dda19877",
+    "path": "plugins/defense-factory/skills/threat-model/SKILL.md",
+    "status": "review",
+    "summary": "Use when Codex is already in the threat-modeling phase of a security scan, the user explicitly invokes $threat-model, or the user explicitly asks to create, update, or persist a repository threat model. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans.",
+    "title": "threat-model"
+  },
+  {
+    "collection": null,
+    "id": "res-921d0428ba6d9a8beacd",
+    "path": "plugins/defense-factory/skills/triage-finding/SKILL.md",
+    "status": "review",
+    "summary": "Triage supplied or imported security findings against a repository using its security policy and static code evidence. Accepts scanner reports, advisories, GitHub findings, and Jira or Linear tickets. Do not use for discovery, duplicate triage, runtime validation, or fixes.",
+    "title": "triage-finding"
+  },
+  {
+    "collection": null,
+    "id": "res-c630c1787486ae9c817b",
+    "path": "plugins/defense-factory/skills/validation/SKILL.md",
+    "status": "review",
+    "summary": "Use when Codex is already in the validation phase of a security scan or the user explicitly asks to determine whether one or more candidate security findings are valid. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans.",
+    "title": "validation"
+  },
+  {
+    "collection": null,
+    "id": "res-1b46b5e58ca2825f4bb8",
+    "path": "plugins/defense-factory/skills/verify-fix/SKILL.md",
+    "status": "review",
+    "summary": "Use only when the user explicitly requests verification that a security fix remediates a reported vulnerability. Do not invoke automatically while implementing fixes, reviewing ordinary code changes, or running tests. Do not use for non-security fixes, candidate finding validation, or full repository scans.",
+    "title": "verify-fix"
+  },
+  {
+    "collection": null,
+    "id": "res-58ffa058c6485e8ddd30",
+    "path": "plugins/defense-factory/skills/vulnerability-writeup/SKILL.md",
+    "status": "review",
+    "summary": "Turn vulnerability notes, disclosure reports, PoCs, source code, or scan findings into self-contained vulnerability reports with clearly supported claims. Use for one vulnerability or a disclosure campaign. A scan is optional.",
+    "title": "vulnerability-writeup"
+  },
+  {
+    "collection": null,
+    "id": "res-c9ed3cd9706d545ad1c4",
+    "path": "plugins/expo/skills/building-native-ui/SKILL.md",
+    "status": "review",
+    "summary": "Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs.",
+    "title": "building-native-ui"
+  },
+  {
+    "collection": null,
+    "id": "res-b2698fb2373dc547093b",
+    "path": "plugins/expo/skills/codex-expo-run-actions/SKILL.md",
+    "status": "review",
+    "summary": "Wire Expo projects into the Codex app with project-local run scripts and .codex/environments/environment.toml actions. Use when the user wants the Codex app Run button, build/run actions, action buttons, or a stable Expo start/run workflow from Codex.",
+    "title": "codex-expo-run-actions"
+  },
+  {
+    "collection": null,
+    "id": "res-a8ee39431dc4bf5e30f1",
+    "path": "plugins/expo/skills/expo-api-routes/SKILL.md",
+    "status": "review",
+    "summary": "Guidelines for creating API routes in Expo Router with EAS Hosting",
+    "title": "expo-api-routes"
+  },
+  {
+    "collection": null,
+    "id": "res-999128c41e7130bcc96f",
+    "path": "plugins/expo/skills/expo-cicd-workflows/SKILL.md",
+    "status": "review",
+    "summary": "Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.",
+    "title": "expo-cicd-workflows"
+  },
+  {
+    "collection": null,
+    "id": "res-638686a408f605d59191",
+    "path": "plugins/expo/skills/expo-deployment/SKILL.md",
+    "status": "review",
+    "summary": "Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes",
+    "title": "expo-deployment"
+  },
+  {
+    "collection": null,
+    "id": "res-eb7068cd076f759808ab",
+    "path": "plugins/expo/skills/expo-dev-client/SKILL.md",
+    "status": "review",
+    "summary": "Build and distribute Expo development clients locally or via TestFlight",
+    "title": "expo-dev-client"
+  },
+  {
+    "collection": null,
+    "id": "res-7ff7e4440444c51bd977",
+    "path": "plugins/expo/skills/expo-module/SKILL.md",
+    "status": "review",
+    "summary": "Guide for writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, config plugins, lifecycle hooks, autolinking, and type system. Use when building or modifying native modules for Expo.",
+    "title": "expo-module"
+  },
+  {
+    "collection": null,
+    "id": "res-65515520a74f097cc1f3",
+    "path": "plugins/expo/skills/expo-tailwind-setup/SKILL.md",
+    "status": "review",
+    "summary": "Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling",
+    "title": "expo-tailwind-setup"
+  },
+  {
+    "collection": null,
+    "id": "res-ee8fbe8dea6027434918",
+    "path": "plugins/expo/skills/expo-ui-jetpack-compose/SKILL.md",
+    "status": "review",
+    "summary": "`@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app.",
+    "title": "expo-ui-jetpack-compose"
+  },
+  {
+    "collection": null,
+    "id": "res-40273464fd25d05091e7",
+    "path": "plugins/expo/skills/expo-ui-swift-ui/SKILL.md",
+    "status": "review",
+    "summary": "`@expo/ui/swift-ui` package lets you use SwiftUI Views and modifiers in your app.",
+    "title": "expo-ui-swift-ui"
+  },
+  {
+    "collection": null,
+    "id": "res-587f37b2c01e347ebef7",
+    "path": "plugins/expo/skills/native-data-fetching/SKILL.md",
+    "status": "review",
+    "summary": "Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router data loaders (`useLoaderData`).",
+    "title": "native-data-fetching"
+  },
+  {
+    "collection": null,
+    "id": "res-2aabc82501b28e5d46cc",
+    "path": "plugins/expo/skills/upgrading-expo/SKILL.md",
+    "status": "review",
+    "summary": "Guidelines for upgrading Expo SDK versions and fixing dependency issues",
+    "title": "upgrading-expo"
+  },
+  {
+    "collection": null,
+    "id": "res-d260b28eeff1b36bb310",
+    "path": "plugins/expo/skills/use-dom/SKILL.md",
+    "status": "review",
+    "summary": "Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally.",
+    "title": "use-dom"
+  },
+  {
+    "collection": null,
+    "id": "res-02b672749c0a86f728d0",
+    "path": "plugins/mixpanel-headless/skills/dashboard-expert/SKILL.md",
+    "status": "review",
+    "summary": "Full CRUD and analysis for Mixpanel dashboards. Use when the user asks to build, create, analyze, read, understand, explain, modify, update, enhance, or manage dashboards, or asks about dashboard layout, text cards, or report arrangement. Covers dashboard analysis (read + understand existing), creation (new builds), modification (update existing), and explanation (data-driven annotation).",
+    "title": "dashboard-expert"
+  },
+  {
+    "collection": null,
+    "id": "res-cf18690c124c1d6c8c17",
+    "path": "plugins/mixpanel-headless/skills/mixpanel-auth/SKILL.md",
+    "status": "review",
+    "summary": "Manage Mixpanel Headless authentication: check session state, list/add/use accounts, run OAuth login, switch projects/workspaces, manage targets, and check bridge credentials.",
+    "title": "mixpanel-auth"
+  },
+  {
+    "collection": null,
+    "id": "res-b39ba4f96ccc7a3dfd92",
+    "path": "plugins/mixpanel-headless/skills/mixpanelyst/SKILL.md",
+    "status": "review",
+    "summary": "This skill should be used when the user asks about Mixpanel product analytics, event data, funnel analysis, retention curves, cohort analysis, segmentation queries, user behavior, conversion rates, churn, DAU/MAU, ARPU, revenue metrics, feature adoption, A/B test results, user paths, flow analysis, or any request to query, explore, visualize, or analyze Mixpanel data using Python. Also use when the user asks to read, write, or manage Mixpanel \"business context\" \u2014 the markdown documentation that grounds AI assistants in an organization's structure and goals.",
+    "title": "mixpanelyst"
+  },
+  {
+    "collection": null,
+    "id": "res-d49f33f054b5ff1ec4f2",
+    "path": "plugins/mixpanel-headless/skills/setup/SKILL.md",
+    "status": "review",
+    "summary": "This skill installs mixpanel_headless, pandas, numpy, matplotlib, seaborn, networkx, anytree, scipy (and pyarrow on Python 3.11+), then verifies Mixpanel credentials. It should be invoked when setting up a new environment for Mixpanel data analysis, when dependencies are missing, or when configuring service account or OAuth credentials for the first time.",
+    "title": "mixpanel-headless-setup"
+  },
+  {
+    "collection": null,
+    "id": "res-d7351b0c500be94e36be",
+    "path": "plugins/notion/skills/notion-knowledge-capture/SKILL.md",
+    "status": "review",
+    "summary": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
+    "title": "notion-knowledge-capture"
+  },
+  {
+    "collection": null,
+    "id": "res-209621af0bbb73bc3f2c",
+    "path": "plugins/notion/skills/notion-meeting-intelligence/SKILL.md",
+    "status": "review",
+    "summary": "Prepare meeting materials with Notion context and supplemental research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.",
+    "title": "notion-meeting-intelligence"
+  },
+  {
+    "collection": null,
+    "id": "res-984a5b64dd6e0fc44b2b",
+    "path": "plugins/notion/skills/notion-research-documentation/SKILL.md",
+    "status": "review",
+    "summary": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+    "title": "notion-research-documentation"
+  },
+  {
+    "collection": null,
+    "id": "res-c6f5b67671ad94176e53",
+    "path": "plugins/notion/skills/notion-spec-to-implementation/SKILL.md",
+    "status": "review",
+    "summary": "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.",
+    "title": "notion-spec-to-implementation"
+  },
+  {
+    "collection": null,
+    "id": "res-c916b2fa1609e78163af",
+    "path": "plugins/openai-developers/skills/build-chatgpt-app/SKILL.md",
+    "status": "review",
+    "summary": "Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use when Codex needs to design tools, register UI resources, wire the MCP Apps bridge or ChatGPT compatibility APIs, apply Apps SDK metadata or CSP or domain settings, or produce a docs-aligned project scaffold. Prefer a docs-first workflow by invoking the openai-docs skill or OpenAI developer docs MCP tools before generating code.",
+    "title": "build-chatgpt-app"
+  },
+  {
+    "collection": null,
+    "id": "res-d86883dd3d70fed5c811",
+    "path": "plugins/openai-developers/skills/chatgpt-app-submission/SKILL.md",
+    "status": "review",
+    "summary": "Inspect a ChatGPT Apps MCP server codebase and generate chatgpt-app-submission.json with app info suggestions, tool hint justifications, test cases, and negative test cases, then report review-check findings and outputSchema warnings for submission review.",
+    "title": "chatgpt-app-submission"
+  },
+  {
+    "collection": null,
+    "id": "res-10f46a7c2bbd48532599",
+    "path": "plugins/posthog/skills/posthog/SKILL.md",
+    "status": "review",
+    "summary": "Analyze product data and manage product tooling in PostHog. Use when the user wants product analytics or insights, HogQL/SQL queries, feature flags, experiments and A/B tests, error tracking, session replay, surveys, LLM analytics, dashboards, data warehouse, or PostHog documentation.",
+    "title": "posthog"
+  },
+  {
+    "collection": null,
+    "id": "res-760d2482a1caecda42f9",
+    "path": "plugins/sentry/skills/sentry/SKILL.md",
+    "status": "review",
+    "summary": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry API; perform read-only queries with the bundled script and require `SENTRY_AUTH_TOKEN`.",
+    "title": "sentry"
+  },
+  {
+    "collection": null,
+    "id": "res-a0ef9fb07db13adc2f2f",
+    "path": "plugins/supabase/skills/supabase-postgres-best-practices/SKILL.md",
+    "status": "review",
+    "summary": "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.",
+    "title": "supabase-postgres-best-practices"
+  },
+  {
+    "collection": null,
+    "id": "res-891f5898cdc573f56ed6",
+    "path": "plugins/supabase/skills/supabase/SKILL.md",
+    "status": "review",
+    "summary": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector).",
+    "title": "supabase"
+  },
+  {
+    "collection": null,
+    "id": "res-3f35d3be67f184a64f03",
+    "path": "plugins/superpowers/skills/brainstorming/SKILL.md",
+    "status": "review",
+    "summary": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+    "title": "brainstorming"
+  },
+  {
+    "collection": null,
+    "id": "res-07698def68aaeb935c3b",
+    "path": "plugins/superpowers/skills/dispatching-parallel-agents/SKILL.md",
+    "status": "review",
+    "summary": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+    "title": "dispatching-parallel-agents"
+  },
+  {
+    "collection": null,
+    "id": "res-207042ceab4c6ad7f7f7",
+    "path": "plugins/superpowers/skills/executing-plans/SKILL.md",
+    "status": "review",
+    "summary": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+    "title": "executing-plans"
+  },
+  {
+    "collection": null,
+    "id": "res-63d84d0700ed6f336c24",
+    "path": "plugins/superpowers/skills/finishing-a-development-branch/SKILL.md",
+    "status": "review",
+    "summary": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+    "title": "finishing-a-development-branch"
+  },
+  {
+    "collection": null,
+    "id": "res-a814e52f0504872d598b",
+    "path": "plugins/superpowers/skills/receiving-code-review/SKILL.md",
+    "status": "review",
+    "summary": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+    "title": "receiving-code-review"
+  },
+  {
+    "collection": null,
+    "id": "res-96cdde2d4e228c1d3031",
+    "path": "plugins/superpowers/skills/requesting-code-review/SKILL.md",
+    "status": "review",
+    "summary": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+    "title": "requesting-code-review"
+  },
+  {
+    "collection": null,
+    "id": "res-0ca6fce802682b46f6fa",
+    "path": "plugins/superpowers/skills/subagent-driven-development/SKILL.md",
+    "status": "review",
+    "summary": "Use when executing implementation plans with independent tasks in the current session",
+    "title": "subagent-driven-development"
+  },
+  {
+    "collection": null,
+    "id": "res-3cfa5246ff58fd6ac950",
+    "path": "plugins/superpowers/skills/systematic-debugging/SKILL.md",
+    "status": "review",
+    "summary": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+    "title": "systematic-debugging"
+  },
+  {
+    "collection": null,
+    "id": "res-7713eb7a996a6016aa61",
+    "path": "plugins/superpowers/skills/test-driven-development/SKILL.md",
+    "status": "review",
+    "summary": "Use when implementing any feature or bugfix, before writing implementation code",
+    "title": "test-driven-development"
+  },
+  {
+    "collection": null,
+    "id": "res-4ca0ed156fd25b4ee623",
+    "path": "plugins/superpowers/skills/using-git-worktrees/SKILL.md",
+    "status": "review",
+    "summary": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+    "title": "using-git-worktrees"
+  },
+  {
+    "collection": null,
+    "id": "res-981cb76042a8a5cc37c7",
+    "path": "plugins/superpowers/skills/using-superpowers/SKILL.md",
+    "status": "review",
+    "summary": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+    "title": "using-superpowers"
+  },
+  {
+    "collection": null,
+    "id": "res-ed6da230d526b3ac1138",
+    "path": "plugins/superpowers/skills/verification-before-completion/SKILL.md",
+    "status": "review",
+    "summary": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+    "title": "verification-before-completion"
+  },
+  {
+    "collection": null,
+    "id": "res-35c8968e042b43edee2b",
+    "path": "plugins/superpowers/skills/writing-plans/SKILL.md",
+    "status": "review",
+    "summary": "Use when you have a spec or requirements for a multi-step task, before touching code",
+    "title": "writing-plans"
+  },
+  {
+    "collection": null,
+    "id": "res-2996b0f238676575124b",
+    "path": "plugins/superpowers/skills/writing-skills/SKILL.md",
+    "status": "review",
+    "summary": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+    "title": "writing-skills"
+  },
+  {
+    "collection": null,
+    "id": "res-664ed2443aebbf1a9f99",
+    "path": "plugins/temporal/skills/temporal-cloud-setup/SKILL.md",
+    "status": "review",
+    "summary": "Set up Temporal Cloud and run a sample Workflow on it for the user, doing the work end to end. Use when the user wants to set up Temporal Cloud, get started on Temporal Cloud, install the unified Temporal CLI (prerelease cloud-cli), create a Cloud namespace or API key, clone a money-transfer sample app, write the client config TOML, or connect a local Worker to Temporal Cloud and run a sample Workflow. This is the Cloud setup path, not the local learning path (see temporal-getting-started). Covers Python, TypeScript, Go, Java, .NET, and Ruby SDKs.",
+    "title": "temporal-cloud-setup"
+  },
+  {
+    "collection": null,
+    "id": "res-6b0886331bd17ba31fed",
+    "path": "plugins/temporal/skills/temporal-developer/SKILL.md",
+    "status": "review",
+    "summary": "Develop, debug, and manage Temporal applications across Python, TypeScript, Go, Java, .NET, Ruby, and Rust. Use when the user is building workflows, activities, or workers with a Temporal SDK, debugging issues like non-determinism errors, stuck workflows, or activity retries, using Temporal CLI, Temporal Server, or Temporal Cloud, or working with durable execution concepts like signals, queries, heartbeats, versioning, continue-as-new, child workflows, or saga patterns. Also use when the user mentions \"run a Temporal workflow from the CLI\", \"start a dev server\", \"run temporal server start-dev\"",
+    "title": "temporal-developer"
+  },
+  {
+    "collection": null,
+    "id": "res-6500e44a9604562dd73d",
+    "path": "plugins/temporal/skills/temporal-ops/SKILL.md",
+    "status": "review",
+    "summary": "Administer and diagnose running Temporal Cloud or self-hosted Temporal Server environments via CLI (temporal, tcld) \u2014 not SDK code. Operations: namespace CRUD, Cloud capacity/APS, API-key rotation, mTLS cert rotation, workflow health, batch cancel/terminate/reset, export, search attributes, Ops API, billing, audit logs, Terraform, SAML/SCIM, migration. Diagnosis: bottom-up triage of stuck workflows, non-determinism, worker-health, task-queue problems, HA failover, payload size limits, performance bottlenecks, missed schedules. Do NOT trigger for generic TLS/gRPC errors unrelated to Temporal, w",
+    "title": "temporal-ops"
+  },
+  {
+    "collection": null,
+    "id": "res-3ca07fd1472266766712",
+    "path": "plugins/temporal/skills/temporal-serverless/SKILL.md",
+    "status": "review",
+    "summary": "Deploy and operate Temporal Workers on serverless compute (AWS Lambda) driven by the Worker Controller Instance (WCI). Use when the user mentions: \"serverless worker\", \"Temporal serverless\", \"Worker Controller Instance\", \"WCI\", \"deploy Temporal worker on Lambda\", \"Lambda packaging\", \"Lambda timeout\", \"WCI inspection\", \"CloudFormation Temporal\".",
+    "title": "temporal-serverless"
+  },
+  {
+    "collection": null,
+    "id": "res-161880756bc5d35ed69f",
+    "path": "plugins/test-android-apps/skills/android-emulator-qa/SKILL.md",
+    "status": "review",
+    "summary": "Use when validating Android feature flows in an emulator with adb-driven launch, input, UI-tree inspection, screenshots, and logcat capture.",
+    "title": "android-emulator-qa"
+  },
+  {
+    "collection": null,
+    "id": "res-4d8aaa231b3ad65e38c7",
+    "path": "plugins/zoom/skills/build-zoom-bot/SKILL.md",
+    "status": "review",
+    "summary": "Use when building bots.",
+    "title": "build-zoom-bot"
+  },
+  {
+    "collection": null,
+    "id": "res-ee19703db83ca8da36f0",
+    "path": "plugins/zoom/skills/build-zoom-meeting-app/SKILL.md",
+    "status": "review",
+    "summary": "Use when embedding meetings.",
+    "title": "build-zoom-meeting-app"
+  },
+  {
+    "collection": null,
+    "id": "res-22cd1580e6831fb0ae1c",
+    "path": "plugins/zoom/skills/choose-zoom-approach/SKILL.md",
+    "status": "review",
+    "summary": "Use when choosing architecture.",
+    "title": "choose-zoom-approach"
+  },
+  {
+    "collection": null,
+    "id": "res-869d4dd9a6e8fe0cf24e",
+    "path": "plugins/zoom/skills/cobrowse-sdk/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Cobrowse.",
+    "title": "zoom-cobrowse-sdk"
+  },
+  {
+    "collection": null,
+    "id": "res-1016a60681ec12eafbb2",
+    "path": "plugins/zoom/skills/contact-center/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Contact Center.",
+    "title": "build-zoom-contact-center-app"
+  },
+  {
+    "collection": null,
+    "id": "res-91a9b19bb06d6345f0f5",
+    "path": "plugins/zoom/skills/contact-center/android/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Contact Center SDK for Android. Use for native Android chat/video/ZVA/scheduled callback integrations, campaign mode, service lifecycle, and rejoin handling.",
+    "title": "zoom-contact-center-android"
+  },
+  {
+    "collection": null,
+    "id": "res-b190005f4def26a497f2",
+    "path": "plugins/zoom/skills/contact-center/ios/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Contact Center SDK for iOS. Use for native iOS chat/video/ZVA/scheduled callback integrations, app lifecycle bridging, rejoin flow, and callback handling.",
+    "title": "zoom-contact-center-ios"
+  },
+  {
+    "collection": null,
+    "id": "res-6b9e3482bd7fb3d7ef73",
+    "path": "plugins/zoom/skills/contact-center/web/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Contact Center SDK for Web. Use for web chat/video/campaign embeds, engagement event handling, app-context integrations, and Smart Embed postMessage workflows.",
+    "title": "zoom-contact-center-web"
+  },
+  {
+    "collection": null,
+    "id": "res-1c6ffe4c5109a45a221a",
+    "path": "plugins/zoom/skills/debug-zoom-integration/SKILL.md",
+    "status": "review",
+    "summary": "Use when isolating failures.",
+    "title": "debug-zoom-integration"
+  },
+  {
+    "collection": null,
+    "id": "res-7caac82f53f21ef34824",
+    "path": "plugins/zoom/skills/debug-zoom/SKILL.md",
+    "status": "review",
+    "summary": "Use when debugging issues.",
+    "title": "debug-zoom"
+  },
+  {
+    "collection": null,
+    "id": "res-5a7d30012a134ff5b716",
+    "path": "plugins/zoom/skills/general/SKILL.md",
+    "status": "review",
+    "summary": "Use when comparing products.",
+    "title": "zoom-general"
+  },
+  {
+    "collection": null,
+    "id": "res-8f1ba69522ecbc0f9d28",
+    "path": "plugins/zoom/skills/meeting-sdk/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Meeting SDK.",
+    "title": "build-zoom-meeting-sdk-app"
+  },
+  {
+    "collection": null,
+    "id": "res-2835d5a7b3fd73e14bf9",
+    "path": "plugins/zoom/skills/meeting-sdk/android/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for Android native apps. Use when embedding Zoom meetings in Android with default/custom UI, PKCE + SDK auth, join/start flows, and Meeting SDK API integration.",
+    "title": "zoom-meeting-sdk-android"
+  },
+  {
+    "collection": null,
+    "id": "res-49f2a2c9b0eaf63ab975",
+    "path": "plugins/zoom/skills/meeting-sdk/electron/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for Electron desktop applications. Use when embedding Zoom meetings in an Electron app with the Node addon wrapper, JWT auth, join/start flows, settings controllers, and raw data integration.",
+    "title": "zoom-meeting-sdk-electron"
+  },
+  {
+    "collection": null,
+    "id": "res-c6fd61a704d24644c536",
+    "path": "plugins/zoom/skills/meeting-sdk/ios/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for iOS native apps. Use when embedding Zoom meetings in iOS with default/custom UI, PKCE + SDK auth, host start with ZAK, and mobile lifecycle handling.",
+    "title": "zoom-meeting-sdk-ios"
+  },
+  {
+    "collection": null,
+    "id": "res-4e5460a5186aedff57d6",
+    "path": "plugins/zoom/skills/meeting-sdk/linux/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for Linux - C++ headless meeting bots with raw audio/video access, transcription, recording, and AI integration for server-side automation",
+    "title": "zoom-meeting-sdk-linux"
+  },
+  {
+    "collection": null,
+    "id": "res-8a8f7a8e7061132c8152",
+    "path": "plugins/zoom/skills/meeting-sdk/macos/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for macOS native apps. Use when embedding Zoom meetings in macOS with default/custom UI, PKCE + SDK auth, host start/join flows, and desktop meeting feature controllers.",
+    "title": "zoom-meeting-sdk-macos"
+  },
+  {
+    "collection": null,
+    "id": "res-e1f29650430a0b83e560",
+    "path": "plugins/zoom/skills/meeting-sdk/react-native/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for React Native. Use when embedding Zoom meetings in React Native iOS/Android apps with @zoom/meetingsdk-react-native, JWT auth, join/start flows, platform setup, and native bridge troubleshooting.",
+    "title": "zoom-meeting-sdk-react-native"
+  },
+  {
+    "collection": null,
+    "id": "res-f54b0c6fa9f32cdaaa87",
+    "path": "plugins/zoom/skills/meeting-sdk/unreal/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for Unreal Engine wrapper integrations. Use when building Unreal projects that embed Zoom meetings with C++ and Blueprint wrappers, including wrapper-to-SDK mapping concerns.",
+    "title": "zoom-meeting-sdk-unreal"
+  },
+  {
+    "collection": null,
+    "id": "res-e24709a835fa0fd64f42",
+    "path": "plugins/zoom/skills/meeting-sdk/web/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for Web - Embed Zoom meeting capabilities into web applications. Two integration options: Client View (full-page, familiar Zoom UI) and Component View (embeddable, Promise-based API). Includes SharedArrayBuffer setup for HD video, gallery view, and virtual backgrounds.",
+    "title": "zoom-meeting-sdk-web"
+  },
+  {
+    "collection": null,
+    "id": "res-d261111305a459c6ffb6",
+    "path": "plugins/zoom/skills/meeting-sdk/web/client-view/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK Web - Client View. Full-page Zoom meeting experience with the familiar Zoom interface. Uses ZoomMtg global singleton with callback-based API. Ideal for quick integration with minimal customization. Provides the same UI as Zoom Web Client.",
+    "title": "zoom-meeting-sdk-web-client-view"
+  },
+  {
+    "collection": null,
+    "id": "res-ea448c77b9306d2a1b0e",
+    "path": "plugins/zoom/skills/meeting-sdk/web/component-view/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK Web - Component View. Embeddable Zoom meeting components with Promise-based API for flexible integration. Ideal for React/Vue/Angular apps and custom layouts. Uses ZoomMtgEmbedded with async/await patterns and embeddable UI containers.",
+    "title": "zoom-meeting-sdk-web-component-view"
+  },
+  {
+    "collection": null,
+    "id": "res-6fc4587c94e8568e0233",
+    "path": "plugins/zoom/skills/meeting-sdk/windows/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Meeting SDK for Windows - Native C++ SDK for embedding Zoom meetings into Windows desktop applications. Supports custom UI architecture with raw video/audio data, headless bots, and deep integration with meeting features. Includes SDK architecture patterns and Windows message loop handling.",
+    "title": "zoom-meeting-sdk-windows"
+  },
+  {
+    "collection": null,
+    "id": "res-accdd7a3050945792c0b",
+    "path": "plugins/zoom/skills/oauth/SKILL.md",
+    "status": "review",
+    "summary": "Use when implementing OAuth.",
+    "title": "zoom-oauth"
+  },
+  {
+    "collection": null,
+    "id": "res-d67d1912bf66f58f278e",
+    "path": "plugins/zoom/skills/phone/SKILL.md",
+    "status": "review",
+    "summary": "Use when building Phone.",
+    "title": "build-zoom-phone-integration"
+  },
+  {
+    "collection": null,
+    "id": "res-7a3e15e1557cc53e6c68",
+    "path": "plugins/zoom/skills/plan-zoom-integration/SKILL.md",
+    "status": "review",
+    "summary": "Use when planning Zoom integrations.",
+    "title": "plan-zoom-integration"
+  },
+  {
+    "collection": null,
+    "id": "res-4f86e1af85fe43352a0a",
+    "path": "plugins/zoom/skills/plan-zoom-product/SKILL.md",
+    "status": "review",
+    "summary": "Use when choosing products.",
+    "title": "plan-zoom-product"
+  },
+  {
+    "collection": null,
+    "id": "res-c5b6a1a7dc4f73d485fd",
+    "path": "plugins/zoom/skills/probe-sdk/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Probe SDK.",
+    "title": "probe-sdk"
+  },
+  {
+    "collection": null,
+    "id": "res-4ca116f5962b57b5fba2",
+    "path": "plugins/zoom/skills/rest-api/SKILL.md",
+    "status": "review",
+    "summary": "Use when calling REST APIs.",
+    "title": "build-zoom-rest-api-app"
+  },
+  {
+    "collection": null,
+    "id": "res-cc5d35f927c5a342e563",
+    "path": "plugins/zoom/skills/rivet-sdk/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Rivet SDK.",
+    "title": "rivet-sdk"
+  },
+  {
+    "collection": null,
+    "id": "res-a82178b6cd55099f0761",
+    "path": "plugins/zoom/skills/rtms/SKILL.md",
+    "status": "review",
+    "summary": "Use when using RTMS.",
+    "title": "zoom-rtms"
+  },
+  {
+    "collection": null,
+    "id": "res-c4936ca5aeb950fb086a",
+    "path": "plugins/zoom/skills/scribe/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Scribe.",
+    "title": "scribe"
+  },
+  {
+    "collection": null,
+    "id": "res-45b0dd179c6f6b9640f6",
+    "path": "plugins/zoom/skills/setup-zoom-oauth/SKILL.md",
+    "status": "review",
+    "summary": "Use when setting up OAuth.",
+    "title": "setup-zoom-oauth"
+  },
+  {
+    "collection": null,
+    "id": "res-5aea36e076573acadb90",
+    "path": "plugins/zoom/skills/start/SKILL.md",
+    "status": "review",
+    "summary": "Use when starting Zoom work.",
+    "title": "start"
+  },
+  {
+    "collection": null,
+    "id": "res-8809c34c0952085c2cd2",
+    "path": "plugins/zoom/skills/team-chat/SKILL.md",
+    "status": "review",
+    "summary": "Use when building Team Chat.",
+    "title": "build-zoom-team-chat-app"
+  },
+  {
+    "collection": null,
+    "id": "res-f25d02097335da415766",
+    "path": "plugins/zoom/skills/ui-toolkit/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Zoom UI Toolkit.",
+    "title": "ui-toolkit"
+  },
+  {
+    "collection": null,
+    "id": "res-a8d7c72160f1b6bb641b",
+    "path": "plugins/zoom/skills/video-sdk/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Video SDK.",
+    "title": "build-zoom-video-sdk-app"
+  },
+  {
+    "collection": null,
+    "id": "res-745ea66bb901fcd24015",
+    "path": "plugins/zoom/skills/video-sdk/android/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for Android native apps. Use when building custom Android video experiences with full UI control, session tokens, raw media options, and event-driven participant state.",
+    "title": "zoom-video-sdk-android"
+  },
+  {
+    "collection": null,
+    "id": "res-8276ac8273f0e612bde4",
+    "path": "plugins/zoom/skills/video-sdk/flutter/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for Flutter. Use when building custom video session apps in Flutter with flutter_zoom_videosdk, event-driven architecture, session lifecycle handling, and mobile platform integration patterns.",
+    "title": "zoom-video-sdk-flutter"
+  },
+  {
+    "collection": null,
+    "id": "res-3f9bd7798b69f65d29f7",
+    "path": "plugins/zoom/skills/video-sdk/ios/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for iOS native apps. Use when building custom iOS video sessions with full UI control, token-based session auth, and event-driven media/participant flows.",
+    "title": "zoom-video-sdk-ios"
+  },
+  {
+    "collection": null,
+    "id": "res-6935079d9597ad0a685d",
+    "path": "plugins/zoom/skills/video-sdk/linux/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for Linux - C++ headless bots, raw audio/video capture/injection, Qt/GTK integration, Docker support",
+    "title": "zoom-video-sdk-linux"
+  },
+  {
+    "collection": null,
+    "id": "res-b8ca3298b4ca22a79a46",
+    "path": "plugins/zoom/skills/video-sdk/macos/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for macOS native desktop apps. Use when building custom macOS video sessions with native UI control, tokenized join, and desktop-oriented media/device workflows.",
+    "title": "zoom-video-sdk-macos"
+  },
+  {
+    "collection": null,
+    "id": "res-5cf20007a2cabd9fb690",
+    "path": "plugins/zoom/skills/video-sdk/react-native/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for React Native. Use when building custom mobile video session experiences with @zoom/react-native-videosdk, event listeners, helper-based APIs, and backend JWT token flows.",
+    "title": "zoom-video-sdk-react-native"
+  },
+  {
+    "collection": null,
+    "id": "res-03d51e2bd95fb0838b27",
+    "path": "plugins/zoom/skills/video-sdk/unity/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for Unity wrapper integrations. Use when building custom Unity-based video session experiences and mapping Unity scene/UI state to Video SDK events.",
+    "title": "zoom-video-sdk-unity"
+  },
+  {
+    "collection": null,
+    "id": "res-3ebc700bb1ac046b07fc",
+    "path": "plugins/zoom/skills/video-sdk/web/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for Web - JavaScript/TypeScript integration for browser-based video sessions, real-time communication, screen sharing, recording, and live transcription",
+    "title": "zoom-video-sdk-web"
+  },
+  {
+    "collection": null,
+    "id": "res-443672fde730eae58a6f",
+    "path": "plugins/zoom/skills/video-sdk/windows/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Video SDK for Windows - C++ integration for video sessions, raw audio/video capture, screen sharing, recording, and real-time communication",
+    "title": "zoom-video-sdk-windows"
+  },
+  {
+    "collection": null,
+    "id": "res-8b43c28f3361ac97bc9f",
+    "path": "plugins/zoom/skills/virtual-agent/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Virtual Agent.",
+    "title": "build-zoom-virtual-agent"
+  },
+  {
+    "collection": null,
+    "id": "res-6594036fa2c05f341fc9",
+    "path": "plugins/zoom/skills/virtual-agent/android/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Virtual Agent Android integration via WebView. Use for Java/Kotlin bridge callbacks, native URL handling, support_handoff relay, and lifecycle-safe embedding.",
+    "title": "zoom-virtual-agent-android"
+  },
+  {
+    "collection": null,
+    "id": "res-78c8df7a4ca9829dbbee",
+    "path": "plugins/zoom/skills/virtual-agent/ios/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Virtual Agent iOS integration via WKWebView. Use for Swift/Objective-C script injection, message handlers, support_handoff relay, and URL routing policies.",
+    "title": "zoom-virtual-agent-ios"
+  },
+  {
+    "collection": null,
+    "id": "res-2000aa385009f04261bb",
+    "path": "plugins/zoom/skills/virtual-agent/web/SKILL.md",
+    "status": "review",
+    "summary": "Zoom Virtual Agent SDK for web embeds. Use for campaign or entry ID chat launch, event-driven controls, user context updates, and CSP-safe deployment.",
+    "title": "zoom-virtual-agent-web"
+  },
+  {
+    "collection": null,
+    "id": "res-befcd5eb6fce28975e44",
+    "path": "plugins/zoom/skills/webhooks/SKILL.md",
+    "status": "review",
+    "summary": "Use when building Zoom webhooks.",
+    "title": "setup-zoom-webhooks"
+  },
+  {
+    "collection": null,
+    "id": "res-8bec0b4f225e562a3b2c",
+    "path": "plugins/zoom/skills/websockets/SKILL.md",
+    "status": "review",
+    "summary": "Use when building Zoom WebSockets.",
+    "title": "setup-zoom-websockets"
+  },
+  {
+    "collection": null,
+    "id": "res-addd017e663c3107d764",
+    "path": "plugins/zoom/skills/zoom-apps-sdk/SKILL.md",
+    "status": "review",
+    "summary": "Use when using Apps SDK.",
+    "title": "zoom-apps-sdk"
+  }
+]

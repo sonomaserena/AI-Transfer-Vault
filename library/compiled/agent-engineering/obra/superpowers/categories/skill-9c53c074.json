@@ -1,0 +1,122 @@
+[
+  {
+    "collection": null,
+    "id": "res-f34d5e8a4002e6eb04c4",
+    "path": "skills/brainstorming/SKILL.md",
+    "status": "review",
+    "summary": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+    "title": "brainstorming"
+  },
+  {
+    "collection": null,
+    "id": "res-ce95183de67cfa87c000",
+    "path": "skills/diagnosing-superpowers/SKILL.md",
+    "status": "review",
+    "summary": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" \u2014 or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
+    "title": "diagnosing-superpowers"
+  },
+  {
+    "collection": null,
+    "id": "res-377428b2bce1160ca20a",
+    "path": "skills/dispatching-parallel-agents/SKILL.md",
+    "status": "review",
+    "summary": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+    "title": "dispatching-parallel-agents"
+  },
+  {
+    "collection": null,
+    "id": "res-b8d9c34f8645cf6de112",
+    "path": "skills/executing-plans/SKILL.md",
+    "status": "review",
+    "summary": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no subagent tool is available",
+    "title": "executing-plans"
+  },
+  {
+    "collection": null,
+    "id": "res-1d5bca93234c8cdf77da",
+    "path": "skills/finishing-a-development-branch/SKILL.md",
+    "status": "review",
+    "summary": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+    "title": "finishing-a-development-branch"
+  },
+  {
+    "collection": null,
+    "id": "res-2aca98d4649ef0d36ac9",
+    "path": "skills/receiving-code-review/SKILL.md",
+    "status": "review",
+    "summary": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+    "title": "receiving-code-review"
+  },
+  {
+    "collection": null,
+    "id": "res-8ae9d31de222b5e17884",
+    "path": "skills/requesting-code-review/SKILL.md",
+    "status": "review",
+    "summary": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+    "title": "requesting-code-review"
+  },
+  {
+    "collection": null,
+    "id": "res-14acf0c010f3ff0e8f91",
+    "path": "skills/subagent-driven-development/SKILL.md",
+    "status": "review",
+    "summary": "Use when executing implementation plans with independent tasks in the current session",
+    "title": "subagent-driven-development"
+  },
+  {
+    "collection": null,
+    "id": "res-06c6e6199ffa785294eb",
+    "path": "skills/systematic-debugging/SKILL.md",
+    "status": "review",
+    "summary": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+    "title": "systematic-debugging"
+  },
+  {
+    "collection": null,
+    "id": "res-fb55e3f155e69efd3e8c",
+    "path": "skills/test-driven-development/SKILL.md",
+    "status": "review",
+    "summary": "Use when implementing any feature or bugfix, before writing implementation code",
+    "title": "test-driven-development"
+  },
+  {
+    "collection": null,
+    "id": "res-6a548593f540fb0507ca",
+    "path": "skills/using-git-worktrees/SKILL.md",
+    "status": "review",
+    "summary": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+    "title": "using-git-worktrees"
+  },
+  {
+    "collection": null,
+    "id": "res-c5764e770ca4b72387f9",
+    "path": "skills/using-superpowers/SKILL.md",
+    "status": "review",
+    "summary": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+    "title": "using-superpowers"
+  },
+  {
+    "collection": null,
+    "id": "res-f4b93d59c78dc0c46806",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "status": "review",
+    "summary": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+    "title": "verification-before-completion"
+  },
+  {
+    "collection": null,
+    "id": "res-9a9e1909f1720e898269",
+    "path": "skills/writing-plans/SKILL.md",
+    "status": "review",
+    "summary": "Use when you have a spec or requirements for a multi-step task, before touching code",
+    "title": "writing-plans"
+  },
+  {
+    "collection": null,
+    "id": "res-fa07ad99a460530ec2fc",
+    "path": "skills/writing-skills/SKILL.md",
+    "status": "review",
+    "summary": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+    "title": "writing-skills"
+  }
+]

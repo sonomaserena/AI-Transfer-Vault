@@ -1,0 +1,37 @@
+{
+  "skills/LICENSE": [
+    "skills/agents-md-checker/LICENSE.txt",
+    "skills/claim-check/LICENSE.txt",
+    "skills/guardrail-tester/LICENSE.txt",
+    "skills/harness-test-drive/LICENSE.txt",
+    "skills/regression-finder/LICENSE.txt",
+    "skills/rules-to-guards/LICENSE.txt",
+    "skills/runaway-guard/LICENSE.txt",
+    "skills/sandbox-check/LICENSE.txt",
+    "skills/session-waste-report/LICENSE.txt",
+    "skills/tool-design-checker/LICENSE.txt"
+  ],
+  "skills/agents-md-checker/scripts/safe.py": [
+    "skills/claim-check/scripts/safe.py",
+    "skills/guardrail-tester/scripts/safe.py",
+    "skills/harness-test-drive/scripts/safe.py",
+    "skills/regression-finder/scripts/safe.py",
+    "skills/rules-to-guards/scripts/safe.py",
+    "skills/runaway-guard/scripts/safe.py",
+    "skills/sandbox-check/scripts/safe.py",
+    "skills/session-waste-report/scripts/safe.py",
+    "skills/tool-design-checker/scripts/safe.py"
+  ],
+  "skills/claim-check/scripts/transcripts.py": [
+    "skills/guardrail-tester/scripts/transcripts.py",
+    "skills/regression-finder/scripts/transcripts.py",
+    "skills/rules-to-guards/scripts/transcripts.py",
+    "skills/runaway-guard/scripts/transcripts.py",
+    "skills/session-waste-report/scripts/transcripts.py"
+  ],
+  "skills/harness-test-drive/scripts/pricing.py": [
+    "skills/regression-finder/scripts/pricing.py",
+    "skills/runaway-guard/scripts/pricing.py",
+    "skills/session-waste-report/scripts/pricing.py"
+  ]
+}

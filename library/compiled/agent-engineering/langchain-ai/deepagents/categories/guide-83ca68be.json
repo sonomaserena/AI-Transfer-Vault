@@ -1,0 +1,146 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "LangChain's batteries-included agent harness on LangGraph: create_deep_agent supplies planning, sub-agents with isolated context, a pluggable filesystem, shell access, context summarization, persistent memory, human approval of tool calls, skills and MCP tools for any tool-calling model.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-8a57d50133688717a69c",
+    "path": ".github/release-please/README.md",
+    "status": "extracted",
+    "summary": "pnpm keeps one patch file per package version, so every change lives in `patches/release-please@<version>.patch`.",
+    "title": "release-please runner"
+  },
+  {
+    "collection": null,
+    "id": "res-34194a117b05d75d22ca",
+    "path": "libs/README.md",
+    "status": "described",
+    "summary": "Index of the independently versioned packages in the libs monorepo, starting with deepagents-code, the ready-made terminal coding agent.",
+    "title": "Deep Agents Monorepo"
+  },
+  {
+    "collection": null,
+    "id": "res-abd0c252be268b75219b",
+    "path": "libs/acp/README.md",
+    "status": "extracted",
+    "summary": "This directory contains an [Agent Client Protocol (ACP)](https://agentclientprotocol.com/overview/introduction) connector that allows you to run a Python [Deep Agent](https://docs.langchain.com/oss/python/deepagents/overview) within a text editor that supports ACP such as [Zed](https://zed.dev/).",
+    "title": "Deep Agents ACP integration"
+  },
+  {
+    "collection": null,
+    "id": "res-8ba4ed3d7454642c635f",
+    "path": "libs/code/README.md",
+    "status": "extracted",
+    "summary": "The fastest way to start using Deep Agents. `deepagents-code` is a pre-built coding agent in your terminal \u2014 similar to Claude Code or Cursor \u2014 powered by any LLM that supports tool calling. One install command and you're up and running, no code required.",
+    "title": "\ud83e\udde0\ud83e\udd16 Deep Agents Code"
+  },
+  {
+    "collection": null,
+    "id": "res-428799632d48a7ddfc59",
+    "path": "libs/deepagents/README.md",
+    "status": "extracted",
+    "summary": "Looking for the JS/TS version? Check out [Deep Agents.js](https://github.com/langchain-ai/deepagentsjs).",
+    "title": "\ud83e\udde0\ud83e\udd16 Deep Agents"
+  },
+  {
+    "collection": null,
+    "id": "res-ecbf82afe63f4a685060",
+    "path": "libs/evals/README.md",
+    "status": "extracted",
+    "summary": "End-to-end behavioral evaluation suite for the Deep Agents SDK. Each eval runs an agent against a real LLM, captures the full trajectory (tool calls, file mutations, final response), and scores it on correctness and efficiency.",
+    "title": "Deep Agents Evals"
+  },
+  {
+    "collection": null,
+    "id": "res-56a4861fe9eae6da33d5",
+    "path": "libs/evals/datasets/context-retrieval-evals/README.md",
+    "status": "extracted",
+    "summary": "A Harbor dataset of 30 context-retrieval tasks for Deep Agents: extract and reason over information spread across a multi-file corpus. Every task ships the **whole** corpus (10 files) so the agent cannot infer which files matter; it must retrieve, join, and aggregate to answer.",
+    "title": "context-retrieval-evals"
+  },
+  {
+    "collection": null,
+    "id": "res-9f936983dc2f2939808b",
+    "path": "libs/evals/datasets/drbench-evals/README.md",
+    "status": "extracted",
+    "summary": "100 Harbor tasks generated from ServiceNow's [DRBench](https://github.com/ServiceNow/drbench) ([paper](https://arxiv.org/abs/2510.00172)), the enterprise deep-research benchmark.",
+    "title": "Enterprise deep-research evals (DRBench, app mode)"
+  },
+  {
+    "collection": null,
+    "id": "res-d7a22444819e447a91ca",
+    "path": "libs/evals/deepagents_clbench/README.md",
+    "status": "extracted",
+    "summary": "Canonical source for the **`deepagents`** system in [continual-learning-bench](https://github.com/pgasawa/continual-learning-bench) (clbench) \u2014 a Deep Agent evaluated as a `ContinualLearningSystem`.",
+    "title": "deepagents_clbench"
+  },
+  {
+    "collection": null,
+    "id": "res-0e12d24b35f2a6a18d3f",
+    "path": "libs/evals/harbor_adapters/contextbench/vendor/README.md",
+    "status": "extracted",
+    "summary": "This directory vendors the Context-Bench filesystem-cloud corpus from Letta's [`letta-evals`](https://github.com/letta-ai/letta-evals) repository at its `main` branch:",
+    "title": "Context-Bench source data"
+  },
+  {
+    "collection": null,
+    "id": "res-3a876b390afd3ee31314",
+    "path": "libs/evals/harbor_adapters/drbench/vendor/README.md",
+    "status": "extracted",
+    "summary": "Pins for ServiceNow's [DRBench](https://github.com/ServiceNow/drbench) enterprise deep-research benchmark, at commit `0d699ecf6aa96b1de378595b432e9b16a82f0ed9`.",
+    "title": "DRBench source data"
+  },
+  {
+    "collection": null,
+    "id": "res-1c73b28b729da5b17ae9",
+    "path": "libs/partners/daytona/README.md",
+    "status": "extracted",
+    "summary": "Looking for the JS/TS version? Check out [LangChain.js](https://github.com/langchain-ai/langchainjs).",
+    "title": "langchain-daytona"
+  },
+  {
+    "collection": null,
+    "id": "res-804c4448aecf5ddb8e96",
+    "path": "libs/partners/modal/README.md",
+    "status": "extracted",
+    "summary": "Looking for the JS/TS version? Check out [LangChain.js](https://github.com/langchain-ai/langchainjs).",
+    "title": "langchain-modal"
+  },
+  {
+    "collection": null,
+    "id": "res-cc699cdabd619832b174",
+    "path": "libs/partners/quickjs/README.md",
+    "status": "extracted",
+    "summary": "A [`deepagents`](../../deepagents) middleware that gives an agent a persistent, sandboxed **JavaScript REPL** tool, backed by `quickjs-rs` (QuickJS embedded via PyO3 + rquickjs).",
+    "title": "langchain-quickjs"
+  },
+  {
+    "collection": null,
+    "id": "res-986daaad2b483a800490",
+    "path": "libs/partners/runloop/README.md",
+    "status": "extracted",
+    "summary": "Looking for the JS/TS version? Check out [LangChain.js](https://github.com/langchain-ai/langchainjs).",
+    "title": "langchain-runloop"
+  },
+  {
+    "collection": null,
+    "id": "res-6e4355e31e284c894c23",
+    "path": "libs/partners/vercel/README.md",
+    "status": "extracted",
+    "summary": "Looking for the JS/TS version? Check out [LangChain.js](https://github.com/langchain-ai/langchainjs).",
+    "title": "langchain-vercel-sandbox"
+  },
+  {
+    "collection": null,
+    "id": "res-c1580663f09acd08f70e",
+    "path": "libs/talon/README.md",
+    "status": "extracted",
+    "summary": "Deep Agents Talon is the local runtime host for long-running Deep Agents. It owns the process lifecycle for channel adapters, cron schedulers, and the agent runtime in a single event loop.",
+    "title": "Deep Agents Talon"
+  }
+]

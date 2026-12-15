@@ -1,0 +1,658 @@
+[
+  {
+    "collection": null,
+    "id": "res-18813c86948efc57e661",
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "status": "review",
+    "summary": "",
+    "title": "PULL_REQUEST_TEMPLATE.md"
+  },
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "extracted",
+    "summary": "These conventions apply throughout this repository and reflect the maintainer's preferred organization. Follow the existing Grafana, ReviewOps and React Native to SwiftUI plugins when adding or changing a plugin.",
+    "title": "Plugin organization and test suites"
+  },
+  {
+    "collection": null,
+    "id": "res-4b209274264a92e4c381",
+    "path": "CLA.md",
+    "status": "extracted",
+    "summary": "You accept and agree to the following terms and conditions for Your present and future Contributions submitted to OpenAI, Inc. (\"OpenAI\"). Except for the license granted herein to OpenAI and recipients of software distributed by OpenAI, You reserve all right, title, and interest in and to Your Contributions.",
+    "title": "CLA.md"
+  },
+  {
+    "collection": null,
+    "id": "res-ffdbe3a1e7ee93cacfc0",
+    "path": "CODE_OF_CONDUCT.md",
+    "status": "extracted",
+    "summary": "This project welcomes respectful, technically rigorous collaboration.",
+    "title": "Code of Conduct"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "Thanks for helping make these plugins useful, inspectable, and safe to share. This is a public Codex marketplace, so a plugin is ready only when a new user can understand and verify it from a cold start.",
+    "title": "Contributing"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ed156e4bf5c7916806",
+    "path": "SECURITY.md",
+    "status": "extracted",
+    "summary": "Please do not open a public issue for a suspected vulnerability, leaked secret, or unsafe plugin behavior. Use this repository's [private security advisory form](https://github.com/tonyloehr/community-plugins/security/advisories/new). If that form is unavailable, open a public issue containing only \u201cSecurity\u2026",
+    "title": "Security"
+  },
+  {
+    "collection": null,
+    "id": "res-bb6c07daf91944fed798",
+    "path": "docs/autodesk-fusion-360-plugin-implementation-plan.md",
+    "status": "extracted",
+    "summary": "This document was originally the complete deliverable for the research-only request. The user subsequently authorized implementation, testing and a pull request. The design below remains the broader roadmap and acceptance contract; a milestone is not complete merely because code or a fixture exists. No Autodesk\u2026",
+    "title": "Autodesk Fusion 360 for Codex: implementation plan"
+  },
+  {
+    "collection": null,
+    "id": "res-6f5dc9e50bf9996f6f55",
+    "path": "docs/autodesk-fusion-implementation-status.md",
+    "status": "extracted",
+    "summary": "Date: August 31, 2026. Package: `autodesk-fusion` 0.1.0. Branch: `codex/autodesk-fusion-interop`.",
+    "title": "Autodesk Fusion implementation and validation status"
+  },
+  {
+    "collection": null,
+    "id": "res-917643c5f16db805479d",
+    "path": "docs/grafana-observability-source.md",
+    "status": "extracted",
+    "summary": "The installable plugin is generated output. Its reviewed, portable source is stored in [`vendor/grafana-observability-source`](../vendor/grafana-observability-source), not in a developer's external checkout. Do not edit the `.source.part-*` files.",
+    "title": "Grafana source and reproducible builds"
+  },
+  {
+    "collection": null,
+    "id": "res-e39c4c8db943121edbf7",
+    "path": "docs/maintainer-guide.md",
+    "status": "extracted",
+    "summary": "CDE maintainers steward this public plugin collection, review contributions, and triage issues and security reports. Support is best effort. Admission to OpenAI's official Plugins Directory requires a separate review.",
+    "title": "Maintainer guide"
+  },
+  {
+    "collection": null,
+    "id": "res-c91ee1eaa81525af4179",
+    "path": "docs/media/pcba-engineering/ATTRIBUTION.md",
+    "status": "extracted",
+    "summary": "The board is [Libre Solar BMS 8S50](https://github.com/LibreSolar/bms-8s50-ic), a general 3\u20138-cell reference design used here for a drone battery assembly review. Upstream sources are pinned at:",
+    "title": "Demo provenance and reuse"
+  },
+  {
+    "collection": null,
+    "id": "res-9a62fda9dfd52932abe8",
+    "path": "docs/media/pcba-engineering/REVIEW.md",
+    "status": "extracted",
+    "summary": "The current public artifact is [pcba-engineering-drone-bms-2m27s.mp4](pcba-engineering-drone-bms-2m27s.mp4). Its technical results are in [media-qa.json](media-qa.json); its exact edit and privacy masks are in [provenance.json](provenance.json).",
+    "title": "Playback review"
+  },
+  {
+    "collection": null,
+    "id": "res-0fcd3df61d10e8a420cd",
+    "path": "docs/media/pcba-engineering/handoff/handoff.md",
+    "status": "extracted",
+    "summary": "Open assembly-guide.html locally. The packet is self-contained and requires no web server.",
+    "title": "PCBA assembly handoff"
+  },
+  {
+    "collection": null,
+    "id": "res-fc05011695e4045b6872",
+    "path": "docs/media/pcba-engineering/handoff/inspection-plan.md",
+    "status": "extracted",
+    "summary": "Board: Drone BMS assembly review \u00b7 Libre Solar 8S50; revision v0\\.2; variant standard; quantity 10.",
+    "title": "Assembly inspection plan"
+  },
+  {
+    "collection": null,
+    "id": "res-26ac0af4a69b7f7b95af",
+    "path": "docs/media/physical-engineering/guard-bench/designs/aircraft/boards.md",
+    "status": "extracted",
+    "summary": "The snap-canopy design uses two purchased board assemblies. The STEP models share the installed coordinates of [the aircraft](assembly.step). Their shapes describe mounting, connectors and service space. The component outlines, pad locations and wire paths are approximations. Use the complete vendor assemblies for\u2026",
+    "title": "Whoop 65 board integration"
+  },
+  {
+    "collection": null,
+    "id": "res-a0fe0a5c6a5b8d18a963",
+    "path": "docs/media/physical-engineering/guard-bench/designs/aircraft/handoff.md",
+    "status": "extracted",
+    "summary": "Open **viewer.html** for the assembled aircraft, exploded stack, isolated flight board and underside. Drag to orbit and scroll to zoom. Keep the delivery together so the viewer can open the parts workbook and STEP file.",
+    "title": "Whoop 65 with revised guards"
+  },
+  {
+    "collection": null,
+    "id": "res-4370bdf97b96fa0b3a9f",
+    "path": "docs/media/physical-engineering/guard-bench/designs/housing/boards.md",
+    "status": "extracted",
+    "summary": "The custom sensor board mounts on four posts in a PETG housing. The underside of the board sits 5.00 mm above the bench datum. The four \u00d82.30 mm mounting holes are centered at X = \u00b114.00 mm and Y = \u00b18.00 mm. Four M2 \u00d7 4 mm screws retain the board. The board assembly installed in this model comes from the\u2026",
+    "title": "Bench accelerometer interface"
+  },
+  {
+    "collection": null,
+    "id": "res-b98a63fe5d17c7030ca6",
+    "path": "docs/media/physical-engineering/guard-bench/designs/housing/handoff.md",
+    "status": "extracted",
+    "summary": "Secure the printed base to the unpowered guard-test fixture, seat the custom PCB on its four posts and install the board screws. Orient J1 toward the rounded cable window at the front. Fit the removable lid, then pass the four-conductor cable through the opening. Check the actual host wiring against the released\u2026",
+    "title": "Bench accelerometer"
+  },
+  {
+    "collection": null,
+    "id": "res-f8607a940844aa53d554",
+    "path": "docs/media/physical-engineering/guard-bench/ecad/ATTRIBUTION.md",
+    "status": "extracted",
+    "summary": "The project uses KiCad 9.0.2. The KiCad Community publishes its symbol, footprint and 3D model libraries under Creative Commons Attribution-ShareAlike 4.0 with the KiCad library exception. Redistributed library items and their modifications retain these terms. The original notices accompany the project in\u2026",
+    "title": "Library attribution"
+  },
+  {
+    "collection": null,
+    "id": "res-ed8e8ac56ce1e60608d2",
+    "path": "docs/media/physical-engineering/guard-bench/presenting/Presenter-runbook.md",
+    "status": "extracted",
+    "summary": "Physical Engineering in Codex \u00b7 Presenter runbook \u00b7 6:24",
+    "title": "Four tenths of a millimeter"
+  },
+  {
+    "collection": null,
+    "id": "res-1a95858a29e2747bc3bb",
+    "path": "docs/media/physical-engineering/guard-bench/presenting/Presenter-runbook.pdf",
+    "status": "review",
+    "summary": "",
+    "title": "Presenter-runbook.pdf"
+  },
+  {
+    "collection": null,
+    "id": "res-51ed2ea08f02f1d3f9d7",
+    "path": "docs/media/physical-engineering/guard-bench/presenting/Prompt-runbook.md",
+    "status": "extracted",
+    "summary": "The audience question is which of two guard walls you would choose for an indoor quad. The aircraft sets the dimensions. The tabletop fixture makes the comparison possible. The original accelerometer PCB gives the test a way to observe the plate response. Both designs are digital prototypes.",
+    "title": "Run the guard-bench demo in ChatGPT Desktop"
+  },
+  {
+    "collection": null,
+    "id": "res-88512e14261345bd70b5",
+    "path": "docs/media/physical-engineering/lantern-65/Prompt-runbook.md",
+    "status": "extracted",
+    "summary": "1. **Aircraft.** Choose **Exploded**, then **Controller**. Ask whether four aligned holes are enough to release this board. 2. **Board.** Follow the clock out of U1, the gyro data back from U2 and a motor command out to the speed controller. Open the included schematic or the editable KiCad project. 3. **Fit.**\u2026",
+    "title": "Present Lantern 65 in Codex Desktop"
+  },
+  {
+    "collection": null,
+    "id": "res-76029230e3cf2953dae2",
+    "path": "docs/media/physical-engineering/lantern-65/Read-along.md",
+    "status": "extracted",
+    "summary": "Start the stage film at 0:00. Read the spoken copy at each time mark. The italic lines describe the picture.",
+    "title": "Lantern 65 \u00b7 Presenter read-along"
+  },
+  {
+    "collection": null,
+    "id": "res-1024b0b220cd7aa88d0f",
+    "path": "docs/media/physical-engineering/lantern-65/Read-along.pdf",
+    "status": "review",
+    "summary": "",
+    "title": "Read-along.pdf"
+  },
+  {
+    "collection": null,
+    "id": "res-19b957c1b67f6bf9017c",
+    "path": "docs/media/physical-engineering/whoop-flight-controller/Read-along.md",
+    "status": "extracted",
+    "summary": "Start the silent film at 0:00. Read each paragraph aloud when its timestamp arrives. The italic notes cue your eye.",
+    "title": "Whoop flight controller"
+  },
+  {
+    "collection": null,
+    "id": "res-4bc071819dd65f935b4b",
+    "path": "docs/media/physical-engineering/whoop-flight-controller/Read-along.pdf",
+    "status": "review",
+    "summary": "",
+    "title": "Read-along.pdf"
+  },
+  {
+    "collection": null,
+    "id": "res-49f64c521ce201e7c211",
+    "path": "docs/pcba-engineering-bms-demo.md",
+    "status": "extracted",
+    "summary": "The November 10 demo uses the standalone PCBA Engineering 0.1.2 plugin and public Libre Solar BMS source. It reconciles two actual board revisions: the current bill of materials requires D11 and D12, which were introduced after the older placement export. All 145 common placements are unchanged. The correction adds\u2026",
+    "title": "Drone BMS assembly review"
+  },
+  {
+    "collection": null,
+    "id": "res-afc832e8de2eb1586e07",
+    "path": "docs/pcba-engineering-release.md",
+    "status": "extracted",
+    "summary": "PCBA Engineering 0.1.3 is a standalone Codex plugin for reviewing, revising and verifying supplied assembly data. Its three skills use a bundled local Node CLI; the installable directory contains no demonstration board, OpenPnP, machine controller, npm dependencies or media tooling.",
+    "title": "PCBA Engineering release candidate"
+  },
+  {
+    "collection": null,
+    "id": "res-c447ac9b8795cfeab53a",
+    "path": "docs/physical-engineering-assembly-rebuilds.md",
+    "status": "extracted",
+    "summary": "These receipts describe two example designs at the time of the recorded runs. For a new project, follow the [assembly guide](../plugins/physical-engineering/references/assembly-designs.md). To repeat a design decision from the sensor model, try the [board clearance\u2026",
+    "title": "Assembly rebuild evidence"
+  },
+  {
+    "collection": null,
+    "id": "res-4dfeb77cabe74c82133d",
+    "path": "docs/physical-engineering-battery-tray-runbook.md",
+    "status": "extracted",
+    "summary": "This optional exercise follows the [two-minute animation](media/physical-engineering/README.md#battery-tray-animation). For a current demonstration across exported models, start with the [enclosure walkthrough](physical-engineering-enclosure-runbook.md). The [plugin guide](../plugins/physical-engineering/README.md)\u2026",
+    "title": "Battery tray and electronics bridge"
+  },
+  {
+    "collection": null,
+    "id": "res-d444cca15f4394298dae",
+    "path": "docs/physical-engineering-demo-runbook.md",
+    "status": "extracted",
+    "summary": "Use the [Pip walkthrough](../plugins/physical-engineering/references/pip/README.md) for setup and commands. Start in an empty folder with the CAD runtime and KiCad 9.0.2 ready. Keep a completed build open for the slower CAD checks. The prompts rebuild the editable example. The firmware build is optional and separate.",
+    "title": "How Pip catches a roll"
+  },
+  {
+    "collection": null,
+    "id": "res-8c322ffc393ea820dafc",
+    "path": "docs/physical-engineering-enclosure-runbook.md",
+    "status": "extracted",
+    "summary": "Suppose a supplier proposes a taller mounting stack for a plant monitor. The board still clears the lid in the viewer. The recipe requires **at least 6.10 mm** above the electronics. Can we accept the change?",
+    "title": "Can we raise the sensor board by half a millimeter?"
+  },
+  {
+    "collection": null,
+    "id": "res-22d9aa1b780a0bdaef71",
+    "path": "docs/physical-engineering-release.md",
+    "status": "extracted",
+    "summary": "The installable [plugin](../plugins/physical-engineering/README.md) lives in `plugins/physical-engineering/`. A sparse installation should be enough to design a part, check exports from two tools, trace a purchased component and rebuild an assembly. Tests, recordings and presentation dependencies live outside the\u2026",
+    "title": "Reviewing a Physical Engineering release"
+  },
+  {
+    "collection": null,
+    "id": "res-69ecd0cf3a3d08ede8d2",
+    "path": "docs/review-and-publish.md",
+    "status": "extracted",
+    "summary": "This repository distributes public Codex plugins. A release is ready only when the marketplace entry, installable package, cold-start instructions, licenses, and evidence all agree.",
+    "title": "Review and publish"
+  },
+  {
+    "collection": null,
+    "id": "res-b016a1577e43f62df087",
+    "path": "docs/reviewops-auditor-benchmark-implementation-plan.md",
+    "status": "extracted",
+    "summary": "The first implementation followed an earlier three-skill MVP: static workflow audit, imported-run benchmarking, and routing advice. The later planning consensus sharpened the product around the evaluation owner's actual decision:",
+    "title": "ReviewOps Auditor + Benchmark implementation plan"
+  },
+  {
+    "collection": null,
+    "id": "res-f0042d611918caa5e25d",
+    "path": "plugins/autodesk-fusion/SECURITY.md",
+    "status": "extracted",
+    "summary": "Report a potential vulnerability privately to the repository owner before publishing customer data, credentials or weaponized CAD files. Never attach real customer models to a public issue. This implementation is undergoing qualification; it makes no compliance certification or physical safety claim.",
+    "title": "Security boundaries"
+  },
+  {
+    "collection": null,
+    "id": "res-0b188b9dac26ef59a5e1",
+    "path": "plugins/autodesk-fusion/docs/artifact-fidelity.md",
+    "status": "extracted",
+    "summary": "New desktop artifact receipts use `manifest_version: 2`. A successful receipt means that the broker observed a successful producer response, checked the output files against the bounded checks below, and bound the result to its producing plan. It does **not** establish source-shape equivalence, correct rendered\u2026",
+    "title": "Artifact fidelity and provenance"
+  },
+  {
+    "collection": null,
+    "id": "res-e7b303700fa1a85976b7",
+    "path": "plugins/autodesk-fusion/docs/autodesk-fusion-360-plugin-implementation-plan.md",
+    "status": "extracted",
+    "summary": "This document was originally the complete deliverable for the research-only request. The user subsequently authorized implementation, testing and a pull request. The design below remains the broader roadmap and acceptance contract; a milestone is not complete merely because code or a fixture exists. No Autodesk\u2026",
+    "title": "Autodesk Fusion 360 for Codex: implementation plan"
+  },
+  {
+    "collection": null,
+    "id": "res-38236aaef87bc6a1bd77",
+    "path": "plugins/autodesk-fusion/docs/autodesk-fusion-implementation-status.md",
+    "status": "extracted",
+    "summary": "Date: August 31, 2026. Package: `autodesk-fusion` 0.1.0. Branch: `codex/autodesk-fusion-interop`.",
+    "title": "Autodesk Fusion implementation and validation status"
+  },
+  {
+    "collection": null,
+    "id": "res-24239ac1f32dc1d94b55",
+    "path": "plugins/autodesk-fusion/docs/batches.md",
+    "status": "extracted",
+    "summary": "The W10 batch coordinator prepares and resumes explicit parameter variants of one installed, reviewed Fusion Automation recipe. Each variant maps to one durable single-variant job. It uses the same scoped authorization, source/activity checks, submission ledger, rate limiter and admission budget as an individual\u2026",
+    "title": "Bounded cloud batches"
+  },
+  {
+    "collection": null,
+    "id": "res-95523471d424d7358930",
+    "path": "plugins/autodesk-fusion/docs/cad-features.md",
+    "status": "extracted",
+    "summary": "These operations extend the CAD06 feature family in the [implementation plan](autodesk-fusion-360-plugin-implementation-plan.md). They use released Fusion Python APIs through the same reviewed desktop handler, scoped plans and durable execution receipts as the existing features. They do not establish licensed\u2026",
+    "title": "Parametric CAD feature contracts"
+  },
+  {
+    "collection": null,
+    "id": "res-eac10fb1db28869f3099",
+    "path": "plugins/autodesk-fusion/docs/enterprise.md",
+    "status": "extracted",
+    "summary": "Cloud services require a `managed` or `assisted` profile. A `fixture` profile returns the synthetic runtime without constructing cloud services, even if it contains cloud settings. Cloud-only profiles can omit `desktop` configuration; a running Fusion desktop is not required for those cloud routes.",
+    "title": "Enterprise configuration and integration"
+  },
+  {
+    "collection": null,
+    "id": "res-5b19f25ba9cc2b7d3fa3",
+    "path": "plugins/autodesk-fusion/docs/handoffs.md",
+    "status": "extracted",
+    "summary": "The evidence is limited to what the configured provider and stored receipts actually report. Synthetic fixture observations remain labeled synthetic. Provider observations, structural artifact checks and successful tool execution do not establish kernel, manufacturing or deployment qualification.",
+    "title": "Engineering evidence drafts"
+  },
+  {
+    "collection": null,
+    "id": "res-47ffbf91ba46a3e0a0e7",
+    "path": "plugins/autodesk-fusion/docs/manage-drafts.md",
+    "status": "extracted",
+    "summary": "These tools require a `managed` or `assisted` cloud profile and separately qualified user-delegated Autodesk authorization. The synthetic fixture has no cloud authority. Native Data MCP credentials are not reused. The existing adapter requires `data:read`, an authorization-code grant, the exact configured Manage\u2026",
+    "title": "Fusion Manage review drafts"
+  },
+  {
+    "collection": null,
+    "id": "res-22521c11f76f58d8e619",
+    "path": "plugins/autodesk-fusion/docs/native-builds.md",
+    "status": "extracted",
+    "summary": "The plugin loads an admitted native credential module; startup never compiles Rust, downloads a replacement binding, or installs dependencies. Native source builds are an explicit maintainer operation. Normal JavaScript package builds verify the admitted bytes and their receipts before assembling the bundle. A\u2026",
+    "title": "Native credential builds and maintenance"
+  },
+  {
+    "collection": null,
+    "id": "res-f30ac814f46edcc90366",
+    "path": "plugins/autodesk-fusion/docs/operations.md",
+    "status": "extracted",
+    "summary": "Keep a private state root per administered profile and approved private artifact roots. Store profiles outside untrusted project content. Files are bounded JSON with opaque IDs; journals and manifests contain engineering metadata, so enterprise retention/DLP policy still applies even when tokens are redacted.",
+    "title": "Operations, recovery and retention"
+  },
+  {
+    "collection": null,
+    "id": "res-41efeb87e6eab12be8f4",
+    "path": "plugins/autodesk-fusion/docs/performance.md",
+    "status": "extracted",
+    "summary": "This is a workstation benchmark, not live Fusion qualification. No result qualifies CAD recompute, engineering correctness, network transfer, cloud queues, real transport reconnects, Autodesk event handlers, or manufacturing safety.",
+    "title": "Local performance and stability evidence"
+  },
+  {
+    "collection": null,
+    "id": "res-488a54fcd1b2acc514f9",
+    "path": "plugins/autodesk-fusion/docs/qualification.md",
+    "status": "extracted",
+    "summary": "The package separates implementation tests from Autodesk execution and engineering approval. A provider connection, schema enrollment, build hash, mock, screenshot or successful job submission cannot stand in for a licensed kernel, tenant or manufacturing check.",
+    "title": "Qualification and evidence"
+  },
+  {
+    "collection": null,
+    "id": "res-ad8987a9ec0e962ea22d",
+    "path": "plugins/autodesk-fusion/docs/retention.md",
+    "status": "extracted",
+    "summary": "The retention tools inventory local ledger metadata and return a review plan for copying selected records into an archive. They do not copy, move, delete, restore or release anything. No retention executor, automatic TTL cleanup, cloud cleanup or hold-release API is provided. Every inventory and plan reports\u2026",
+    "title": "Local retention planning"
+  },
+  {
+    "collection": null,
+    "id": "res-77884f6a043eb705bd75",
+    "path": "plugins/autodesk-fusion/docs/support-matrix.md",
+    "status": "extracted",
+    "summary": "Generated from the shipped typed operation registry. \u201cImplemented\u201d means an actual reviewed handler exists. It does not establish installed entitlement, kernel correctness or live qualification. Exact argument schemas are in `operation-catalog.json` and the MCP discovery tool.",
+    "title": "Generated desktop support matrix"
+  },
+  {
+    "collection": null,
+    "id": "res-5c03b4dbebb0d6f498d5",
+    "path": "plugins/autodesk-fusion/docs/workflow-evaluation.md",
+    "status": "extracted",
+    "summary": "This guide implements the evaluation preparation required by sections 6.5 and 18.4 of the [implementation plan](autodesk-fusion-360-plugin-implementation-plan.md). The [corpus](../evaluation/workflow-corpus.json) contains original synthetic tasks and explicit oracles. It is not an execution report, a vendor CAD\u2026",
+    "title": "Workflow evaluation corpus and local runner"
+  },
+  {
+    "collection": null,
+    "id": "res-4b4760c2600e2180f78a",
+    "path": "plugins/pcba-engineering/references/dataset-sources.md",
+    "status": "extracted",
+    "summary": "The repository's test fixtures are data, not applications. No upstream scripts, firmware, CI workflows, or machine-control code are executed to prepare them.",
+    "title": "Reference datasets and evidence boundaries"
+  },
+  {
+    "collection": null,
+    "id": "res-b601540185c351f87bc1",
+    "path": "plugins/pcba-engineering/references/workflow.md",
+    "status": "extracted",
+    "summary": "This plugin is self-contained: Node 22.19+ and local engineering files are the only core dependencies. It has no OpenPnP dependency, machine connection, cloud service, credentials or installation-time package download.",
+    "title": "Data contract and local commands"
+  },
+  {
+    "collection": null,
+    "id": "res-160222b58952bc29579f",
+    "path": "plugins/physical-engineering/THIRD_PARTY_NOTICES.md",
+    "status": "extracted",
+    "summary": "Unless marked otherwise, the original Physical Engineering scripts, fixtures, skills, icon and documentation use the Apache-2.0 license in LICENSE.",
+    "title": "Third-party notices"
+  },
+  {
+    "collection": null,
+    "id": "res-09e5ce6af124b1a70e5a",
+    "path": "plugins/physical-engineering/references/assembly-designs.md",
+    "status": "extracted",
+    "summary": "Use this workflow for an enclosure, fixture, or other assembly with multiple fitted parts and a bill of materials. Start with the user's brief and a directory in their workspace. The builder runs the CAD source you write, checks its exports against your declared limits and packages the result.",
+    "title": "Build and verify a multi-part assembly"
+  },
+  {
+    "collection": null,
+    "id": "res-3f00ebeb4dfb8c41eccd",
+    "path": "plugins/physical-engineering/references/board-design.md",
+    "status": "extracted",
+    "summary": "Use the [circuit tools](circuit-authoring.md) or KiCad's editors to create the schematic and layout. Before export, update the board from the schematic, review the selected footprints, refill copper zones and save both files. Check the stack, edge cuts, slots and drill rules against the chosen shop. Keep a revision\u2026",
+    "title": "Check and export a KiCad project"
+  },
+  {
+    "collection": null,
+    "id": "res-3e1bb4ea27fb97b04336",
+    "path": "plugins/physical-engineering/references/brief-template.md",
+    "status": "extracted",
+    "summary": "Start with the decision the next engineer needs to make. Fill in the fields that affect it. Keep unknowns visible.",
+    "title": "Engineering brief"
+  },
+  {
+    "collection": null,
+    "id": "res-d1e2a016eec79c1ed71c",
+    "path": "plugins/physical-engineering/references/circuit-authoring.md",
+    "status": "extracted",
+    "summary": "Start with the electrical requirement. For a sensor interrupt, specify the exact sensor output, input pin, voltage domain, polarity, pull resistor if needed and firmware assignment. Check both package drawings and the relevant data sheet tables. Record the source and page beside the pin choice. Carry one reference\u2026",
+    "title": "Author a connection in KiCad"
+  },
+  {
+    "collection": null,
+    "id": "res-4a62d474949a902c7c80",
+    "path": "plugins/physical-engineering/references/compatibility.md",
+    "status": "extracted",
+    "summary": "Physical Engineering `0.5.0-preview.3` ships three Codex skills and local command-line tools. Choose dependencies by task. The [exchange guide](tool-exchange.md) lists the files to bring from each editor.",
+    "title": "Compatibility and qualification"
+  },
+  {
+    "collection": null,
+    "id": "res-8736c7e129965988e7fb",
+    "path": "plugins/physical-engineering/references/custom-part.md",
+    "status": "extracted",
+    "summary": "Use `mechanical-part` to design one solid and check its exported STEP and STL against saved requirements. You can check bounds, position, vertical through bores, box keepouts, volume and estimated mass.",
+    "title": "Custom mechanical parts"
+  },
+  {
+    "collection": null,
+    "id": "res-97a2126e6f02383a2513",
+    "path": "plugins/physical-engineering/references/design-rationale.md",
+    "status": "extracted",
+    "summary": "This is a digital design candidate for a synthetic civilian drone module. The engineering exercise is to preserve fixed interfaces while changing the battery fit and frame pitch, then verify the exported assembly and reproduce its handoff. It is a bounded parameterized design, not a general CAD synthesis engine or\u2026",
+    "title": "Drone-module CAD design rationale"
+  },
+  {
+    "collection": null,
+    "id": "res-0391a3328dea0dca946e",
+    "path": "plugins/physical-engineering/references/drone-brief.md",
+    "status": "extracted",
+    "summary": "Copy this into a new study. Keep a requirement revision for every accepted change. These are synthetic workshop inputs, not a customer or airworthiness specification.",
+    "title": "Engineering brief: drone module"
+  },
+  {
+    "collection": null,
+    "id": "res-9ac8bfc8d6b23ce1f19e",
+    "path": "plugins/physical-engineering/references/fit.md",
+    "status": "extracted",
+    "summary": "Start here if you already have two solid models. Export STEP from the tools that own the parts, such as a housing from FreeCAD or Onshape and a populated board from your PCB editor. You can measure these files directly with the [CAD runtime](assembly-designs.md#prepare-the-runtime-once). No assembly recipe is required.",
+    "title": "Measure two STEP files in their installed positions"
+  },
+  {
+    "collection": null,
+    "id": "res-20450090f58165956e87",
+    "path": "plugins/physical-engineering/references/handoffs.md",
+    "status": "extracted",
+    "summary": "A handoff can be a request for one measurement. Use the project's existing notes or `handoff.md`. Link to the exact files and keep the original request alongside the answer. Include only what the recipient needs and may receive. Compare the received files and record names against an independently retained\u2026",
+    "title": "Hand work to another engineer or session"
+  },
+  {
+    "collection": null,
+    "id": "res-2d32ec3fc9162ad54b68",
+    "path": "plugins/physical-engineering/references/imported-assembly.md",
+    "status": "extracted",
+    "summary": "A supplier offers a thicker display. Can the team keep the existing window? Start with the part record and the supplier's STEP. Check the model against the specified thickness, then measure the gap in the installed position. Keep at least **0.5 mm** between the display and window.",
+    "title": "Check a replacement display in a handheld device"
+  },
+  {
+    "collection": null,
+    "id": "res-58390b364c80ca7e0115",
+    "path": "plugins/physical-engineering/references/indicator-enclosure.md",
+    "status": "extracted",
+    "summary": "The [KiCad indicator](new-board/README.md) has a two-pin power header, J1. The electrical checks pass. Now design a clear cover that lets a technician connect power from above without removing it. Keep **0.50 mm** between the cover and both the populated board and the space needed to insert the plug.",
+    "title": "Can you plug in the board with the cover on?"
+  },
+  {
+    "collection": null,
+    "id": "res-ab0edf63e6e81f11b8af",
+    "path": "plugins/physical-engineering/references/lantern-65-studio/revision/brief.md",
+    "status": "extracted",
+    "summary": "In a new Codex chat, ask `$engineer-subsystem` to run the Lantern 65 guard challenge.",
+    "title": "Lantern 65 \u00b7 Front-left guard"
+  },
+  {
+    "collection": null,
+    "id": "res-f4a496f2bb53923c3110",
+    "path": "plugins/physical-engineering/references/new-assembly.md",
+    "status": "extracted",
+    "summary": "The brief is to position two removable jaws with a 4.0 \u00b1 0.1 mm opening. Each jaw is a separate print. This example checks the gap in the installed model. A physical gauge block would still have to pass between the mounted prints.",
+    "title": "Build a four-millimeter slot gauge in an empty workspace"
+  },
+  {
+    "collection": null,
+    "id": "res-39d314f5a691fb86ffb4",
+    "path": "plugins/physical-engineering/references/pip/assembly.md",
+    "status": "extracted",
+    "summary": "The four mounting holes line up to within 0.001 mm. Try lowering the controller into the bare frame and its corners catch on all four propeller guards.",
+    "title": "How the controller gets into Pip"
+  },
+  {
+    "collection": null,
+    "id": "res-94fbd5e5c7ea84453f90",
+    "path": "plugins/physical-engineering/references/pip/bench.md",
+    "status": "extracted",
+    "summary": "Pip is a line-of-sight quad. You need a compatible 2.4 GHz ExpressLRS transmitter, a 1S LiHV charger, a current-limited supply, a meter, an SWD probe and a 3.3 V USB-to-serial adapter. A scope helps catch short supply dips and check the motor signals. Keep the props off the aircraft through step 4. Disconnect power\u2026",
+    "title": "Before Pip flies"
+  },
+  {
+    "collection": null,
+    "id": "res-04d40ddd6f1f6b73d8b8",
+    "path": "plugins/physical-engineering/references/procurement.md",
+    "status": "extracted",
+    "summary": "Keep the populated board or purchased subassembly on one installed line in `catalog/parts.csv`. Its children belong in a separate breakdown. This keeps the quantity in one product distinct from the quantity to order for a build.",
+    "title": "Trace an installed part into a supplier request"
+  },
+  {
+    "collection": null,
+    "id": "res-6fc15e110c1e4ceaf07d",
+    "path": "plugins/physical-engineering/references/product-workflow.md",
+    "status": "extracted",
+    "summary": "Use as much of this workflow as the decision needs. A supplier substitution might need a drawing comparison and one measurement. A new instrument might need mechanical design, a board, firmware timing, thermal analysis, a build plan and bench data. Keep the decision traceable to the same revision across those tools.",
+    "title": "Take a hardware design through review"
+  },
+  {
+    "collection": null,
+    "id": "res-532216cda76dc6dd317c",
+    "path": "plugins/physical-engineering/references/session-guide.md",
+    "status": "extracted",
+    "summary": "This optional demo teaches preserving interfaces while a component changes: brief \u2192 measured baseline \u2192 failed fit \u2192 revision \u2192 reproduced handoff. For another single-solid part, use the [custom-part workflow](custom-part.md) with its own requirements. This assembly example has a specialized checker.",
+    "title": "Drone example session"
+  },
+  {
+    "collection": null,
+    "id": "res-495e3735b818bf7a168a",
+    "path": "plugins/physical-engineering/references/simulation.md",
+    "status": "extracted",
+    "summary": "Four rings, one roll and a pad landing. Both views show the same flight.",
+    "title": "Lantern 65 Studio"
+  },
+  {
+    "collection": null,
+    "id": "res-8ffab06d3573c9596931",
+    "path": "plugins/physical-engineering/references/simulation/isaac-sim.md",
+    "status": "extracted",
+    "summary": "Use an existing installation on an authorized workstation or cloud instance. Check the [GPU, driver, operating system and compatibility checker](https://docs.isaacsim.omniverse.nvidia.com/6.2.0/installation/requirements.html) for that release. RTX rendering needs a supported GPU with ray tracing hardware. On a Mac,\u2026",
+    "title": "Check Isaac Sim on an RTX workstation"
+  },
+  {
+    "collection": null,
+    "id": "res-11a2cded869e16ed3097",
+    "path": "plugins/physical-engineering/references/simulation/mujoco.md",
+    "status": "extracted",
+    "summary": "Use MuJoCo for questions about motion, contact and control. For a fixed part gap, start with [CAD measurements](../fit.md). For supplied experiments, preserve the original environment and native model before making changes.",
+    "title": "Check a MuJoCo experiment"
+  },
+  {
+    "collection": null,
+    "id": "res-5d6d4dc31d8585ca8565",
+    "path": "plugins/physical-engineering/references/step-examples.md",
+    "status": "extracted",
+    "summary": "These examples use exports from independent projects. They test what happens after a file leaves its editor. The placements below deliberately exercise the clearance checker. They have no design significance for the source projects.",
+    "title": "Repeat the STEP exchange checks"
+  },
+  {
+    "collection": null,
+    "id": "res-c756aadf47a52b4d3fe2",
+    "path": "plugins/physical-engineering/references/tool-exchange.md",
+    "status": "extracted",
+    "summary": "Keep the editable design in its native tool. Give Codex the revision, the exported files and the decision they need to support. A solid STEP is enough to ask whether a connector hits a wall. To move the connector, go back to the PCB layout. To order it, match its reference and package to an orderable part number.",
+    "title": "What crosses a tool boundary"
+  },
+  {
+    "collection": null,
+    "id": "res-796a08c864e4420658c4",
+    "path": "plugins/physical-engineering/references/whoop-65.md",
+    "status": "extracted",
+    "summary": "This command rebuilds the supplied aircraft. To design a new assembly from an empty workspace, follow the [assembly guide](assembly-designs.md). The reference uses a 65 mm diagonal guarded frame, a snap dock and canopy, a single-cell battery, a purchased 5-in-1 control board and analog camera. These two board\u2026",
+    "title": "Demo the Whoop 65"
+  },
+  {
+    "collection": null,
+    "id": "res-4b97015945b92ab2df9d",
+    "path": "plugins/siemens-nx/references/handoff.md",
+    "status": "extracted",
+    "summary": "The NX owner keeps the editable part. The reviewer needs one folder containing two **already placed millimeter solids or solid assemblies** and a versioned request. Give the reviewer the original request SHA-256 separately through a trusted channel. Check model ownership and sharing rights first.",
+    "title": "Handoff and verification"
+  },
+  {
+    "collection": null,
+    "id": "res-70aed2542ab0edd3f32e",
+    "path": "plugins/siemens-nx/references/nxopen.md",
+    "status": "extracted",
+    "summary": "The target is Siemens NX 2512 on Windows with the installed NXOpen Python bindings, modeling license and STEP translator. Portable journal tests use doubles. The optional live harness runs the actual NXOpen provider and an Open CASCADE reader. A licensed run on the target build is still required. An installed\u2026",
+    "title": "NXOpen batch provider"
+  }
+]

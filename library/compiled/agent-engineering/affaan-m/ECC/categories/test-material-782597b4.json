@@ -1,0 +1,34 @@
+[
+  {
+    "collection": null,
+    "id": "res-1a4de2337edaeec8e83e",
+    "path": "tests/",
+    "status": "review",
+    "summary": "",
+    "title": "tests"
+  },
+  {
+    "collection": null,
+    "id": "res-91ffbec57d54c2c2ee58",
+    "path": "tests/fixtures/docker-plugin-project/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "ecc-docker-plugin-test-project"
+  },
+  {
+    "collection": null,
+    "id": "res-b6cd7aa05facb1bdd280",
+    "path": "tests/fixtures/rag-production-evaluation/README.md",
+    "status": "extracted",
+    "summary": "This synthetic, dependency-free fixture illustrates the evaluation gap reported in [ECC #3949](https://github.com/affaan-m/ECC/issues/3949). It does not reproduce the reporter's private dataset or benchmark a production retriever or an LLM.",
+    "title": "Production-path RAG evaluation reference"
+  },
+  {
+    "collection": null,
+    "id": "res-0ef6e5349b07e30c9e61",
+    "path": "tests/fixtures/rails-security/Gemfile",
+    "status": "review",
+    "summary": "",
+    "title": "Gemfile"
+  }
+]

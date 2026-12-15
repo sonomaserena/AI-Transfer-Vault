@@ -1,0 +1,706 @@
+[
+  {
+    "collection": null,
+    "id": "res-8c4bb9371a26e19f9997",
+    "path": ".github/semgrep/rules/README.md",
+    "status": "extracted",
+    "summary": "Add custom rule YAML files here. Semgrep loads all `.yml`/`.yaml` files under this directory.",
+    "title": "Custom Semgrep rules for LiteLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "LiteLLM: an open-source AI gateway giving one OpenAI-format interface to more than 100 model providers, usable as a Python SDK or a self-hosted proxy with routing, cost tracking and logging. This snapshot omits litellm/enterprise.",
+    "title": "OpenAI"
+  },
+  {
+    "collection": null,
+    "id": "res-8f29ab3ffde5af9ebd17",
+    "path": "litellm/a2a_protocol/litellm_completion_bridge/README.md",
+    "status": "extracted",
+    "summary": "Routes A2A protocol requests through `litellm.acompletion`, enabling any LiteLLM-supported provider to be invoked via A2A.",
+    "title": "A2A to LiteLLM Completion Bridge"
+  },
+  {
+    "collection": null,
+    "id": "res-4988659005f309b77659",
+    "path": "litellm/anthropic_interface/readme.md",
+    "status": "extracted",
+    "summary": "Note: This is called `anthropic_interface` because `anthropic` is a known python package and was failing mypy type checking.",
+    "title": "point anthropic sdk to litellm proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-dff9337dbaf460f74800",
+    "path": "litellm/batch_completion/Readme.md",
+    "status": "extracted",
+    "summary": "Doc: https://docs.litellm.ai/docs/completion/batching",
+    "title": "Implementation of `litellm.batch_completion`, `litellm.batch_completion_models`, `litellm.batch_completion_models_all_responses`"
+  },
+  {
+    "collection": null,
+    "id": "res-9d5c4ed682355141374a",
+    "path": "litellm/caching/Readme.md",
+    "status": "extracted",
+    "summary": "LiteLLM supports multiple caching mechanisms. This allows users to choose the most suitable caching solution for their use case.",
+    "title": "Caching on LiteLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-b963eebcb07d851a4c5e",
+    "path": "litellm/completion_extras/README.md",
+    "status": "extracted",
+    "summary": "Logic specific for `litellm.completion`.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-90a40dcd98597dad64bc",
+    "path": "litellm/containers/README.md",
+    "status": "extracted",
+    "summary": "This module provides a unified interface for container file operations across multiple LLM providers (OpenAI, Azure OpenAI, etc.).",
+    "title": "Container Files API"
+  },
+  {
+    "collection": null,
+    "id": "res-039dbe20c046074308fe",
+    "path": "litellm/cost/README.md",
+    "status": "extracted",
+    "summary": "This folder turns a finished LLM call into a USD cost. `completion_cost` in `entry.py` is the way in, and `cost_per_token` in `dispatch.py` is the token pricing function it ends on for most calls. `litellm.completion_cost`, `litellm.response_cost_calculator`, and `litellm.cost_per_token` resolve here through\u2026",
+    "title": "litellm/cost"
+  },
+  {
+    "collection": null,
+    "id": "res-54b77d2d4bcb6b6e2aad",
+    "path": "litellm/deploy/compose/README.md",
+    "status": "extracted",
+    "summary": "The LiteAdmin overlay requires an explicit project name. Moving the Compose files changes the default project name and therefore the state volume name. Reuse the existing name so the agent keeps its saved state.",
+    "title": "Compose deployments"
+  },
+  {
+    "collection": null,
+    "id": "res-59c2d7076944795aaf99",
+    "path": "litellm/deploy/docker/README.md",
+    "status": "extracted",
+    "summary": "This guide provides instructions for building and running the LiteLLM application using Docker and Docker Compose.",
+    "title": "Docker Development Guide"
+  },
+  {
+    "collection": null,
+    "id": "res-004871d1387a3185b48c",
+    "path": "litellm/deploy/helm/litellm/README.md",
+    "status": "review",
+    "summary": "Deploys [LiteLLM](https://github.com/BerriAI/litellm) from one image, `ghcr.io/berriai/litellm` (mirrored at `docker.litellm.ai/berriai/litellm`), in one of two layouts:",
+    "title": "litellm Helm chart"
+  },
+  {
+    "collection": null,
+    "id": "res-4cf6f0dcb3af793d3014",
+    "path": "litellm/deploy/terraform/litellm/README.md",
+    "status": "extracted",
+    "summary": "Two self-contained, reusable Terraform **modules** that deploy the **componentized** LiteLLM proxy \u2014 the gateway, backend, and UI as three independent containers (see `litellm/deploy/helm/litellm/` for the canonical chart with the same split).",
+    "title": "LiteLLM Terraform stacks"
+  },
+  {
+    "collection": null,
+    "id": "res-fcce4dd7231a510f13a5",
+    "path": "litellm/deploy/terraform/litellm/aws/README.md",
+    "status": "review",
+    "summary": "Deploys the componentized LiteLLM proxy on AWS:",
+    "title": "LiteLLM on AWS (ECS Fargate)"
+  },
+  {
+    "collection": null,
+    "id": "res-a72f6d65b2c3d1953b36",
+    "path": "litellm/deploy/terraform/litellm/gcp/README.md",
+    "status": "review",
+    "summary": "The button above opens the [DeployStack](https://github.com/GoogleCloudPlatform/deploystack) installer in Cloud Shell, walks you through `TUTORIAL.md`, and runs `terraform apply` once you've answered the prompts. The rest of this README is the manual / advanced path.",
+    "title": "LiteLLM on GCP (Cloud Run)"
+  },
+  {
+    "collection": null,
+    "id": "res-1c418cfec36c779d21e3",
+    "path": "litellm/deploy/terraform/provider/README.md",
+    "status": "extracted",
+    "summary": "This Terraform provider allows you to manage LiteLLM resources through Infrastructure as Code. It provides support for managing models, teams, team members, API keys, users, customers, organizations, budgets, tags, projects, guardrails, prompts, agents, search tools, access groups, fallbacks, MCP servers,\u2026",
+    "title": "LiteLLM Terraform Provider"
+  },
+  {
+    "collection": null,
+    "id": "res-75f4c95119ce9fb12bf6",
+    "path": "litellm/google_genai/Readme.md",
+    "status": "extracted",
+    "summary": "Interface to interact with Google GenAI Functions in the native Google interface format.",
+    "title": "LiteLLM Google GenAI Interface"
+  },
+  {
+    "collection": null,
+    "id": "res-0b36c654c1b73a6a5970",
+    "path": "litellm/integrations/Readme.md",
+    "status": "extracted",
+    "summary": "This folder contains logging integrations for litellm",
+    "title": "Integrations"
+  },
+  {
+    "collection": null,
+    "id": "res-dc3272a43d2939764933",
+    "path": "litellm/integrations/SlackAlerting/Readme.md",
+    "status": "extracted",
+    "summary": "This folder contains the Slack Alerting integration for LiteLLM Gateway.",
+    "title": "Slack Alerting on LiteLLM Gateway"
+  },
+  {
+    "collection": null,
+    "id": "res-b2db7a6c7916bebf2c53",
+    "path": "litellm/integrations/arize/README.md",
+    "status": "extracted",
+    "summary": "This integration enables using prompt versions from Arize Phoenix with LiteLLM's completion function.",
+    "title": "Arize Phoenix Prompt Management Integration"
+  },
+  {
+    "collection": null,
+    "id": "res-4cd792817222cc0ad4c3",
+    "path": "litellm/integrations/bitbucket/README.md",
+    "status": "extracted",
+    "summary": "A powerful prompt management system for LiteLLM that fetches `.prompt` files from BitBucket repositories. This enables team-based prompt management with BitBucket's built-in access control and version control capabilities.",
+    "title": "LiteLLM BitBucket Prompt Management"
+  },
+  {
+    "collection": null,
+    "id": "res-cade2d22856a989df1ce",
+    "path": "litellm/integrations/custom_logger_v2/README.md",
+    "status": "extracted",
+    "summary": "The V2 callback API. A callback declares which hooks it subscribes to, which fields it reads and writes, and whether it may abort. Registration turns that into a frozen manifest, and the dispatcher plans and runs every callback in `litellm.callbacks` in list order from those declarations.",
+    "title": "CustomLoggerV2"
+  },
+  {
+    "collection": null,
+    "id": "res-0dcb311ed13e8ec1fa5d",
+    "path": "litellm/integrations/dotprompt/README.md",
+    "status": "extracted",
+    "summary": "A powerful prompt management system for LiteLLM that supports [Google's Dotprompt specification](https://google.github.io/dotprompt/getting-started/). This allows you to manage your AI prompts in organized `.prompt` files with YAML frontmatter, Handlebars templating, and full integration with LiteLLM's completion API.",
+    "title": "LiteLLM Dotprompt Manager"
+  },
+  {
+    "collection": null,
+    "id": "res-a687da49eec7be888b20",
+    "path": "litellm/integrations/gcs_bucket/Readme.md",
+    "status": "extracted",
+    "summary": "This folder contains the GCS Bucket Logging integration for LiteLLM Gateway.",
+    "title": "GCS (Google Cloud Storage) Bucket Logging on LiteLLM Gateway"
+  },
+  {
+    "collection": null,
+    "id": "res-1e801311463dee3b20d1",
+    "path": "litellm/integrations/gitlab/README.md",
+    "status": "extracted",
+    "summary": "A powerful prompt management system for LiteLLM that fetches `.prompt` files from gitlab repositories. This enables team-based prompt management with gitlab's built-in access control and version control capabilities.",
+    "title": "LiteLLM gitlab Prompt Management"
+  },
+  {
+    "collection": null,
+    "id": "res-5e043dcd503db22aa40d",
+    "path": "litellm/integrations/levo/README.md",
+    "status": "extracted",
+    "summary": "This integration enables sending LLM observability data to Levo AI using OpenTelemetry (OTLP) protocol.",
+    "title": "Levo AI Integration"
+  },
+  {
+    "collection": null,
+    "id": "res-f83bcc4d51a9f4a7f06e",
+    "path": "litellm/integrations/otel/README.md",
+    "status": "extracted",
+    "summary": "This package produces OpenTelemetry traces for LiteLLM. It is enabled by the `LITELLM_OTEL_V2` environment variable (`is_otel_v2_enabled()` in [`config.py`](./model/config.py)); when unset, nothing in this package runs.",
+    "title": "OpenTelemetry instrumentation"
+  },
+  {
+    "collection": null,
+    "id": "res-e602a01444427646c168",
+    "path": "litellm/integrations/prometheus_helpers/grafana_dashboards/dashboard_all_metrics/readme.md",
+    "status": "extracted",
+    "summary": "Every `litellm_*` metric family the proxy can expose on `/metrics` (143 families across 98 panels), grouped into rows: proxy traffic, latency, spend and tokens, cache, LLM API deployments, key and team rate limits, budgets, guardrails, MCP, managed files and batches, users and teams, the Redis circuit breaker, the\u2026",
+    "title": "LiteLLM All Prometheus Metrics dashboard"
+  },
+  {
+    "collection": null,
+    "id": "res-632409c8d269b6697548",
+    "path": "litellm/integrations/prometheus_helpers/grafana_dashboards/dashboard_genai_otel/readme.md",
+    "status": "extracted",
+    "summary": "Dashboard for the `gen_ai.*` metrics the OpenTelemetry v2 integration emits, as opposed to the `litellm_*` Prometheus metrics the other dashboards in this folder chart.",
+    "title": "LiteLLM GenAI dashboard (OpenTelemetry metrics)"
+  },
+  {
+    "collection": null,
+    "id": "res-03e0d6fee519b9f1e11c",
+    "path": "litellm/integrations/prometheus_helpers/grafana_dashboards/readme.md",
+    "status": "extracted",
+    "summary": "This folder contains the `json` for creating Grafana Dashboards",
+    "title": "Contains LiteLLM maintained grafana dashboard"
+  },
+  {
+    "collection": null,
+    "id": "res-0ce92fd43736a72595bb",
+    "path": "litellm/litellm_core_utils/README.md",
+    "status": "review",
+    "summary": "This folder contains general-purpose utilities that are used in multiple places in the codebase.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-7f96778cb2701d18e99c",
+    "path": "litellm/llms/README.md",
+    "status": "extracted",
+    "summary": "To make it easy to see how calls are transformed for each model/provider:",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-cb5fdca47cc0ce755837",
+    "path": "litellm/llms/a2a/chat/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "Handler for processing A2A (Agent-to-Agent) Protocol messages with guardrails.",
+    "title": "A2A Protocol Guardrail Translation Handler"
+  },
+  {
+    "collection": null,
+    "id": "res-55446c60f8c3baee0d83",
+    "path": "litellm/llms/anthropic/messages/native/interceptors/README.md",
+    "status": "extracted",
+    "summary": "Interceptors are short-circuit handlers for the `/v1/messages` path. They run **before** the normal backend call and can fully replace it with their own response.",
+    "title": "Messages Interceptors"
+  },
+  {
+    "collection": null,
+    "id": "res-9185b9e5d53e63216fd3",
+    "path": "litellm/llms/anthropic/skills/readme.md",
+    "status": "extracted",
+    "summary": "This module provides comprehensive support for the Anthropic Skills API through LiteLLM.",
+    "title": "Anthropic Skills API Integration"
+  },
+  {
+    "collection": null,
+    "id": "res-f52faa1279bb4dd36a0c",
+    "path": "litellm/llms/azure_ai/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-385bba09078396569014",
+    "path": "litellm/llms/bedrock/messages/readme.md",
+    "status": "extracted",
+    "summary": "This folder contains transformation logic for calling bedrock models in the Anthropic /v1/messages API spec.",
+    "title": "/v1/messages"
+  },
+  {
+    "collection": null,
+    "id": "res-f89013a3423dfbf39f3d",
+    "path": "litellm/llms/cohere/rerank/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "Handler for processing the rerank endpoint (`/v1/rerank`) with guardrails.",
+    "title": "Cohere Rerank Guardrail Translation Handler"
+  },
+  {
+    "collection": null,
+    "id": "res-89b9d3b70a0638fc3ca1",
+    "path": "litellm/llms/gemini/context_caching/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-b627f2ba2fb62480256c",
+    "path": "litellm/llms/hosted_vllm/embedding/README.md",
+    "status": "extracted",
+    "summary": "No transformation is required for hosted_vllm embedding.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-d6e1cf2d3105022e82bf",
+    "path": "litellm/llms/litellm_proxy/skills/README.md",
+    "status": "extracted",
+    "summary": "This module provides database-backed skills storage as an alternative to Anthropic's cloud-based Skills API. It enables using skills with **any LLM provider** (Bedrock, OpenAI, Azure, etc.) by storing skills locally and converting them to tools + system prompt injection.",
+    "title": "LiteLLM Skills - Database-Backed Skills Storage"
+  },
+  {
+    "collection": null,
+    "id": "res-dfed532c804a47d86ff9",
+    "path": "litellm/llms/openai/chat/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "Translation of OpenAI `/chat/completions` input and output to a custom guardrail.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-8d4a938a99c867c80f1f",
+    "path": "litellm/llms/openai/completion/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "Handler for processing OpenAI's text completion endpoint (`/v1/completions`) with guardrails.",
+    "title": "OpenAI Text Completion Guardrail Translation Handler"
+  },
+  {
+    "collection": null,
+    "id": "res-5e7b1c33871689627ddc",
+    "path": "litellm/llms/openai/image_generation/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "Handler for processing OpenAI's image generation endpoint with guardrails.",
+    "title": "OpenAI Image Generation Guardrail Translation Handler"
+  },
+  {
+    "collection": null,
+    "id": "res-415e076658e3fe959af5",
+    "path": "litellm/llms/openai/responses/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "This module provides guardrail translation support for the OpenAI Responses API format.",
+    "title": "OpenAI Responses API Guardrail Translation Handler"
+  },
+  {
+    "collection": null,
+    "id": "res-89e27dad61214cc429ea",
+    "path": "litellm/llms/openai/speech/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "Handler for processing OpenAI's text-to-speech endpoint (`/v1/audio/speech`) with guardrails.",
+    "title": "OpenAI Text-to-Speech Guardrail Translation Handler"
+  },
+  {
+    "collection": null,
+    "id": "res-9d2034cefff87d54413a",
+    "path": "litellm/llms/openai/transcriptions/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "Handler for processing OpenAI's audio transcription endpoint (`/v1/audio/transcriptions`) with guardrails.",
+    "title": "OpenAI Audio Transcription Guardrail Translation Handler"
+  },
+  {
+    "collection": null,
+    "id": "res-704b63314e0cb31db685",
+    "path": "litellm/llms/openai_like/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the new JSON-based configuration system for OpenAI-compatible providers.",
+    "title": "JSON-Based OpenAI-Compatible Provider Configuration"
+  },
+  {
+    "collection": null,
+    "id": "res-9ed39af939438126b3f8",
+    "path": "litellm/llms/pass_through/guardrail_translation/README.md",
+    "status": "extracted",
+    "summary": "This module is located under `litellm/llms/` (instead of with the main passthrough code) because:",
+    "title": "Pass-Through Endpoint Guardrail Translation"
+  },
+  {
+    "collection": null,
+    "id": "res-78392b64fdf069e542a0",
+    "path": "litellm/llms/vertex_ai/batches/Readme.md",
+    "status": "extracted",
+    "summary": "Implementation to call VertexAI Batch endpoints in OpenAI Batch API spec",
+    "title": "Vertex AI Batch Prediction Jobs"
+  },
+  {
+    "collection": null,
+    "id": "res-a20d4bd16b016dbb2aaf",
+    "path": "litellm/mcp_client/Readme.md",
+    "status": "extracted",
+    "summary": "LiteLLM MCP Client allows you to use MCP tools with LiteLLM",
+    "title": "LiteLLM MCP Client"
+  },
+  {
+    "collection": null,
+    "id": "res-8c4b42e8bac5239a2149",
+    "path": "litellm/packaging/homebrew/README.md",
+    "status": "extracted",
+    "summary": "Once published, end users install with",
+    "title": "Homebrew formula for the `lite` CLI"
+  },
+  {
+    "collection": null,
+    "id": "res-15326a1bf5d481d891ad",
+    "path": "litellm/passthrough/README.md",
+    "status": "extracted",
+    "summary": "This makes it easier to pass through requests to the LLM APIs.",
+    "title": "RUNNING on http://localhost:4000"
+  },
+  {
+    "collection": null,
+    "id": "res-88edd71dc997cfef21e4",
+    "path": "litellm/proxy-extras/README.md",
+    "status": "extracted",
+    "summary": "Additional files for the proxy. Reduces the size of the main litellm package.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-6729fe8ffba74b291f57",
+    "path": "litellm/proxy/README.md",
+    "status": "review",
+    "summary": "A local, fast, and lightweight **OpenAI-compatible server** to call 100+ LLM APIs.",
+    "title": "litellm-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-181c6949377f18f87418",
+    "path": "litellm/proxy/client/README.md",
+    "status": "extracted",
+    "summary": "A Python client library for interacting with the LiteLLM proxy server. This client provides a clean, typed interface for managing models, keys, credentials, and making chat completions.",
+    "title": "LiteLLM Proxy Client"
+  },
+  {
+    "collection": null,
+    "id": "res-2db6bbcc0adbfbf7c116",
+    "path": "litellm/proxy/client/cli/README.md",
+    "status": "extracted",
+    "summary": "The LiteLLM Proxy CLI is a command-line tool for managing your LiteLLM proxy server. It provides commands for managing models, viewing server status, and interacting with the proxy server.",
+    "title": "LiteLLM Proxy CLI"
+  },
+  {
+    "collection": null,
+    "id": "res-e5f96a8f35d4d7a3b1b5",
+    "path": "litellm/proxy/discovery_endpoints/README.md",
+    "status": "extracted",
+    "summary": "Return the proxy base url and server root path, so UI can construct the correct url to access the proxy.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-b82b47a3984c1f269259",
+    "path": "litellm/proxy/discovery_endpoints/skill_scanner_adapter/README.md",
+    "status": "extracted",
+    "summary": "This standalone adapter runs NVIDIA SkillSpector on a separate machine. It is not installed in the LiteLLM proxy and does not require a shared Helm or Compose deployment",
+    "title": "Manual skill security scans"
+  },
+  {
+    "collection": null,
+    "id": "res-849fffd02ff9a8d5b519",
+    "path": "litellm/proxy/guardrails/guardrail_hooks/ibm_guardrails/README.md",
+    "status": "extracted",
+    "summary": "This integration provides support for IBM's FMS Guardrails detectors in LiteLLM. It supports both direct detector server calls and calls via the FMS Guardrails Orchestrator.",
+    "title": "IBM Guardrails Detector Integration"
+  },
+  {
+    "collection": null,
+    "id": "res-f5f4046bb19fe5fb2303",
+    "path": "litellm/proxy/hooks/README.dynamic_rate_limiter_v3.md",
+    "status": "extracted",
+    "summary": "The v3 dynamic rate limiter implements saturation-aware rate limiting with priority-based allocation. It balances resource efficiency (allowing unused capacity to be borrowed) with fairness guarantees (enforcing priorities during high load).",
+    "title": "Dynamic Rate Limiter v3 - Saturation-Aware Priority-Based Rate Limiting"
+  },
+  {
+    "collection": null,
+    "id": "res-06aedd6ab01a56b97088",
+    "path": "litellm/proxy/mcp_server/README.md",
+    "status": "extracted",
+    "summary": "Tools, prompts, resources, and resource templates retain upstream page boundaries. Follow the gateway's opaque `nextCursor` until it is absent. Each request checks the caller's current access and tool permissions. A cursor can be replayed and can be sent to another replica serving the same configuration",
+    "title": "Gateway catalog pagination"
+  },
+  {
+    "collection": null,
+    "id": "res-8416ad073d54fc6fc29c",
+    "path": "litellm/proxy/roi_calculator/README.md",
+    "status": "extracted",
+    "summary": "The integrated ROI Calculator is retired. Its dashboard page, API endpoints, OAuth callbacks, and scheduled refresh are no longer available",
+    "title": "ROI Calculator (retired)"
+  },
+  {
+    "collection": null,
+    "id": "res-9e6669e9b16c727fd3b6",
+    "path": "litellm/proxy/types_utils/README.md",
+    "status": "extracted",
+    "summary": "Utility functions for proxy types.py",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-e573bc4704644831ef31",
+    "path": "litellm/proxy/workflows/README.md",
+    "status": "extracted",
+    "summary": "Generic durable state tracking for agents and automated workflows built on the LiteLLM proxy.",
+    "title": "Workflow Run Tracking"
+  },
+  {
+    "collection": null,
+    "id": "res-bb1ea1324f65165aef36",
+    "path": "litellm/realtime_api/README.md",
+    "status": "extracted",
+    "summary": "Abstraction / Routing logic for OpenAI's `/v1/realtime` endpoints.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-b012e46b5c7a8eccd20a",
+    "path": "litellm/router_rust/invoke/README.md",
+    "status": "extracted",
+    "summary": "The host side of `Host::invoke`: running one attempt against the one deployment router-core picked. Nothing here selects, retries, falls back or records cooldowns.",
+    "title": "invoke"
+  },
+  {
+    "collection": null,
+    "id": "res-1691ee9b83476603b8e2",
+    "path": "litellm/router_rust/steps/README.md",
+    "status": "extracted",
+    "summary": "Answers to router-core's host steps that need live Python objects. router-core makes the routing decision; these modules supply the Python-only facts or run the Python-only objects it asks about.",
+    "title": "steps"
+  },
+  {
+    "collection": null,
+    "id": "res-e2567e0add75e60a969b",
+    "path": "litellm/router_rust/surface/README.md",
+    "status": "extracted",
+    "summary": "The Python `Router` API, kept over router-core's state so Python callers see today's behavior. router-core holds the state and the rules; these modules are views and adapters.",
+    "title": "surface"
+  },
+  {
+    "collection": null,
+    "id": "res-ce0e4f72103ed6ad2066",
+    "path": "litellm/router_strategy/adaptive_router/README.md",
+    "status": "extracted",
+    "summary": "A request-type-aware routing strategy. For each incoming request, classify the prompt into one of seven `RequestType` buckets (code generation, writing, analytical reasoning, \u2026), then Thompson-sample a Beta(\u03b1, \u03b2) bandit posterior per `(request_type, model)` cell to pick the best model. Quality estimates are\u2026",
+    "title": "Adaptive Router (v0)"
+  },
+  {
+    "collection": null,
+    "id": "res-d84978a1960eb3723201",
+    "path": "litellm/router_strategy/complexity_router/README.md",
+    "status": "extracted",
+    "summary": "A routing strategy that classifies requests by complexity and routes them to appropriate models. The default rule-based classifier scores requests locally. Optional classifiers and cache-aware routing can make provider calls",
+    "title": "Complexity Router"
+  },
+  {
+    "collection": null,
+    "id": "res-8b069effce5e41f7e3b6",
+    "path": "litellm/rust/crates/cost/README.md",
+    "status": "extracted",
+    "summary": "This crate holds the price data model that `litellm-model-catalog` lowers each catalog entry into, and the pricing over it. `Prices::quote` settles the service tier, prompt size and off-peak window of a call, and `Quote::rate` is the one rule for what a meter costs, including which meter a missing price borrows\u2026",
+    "title": "litellm-cost"
+  },
+  {
+    "collection": null,
+    "id": "res-fb1d47b8126a7afbe8c4",
+    "path": "litellm/rust/crates/gateway/README.md",
+    "status": "extracted",
+    "summary": "The binary reads YAML from `LITELLM_CONFIG` and mounts configured MCP servers alongside inference routes. MCP startup requires a resolvable `general_settings.master_key`. Every MCP and REST request uses the gateway's shared authentication middleware",
+    "title": "Rust gateway"
+  },
+  {
+    "collection": null,
+    "id": "res-f3f5aa056c4a941816ae",
+    "path": "litellm/rust/crates/inference-testing/README.md",
+    "status": "extracted",
+    "summary": "Each route crate owns `tests/live.rs`. Use named `rstest` provider cases for the behaviors that route supports. Shared setup lives in `litellm_inference_testing::live`, with production HTTP settings, authentication services, environment secrets and a deadline",
+    "title": "Live provider route tests"
+  },
+  {
+    "collection": null,
+    "id": "res-08e92b46ee35a03948be",
+    "path": "litellm/rust/crates/repositories/README.md",
+    "status": "extracted",
+    "summary": "One folder per repository, named after the object it reads or writes:",
+    "title": "Repositories"
+  },
+  {
+    "collection": null,
+    "id": "res-bf049bd036cbd2d611e0",
+    "path": "litellm/rust/crates/secrets/README.md",
+    "status": "extracted",
+    "summary": "Construct `SecretManagerState::new(backend, settings)` for a configured manager or use `SecretManagerState::default()` for environment lookups. The configured backend determines its provider identity. Write-only settings and names excluded by `hosted_keys` use the environment directly.\u2026",
+    "title": "Secret resolution"
+  },
+  {
+    "collection": null,
+    "id": "res-a4e41629e5de7f9dc75a",
+    "path": "litellm/rust/crates/token-counter/README.md",
+    "status": "extracted",
+    "summary": "Counts follow the codec: tiktoken treats special-token spellings as ordinary text, while Hugging Face applies its added tokens, post-processing, padding, and truncation. `fast=True` preserves those semantics and requests acceleration where available. Unsupported configurations use the normal codec, including\u2026",
+    "title": "Token counting"
+  },
+  {
+    "collection": null,
+    "id": "res-d026239b3ceff1429a9b",
+    "path": "litellm/rust/crates/tracing/README.md",
+    "status": "extracted",
+    "summary": "Use upstream `tracing` macros and `#[tracing::instrument(skip_all, fields(...))]` in native code. A host creates a `Logger` with its sink, uses `scope` for synchronous operations, and wraps futures with `instrument`. Propagate both spans and dispatch into spawned work and returned streams. `Logger::current()`\u2026",
+    "title": "Native diagnostic tracing"
+  },
+  {
+    "collection": null,
+    "id": "res-a1498929f7e1e4197e30",
+    "path": "litellm/scripts/adaptive_router_demo/README.md",
+    "status": "extracted",
+    "summary": "A 5-minute demo of LiteLLM's adaptive router learning, in real time, that the smart model wins for code while the fast model is fine for facts.",
+    "title": "Adaptive Router \u2014 Live Demo"
+  },
+  {
+    "collection": null,
+    "id": "res-f2a663d5a8af954d7fd3",
+    "path": "litellm/scripts/trace_codegen/README.md",
+    "status": "review",
+    "summary": "Run `uv run litellm/scripts/generate_trace_types.py` from the repository root to regenerate Python HTTP contracts. Run it with `--check` to verify the frozen Lens schemas and compare generated Python with committed files",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-f584488be985e73c4109",
+    "path": "litellm/secret_managers/Readme.md",
+    "status": "extracted",
+    "summary": "Example read OPENAI_API_KEY, AZURE_API_KEY from a secret manager",
+    "title": "Readme.md"
+  },
+  {
+    "collection": null,
+    "id": "res-81121d0d88512c288199",
+    "path": "litellm/types/interactions/README.md",
+    "status": "extracted",
+    "summary": "This directory contains type definitions for the Google Interactions API.",
+    "title": "Interactions API Types"
+  },
+  {
+    "collection": null,
+    "id": "res-3e509ce793ea09775883",
+    "path": "litellm/types/proxy/README.md",
+    "status": "extracted",
+    "summary": "These are file-specific types for the proxy.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-4ca51e7ce9bf2c2a8c8a",
+    "path": "litellm/ui/litellm-dashboard/README.md",
+    "status": "extracted",
+    "summary": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "title": "or"
+  },
+  {
+    "collection": null,
+    "id": "res-08b32036f7507fb5ea7c",
+    "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/README.md",
+    "status": "extracted",
+    "summary": "The LiteLLM UI is currently being refactored/rewritten to reduce development friction. Please read this document to understand what's expected for new contributions.",
+    "title": "Contributing to the LiteLLM UI"
+  },
+  {
+    "collection": null,
+    "id": "res-55b6376835d0868657d1",
+    "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/guardrails/_components/README.md",
+    "status": "extracted",
+    "summary": "This directory contains reusable React components for configuring various guardrail types in the LiteLLM dashboard.",
+    "title": "Guardrail Configuration Components"
+  },
+  {
+    "collection": null,
+    "id": "res-0adf7d67cdf98d47fbb9",
+    "path": "litellm/ui/litellm-dashboard/src/app/(dashboard)/prompts/_components/README.md",
+    "status": "extracted",
+    "summary": "This component provides a view-only interface for viewing prompts in the LiteLLM dashboard, similar to the guardrails component.",
+    "title": "Prompts Component"
+  },
+  {
+    "collection": null,
+    "id": "res-b352b42f7e7d90268485",
+    "path": "litellm/vscode-extension/README.md",
+    "status": "extracted",
+    "summary": "Chat in VS Code with every model your [LiteLLM AI Gateway](https://docs.litellm.ai) exposes. The extension registers LiteLLM as a language model provider, so the gateway's models show up in the chat model picker next to the built-in ones, with the price and reasoning effort controls the gateway reports for each of them",
+    "title": "LiteLLM for VS Code"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "collection": null,
+    "id": "res-3ac5459aa0a3dd215f99",
+    "path": "codex-rs/app-server/tests/common/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "app_test_support"
+  },
+  {
+    "collection": null,
+    "id": "res-34a7d66d99e43591759b",
+    "path": "codex-rs/apply-patch/tests/fixtures/scenarios/README.md",
+    "status": "extracted",
+    "summary": "Here's what this would look like for a simple test apply-patch test case to create a new file:",
+    "title": "Overview"
+  },
+  {
+    "collection": null,
+    "id": "res-ab486569693afe12edef",
+    "path": "codex-rs/core/tests/common/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "core_test_support"
+  },
+  {
+    "collection": null,
+    "id": "res-d2818d4c648e374adcbc",
+    "path": "codex-rs/core/tests/remote_env_windows/README.md",
+    "status": "extracted",
+    "summary": "This Bazel-only `test_codex` integration test runs a Windows exec-server fixture under pinned Wine and exercises the normal model tool-call and remote-execution path.",
+    "title": "Windows remote-environment test"
+  },
+  {
+    "collection": null,
+    "id": "res-ab211147e0ccf7661407",
+    "path": "codex-rs/exec-server/tests/support/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-exec-server-test-support"
+  },
+  {
+    "collection": null,
+    "id": "res-7fb3d10d41eba21122ee",
+    "path": "codex-rs/protocol/tests/support/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-protocol-test-support"
+  },
+  {
+    "collection": null,
+    "id": "res-9954efe70e5faaf70f98",
+    "path": "codex-rs/thread-context-ids/tests/support/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-thread-context-ids-test-support"
+  },
+  {
+    "collection": null,
+    "id": "res-48621776cff864fc0804",
+    "path": "codex-rs/vendor/bubblewrap/tests/use-as-subproject/README",
+    "status": "review",
+    "summary": "This is a simple example of a project that uses bubblewrap as a subproject. The intention is that if this project can successfully build bubblewrap as a subproject, then so could Flatpak.",
+    "title": "README"
+  },
+  {
+    "collection": null,
+    "id": "res-ef918d6a231c1ac84459",
+    "path": "codex-rs/windows-sandbox-rs/tests/support/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "codex-windows-sandbox-test-support"
+  }
+]

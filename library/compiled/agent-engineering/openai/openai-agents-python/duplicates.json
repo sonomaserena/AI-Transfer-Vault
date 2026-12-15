@@ -1,0 +1,44 @@
+{
+  "examples/financial_research_agent/__init__.py": [
+    "examples/financial_research_agent/agents/__init__.py",
+    "examples/hosted_mcp/__init__.py",
+    "examples/live/__init__.py",
+    "examples/live/app/__init__.py",
+    "examples/realtime/app/static/favicon.ico",
+    "examples/realtime/twilio/__init__.py",
+    "examples/research_bot/agents/__init__.py",
+    "examples/voice/__init__.py",
+    "examples/voice/static/__init__.py",
+    "examples/voice/streamed/__init__.py",
+    "src/agents/extensions/models/__init__.py",
+    "src/agents/sandbox/memory/__init__.py",
+    "src/agents/sandbox/py.typed",
+    "src/agents/util/__init__.py",
+    "src/agents/voice/models/__init__.py",
+    "tests/__init__.py",
+    "tests/deferred_session_writes/__init__.py",
+    "tests/fastapi/__init__.py",
+    "tests/mcp/__init__.py",
+    "tests/models/__init__.py",
+    "tests/realtime/__init__.py",
+    "tests/voice/__init__.py"
+  ],
+  "examples/mcp/filesystem_example/sample_files/favorite_songs.txt": [
+    "examples/mcp/get_all_mcp_tools_example/sample_files/favorite_songs.txt",
+    "examples/mcp/tool_filter_example/sample_files/favorite_songs.txt"
+  ],
+  "examples/mcp/get_all_mcp_tools_example/sample_files/books.txt": [
+    "examples/mcp/tool_filter_example/sample_files/books.txt"
+  ],
+  "examples/research_bot/__init__.py": [
+    "examples/sandbox/tutorials/__init__.py",
+    "examples/sandbox/tutorials/dataroom_metric_extract/__init__.py",
+    "examples/sandbox/tutorials/dataroom_qa/__init__.py",
+    "examples/sandbox/tutorials/repo_code_review/__init__.py",
+    "examples/sandbox/tutorials/sandbox_resume/__init__.py",
+    "examples/sandbox/tutorials/vision_website_clone/__init__.py",
+    "src/agents/py.typed",
+    "tests/sandbox/__init__.py",
+    "tests/sandbox/integration_tests/__init__.py"
+  ]
+}

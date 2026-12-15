@@ -1,0 +1,1476 @@
+collections: []
+resources:
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    rights: 1
+    skill: 1
+  files: 2
+  fingerprint: 353e249d7ec43a0f3ec2a8695a053843474f906a2c1f4fb526ae07ebbf2da22d
+  id: res-4fb235f6882c37fecb0f
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Guidance for distinctive, intentional visual design when building new UI or reshaping
+      an existing one. Helps with aesthetic direction, typography, and making choices that don't read
+      as templated defaults.
+    license: Complete terms in LICENSE.txt
+    name: frontend-design
+    title: Frontend Design
+  path: .agents/skills/frontend-design/SKILL.md
+  status: review
+  summary: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing
+    one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
+  title: frontend-design
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 4
+    document: 4
+    guide: 1
+    skill: 1
+  files: 10
+  fingerprint: e919d8b6ef4ea9eb602442bf2d17fa5a0b8c683168a28914407424f1a41be8af
+  id: res-0c06571b1f4d8193380a
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Expert guidance for integrating and building applications with shadcn/ui components,
+      including component discovery, installation, customization, and best practices.
+    name: shadcn-ui
+    title: shadcn/ui Component Integration
+  path: .agents/skills/shadcn-ui/SKILL.md
+  status: review
+  summary: Expert guidance for integrating and building applications with shadcn/ui components, including
+    component discovery, installation, customization, and best practices.
+  title: shadcn-ui
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    skill: 1
+  files: 1
+  fingerprint: e9a4ca119417857f62c5aefae2533626a29a741a85b47774fcac6a120ef41937
+  id: res-6f8ac1fe91f882dca096
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Review UI code for Web Interface Guidelines compliance. Use when asked to "review my
+      UI", "check accessibility", "audit design", "review UX", or "check my site against best practices".
+    name: web-design-guidelines
+    title: Web Interface Guidelines
+  path: .agents/skills/web-design-guidelines/SKILL.md
+  status: review
+  summary: Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check
+    accessibility", "audit design", "review UX", or "check my site against best practices".
+  title: web-design-guidelines
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    configuration: 3
+  files: 3
+  fingerprint: 19662202fd99476fb47875865e8e901394e1d3635b8789cc43245f8f7db38b82
+  id: res-dbee63d83d3fce3bd787
+  issues:
+  - needs description
+  kind: support-set
+  path: .github/
+  status: review
+  summary: ''
+  title: .github
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d1451a5fd1da53f4e17f2d8a65b17bdc5f4257faaf54884a3ce58deeca5c287f
+  id: res-ac3050733d58345444c2
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Hashi connects a remote model to files and agents on your machine, so we treat security reports
+      as the highest priority.
+    title: Security policy
+  path: .github/SECURITY.md
+  status: extracted
+  summary: Hashi connects a remote model to files and agents on your machine, so we treat security reports
+    as the highest priority.
+  title: Security policy
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: 02ef21dd1467bf250238e5ac6dca5b946fbd821e6934df2bff2d0e55a5c6cabc
+  id: res-b803fcb7f17ed9235f1e
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/ci.yml
+  status: review
+  summary: ''
+  title: ci.yml
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: f233f21fd4e9371f28c81866eb40526d17a582b9a5b9278fe43ce3499fa6d8f1
+  id: res-87db21a973eed4fef5f3
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/release.yml
+  status: review
+  summary: ''
+  title: release.yml
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    configuration: 2
+    package: 1
+    rights: 1
+  files: 4
+  fingerprint: ae28eb40d43fd9112ac835cef56d7f34c026a8c948e0ee3ff4ad74e59e787015
+  id: res-50c86b7ed8ac2cf95bd4
+  issues: []
+  kind: package
+  metadata:
+    description: 'Plan in ChatGPT, build with your local agents: a safe MCP bridge to your workspace and
+      Claude Code, Codex, OpenCode v2, or Pi'
+    license: MIT
+    name: hashi-app
+    version: 1.1.1
+  path: pyproject.toml
+  status: extracted
+  summary: 'Plan in ChatGPT, build with your local agents: a safe MCP bridge to your workspace and Claude
+    Code, Codex, OpenCode v2, or Pi'
+  title: hashi-app
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3c7026dd0e6b9b49fb08b6ccd05be0f22e43ef7228959b510b57c9bdf54ac4df
+  id: res-a54ff182c7e8acf56acf
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Instructions for AI/coding agents contributing to this repository. For installing or configuring
+      Hashi on behalf of a user, follow [docs/AGENT_SETUP.md](docs/AGENT_SETUP.md). For human contributor
+      detail, see [CONTRIBUTING.md](CONTRIBUTING.md).
+    title: AGENTS.md
+  path: AGENTS.md
+  status: extracted
+  summary: Instructions for AI/coding agents contributing to this repository. For installing or configuring
+    Hashi on behalf of a user, follow [docs/AGENT_SETUP.md](docs/AGENT_SETUP.md). For human contributor
+    detail, see [CONTRIBUTING.md](CONTRIBUTING.md).
+  title: AGENTS.md
+- basis: structure only
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fc8487f38edfbf83186fe24544f46283bdea3161af2663fe4bea2ee192f05745
+  id: res-06572a96a58dc510037d
+  issues:
+  - needs description
+  kind: document
+  metadata:
+    title: Changelog
+  path: CHANGELOG.md
+  status: review
+  summary: ''
+  title: Changelog
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: aff07781ba2bf1fc9c8c3fa9e1818be122502660891df6d7c6e132f0501eb2f6
+  id: res-eca12c0a30e25b4b4652
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Human contributor guide for Hashi. Agents contributing to this repository follow [AGENTS.md](AGENTS.md)
+      plus the relevant sections below. End-user installation is covered by [docs/SETUP.md](docs/SETUP.md),
+      not here.
+    title: Contributing
+  path: CONTRIBUTING.md
+  status: extracted
+  summary: Human contributor guide for Hashi. Agents contributing to this repository follow [AGENTS.md](AGENTS.md)
+    plus the relevant sections below. End-user installation is covered by [docs/SETUP.md](docs/SETUP.md),
+    not here.
+  title: Contributing
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: README.md
+    fingerprint: dc62f71899ab3c4c95a7b730f5a6be67a33498fe36507c1820905bf412b14ffb
+    summary: 'Hashi: lets ChatGPT inspect a local codebase, plan the work and hand bounded tasks to Claude
+      Code, Codex, OpenCode or Pi running locally, then review the results, through one private MCP tunnel
+      governed by a local admin console.'
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: dc62f71899ab3c4c95a7b730f5a6be67a33498fe36507c1820905bf412b14ffb
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Hashi lets ChatGPT read the real code on your machine, plan the work, hand bounded tasks
+      to Claude Code, Codex, OpenCode v2, or Pi running locally, and then review what they changed. You
+      keep the strongest model for thinking and reviewing, a cheaper local agent does the typing, and
+      nothing runs that you have not\u2026"
+    title: "Hashi \u6A4B"
+  path: README.md
+  status: described
+  summary: 'Hashi: lets ChatGPT inspect a local codebase, plan the work and hand bounded tasks to Claude
+    Code, Codex, OpenCode or Pi running locally, then review the results, through one private MCP tunnel
+    governed by a local admin console.'
+  title: "Hashi \u6A4B"
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c46cf253418ca7e5d65ead328c79a3d09909ab487dcf54931b0b04807a71e4b2
+  id: res-08ed73dd6a1db0a253f6
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Use this runbook when a user asks an AI/coding agent to install or configure Hashi. [Setup](SETUP.md)
+      is the canonical human guide; [Contributing](../CONTRIBUTING.md) covers repository development.
+    title: Agent setup runbook
+  path: docs/AGENT_SETUP.md
+  status: extracted
+  summary: Use this runbook when a user asks an AI/coding agent to install or configure Hashi. [Setup](SETUP.md)
+    is the canonical human guide; [Contributing](../CONTRIBUTING.md) covers repository development.
+  title: Agent setup runbook
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1491bc9c26f4151282f67f82af75ebdf65f0ef6af10982c21c48df697c441583
+  id: res-ff21b6b9a3a33e9d9056
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Source-accurate reference for Hashi: Bridge control plane plus local Manager, authoritative
+      Nodes, Node-supervised agent plugins (Claude Code, Codex, OpenCode, Pi), exact workspace routes,
+      Agent Protocol v2, optional secure MCP tunnel, native services on macOS and Linux, manual package
+      updates, and bounded logs.'
+    title: Architecture
+  path: docs/ARCHITECTURE.md
+  status: extracted
+  summary: 'Source-accurate reference for Hashi: Bridge control plane plus local Manager, authoritative
+    Nodes, Node-supervised agent plugins (Claude Code, Codex, OpenCode, Pi), exact workspace routes, Agent
+    Protocol v2, optional secure MCP tunnel, native services on macOS and Linux, manual package updates,
+    and bounded logs.'
+  title: Architecture
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6ea0e59c3f8e9004eab80cd21a532dfb77148c9aecfcf2598b0a85bc245b2fa6
+  id: res-fd3a4b4ff41f41a8f780
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Hashi implements the webhook contract documented in [OpenAI MCP Events](https://developers.openai.com/plugins/build/mcp-events).
+      ChatGPT can monitor run completion and pending interactions in Work chats on ChatGPT web, Work chats
+      with Cloud selected in the desktop app, and dots. Workspace plugin and event-task\u2026"
+    title: MCP run events for ChatGPT
+  path: docs/EVENTS.md
+  status: extracted
+  summary: "Hashi implements the webhook contract documented in [OpenAI MCP Events](https://developers.openai.com/plugins/build/mcp-events).
+    ChatGPT can monitor run completion and pending interactions in Work chats on ChatGPT web, Work chats
+    with Cloud selected in the desktop app, and dots. Workspace plugin and event-task\u2026"
+  title: MCP run events for ChatGPT
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 0b39ba39dc734fc63434cd7138918f5848b6eaa35c0665a52820f2cf969f2193
+  id: res-48035b931d949a1f1aa2
+  issues: []
+  kind: document
+  metadata:
+    excerpt: All paths are relative to the selected workspace, for example `path="src/main.py"`. Handoffs
+      are kept in Bridge state, not in the workspace; read them with `list_handoffs`. Image uploads are
+      kept in Node state, not in the workspace.
+    title: General file tools and write policy
+  path: docs/FILE_ACCESS.md
+  status: extracted
+  summary: All paths are relative to the selected workspace, for example `path="src/main.py"`. Handoffs
+    are kept in Bridge state, not in the workspace; read them with `list_handoffs`. Image uploads are
+    kept in Node state, not in the workspace.
+  title: General file tools and write policy
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: af3aecbaec59e48b7e97ed8b3affb57a13e17cf14d1858750da8f3afe416a198
+  id: res-94a83988f059300af779
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "ChatGPT owns understanding, technical decisions, scoped instructions, acceptance criteria
+      and code review. The local agent implements and runs checks. After publishing or dispatching a handoff,
+      ChatGPT reports the handoff id and next step directly to the user; it does not need to watch implementation.
+      For manual\u2026"
+    title: Handoff protocol
+  path: docs/HANDOFF_PROTOCOL.md
+  status: extracted
+  summary: "ChatGPT owns understanding, technical decisions, scoped instructions, acceptance criteria
+    and code review. The local agent implements and runs checks. After publishing or dispatching a handoff,
+    ChatGPT reports the handoff id and next step directly to the user; it does not need to watch implementation.
+    For manual\u2026"
+  title: Handoff protocol
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 389d120f5777a85e8233ab1e00d15fe904ef0dad08ec3a01f3d5ca6465cac764
+  id: res-59ec411268af0fdaa1c7
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "No separate image reader or tunnel. `representation` defaults to `auto`: supported raster
+      bytes yield an image; other files keep the existing UTF-8 text behavior. Use `text` to explicitly
+      select text or `image` to require a supported raster. Omit `offset` and `limit` for images; non-default
+      text pagination is\u2026"
+    title: Image support
+  path: docs/IMAGE_SUPPORT.md
+  status: extracted
+  summary: "No separate image reader or tunnel. `representation` defaults to `auto`: supported raster
+    bytes yield an image; other files keep the existing UTF-8 text behavior. Use `text` to explicitly
+    select text or `image` to require a supported raster. Omit `offset` and `limit` for images; non-default
+    text pagination is\u2026"
+  title: Image support
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 0d515fc5f638c4146f4696e6707c8af0c4e03c50a6d3af8c5e8b4a146fe2ee9b
+  id: res-5d13ebe4a737c4999162
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "One endpoint: `/mcp`, served by the official MCP Python SDK in stateless JSON mode. It answers
+      the 2025 protocol versions and 2026-07-28; the `MCP-Protocol-Version` header selects the era. Header:
+      `X-Bridge-Token`. This header belongs in the local tunnel configuration/environment, not tool arguments.
+      A request\u2026"
+    title: MCP tool reference
+  path: docs/MCP_TOOLS.md
+  status: extracted
+  summary: "One endpoint: `/mcp`, served by the official MCP Python SDK in stateless JSON mode. It answers
+    the 2025 protocol versions and 2026-07-28; the `MCP-Protocol-Version` header selects the era. Header:
+    `X-Bridge-Token`. This header belongs in the local tunnel configuration/environment, not tool arguments.
+    A request\u2026"
+  title: MCP tool reference
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 91753c1012f8bcd2a613434716912f247d545168f274f205a3836f6e19ee5aa1
+  id: res-3b441db82a6aa05a4005
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Public operator guide for Hashi: state, services, manual upgrades, release identity, logging,
+      notifications, recovery, and troubleshooting. For installation see [Setup](SETUP.md); for architecture
+      see [Architecture](ARCHITECTURE.md).'
+    title: Operations
+  path: docs/OPERATIONS.md
+  status: extracted
+  summary: 'Public operator guide for Hashi: state, services, manual upgrades, release identity, logging,
+    notifications, recovery, and troubleshooting. For installation see [Setup](SETUP.md); for architecture
+    see [Architecture](ARCHITECTURE.md).'
+  title: Operations
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 04badd9643e3d972a94f31b8210f9852cd5fd86d66a8c0aac8cbef70abf459a0
+  id: res-5be709ec12fa74ec7d5b
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Use this workflow for a private, local, or workspace plugin that combines one self-contained
+      skill with an already registered MCP app. Normal builds resolve the app's technical ID from dedicated
+      configuration, environment, or CLI, without a downloaded plugin ZIP. The builder does not call OpenAI
+      APIs, upload\u2026"
+    title: Package a skill with an existing ChatGPT MCP app
+  path: docs/PLUGIN_SKILL_PACKAGING.md
+  status: extracted
+  summary: "Use this workflow for a private, local, or workspace plugin that combines one self-contained
+    skill with an already registered MCP app. Normal builds resolve the app's technical ID from dedicated
+    configuration, environment, or CLI, without a downloaded plugin ZIP. The builder does not call OpenAI
+    APIs, upload\u2026"
+  title: Package a skill with an existing ChatGPT MCP app
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    asset: 2
+    guide: 1
+  files: 3
+  fingerprint: 8aa9bdb2194fb0e10d002d4cc258c8a0f6ad1c62d7fb17bb92844e660a7968fe
+  id: res-0b5ca119d2be595aa307
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Start here and follow only the guide that matches your role. Source, CLI parsers, package
+      metadata, tests, and Compose files are the behavioral authority; prose never overrides them.
+    title: Documentation index
+  path: docs/README.md
+  status: extracted
+  summary: Start here and follow only the guide that matches your role. Source, CLI parsers, package metadata,
+    tests, and Compose files are the behavioral authority; prose never overrides them.
+  title: Documentation index
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a3825a10262fe23a811405a02aced15f8d2f20e941698bb9a52e267a5398e462
+  id: res-8d461432b25b3fd68dad
+  issues: []
+  kind: document
+  metadata:
+    excerpt: References establish external interfaces, not proof of a real deployment.
+    title: Primary references
+  path: docs/REFERENCES.md
+  status: extracted
+  summary: References establish external interfaces, not proof of a real deployment.
+  title: Primary references
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 61b668491c109b9b164bfc94fd759c13bba37ab55fa318b89559dba9badbfb17
+  id: res-38724995128c296843f8
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Consolidated Pi, Codex, Claude Code, and OpenCode runtime notes for Hashi `1.1.0`. For the
+      wire contract see [Runtime Protocol](RUNTIME_PROTOCOL.md); for service commands see [Setup](SETUP.md)
+      and [Operations](OPERATIONS.md).
+    title: Runtimes
+  path: docs/RUNTIMES.md
+  status: extracted
+  summary: Consolidated Pi, Codex, Claude Code, and OpenCode runtime notes for Hashi `1.1.0`. For the
+    wire contract see [Runtime Protocol](RUNTIME_PROTOCOL.md); for service commands see [Setup](SETUP.md)
+    and [Operations](OPERATIONS.md).
+  title: Runtimes
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3f976078ffe124e4f2779af2a44276a2d56ba334806077092e4ca34f230227dd
+  id: res-756c457c330ac2330823
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Hashi owns workspace authorization, handoffs, model policy, run records, and audit. An authoritative
+      Node owns the workspace filesystem/Git/ handoff data plane and supervises its agent plugins. An
+      agent plugin owns its native process or SDK, session files, model syntax, and security enforcement.
+      Pi, Codex, Claude\u2026"
+    title: Runtime protocol
+  path: docs/RUNTIME_PROTOCOL.md
+  status: extracted
+  summary: "Hashi owns workspace authorization, handoffs, model policy, run records, and audit. An authoritative
+    Node owns the workspace filesystem/Git/ handoff data plane and supervises its agent plugins. An agent
+    plugin owns its native process or SDK, session files, model syntax, and security enforcement. Pi,
+    Codex, Claude\u2026"
+  title: Runtime protocol
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2b9e16feac49212870b9f977c2e111d94e1ef1b58b77e9c31817ba2d4fce828a
+  id: res-2605206b7e64be69186f
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Restrict a remote ChatGPT tool connection to explicitly enabled project mappings, with no
+      arbitrary command execution and read-only access by default. Only local administrators may explicitly
+      enable bounded source-text writes, name the checks ChatGPT may run, and, separately, opt in to Runtime
+      Protocol agent\u2026"
+    title: Security model
+  path: docs/SECURITY.md
+  status: extracted
+  summary: "Restrict a remote ChatGPT tool connection to explicitly enabled project mappings, with no
+    arbitrary command execution and read-only access by default. Only local administrators may explicitly
+    enable bounded source-text writes, name the checks ChatGPT may run, and, separately, opt in to Runtime
+    Protocol agent\u2026"
+  title: Security model
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2ca44589f478a2463562d48157bf10f4d1ffe8bf0c2b92af9ae745843bce8a3a
+  id: res-22495e73839073b1b84e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Single canonical human installation and configuration guide for Hashi. Follow it top to bottom.
+      For daily operation see [Operations](OPERATIONS.md); for Pi/Codex/Claude Code specifics see [Runtimes](RUNTIMES.md).
+    title: Setup
+  path: docs/SETUP.md
+  status: extracted
+  summary: Single canonical human installation and configuration guide for Hashi. Follow it top to bottom.
+    For daily operation see [Operations](OPERATIONS.md); for Pi/Codex/Claude Code specifics see [Runtimes](RUNTIMES.md).
+  title: Setup
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    asset: 6
+    code: 59
+    configuration: 4
+    document: 1
+  files: 70
+  fingerprint: 9cd7a07c6b1050df6e1a5019ad5ff799f21c09588d8f6dbd474921fcbc8b2d00
+  id: res-d37d9889959b25262529
+  issues:
+  - needs description
+  kind: support-set
+  path: hashi/
+  status: review
+  summary: ''
+  title: hashi
+- basis: structure only
+  category: package
+  collection: null
+  file_kinds:
+    code: 1
+    package: 1
+  files: 2
+  fingerprint: 87ba531f446d9ec3579b953d5d1db07d6e9a021a4e7cf6e03aa007940233bc97
+  id: res-7cd7cd594d6643d164b9
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: hashi-opencode-permissions
+    version: 1.0.0
+  path: hashi/opencode_permission_plugin/package.json
+  status: review
+  summary: ''
+  title: hashi-opencode-permissions
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    skill: 1
+  files: 1
+  fingerprint: 1ec04d33d7679ad46067e10d052ea552071141f46287762625f6d2c4634288be
+  id: res-aa1eebf813229f94ffcb
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Use only in ChatGPT web sessions connected to the Hashi app to plan coding tasks in mapped
+      workspaces, delegate to a less-capable coding model, and audit the results. Do not use in local
+      Codex, Codex CLI, IDE agents, or direct local repository work, including after context loss; use
+      native local tools there.
+    name: project-lead
+    title: Project lead
+    version: 4.1.0
+  original_path: workspace_bridge/skills/project-lead/SKILL.md
+  path: hashi/skills/project-lead/SKILL.md
+  status: review
+  summary: Use only in ChatGPT web sessions connected to the Hashi app to plan coding tasks in mapped
+    workspaces, delegate to a less-capable coding model, and audit the results. Do not use in local Codex,
+    Codex CLI, IDE agents, or direct local repository work, including after context loss; use native local
+    tools there.
+  title: project-lead
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    package: 1
+    template: 1
+  files: 2
+  fingerprint: eafe7fddef31094ac4128745ea7e993c8ca9df75339450071f87b680608a06d0
+  id: res-82f514593e5fe14c53bb
+  issues: []
+  kind: package
+  metadata:
+    description: Plan in ChatGPT, build with local agents, and review real workspace evidence.
+    homepage: https://github.com/sheldonxxxx/Hashi
+    license: MIT
+    name: hashi
+    version: 0.0.0
+  path: packaging/chatgpt/plugin.json
+  status: extracted
+  summary: Plan in ChatGPT, build with local agents, and review real workspace evidence.
+  title: hashi
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: fb7024eaee27955bb3f4686d6fe8e8fa073e504c20cb973795e286ceaa199eba
+  id: res-e793030a110ee2aea179
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'The Pi agent plugin for [Hashi](https://github.com/sheldonxxxx/Hashi): plan in ChatGPT,
+      build with your local agents. Install it on any host where you want ChatGPT to start bounded Pi
+      runs through Hashi.'
+    references:
+    - https://github.com/sheldonxxxx/Hashi
+    title: Pi plugin
+  path: runtime/pi-host-adapter/README.md
+  status: extracted
+  summary: 'The Pi agent plugin for [Hashi](https://github.com/sheldonxxxx/Hashi): plan in ChatGPT, build
+    with your local agents. Install it on any host where you want ChatGPT to start bounded Pi runs through
+    Hashi.'
+  title: Pi plugin
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    code: 44
+    data: 1
+    package: 1
+  files: 46
+  fingerprint: f9e0a1d908c42cfb8401f1a987adbf444b6ef2dbe6c7b26a6634d8dd0767c7ca
+  id: res-7f0125b514268295ea8e
+  issues: []
+  kind: package
+  metadata:
+    description: 'Pi runtime adapter for Hashi: let ChatGPT plan and review while Pi builds on your machine.'
+    homepage: https://github.com/sheldonxxxx/Hashi/blob/main/docs/RUNTIMES.md
+    license: MIT
+    name: hashi-pi-host-adapter
+    version: 1.1.1
+  path: runtime/pi-host-adapter/package.json
+  status: extracted
+  summary: 'Pi runtime adapter for Hashi: let ChatGPT plan and review while Pi builds on your machine.'
+  title: hashi-pi-host-adapter
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 30ac1cf0d6b256bf298fd747a56f362af9c1aa2521d65d0f4c22a76164ee13c5
+  id: res-0c7b688cf3b5d080166f
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Build an app-bound, single-skill plugin with private local identity/version state. Initialize
+      once with the exact existing package name and version. Settings can come from .env.skill-plugin,
+      process environment, or CLI overrides. Byte-identical skills produce no replacement ZIP. Only --init
+      selects initialization. No O
+  path: scripts/build_skill_plugin.py
+  status: extracted
+  summary: Build an app-bound, single-skill plugin with private local identity/version state. Initialize
+    once with the exact existing package name and version. Settings can come from .env.skill-plugin, process
+    environment, or CLI overrides. Byte-identical skills produce no replacement ZIP. Only --init selects
+    initialization. No O
+  title: build_skill_plugin.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1f5f338d403f4486d6de98548bbd32df6ebd85f6e15c05a149b001a8a5d1298a
+  id: res-00a47386799113a3027c
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Read-only local MCP image transport check. Does NOT test model-visible pixels.
+  path: scripts/check_image_mcp.py
+  status: extracted
+  summary: Read-only local MCP image transport check. Does NOT test model-visible pixels.
+  title: check_image_mcp.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 9c47e427ed5da3832fbee25bb7d4b03a3d2c073343eb8065a7ce2d0440215467
+  id: res-538740cb4c640c8afbc8
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Create a fresh local visual marker. Do not paste the answer printed here into ChatGPT.
+  path: scripts/create_image_probe.py
+  status: extracted
+  summary: Create a fresh local visual marker. Do not paste the answer printed here into ChatGPT.
+  title: create_image_probe.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d28f6bf763edd99a923056dc14b6c10677cee504fe53d4706e45171f5af47aff
+  id: res-f20043e3d3d527c64d33
+  issues: []
+  kind: code
+  metadata:
+    excerpt: 'Regenerate tests/fixtures/profile_vectors.json from the Python rules. Usage: uv run python
+      scripts/gen_profile_vectors.py tests/fixtures/profile_vectors.json Review the diff by hand: the
+      vectors are the contract the Pi evaluator is checked against, so a changed expectation is a behavior
+      change on both sides.'
+  path: scripts/gen_profile_vectors.py
+  status: extracted
+  summary: 'Regenerate tests/fixtures/profile_vectors.json from the Python rules. Usage: uv run python
+    scripts/gen_profile_vectors.py tests/fixtures/profile_vectors.json Review the diff by hand: the vectors
+    are the contract the Pi evaluator is checked against, so a changed expectation is a behavior change
+    on both sides.'
+  title: gen_profile_vectors.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3902143054db7523d9e6eec813d5f8518e5b0341ad8b0e6f7616ce30049df9d3
+  id: res-1380d4f78c4ac8eef006
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Explicit local-only launcher for the official OpenAI tunnel client. Never imported by the
+      MCP server. Secrets stay out of command arguments/history.
+  path: scripts/run_tunnel.py
+  status: extracted
+  summary: Explicit local-only launcher for the official OpenAI tunnel client. Never imported by the MCP
+    server. Secrets stay out of command arguments/history.
+  title: run_tunnel.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e2d42cfd73611622e6b6572a4e5c8c84b9dddd1286db3ba3d808c98d5f388c35
+  id: res-bd8b0f3b1343c008ba1b
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Read-only real-HTTP smoke checks for both supported MCP protocol eras.
+  path: scripts/smoke_mcp.py
+  status: extracted
+  summary: Read-only real-HTTP smoke checks for both supported MCP protocol eras.
+  title: smoke_mcp.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4c2beaa098324ef1f3c46baace8e58c725bfeb6846adddfa49f4b8aa750ab4eb
+  id: res-b56a89316d45bf90ffb3
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Creates two temporary synthetic projects, starts a local server and cleans up. Optional UI
+      component checks use real assets and a clearly labeled fetch relay. No tunnel, model or coding agent
+      is invoked.
+  path: scripts/validate_synthetic.py
+  status: extracted
+  summary: Creates two temporary synthetic projects, starts a local server and cleans up. Optional UI
+    component checks use real assets and a clearly labeled fetch relay. No tunnel, model or coding agent
+    is invoked.
+  title: validate_synthetic.py
+- basis: structure only
+  category: data
+  collection: null
+  file_kinds:
+    data: 1
+  files: 1
+  fingerprint: 4a5a1e752151710a54f8d6e46e0ddf8959f63f042075de80bc57a64dd1c2a983
+  id: res-24f818c99965183008b7
+  issues:
+  - needs description
+  kind: data
+  path: skills-lock.json
+  status: review
+  summary: ''
+  title: skills-lock.json
+- basis: structure only
+  category: test-material
+  collection: null
+  file_kinds:
+    code: 68
+    data: 1
+  files: 69
+  fingerprint: b3a739f26f15071c9a8b5d7edd99efb89a86c365cde43884de7fcdb882bba964
+  id: res-1a4de2337edaeec8e83e
+  issues:
+  - needs description
+  kind: support-set
+  path: tests/
+  status: review
+  summary: ''
+  title: tests
+- basis: structure only
+  category: package
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 4
+    configuration: 1
+    data: 6
+    document: 1
+    package: 1
+  files: 14
+  fingerprint: 35065d1ae29c030bbc2fe4a9726f548e108c5bff2504cf27ba501fb53d3b842b
+  id: res-b861012a5dd72b8a9f32
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: web
+    version: 1.1.1
+  path: web/package.json
+  status: review
+  summary: ''
+  title: web
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 0c90ceaf36daf50dc9e61553cf3323217e968d76a9b49c4fd5fee385edab55e1
+  id: res-4a534cf0dab53faad7a1
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: React and TypeScript UI for the loopback administrator console. Vite builds into `hashi/static/dist`;
+      Starlette serves those assets and the API on the same origin. Component files under `src/components/ui`
+      are owned source.
+    title: Hashi manager
+  path: web/README.md
+  status: extracted
+  summary: React and TypeScript UI for the loopback administrator console. Vite builds into `hashi/static/dist`;
+    Starlette serves those assets and the API on the same origin. Component files under `src/components/ui`
+    are owned source.
+  title: Hashi manager
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 380bc4a167729e2720d3ff15c799952efe4762492f9ae8e30ad39055f6984836
+  id: res-2e5aec0d80c33c218d97
+  issues:
+  - needs description
+  kind: code
+  path: web/src/App.tsx
+  status: review
+  summary: ''
+  title: App.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ef4acb93cf237507a9d85c2dfa95650ae373cc9fcc8a8e15cf4e20b83ebe57c4
+  id: res-5b0afa2184e97ed26cc3
+  issues:
+  - needs description
+  kind: code
+  path: web/src/ApprovalLog.tsx
+  status: review
+  summary: ''
+  title: ApprovalLog.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e8ea340ca695d683db92541a42139fa94338b1df2bf5a8c0f1bc44ac12303e73
+  id: res-9e08ad04524a8d468375
+  issues:
+  - needs description
+  kind: code
+  path: web/src/CommandPalette.tsx
+  status: review
+  summary: ''
+  title: CommandPalette.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4b3940e93dd0db8f6e39c4aa0242afb5ffa318ab4daa82eb473081c7fd8ffeba
+  id: res-19b96f4bcac2ce8bf202
+  issues:
+  - needs description
+  kind: code
+  path: web/src/EditHandoffDialog.tsx
+  status: review
+  summary: ''
+  title: EditHandoffDialog.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 149f40d2384368611c4df6317b335353741706c2e416e8b2e7259bfe006687b7
+  id: res-5ded41407ba1219167af
+  issues:
+  - needs description
+  kind: code
+  path: web/src/ProfileAssignment.tsx
+  status: review
+  summary: ''
+  title: ProfileAssignment.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1dd6d0c534d29b12b8631d802ac2f513de4ffd9d09155e15e51ee83c54f6c411
+  id: res-8e05e0fcca4a01451698
+  issues:
+  - needs description
+  kind: code
+  path: web/src/ProfileEditor.tsx
+  status: review
+  summary: ''
+  title: ProfileEditor.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c6a0b3076e9c55a761123bc87109ed93305f7eb92b30dd908c958cdd30b756da
+  id: res-a5b238b416939731e93b
+  issues:
+  - needs description
+  kind: code
+  path: web/src/SetupDialogs.tsx
+  status: review
+  summary: ''
+  title: SetupDialogs.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e7595f81bb3e9a13c9c4294124d9a9bbd8ae80a4345efd5ff875035e8b431be9
+  id: res-1f7db864a4e70e8f461f
+  issues:
+  - needs description
+  kind: code
+  path: web/src/StartRunDialog.tsx
+  status: review
+  summary: ''
+  title: StartRunDialog.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ab180ec17c9e40e6a85a5a9cc0d596e2b6b388cfcee84b20df1b00b1e768a5b5
+  id: res-1f098020a4093fcfba62
+  issues:
+  - needs description
+  kind: code
+  path: web/src/app.css
+  status: review
+  summary: ''
+  title: app.css
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4e683a4fb3a068ed9f06fcab35515cf68bca10d59de752f3d2d5f1f7a1d8c257
+  id: res-41cd13d24fbee1b84555
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/manager-types.ts
+  status: review
+  summary: ''
+  title: manager-types.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ebbf7ec8b644310a02b6baf68662191c19d16204bfdf7b5da8bb531a41869e55
+  id: res-786c776daebabf14516c
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/alert-dialog.tsx
+  status: review
+  summary: ''
+  title: alert-dialog.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1da1f687ddaf18bae538e96b3409db868925959a9b82bffb390e64f33003bc4b
+  id: res-2476d6514570f06b3532
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/badge.tsx
+  status: review
+  summary: ''
+  title: badge.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e8004e8d7e1f111e89fdf649fa91e65134cd4d3659cc298fa90013eedb60cc5f
+  id: res-ef6a4f275920768932bf
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/button.tsx
+  status: review
+  summary: ''
+  title: button.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7d602aef49e1ac27cc312e47450e233d95a79e92aa0db840a208a8f138be71d5
+  id: res-49b0ea03dce7d436278a
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/dialog.tsx
+  status: review
+  summary: ''
+  title: dialog.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 2210509dfae34880ff10bc09d1ead530b9b8a4edc2c0b08abb8e8680411e4cbf
+  id: res-85e45b5a13dbf8907c15
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/input.tsx
+  status: review
+  summary: ''
+  title: input.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: dba4ce6ff29a13decadb6a16af4f3a111e0e057939269e2e5b9de8fd8c937611
+  id: res-063988adcf5cae5a6e4b
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/label.tsx
+  status: review
+  summary: ''
+  title: label.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 318e0e730bf140fe83275a6cd642c7a8b4c9f7cfa61fe5a388cefeaa6ffb1bed
+  id: res-25f2d405f8983f370f0f
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/select.tsx
+  status: review
+  summary: ''
+  title: select.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 45febb4ae639347779855dee7ae637cd283c2ad232a827191a7908ec196d4dd8
+  id: res-fc201292acd3c72b0ba9
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/separator.tsx
+  status: review
+  summary: ''
+  title: separator.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 67318038534e33f170b08da8bc5061d5b0d16ba52e6e535abfd1325ae6b75c37
+  id: res-686ca5838706dd24df2e
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/sheet.tsx
+  status: review
+  summary: ''
+  title: sheet.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1645fb8633833d6cc74262ef355d7a03fa898c252b4d2d0d59f690d292be7578
+  id: res-534c504cd0d19f45e401
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/skeleton.tsx
+  status: review
+  summary: ''
+  title: skeleton.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 0f31aa65301dbf705a1778b4e4b307d82d1b6b1bf00b2915acca76cacea9e92d
+  id: res-ad8070538d7921ed95bd
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/switch.tsx
+  status: review
+  summary: ''
+  title: switch.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 289a33feb02a9918bfdb3ab2b486ca734a8636235bbd301d469476163984bdec
+  id: res-062294862ddb55be3214
+  issues:
+  - needs description
+  kind: code
+  path: web/src/components/ui/textarea.tsx
+  status: review
+  summary: ''
+  title: textarea.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 6d49ab09076cf3433fcbb3de681ae7c736a27fd6ebb6e5ba4296d9e99acf67db
+  id: res-31788680651eb1358f9d
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/ExecutionStatus.tsx
+  status: review
+  summary: ''
+  title: ExecutionStatus.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 793ea2d0e996a808a51be744f96441903eef423e42edc788a57ce51244c269ea
+  id: res-98dabfdd70ac3ab0dddd
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/ManualControl.tsx
+  status: review
+  summary: ''
+  title: ManualControl.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: aeacf26c640ecf73ba3c86ee0fa64b345474090a467c0fd81d7531b005581c82
+  id: res-83ff05edf766eb2a6b16
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/RunChanges.tsx
+  status: review
+  summary: ''
+  title: RunChanges.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ce1e6b387c3ee40c71c4dd2fe34a9eecba5934ea88bd9256bfa2b2228697847b
+  id: res-69bb25184f698ab6b7c4
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/RunInspector.tsx
+  status: review
+  summary: ''
+  title: RunInspector.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: f8c78538f210bd2533479de6015c7d8a19e4caced0c2be546a5cc0ed24cf8a4d
+  id: res-75e3d08eee8bb52d603b
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/WorkspaceCheckpoints.tsx
+  status: review
+  summary: ''
+  title: WorkspaceCheckpoints.tsx
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 6f0c3985683d4238f07b854c24642155760ac565f3b842fcd3e8f55a621c3b22
+  id: res-f4a1b54839f218f46f3d
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/api.ts
+  status: review
+  summary: ''
+  title: api.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 881005be81acf25227ce46535910e84499ac0e53b11ff12e479ba93810bda4b0
+  id: res-90d7cd99f19ae45127f9
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/feed-preview.ts
+  status: review
+  summary: ''
+  title: feed-preview.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3b0299671d983dc4f9dc7de8b564438639e953807cea869fd4bdfddca4c776c8
+  id: res-44b9a691e93f8ab9f82e
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/feed-state.ts
+  status: review
+  summary: ''
+  title: feed-state.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 59f0b34e3bfdd7de787e05e3650887be0dbfe771baf57e41426d051a3a51e402
+  id: res-150b07462738b1b3ead6
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/refresh-queue.ts
+  status: review
+  summary: ''
+  title: refresh-queue.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: dc88ba16f0775082f13effcdc336794d844e86831fbcedf96bb1c1fbff7f4bb5
+  id: res-cad725d4c64fc5baf525
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/useManagerEvents.ts
+  status: review
+  summary: ''
+  title: useManagerEvents.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 60432f48c00ad3f21af83bf7695733ef7a2533eb4fc4da893a781bcdec2d841e
+  id: res-6418379d7c4db07e1e53
+  issues:
+  - needs description
+  kind: code
+  path: web/src/features/runs/useRunInspector.ts
+  status: review
+  summary: ''
+  title: useRunInspector.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: cdf4d85dbd714e99298612ab8bab4638a5765bc03f68ec5b152fb220ba0acfdc
+  id: res-ad53ce3f831bc815455b
+  issues:
+  - needs description
+  kind: code
+  path: web/src/index.css
+  status: review
+  summary: ''
+  title: index.css
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e1cfd759b06c879d53b243545d679684576ad072b8e059151716804f305c5fe5
+  id: res-af490ef10b2e4da7f805
+  issues:
+  - needs description
+  kind: code
+  path: web/src/lib/api.ts
+  status: review
+  summary: ''
+  title: api.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 12e96798455006f1c251d3b34fbd64fb30de9bc11618b741dfc07672858b1ad9
+  id: res-cccc98dc640c36d2d16e
+  issues:
+  - needs description
+  kind: code
+  path: web/src/lib/manager-socket.ts
+  status: review
+  summary: ''
+  title: manager-socket.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: cb64282c3836b500978fe3a45ddcfe186e22e509e16b31411a800a4dc281bdc2
+  id: res-a1f003999bc03ab432bc
+  issues:
+  - needs description
+  kind: code
+  path: web/src/lib/utils.ts
+  status: review
+  summary: ''
+  title: utils.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 306c78161a9e202e585c24b0fc5662306ffb3c6882ca17e37f67c66a9c88d71b
+  id: res-20da45cb8443d5036aea
+  issues:
+  - needs description
+  kind: code
+  path: web/src/main.tsx
+  status: review
+  summary: ''
+  title: main.tsx
+snapshots: {}
+source:
+  commit: 44cef62623a6f346e3fa0721b40929d345237213
+  tree: 6f66507f3dc6143da59ee34887ec66f72bce70b9
+version: 1

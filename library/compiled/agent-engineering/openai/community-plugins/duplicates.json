@@ -1,0 +1,43 @@
+{
+  "LICENSE": [
+    "docs/media/physical-engineering/licenses/Apache-2.0.txt",
+    "plugins/autodesk-fusion/LICENSE",
+    "plugins/grafana-observability/LICENSE",
+    "plugins/local-review-workbench/LICENSE",
+    "plugins/pcba-engineering/LICENSE",
+    "plugins/physical-engineering/LICENSE",
+    "plugins/react-native-to-swiftui/LICENSE",
+    "plugins/reviewops-auditor-benchmark/LICENSE",
+    "plugins/siemens-nx/LICENSE"
+  ],
+  "docs/media/pcba-engineering/LICENSE-CC-BY-SA-4.0.txt": [
+    "tests/pcba-engineering/fixtures/libresolar-bms/source/current/LICENSE"
+  ],
+  "docs/media/pcba-engineering/narration-assets.json": [
+    "tests/physical-engineering/support/showcase/narration/assets.json"
+  ],
+  "docs/media/physical-engineering/guard-bench/designs/aircraft/geometry/snap.py": [
+    "plugins/physical-engineering/fixtures/whoop-65/geometry/snap.py"
+  ],
+  "plugins/autodesk-fusion/addin/CodexFusionInterop/CodexFusionInterop.manifest": [
+    "plugins/autodesk-fusion/dist/addin/CodexFusionInterop/CodexFusionInterop.manifest"
+  ],
+  "plugins/autodesk-fusion/addin/CodexFusionInterop/CodexFusionInterop.py": [
+    "plugins/autodesk-fusion/dist/addin/CodexFusionInterop/CodexFusionInterop.py"
+  ],
+  "plugins/autodesk-fusion/addin/CodexFusionInterop/__init__.py": [
+    "plugins/autodesk-fusion/dist/addin/CodexFusionInterop/__init__.py"
+  ],
+  "plugins/autodesk-fusion/addin/CodexFusionInterop/bridge.py": [
+    "plugins/autodesk-fusion/dist/addin/CodexFusionInterop/bridge.py"
+  ],
+  "plugins/autodesk-fusion/addin/CodexFusionInterop/private_storage.py": [
+    "plugins/autodesk-fusion/dist/addin/CodexFusionInterop/private_storage.py"
+  ],
+  "plugins/autodesk-fusion/dist/addin/CodexFusionInterop/fusion_runtime.py": [
+    "plugins/autodesk-fusion/handlers/fusion_runtime.py"
+  ],
+  "plugins/autodesk-fusion/dist/types/index.d.ts": [
+    "plugins/autodesk-fusion/src/index.ts"
+  ]
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "collection": null,
+    "id": "res-148870715557a1312728",
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "status": "review",
+    "summary": "",
+    "title": "Feature request"
+  },
+  {
+    "collection": null,
+    "id": "res-cd3cd83e328129e04ca6",
+    "path": ".github/ISSUE_TEMPLATE/get-help.md",
+    "status": "extracted",
+    "summary": "Feel free to report problems with code examples, suggest new code examples, or ask narrow questions about specific code examples.",
+    "title": "Get help"
+  },
+  {
+    "collection": null,
+    "id": "res-a7e5921cebb3c25d0715",
+    "path": ".github/ISSUE_TEMPLATE/problem-report.md",
+    "status": "review",
+    "summary": "",
+    "title": "Problem report"
+  },
+  {
+    "collection": null,
+    "id": "res-b2496e80299b8c3150b1",
+    "path": ".github/pull_request_template.md",
+    "status": "extracted",
+    "summary": "Briefly describe the changes and the goal of this PR. Make sure the PR title summarizes the changes effectively.",
+    "title": "pull_request_template.md"
+  },
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "described",
+    "summary": "Contributor conventions for the Cookbook: notebooks and scripts go under examples/<topic>/, with an isolated virtual environment for dependencies.",
+    "title": "Repository Guidelines"
+  },
+  {
+    "collection": null,
+    "id": "res-814a5d1f8532b13c3e7d",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "The OpenAI Cookbook is a community resource for practical patterns, runnable examples, and guides for building with OpenAI technologies. Contributions that fix an existing example or explain a useful workflow are welcome.",
+    "title": "Contributing to the Cookbook"
+  },
+  {
+    "collection": null,
+    "id": "res-2997286a7a446ae8d020",
+    "path": "articles/chatgpt-agents-sales-meeting-prep.md",
+    "status": "extracted",
+    "summary": "This cookbook shows how to build a ChatGPT workspace agent that prepares sales meeting briefs using your calendar and your team's customer documents.",
+    "title": "Building workspace agents in ChatGPT to complete repeatable, end-to-end work"
+  },
+  {
+    "collection": null,
+    "id": "res-42c719056684b76a091e",
+    "path": "articles/codex_exec_plans.md",
+    "status": "described",
+    "summary": "Article on ExecPlans: a PLANS.md living design document, referenced from AGENTS.md, that lets Codex carry out long research, design and implementation tasks.",
+    "title": "Using PLANS.md for multi-hour problem solving"
+  },
+  {
+    "collection": null,
+    "id": "res-9afbb30e889bae55d5bc",
+    "path": "articles/gpt-oss-safeguard-guide.md",
+    "status": "extracted",
+    "summary": "ROOST and OpenAI have prepared a guide that explains how to write policy prompts that maximize [gpt-oss-safeguard's](https://github.com/openai/gpt-oss-safeguard) reasoning power, choose the right policy length for deep analysis, and integrate oss-safeguard's reasoning outputs into production Trust & Safety systems.",
+    "title": "User guide for gpt-oss-safeguard"
+  },
+  {
+    "collection": null,
+    "id": "res-c4b18738980f010f0b29",
+    "path": "articles/gpt-oss/handle-raw-cot.md",
+    "status": "extracted",
+    "summary": "The [gpt-oss models](https://openai.com/open-models) provide access to a raw chain of thought (CoT) meant for analysis and safety research by model implementors, but it\u2019s also crucial for the performance of tool calling, as tool calls can be performed as part of the CoT. At the same time, the raw CoT might contain\u2026",
+    "title": "How to handle the raw chain of thought in gpt-oss"
+  },
+  {
+    "collection": null,
+    "id": "res-ee0f37934e2c65c73a65",
+    "path": "articles/gpt-oss/run-locally-lmstudio.md",
+    "status": "extracted",
+    "summary": "Note that this guide is meant for consumer hardware, like running gpt-oss on a PC or Mac. For server applications with dedicated GPUs like NVIDIA's H100s, [check out our vLLM guide](https://cookbook.openai.com/articles/gpt-oss/run-vllm).",
+    "title": "How to run gpt-oss locally with LM Studio"
+  },
+  {
+    "collection": null,
+    "id": "res-fec737f3e04f8b82bbab",
+    "path": "articles/gpt-oss/run-locally-ollama.md",
+    "status": "extracted",
+    "summary": "Want to get [**OpenAI gpt-oss**](https://openai.com/open-models) running on your own hardware? This guide will walk you through how to use [Ollama](https://ollama.ai) to set up **gpt-oss-20b** or **gpt-oss-120b** locally, to chat with it offline, use it through an API, and even connect it to the Agents SDK.",
+    "title": "How to run gpt-oss locally with Ollama"
+  },
+  {
+    "collection": null,
+    "id": "res-60579b065f3963e39fde",
+    "path": "articles/gpt-oss/run-transformers.md",
+    "status": "extracted",
+    "summary": "The Transformers library by Hugging Face provides a flexible way to load and run large language models locally or on a server. This guide will walk you through running [OpenAI gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) or [OpenAI gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) using\u2026",
+    "title": "How to run gpt-oss with Hugging Face Transformers"
+  },
+  {
+    "collection": null,
+    "id": "res-65fc0f4a56e0238c2c0e",
+    "path": "articles/gpt-oss/run-vllm.md",
+    "status": "extracted",
+    "summary": "Note that this guide is meant for server applications with dedicated GPUs like NVIDIA\u2019s H100s. For local inference on consumer GPUs, check out our [Ollama](https://cookbook.openai.com/articles/gpt-oss/run-locally-ollama) or [LM Studio](https://cookbook.openai.com/articles/gpt-oss/run-locally-lmstudio) guides.",
+    "title": "How to run gpt-oss with vLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-a105d382826e38f2258b",
+    "path": "articles/gpt-oss/verifying-implementations.md",
+    "status": "extracted",
+    "summary": "The [OpenAI gpt-oss models](https://openai.com/open-models) are introducing a lot of new concepts to the open-model ecosystem and [getting them to perform as expected might take some time](https://x.com/ClementDelangue/status/1953119901649891367). This guide is meant to help developers building inference solutions\u2026",
+    "title": "Verifying gpt-oss implementations"
+  },
+  {
+    "collection": null,
+    "id": "res-a6b5a03d57b2f0ad093a",
+    "path": "articles/how_to_work_with_large_language_models.md",
+    "status": "extracted",
+    "summary": "The magic of large language models is that by being trained to minimize this prediction error over vast quantities of text, the models end up learning concepts useful for these predictions. For example, they learn:",
+    "title": "How to work with large language models"
+  },
+  {
+    "collection": null,
+    "id": "res-6e94b072c976a49e33ff",
+    "path": "articles/openai-harmony.md",
+    "status": "extracted",
+    "summary": "The [`gpt-oss` models](https://openai.com/open-models) were trained on the harmony response format for defining conversation structures, generating reasoning output and structuring function calls. If you are not using `gpt-oss` directly but through an API or a provider like Ollama, you will not have to be concerned\u2026",
+    "title": "OpenAI harmony response format"
+  },
+  {
+    "collection": null,
+    "id": "res-4a48e5119c2d53d36b43",
+    "path": "articles/per_run_spending_controller_responses_api.md",
+    "status": "extracted",
+    "summary": "An agent using the Responses API may call a model several times to finish one task. Organization and project spending limits cover overall usage, but they cannot tell you whether that task can afford its next request.",
+    "title": "Build a per-run spending controller with the Responses API"
+  },
+  {
+    "collection": null,
+    "id": "res-da981eed3c49284d8b6b",
+    "path": "articles/related_resources.md",
+    "status": "extracted",
+    "summary": "People are writing great tools and papers for improving outputs from GPT. Here are some cool ones we've seen:",
+    "title": "Related resources from around the web"
+  },
+  {
+    "collection": null,
+    "id": "res-3c013df5e4f48091d952",
+    "path": "articles/sop_to_voice_agent_builder.md",
+    "status": "extracted",
+    "summary": "GPT-Live makes it possible to build voice agents that respond with low latency, handle interruptions, and carry on natural conversations. But many applications also need to follow a detailed procedure, SOP, or structured workflow.",
+    "title": "Build a voice agent that follows an SOP"
+  },
+  {
+    "collection": null,
+    "id": "res-b0560c3b8dc7c957ffb3",
+    "path": "articles/techniques_to_improve_reliability.md",
+    "status": "extracted",
+    "summary": "When GPT-3 fails on a task, what should you do?",
+    "title": "Techniques to improve reliability"
+  },
+  {
+    "collection": null,
+    "id": "res-e4651259774cfa309ff7",
+    "path": "articles/text_comparison_examples.md",
+    "status": "extracted",
+    "summary": "The [OpenAI API embeddings endpoint](https://beta.openai.com/docs/guides/embeddings) can be used to measure relatedness or similarity between pieces of text.",
+    "title": "Text comparison examples"
+  },
+  {
+    "collection": null,
+    "id": "res-6ce8647898312b0e5ccd",
+    "path": "articles/what_is_new_with_dalle_3.mdx",
+    "status": "extracted",
+    "summary": "DALL\u00b7E-3 is the latest version of our DALL-E text-to-image generation models. As the current state of the art in text-to-image generation, DALL\u00b7E is capable of generating high-quality images across a wide variety of domains. If you're interested in more technical details of how DALL\u00b7E-3 was built, you can read more\u2026",
+    "title": "What\u2019s new with DALL\u00b7E-3?"
+  },
+  {
+    "collection": null,
+    "id": "res-5ae57d5e0f910046cf41",
+    "path": "articles/what_makes_documentation_good.md",
+    "status": "extracted",
+    "summary": "Documentation puts useful information inside other people\u2019s heads. Follow these tips to write better documentation.",
+    "title": "What makes documentation good"
+  }
+]

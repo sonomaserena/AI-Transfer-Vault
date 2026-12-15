@@ -1,0 +1,3466 @@
+[
+  {
+    "collection": null,
+    "id": "res-bd069d5bd506b2622e55",
+    "path": ".agents/references/agent-definition-and-run-context.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to public `Agent` fields, cloning, dynamic instructions, enabled tools or handoffs, output schemas, `RunContextWrapper`, `ToolContext`, usage aggregation, or the distinction between a public agent and an internal prepared clone.",
+    "title": "Agent Definition and Run Context"
+  },
+  {
+    "collection": null,
+    "id": "res-f611b011700c7c35f104",
+    "path": ".agents/references/conversation-state-ownership.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes involving multi-turn input, sessions, `conversation_id`, `previous_response_id`, `auto_previous_response_id`, compaction, retries, `call_model_input_filter`, or `RunState` resume.",
+    "title": "Conversation State Ownership"
+  },
+  {
+    "collection": null,
+    "id": "res-b899383a6603befdf9dc",
+    "path": ".agents/references/function-and-output-schema.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to function-tool signature inspection, parameter metadata, strict JSON schema conversion, tool argument reconstruction, or structured agent output schemas.",
+    "title": "Function and Output Schema"
+  },
+  {
+    "collection": null,
+    "id": "res-747fd855fe42dd3f55ea",
+    "path": ".agents/references/local-mcp-server-lifecycle.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to Python-managed MCP servers, `MCPServerManager`, client-session request ordering, tool caching or filtering, local MCP retries, cancellation, or cleanup. Hosted MCP is a provider tool and follows the OpenAI API contract; use `$openai-knowledge` for that protocol surface. Read [Tool\u2026",
+    "title": "Local MCP Server Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-914d68cf8496319e6813",
+    "path": ".agents/references/model-provider-boundaries.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to model resolution, `ModelSettings`, provider adapters, Responses versus Chat Completions behavior, request conversion, streaming terminal events, transport reuse, or model retries.",
+    "title": "Model and Provider Boundaries"
+  },
+  {
+    "collection": null,
+    "id": "res-e1a49b9dead0493d1f43",
+    "path": ".agents/references/realtime-session-lifecycle.md",
+    "status": "extracted",
+    "summary": "Use this reference for `RealtimeSession` changes involving entry, exit, listeners, connections, background tasks, approvals, handoffs, event iteration, tracing context, or cleanup.",
+    "title": "Realtime Session Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-0a5510ad3119db4f3ec9",
+    "path": ".agents/references/realtime-tracing.md",
+    "status": "extracted",
+    "summary": "Use this reference when reviewing or implementing Realtime tracing behavior, especially claims that `RealtimeSession` should emit the same trace hierarchy as `Runner`.",
+    "title": "Realtime Tracing Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-c27bf91f068b53c1cd17",
+    "path": ".agents/references/run-item-lifecycle.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to model output processing, `RunItem` types, tool call and output items, stream events, replay conversion, session history, or serialized run state.",
+    "title": "Run Item Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-816155059a920bceaa4c",
+    "path": ".agents/references/runner-lifecycle.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to `Runner`, turn accounting, guardrails, hooks, handoffs, interruptions, cancellation, or streaming and non-streaming behavior.",
+    "title": "Runner Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-82a9e47e2b9b919c9742",
+    "path": ".agents/references/runstate-schema.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes involving `RunState` serialization, deserialization, approvals, trace state, sandbox state, agent identity, tool output payloads, or any persisted resume data.",
+    "title": "RunState Schema and Resume Boundary"
+  },
+  {
+    "collection": null,
+    "id": "res-f4a1b404c05aaffe1cd7",
+    "path": ".agents/references/sandbox-runtime-boundary.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to sandbox session ownership, `SandboxAgent` preparation, manifests, capabilities, host-path materialization, snapshots, resume state, agent transitions, or cleanup.",
+    "title": "Sandbox Runtime Boundary"
+  },
+  {
+    "collection": null,
+    "id": "res-e45128c6780048d3cd4e",
+    "path": ".agents/references/session-persistence.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to client-managed sessions, session input callbacks, per-turn persistence, retries, rewind, compaction replacement, or session backend implementations.",
+    "title": "Session Persistence"
+  },
+  {
+    "collection": null,
+    "id": "res-6710fddf409add5d3743",
+    "path": ".agents/references/tool-execution-lifecycle.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to function-tool planning, approvals, tool guardrails, concurrency, cancellation, timeouts, hooks, error conversion, or resumed execution. Read [Tool identity and routing](tool-identity.md) when names, namespaces, lookup keys, or call IDs also change.",
+    "title": "Tool Execution Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-14a8eda69fa1b7e05d65",
+    "path": ".agents/references/tool-identity.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes involving function-tool names, namespaces, provider wire names, lookup, approvals, tracing, MCP exposure, handoffs, or tool call IDs.",
+    "title": "Tool Identity and Routing"
+  },
+  {
+    "collection": null,
+    "id": "res-1b395c5da511855ff39e",
+    "path": ".agents/references/tracing-lifecycle.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to SDK trace or span context, processors, export, flush, shutdown, resumed trace state, or sensitive-data handling. Read [Realtime tracing architecture](realtime-tracing.md) before applying these client-side rules to Realtime server traces.",
+    "title": "Tracing Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-c3f5b0f43b667013ced0",
+    "path": ".agents/references/voice-pipeline-lifecycle.md",
+    "status": "extracted",
+    "summary": "Use this reference for changes to `VoicePipeline`, `AudioInput`, `StreamedAudioInput`, STT sessions, TTS task ordering, voice lifecycle events, PCM framing, result streaming, or voice tracing. Realtime agents use a different live-session architecture; read [Realtime session lifecycle](realtime-session-lifecycle.md)\u2026",
+    "title": "Voice Pipeline Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-185833cb26d7ac66a4d3",
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "status": "extracted",
+    "summary": "If an error occurred, include the full traceback and any relevant logs. Remove API keys, tokens, model input or output, and other sensitive information before posting.",
+    "title": "Bug report"
+  },
+  {
+    "collection": null,
+    "id": "res-148870715557a1312728",
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "status": "review",
+    "summary": "",
+    "title": "Feature request"
+  },
+  {
+    "collection": null,
+    "id": "res-7a54f6026616ab7f8cb2",
+    "path": ".github/ISSUE_TEMPLATE/model_provider.md",
+    "status": "extracted",
+    "summary": "If an error occurred, include the full traceback and any relevant logs. Remove API keys, tokens, model input or output, and other sensitive information before posting.",
+    "title": "Custom model providers"
+  },
+  {
+    "collection": null,
+    "id": "res-9fba10a9fc5e1302774e",
+    "path": ".github/ISSUE_TEMPLATE/question.md",
+    "status": "review",
+    "summary": "",
+    "title": "Question"
+  },
+  {
+    "collection": null,
+    "id": "res-fabe9fd9f941e2940ae3",
+    "path": ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md",
+    "status": "review",
+    "summary": "",
+    "title": "pull_request_template.md"
+  },
+  {
+    "collection": null,
+    "id": "res-fe1db21afe514cef0513",
+    "path": ".github/RELEASING.md",
+    "status": "extracted",
+    "summary": "Release Please owns the release PR, version and changelog updates, tag, and GitHub Release. Actions prepares the API snapshot and runs deterministic checks. A maintainer uses local Codex to review the candidate, then explicitly approves the report in GitHub. No cloud AI assessment or `OPENAI_API_KEY` is required by\u2026",
+    "title": "Publishing a release"
+  },
+  {
+    "collection": null,
+    "id": "res-cc956ffadea198ec87cf",
+    "path": ".github/scripts/repo-skill-tests.md",
+    "status": "extracted",
+    "summary": "Run `make tests-repo-skills` from the repository root. This command uses `uv run --no-project --python 3.11` and needs Git and make for disposable repository fixtures. It installs no SDK dependencies and does not collect `tests/` or pytest configuration. With an existing Python 3.11+ interpreter, use `python\u2026",
+    "title": "Repository skill tests"
+  },
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Agent Instructions"
+  },
+  {
+    "collection": null,
+    "id": "res-06572a96a58dc510037d",
+    "path": "CHANGELOG.md",
+    "status": "review",
+    "summary": "",
+    "title": "Changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "We welcome bug reports, feature requests, minimal reproductions, and root-cause analysis through [GitHub issues](https://github.com/openai/openai-agents-python/issues).",
+    "title": "Contributing to the OpenAI Agents Python SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-ed22d23f9cdc6d1ae6ca",
+    "path": "PLANS.md",
+    "status": "described",
+    "summary": "Defines the ExecPlan, a self-contained living specification an agent must write before multi-step or multi-file work in this repository, with authoring rules and a skeleton.",
+    "title": "Codex Execution Plans (ExecPlans)"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ed156e4bf5c7916806",
+    "path": "SECURITY.md",
+    "status": "extracted",
+    "summary": "Report suspected vulnerabilities privately through the channels in OpenAI's [Coordinated Vulnerability Disclosure Policy](https://openai.com/policies/coordinated-vulnerability-disclosure-policy/). Follow that policy for disclosure coordination and bug bounty eligibility. Our [security contact and PGP key\u2026",
+    "title": "Security Policy"
+  },
+  {
+    "collection": null,
+    "id": "res-a384388adcb2ed2bfeb1",
+    "path": "docs/agents.md",
+    "status": "extracted",
+    "summary": "Agents are the core building block in your apps. An agent is a large language model (LLM) configured with instructions, tools, and optional runtime behavior such as handoffs, guardrails, and structured outputs.",
+    "title": "Agents"
+  },
+  {
+    "collection": null,
+    "id": "res-77b3519370ff48f6caf7",
+    "path": "docs/config.md",
+    "status": "extracted",
+    "summary": "This page covers SDK-wide defaults that you usually set once during application startup, such as the default OpenAI key or client, the default OpenAI API shape, tracing export defaults, and logging behavior.",
+    "title": "Configuration"
+  },
+  {
+    "collection": null,
+    "id": "res-dfd904e21399f19adf5d",
+    "path": "docs/context.md",
+    "status": "extracted",
+    "summary": "Context is an overloaded term. There are two main classes of context you might care about:",
+    "title": "Context management"
+  },
+  {
+    "collection": null,
+    "id": "res-42c9e8de9b02b38190aa",
+    "path": "docs/examples.md",
+    "status": "extracted",
+    "summary": "Browse the [examples directory on GitHub](https://github.com/openai/openai-agents-python/tree/main/examples) for sample implementations that use the OpenAI Agents SDK.",
+    "title": "Examples"
+  },
+  {
+    "collection": null,
+    "id": "res-abbec60d4f5db123e45a",
+    "path": "docs/guardrails.md",
+    "status": "extracted",
+    "summary": "Guardrails enable you to do checks and validations of user input and agent output. For example, imagine you have an agent that uses a very smart (and hence slow/expensive) model to help with customer requests. You wouldn't want malicious users to ask the model to help them with their math homework. So, you can run\u2026",
+    "title": "Guardrails"
+  },
+  {
+    "collection": null,
+    "id": "res-e5af35e01388d31b8eaf",
+    "path": "docs/handoffs.md",
+    "status": "extracted",
+    "summary": "Handoffs allow an agent to delegate tasks to another agent. This is particularly useful in scenarios where different agents specialize in distinct areas. For example, a customer support app might have agents that each specifically handle tasks like order status, refunds, FAQs, etc.",
+    "title": "Handoffs"
+  },
+  {
+    "collection": null,
+    "id": "res-d5def454f860f59539a7",
+    "path": "docs/human_in_the_loop.md",
+    "status": "extracted",
+    "summary": "Use the human-in-the-loop (HITL) flow to pause agent execution until a person approves or rejects sensitive tool calls. Tools declare when they need approval, run results surface pending approvals as interruptions, and `RunState` lets you serialize paused runs and resume them after decisions are made.",
+    "title": "Human-in-the-loop"
+  },
+  {
+    "collection": null,
+    "id": "res-b4d68dc855d0f9476d3f",
+    "path": "docs/index.md",
+    "status": "extracted",
+    "summary": "The [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) enables you to build agentic AI apps in a lightweight, easy-to-use package with very few abstractions. It's a production-ready upgrade of our previous experimentation for agents, [Swarm](https://github.com/openai/swarm/tree/main). The Agents\u2026",
+    "title": "OpenAI Agents SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-d15ae209f1fc01d496c1",
+    "path": "docs/ja/agents.md",
+    "status": "extracted",
+    "summary": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306f\u3001\u30a2\u30d7\u30ea\u306e\u4e2d\u6838\u3068\u306a\u308b\u69cb\u6210\u8981\u7d20\u3067\u3059\u3002\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3068\u306f\u3001\u6307\u793a\u3001\u30c4\u30fc\u30eb\u3001\u304a\u3088\u3073\u30cf\u30f3\u30c9\u30aa\u30d5\u3001\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u3001structured outputs \u306a\u3069\u306e\u30aa\u30d7\u30b7\u30e7\u30f3\u306e\u30e9\u30f3\u30bf\u30a4\u30e0\u52d5\u4f5c\u3092\u8a2d\u5b9a\u3057\u305f\u5927\u898f\u6a21\u8a00\u8a9e\u30e2\u30c7\u30eb\uff08LLM\uff09\u3067\u3059\u3002",
+    "title": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-9bce43b2c0447744a201",
+    "path": "docs/ja/config.md",
+    "status": "extracted",
+    "summary": "\u3053\u306e\u30da\u30fc\u30b8\u3067\u306f\u3001\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u306e\u8d77\u52d5\u6642\u306b\u901a\u5e38\u4e00\u5ea6\u3060\u3051\u8a2d\u5b9a\u3059\u308b\u3001SDK \u5168\u4f53\u306e\u30c7\u30d5\u30a9\u30eb\u30c8\u306b\u3064\u3044\u3066\u8aac\u660e\u3057\u307e\u3059\u3002\u3053\u308c\u306b\u306f\u3001\u30c7\u30d5\u30a9\u30eb\u30c8\u306e OpenAI\u30ad\u30fc\u307e\u305f\u306f\u30af\u30e9\u30a4\u30a2\u30f3\u30c8\u3001\u30c7\u30d5\u30a9\u30eb\u30c8\u306e OpenAI API\u5f62\u5f0f\u3001\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0\u306e\u30a8\u30af\u30b9\u30dd\u30fc\u30c8\u306b\u95a2\u3059\u308b\u30c7\u30d5\u30a9\u30eb\u30c8\u3001\u30ed\u30b0\u8a18\u9332\u306e\u52d5\u4f5c\u306a\u3069\u304c\u542b\u307e\u308c\u307e\u3059\u3002",
+    "title": "\u8a2d\u5b9a"
+  },
+  {
+    "collection": null,
+    "id": "res-7434bdcaa6a8e5470e8e",
+    "path": "docs/ja/context.md",
+    "status": "extracted",
+    "summary": "\u30b3\u30f3\u30c6\u30ad\u30b9\u30c8\u3068\u3044\u3046\u7528\u8a9e\u306b\u306f\u8907\u6570\u306e\u610f\u5473\u304c\u3042\u308a\u307e\u3059\u3002\u4e3b\u306b\u8003\u616e\u3059\u3079\u304d\u30b3\u30f3\u30c6\u30ad\u30b9\u30c8\u306b\u306f\u3001\u6b21\u306e 2 \u7a2e\u985e\u304c\u3042\u308a\u307e\u3059\u3002",
+    "title": "\u30b3\u30f3\u30c6\u30ad\u30b9\u30c8\u7ba1\u7406"
+  },
+  {
+    "collection": null,
+    "id": "res-144ff50b96709d328770",
+    "path": "docs/ja/examples.md",
+    "status": "extracted",
+    "summary": "OpenAI Agents SDK \u3092\u4f7f\u7528\u3057\u305f\u5b9f\u88c5\u30b5\u30f3\u30d7\u30eb\u306b\u3064\u3044\u3066\u306f\u3001[GitHub \u306e examples \u30c7\u30a3\u30ec\u30af\u30c8\u30ea](https://github.com/openai/openai-agents-python/tree/main/examples)\u3092\u3054\u89a7\u304f\u3060\u3055\u3044\u3002",
+    "title": "\u30b3\u30fc\u30c9\u4f8b"
+  },
+  {
+    "collection": null,
+    "id": "res-08d5645a95fbbc3ae215",
+    "path": "docs/ja/guardrails.md",
+    "status": "extracted",
+    "summary": "\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u3092\u4f7f\u7528\u3059\u308b\u3068\u3001\u30e6\u30fc\u30b6\u30fc\u5165\u529b\u3068\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u51fa\u529b\u306e\u30c1\u30a7\u30c3\u30af\u304a\u3088\u3073\u691c\u8a3c\u3092\u884c\u3048\u307e\u3059\u3002\u305f\u3068\u3048\u3070\u3001\u975e\u5e38\u306b\u9ad8\u6027\u80fd\u3067\u3001\u305d\u306e\u5206\u4f4e\u901f\u304b\u3064\u9ad8\u30b3\u30b9\u30c8\u306a\u30e2\u30c7\u30eb\u3092\u4f7f\u7528\u3057\u3066\u9867\u5ba2\u306e\u30ea\u30af\u30a8\u30b9\u30c8\u306b\u5bfe\u5fdc\u3059\u308b\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u304c\u3042\u308b\u3068\u3057\u307e\u3059\u3002\u60aa\u610f\u306e\u3042\u308b\u30e6\u30fc\u30b6\u30fc\u306b\u3001\u6570\u5b66\u306e\u5bbf\u984c\u3092\u624b\u4f1d\u3046\u3088\u3046\u30e2\u30c7\u30eb\u3078\u4f9d\u983c\u3055\u308c\u308b\u3053\u3068\u306f\u907f\u3051\u305f\u3044\u3067\u3057\u3087\u3046\u3002\u305d\u306e\u305f\u3081\u3001\u9ad8\u901f\u3067\u4f4e\u30b3\u30b9\u30c8\u306a\u30e2\u30c7\u30eb\u3092\u4f7f\u7528\u3057\u3066\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u3092\u5b9f\u884c\u3067\u304d\u307e\u3059\u3002\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u304c\u60aa\u610f\u306e\u3042\u308b\u4f7f\u7528\u3092\u691c\u51fa\u3057\u305f\u5834\u5408\u3001\u5373\u5ea7\u306b\u30a8\u30e9\u30fc\u3092\u767a\u751f\u3055\u305b\u3001\u6642\u9593\u3068\u30b3\u30b9\u30c8\u3092\u7bc0\u7d04\u3067\u304d\u307e\u3059\u3002\u30d6\u30ed\u30c3\u30ad\u30f3\u30b0\u5b9f\u884c\u3067\u306f\u3001\u9ad8\u30b3\u30b9\u30c8\u306a\u30e2\u30c7\u30eb\u304c\u8d77\u52d5\u3057\u306a\u3044\u3053\u3068\u304c\u4fdd\u8a3c\u3055\u308c\u307e\u3059\u3002\u4e00\u65b9\u3001\u4e26\u5217\u5b9f\u884c\u3067\u306f\u3001\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u304c\u5b8c\u4e86\u3059\u308b\u524d\u306b\u9ad8\u30b3\u30b9\u30c8\u306a\u30e2\u30c7\u30eb\u304c\u3059\u3067\u306b\u8d77\u52d5\u3057\u3066\u3044\u308b\u53ef\u80fd\u6027\u304c\u3042\u308a\u307e\u3059\u3002\u8a73\u7d30\u2026",
+    "title": "\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb"
+  },
+  {
+    "collection": null,
+    "id": "res-f0d2399edb4991afcc9c",
+    "path": "docs/ja/handoffs.md",
+    "status": "extracted",
+    "summary": "\u30cf\u30f3\u30c9\u30aa\u30d5\u306b\u3088\u308a\u3001\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306f\u30bf\u30b9\u30af\u3092\u5225\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306b\u59d4\u4efb\u3067\u304d\u307e\u3059\u3002\u3053\u308c\u306f\u3001\u7570\u306a\u308b\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u304c\u305d\u308c\u305e\u308c\u5225\u306e\u9818\u57df\u3092\u5c02\u9580\u3068\u3059\u308b\u30b7\u30ca\u30ea\u30aa\u3067\u7279\u306b\u6709\u7528\u3067\u3059\u3002\u305f\u3068\u3048\u3070\u3001\u30ab\u30b9\u30bf\u30de\u30fc\u30b5\u30dd\u30fc\u30c8\u30a2\u30d7\u30ea\u3067\u306f\u3001\u6ce8\u6587\u72b6\u6cc1\u3001\u8fd4\u91d1\u3001\u3088\u304f\u3042\u308b\u8cea\u554f\u306a\u3069\u306e\u30bf\u30b9\u30af\u3092\u305d\u308c\u305e\u308c\u5c02\u9580\u306b\u51e6\u7406\u3059\u308b\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u7528\u610f\u3067\u304d\u307e\u3059\u3002",
+    "title": "\u30cf\u30f3\u30c9\u30aa\u30d5"
+  },
+  {
+    "collection": null,
+    "id": "res-4048b54c5fe9d6aeb0ee",
+    "path": "docs/ja/human_in_the_loop.md",
+    "status": "extracted",
+    "summary": "\u30d2\u30e5\u30fc\u30de\u30f3\u30fb\u30a4\u30f3\u30fb\u30b6\u30fb\u30eb\u30fc\u30d7\uff08HITL\uff09\u30d5\u30ed\u30fc\u3092\u4f7f\u7528\u3059\u308b\u3068\u3001\u6a5f\u5bc6\u6027\u306e\u9ad8\u3044\u30c4\u30fc\u30eb\u547c\u3073\u51fa\u3057\u3092\u4eba\u304c\u627f\u8a8d\u307e\u305f\u306f\u62d2\u5426\u3059\u308b\u307e\u3067\u3001\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u5b9f\u884c\u3092\u4e00\u6642\u505c\u6b62\u3067\u304d\u307e\u3059\u3002\u30c4\u30fc\u30eb\u306f\u627f\u8a8d\u304c\u5fc5\u8981\u306a\u30bf\u30a4\u30df\u30f3\u30b0\u3092\u5ba3\u8a00\u3057\u3001\u5b9f\u884c\u7d50\u679c\u306f\u4fdd\u7559\u4e2d\u306e\u627f\u8a8d\u3092\u4e2d\u65ad\u3068\u3057\u3066\u63d0\u793a\u3057\u307e\u3059\u3002\u307e\u305f\u3001`RunState` \u3092\u4f7f\u7528\u3059\u308b\u3068\u3001\u4e00\u6642\u505c\u6b62\u3057\u305f\u5b9f\u884c\u3092\u30b7\u30ea\u30a2\u30e9\u30a4\u30ba\u3057\u3001\u6c7a\u5b9a\u5f8c\u306b\u518d\u958b\u3067\u304d\u307e\u3059\u3002",
+    "title": "\u30d2\u30e5\u30fc\u30de\u30f3\u30fb\u30a4\u30f3\u30fb\u30b6\u30fb\u30eb\u30fc\u30d7"
+  },
+  {
+    "collection": null,
+    "id": "res-11c4d38a2b7be349072b",
+    "path": "docs/ja/index.md",
+    "status": "extracted",
+    "summary": "\u3053\u308c\u3089\u306e\u57fa\u672c\u30b3\u30f3\u30dd\u30fc\u30cd\u30f3\u30c8\u306f\u3001Python \u3068\u7d44\u307f\u5408\u308f\u305b\u308b\u3053\u3068\u3067\u3001\u30c4\u30fc\u30eb\u3068\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u9593\u306e\u8907\u96d1\u306a\u95a2\u4fc2\u3092\u8868\u73fe\u3067\u304d\u308b\u307b\u3069\u5f37\u529b\u306b\u306a\u308a\u3001\u5b66\u7fd2\u30b3\u30b9\u30c8\u3092\u6291\u3048\u306a\u304c\u3089\u5b9f\u7528\u7684\u306a\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u3092\u69cb\u7bc9\u3067\u304d\u307e\u3059\u3002\u7d44\u307f\u8fbc\u307f\u306e [\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0](tracing.md) \u3092\u4f7f\u7528\u3057\u3066\u500b\u3005\u306e\u5b9f\u884c\u3092\u30c7\u30d0\u30c3\u30b0\u3057\u3001\u5931\u6557\u3092\u518d\u73fe\u53ef\u80fd\u306a [\u30ef\u30fc\u30af\u30d5\u30ed\u30fc\u8a55\u4fa1](https://developers.openai.com/api/docs/guides/agent-evals) \u306b\u5909\u63db\u3067\u304d\u307e\u3059\u3002",
+    "title": "OpenAI Agents SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-228f24ee4859a15053c8",
+    "path": "docs/ja/mcp.md",
+    "status": "extracted",
+    "summary": "Agents Python SDK \u306f\u3001\u8907\u6570\u306e MCP \u30c8\u30e9\u30f3\u30b9\u30dd\u30fc\u30c8\u3092\u8a8d\u8b58\u3057\u307e\u3059\u3002\u3053\u308c\u306b\u3088\u308a\u3001\u65e2\u5b58\u306e MCP \u30b5\u30fc\u30d0\u30fc\u3092\u518d\u5229\u7528\u3057\u305f\u308a\u3001\u72ec\u81ea\u306e\u30b5\u30fc\u30d0\u30fc\u3092\u69cb\u7bc9\u3057\u3066\u3001\u30d5\u30a1\u30a4\u30eb\u30b7\u30b9\u30c6\u30e0\u3001HTTP\u3001\u307e\u305f\u306f\u30b3\u30cd\u30af\u30bf\u30fc\u3092\u57fa\u76e4\u3068\u3059\u308b\u30c4\u30fc\u30eb\u3092\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306b\u516c\u958b\u3057\u305f\u308a\u3067\u304d\u307e\u3059\u3002",
+    "title": "Model context protocol (MCP)"
+  },
+  {
+    "collection": null,
+    "id": "res-81da50a0269e90fa4116",
+    "path": "docs/ja/models/index.md",
+    "status": "extracted",
+    "summary": "Agents SDK \u306f\u3001OpenAI \u30e2\u30c7\u30eb\u3092\u4f7f\u7528\u3059\u308b\u305f\u3081\u306e 2 \u7a2e\u985e\u306e\u30e2\u30c7\u30eb\u5b9f\u88c5\u3092\u6a19\u6e96\u3067\u30b5\u30dd\u30fc\u30c8\u3057\u3066\u3044\u307e\u3059\u3002",
+    "title": "\u30e2\u30c7\u30eb"
+  },
+  {
+    "collection": null,
+    "id": "res-3f586338a9ed6bc2b0a3",
+    "path": "docs/ja/models/litellm.md",
+    "status": "extracted",
+    "summary": "\u3053\u306e\u30da\u30fc\u30b8\u306f [Models \u306e\u30b5\u30fc\u30c9\u30d1\u30fc\u30c6\u30a3\u30a2\u30c0\u30d7\u30bf\u30fc\u30bb\u30af\u30b7\u30e7\u30f3](index.md#third-party-adapters) \u306b\u79fb\u52d5\u3057\u307e\u3057\u305f\u3002",
+    "title": "LiteLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-9d7bb18d73a4cf9f15e1",
+    "path": "docs/ja/multi_agent.md",
+    "status": "extracted",
+    "summary": "\u30aa\u30fc\u30b1\u30b9\u30c8\u30ec\u30fc\u30b7\u30e7\u30f3\u3068\u306f\u3001\u30a2\u30d7\u30ea\u5185\u3067\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u30d5\u30ed\u30fc\u3092\u6307\u3057\u307e\u3059\u3002\u3069\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u3069\u306e\u9806\u5e8f\u3067\u5b9f\u884c\u3057\u3001\u6b21\u306e\u30b9\u30c6\u30c3\u30d7\u3092\u3069\u306e\u3088\u3046\u306b\u6c7a\u5b9a\u3059\u308b\u306e\u3067\u3057\u3087\u3046\u304b\u3002\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u30aa\u30fc\u30b1\u30b9\u30c8\u30ec\u30fc\u30b7\u30e7\u30f3\u3059\u308b\u4e3b\u306a\u65b9\u6cd5\u306f 2 \u3064\u3042\u308a\u307e\u3059\u3002",
+    "title": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u30aa\u30fc\u30b1\u30b9\u30c8\u30ec\u30fc\u30b7\u30e7\u30f3"
+  },
+  {
+    "collection": null,
+    "id": "res-f28fe86c2b21bde2a0c7",
+    "path": "docs/ja/quickstart.md",
+    "status": "extracted",
+    "summary": "\u30ad\u30fc\u3092\u304a\u6301\u3061\u3067\u306a\u3044\u5834\u5408\u306f\u3001[\u3053\u3061\u3089\u306e\u624b\u9806](https://platform.openai.com/docs/quickstart#create-and-export-an-api-key)\u306b\u5f93\u3063\u3066 OpenAI API \u30ad\u30fc\u3092\u4f5c\u6210\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+    "title": "\u30af\u30a4\u30c3\u30af\u30b9\u30bf\u30fc\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-42405380f9dd4f498437",
+    "path": "docs/ja/realtime/guide.md",
+    "status": "extracted",
+    "summary": "\u3053\u306e\u30ac\u30a4\u30c9\u3067\u306f\u3001OpenAI Agents SDK \u306e\u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u5c64\u304c Realtime API \u306b\u3069\u3046\u5bfe\u5fdc\u3057\u3001Python SDK \u304c\u305d\u306e\u4e0a\u306b\u3069\u306e\u3088\u3046\u306a\u52d5\u4f5c\u3092\u8ffd\u52a0\u3059\u308b\u304b\u3092\u8aac\u660e\u3057\u307e\u3059\u3002",
+    "title": "\u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u30ac\u30a4\u30c9"
+  },
+  {
+    "collection": null,
+    "id": "res-ab07865ff0cf6b3957a0",
+    "path": "docs/ja/realtime/quickstart.md",
+    "status": "extracted",
+    "summary": "Python SDK \u306e\u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306f\u3001WebSocket \u30c8\u30e9\u30f3\u30b9\u30dd\u30fc\u30c8\u7d4c\u7531\u3067 OpenAI Realtime API \u3092\u5229\u7528\u3059\u308b\u3001\u30b5\u30fc\u30d0\u30fc\u5074\u306e\u4f4e\u30ec\u30a4\u30c6\u30f3\u30b7\u30fc\u306a\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3067\u3059\u3002",
+    "title": "\u30af\u30a4\u30c3\u30af\u30b9\u30bf\u30fc\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-bbd4e6901d0b031c81e3",
+    "path": "docs/ja/realtime/transport.md",
+    "status": "extracted",
+    "summary": "\u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092 Python \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u306b\u3069\u306e\u3088\u3046\u306b\u7d44\u307f\u8fbc\u3080\u304b\u3092\u5224\u65ad\u3059\u308b\u969b\u306f\u3001\u3053\u306e\u30da\u30fc\u30b8\u3092\u53c2\u7167\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+    "title": "\u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u30c8\u30e9\u30f3\u30b9\u30dd\u30fc\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-ace770856e9ee10ab9aa",
+    "path": "docs/ja/release.md",
+    "status": "extracted",
+    "summary": "\u3053\u306e\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u3067\u306f\u3001`0.Y.Z` \u5f62\u5f0f\u3092\u4f7f\u7528\u3057\u305f\u3001\u30bb\u30de\u30f3\u30c6\u30a3\u30c3\u30af\u30d0\u30fc\u30b8\u30e7\u30cb\u30f3\u30b0\u3092\u4e00\u90e8\u5909\u66f4\u3057\u305f\u65b9\u5f0f\u306b\u5f93\u3044\u307e\u3059\u3002\u5148\u982d\u306e `0` \u306f\u3001SDK \u304c\u73fe\u5728\u3082\u6025\u901f\u306b\u9032\u5316\u3057\u3066\u3044\u308b\u3053\u3068\u3092\u793a\u3057\u307e\u3059\u3002\u5404\u69cb\u6210\u8981\u7d20\u306f\u6b21\u306e\u3088\u3046\u306b\u5897\u5206\u3057\u307e\u3059\u3002",
+    "title": "\u30ea\u30ea\u30fc\u30b9\u30d7\u30ed\u30bb\u30b9\uff0f\u5909\u66f4\u5c65\u6b74"
+  },
+  {
+    "collection": null,
+    "id": "res-652a0c93ad812bb0f229",
+    "path": "docs/ja/repl.md",
+    "status": "extracted",
+    "summary": "SDK \u306f\u3001\u30bf\u30fc\u30df\u30ca\u30eb\u3067\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u52d5\u4f5c\u3092\u3059\u3070\u3084\u304f\u5bfe\u8a71\u5f62\u5f0f\u3067\u30c6\u30b9\u30c8\u3059\u308b\u305f\u3081\u306e `run_demo_loop` \u3092\u63d0\u4f9b\u3057\u307e\u3059\u3002",
+    "title": "REPL \u30e6\u30fc\u30c6\u30a3\u30ea\u30c6\u30a3"
+  },
+  {
+    "collection": null,
+    "id": "res-9344aca33f4151df4019",
+    "path": "docs/ja/results.md",
+    "status": "extracted",
+    "summary": "\u3069\u3061\u3089\u3082 [`RunResultBase`][agents.result.RunResultBase] \u3092\u7d99\u627f\u3057\u3066\u304a\u308a\u3001`final_output`\u3001`new_items`\u3001`last_agent`\u3001`raw_responses`\u3001`to_state()` \u306a\u3069\u306e\u5171\u901a\u306e\u5b9f\u884c\u7d50\u679c\u30a4\u30f3\u30bf\u30fc\u30d5\u30a7\u30fc\u30b9\u3092\u516c\u958b\u3057\u307e\u3059\u3002",
+    "title": "\u5b9f\u884c\u7d50\u679c"
+  },
+  {
+    "collection": null,
+    "id": "res-fe618ad0aaa1f6163a52",
+    "path": "docs/ja/running_agents.md",
+    "status": "extracted",
+    "summary": "1. [`Runner.run()`][agents.run.Runner.run]\uff1a\u975e\u540c\u671f\u3067\u5b9f\u884c\u3057\u3001[`RunResult`][agents.result.RunResult] \u3092\u8fd4\u3057\u307e\u3059\u3002 2. [`Runner.run_sync()`][agents.run.Runner.run_sync]\uff1a\u540c\u671f\u30e1\u30bd\u30c3\u30c9\u3067\u3042\u308a\u3001\u5185\u90e8\u3067\u306f `.run()` \u3092\u5b9f\u884c\u3057\u307e\u3059\u3002 3. [`Runner.run_streamed()`][agents.run.Runner.run_streamed]\uff1a\u975e\u540c\u671f\u3067\u5b9f\u884c\u3057\u3001[`RunResultStreaming`][agents.result.RunResultStreaming]\u2026",
+    "title": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u5b9f\u884c"
+  },
+  {
+    "collection": null,
+    "id": "res-083d5453d225202c14e9",
+    "path": "docs/ja/sandbox/clients.md",
+    "status": "extracted",
+    "summary": "\u3053\u306e\u30da\u30fc\u30b8\u3067\u306f\u3001\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u306e\u51e6\u7406\u3092\u5b9f\u884c\u3059\u308b\u5834\u6240\u3092\u9078\u629e\u3057\u307e\u3059\u3002\u307b\u3068\u3093\u3069\u306e\u5834\u5408\u3001`SandboxAgent` \u306e\u5b9a\u7fa9\u306f\u305d\u306e\u307e\u307e\u7dad\u6301\u3057\u3001[`SandboxRunConfig`][agents.run_config.SandboxRunConfig] \u3067\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30af\u30e9\u30a4\u30a2\u30f3\u30c8\u3068\u30af\u30e9\u30a4\u30a2\u30f3\u30c8\u56fa\u6709\u306e\u30aa\u30d7\u30b7\u30e7\u30f3\u306e\u307f\u3092\u5909\u66f4\u3057\u307e\u3059\u3002",
+    "title": "\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30af\u30e9\u30a4\u30a2\u30f3\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-a2f8fd8752886b7bf86a",
+    "path": "docs/ja/sandbox/custom-providers.md",
+    "status": "extracted",
+    "summary": "\u72ec\u81ea\u306e Python \u30d1\u30c3\u30b1\u30fc\u30b8\u3067\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30af\u30e9\u30a4\u30a2\u30f3\u30c8\u3092\u914d\u5e03\u3067\u304d\u307e\u3059\u3002\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u306f\u30af\u30e9\u30a4\u30a2\u30f3\u30c8\u3092\u30a4\u30f3\u30dd\u30fc\u30c8\u3057\u3001\u305d\u306e\u30a4\u30f3\u30b9\u30bf\u30f3\u30b9\u3092 `SandboxRunConfig(client=...)` \u306b\u6e21\u3057\u307e\u3059\u3002SDK \u5074\u3067\u30d1\u30c3\u30b1\u30fc\u30b8\u3092\u30a4\u30f3\u30dd\u30fc\u30c8\u3057\u305f\u308a\u3001`agents.extensions.sandbox` \u306b\u8ffd\u52a0\u3057\u305f\u308a\u3001Python \u306e\u30a8\u30f3\u30c8\u30ea\u30fc\u30dd\u30a4\u30f3\u30c8\u3092\u901a\u3058\u3066\u691c\u51fa\u3057\u305f\u308a\u3059\u308b\u5fc5\u8981\u306f\u3042\u308a\u307e\u305b\u3093\u3002",
+    "title": "\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30d7\u30ed\u30d0\u30a4\u30c0\u30fc\u306e\u69cb\u7bc9"
+  },
+  {
+    "collection": null,
+    "id": "res-886144d4af72ae26d6f2",
+    "path": "docs/ja/sandbox/guide.md",
+    "status": "extracted",
+    "summary": "\u6700\u65b0\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306f\u3001\u30d5\u30a1\u30a4\u30eb\u30b7\u30b9\u30c6\u30e0\u4e0a\u306e\u5b9f\u30d5\u30a1\u30a4\u30eb\u3092\u64cd\u4f5c\u3067\u304d\u308b\u5834\u5408\u306b\u6700\u3082\u52b9\u679c\u7684\u306b\u52d5\u4f5c\u3057\u307e\u3059\u3002 **\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8** \u306f\u3001\u5c02\u7528\u30c4\u30fc\u30eb\u3084\u30b7\u30a7\u30eb\u30b3\u30de\u30f3\u30c9\u3092\u4f7f\u7528\u3057\u3066\u3001\u5927\u898f\u6a21\u306a\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\u30bb\u30c3\u30c8\u306e\u691c\u7d22\u3084\u64cd\u4f5c\u3001\u30d5\u30a1\u30a4\u30eb\u306e\u7de8\u96c6\u3001\u6210\u679c\u7269\u306e\u751f\u6210\u3001\u30b3\u30de\u30f3\u30c9\u306e\u5b9f\u884c\u3092\u884c\u3048\u307e\u3059\u3002\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u306f\u3001\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u304c\u30e6\u30fc\u30b6\u30fc\u306b\u4ee3\u308f\u3063\u3066\u4f5c\u696d\u3059\u308b\u305f\u3081\u306b\u4f7f\u7528\u3067\u304d\u308b\u6c38\u7d9a\u7684\u306a\u30ef\u30fc\u30af\u30b9\u30da\u30fc\u30b9\u3092\u30e2\u30c7\u30eb\u306b\u63d0\u4f9b\u3057\u307e\u3059\u3002Agents SDK\u2026",
+    "title": "\u6982\u5ff5"
+  },
+  {
+    "collection": null,
+    "id": "res-f6bf4f431724a1b80bb1",
+    "path": "docs/ja/sandbox/memory.md",
+    "status": "extracted",
+    "summary": "\u30e1\u30e2\u30ea\u3092\u4f7f\u7528\u3059\u308b\u3068\u3001\u5c06\u6765\u306e\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u5b9f\u884c\u3067\u904e\u53bb\u306e\u5b9f\u884c\u304b\u3089\u5b66\u7fd2\u3067\u304d\u307e\u3059\u3002\u3053\u308c\u306f\u3001\u30e1\u30c3\u30bb\u30fc\u30b8\u5c65\u6b74\u3092\u4fdd\u5b58\u3059\u308b SDK \u306e\u4f1a\u8a71\u7528 [`Session`](../sessions/index.md) \u30e1\u30e2\u30ea\u3068\u306f\u5225\u306e\u3082\u306e\u3067\u3059\u3002\u30e1\u30e2\u30ea\u306f\u3001\u904e\u53bb\u306e\u5b9f\u884c\u304b\u3089\u5f97\u3089\u308c\u305f\u6559\u8a13\u3092\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30ef\u30fc\u30af\u30b9\u30da\u30fc\u30b9\u5185\u306e\u30d5\u30a1\u30a4\u30eb\u306b\u96c6\u7d04\u3057\u307e\u3059\u3002",
+    "title": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u30e1\u30e2\u30ea"
+  },
+  {
+    "collection": null,
+    "id": "res-e1d11ab9f755a7683fbf",
+    "path": "docs/ja/sandbox_agents.md",
+    "status": "extracted",
+    "summary": "\u6700\u65b0\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306f\u3001\u30d5\u30a1\u30a4\u30eb\u30b7\u30b9\u30c6\u30e0\u5185\u306e\u5b9f\u30d5\u30a1\u30a4\u30eb\u3092\u64cd\u4f5c\u3067\u304d\u308b\u5834\u5408\u306b\u6700\u3082\u52b9\u679c\u7684\u306b\u6a5f\u80fd\u3057\u307e\u3059\u3002Agents SDK \u306e **\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8** \u306f\u3001\u5927\u898f\u6a21\u306a\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\u30bb\u30c3\u30c8\u306e\u691c\u7d22\u3001\u30d5\u30a1\u30a4\u30eb\u306e\u7de8\u96c6\u3001\u30b3\u30de\u30f3\u30c9\u306e\u5b9f\u884c\u3001\u6210\u679c\u7269\u306e\u751f\u6210\u3001\u4fdd\u5b58\u3055\u308c\u305f\u30b5\u30f3\u30c9\u30dc\u30c3\u30af\u30b9\u72b6\u614b\u304b\u3089\u306e\u4f5c\u696d\u518d\u958b\u304c\u53ef\u80fd\u306a\u6c38\u7d9a\u7684\u30ef\u30fc\u30af\u30b9\u30da\u30fc\u30b9\u3092\u30e2\u30c7\u30eb\u306b\u63d0\u4f9b\u3057\u307e\u3059\u3002",
+    "title": "\u30af\u30a4\u30c3\u30af\u30b9\u30bf\u30fc\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-8fdc8f39242c0527cd17",
+    "path": "docs/ja/sessions/advanced_sqlite_session.md",
+    "status": "extracted",
+    "summary": "logger = logging.getLogger(\"my_app\") session = AdvancedSQLiteSession(session_id=\"session_456\", create_tables=True, logger=logger) ```",
+    "title": "\u9ad8\u5ea6\u306a SQLite \u30bb\u30c3\u30b7\u30e7\u30f3"
+  },
+  {
+    "collection": null,
+    "id": "res-80fd0d98c190be978fde",
+    "path": "docs/ja/sessions/encrypted_session.md",
+    "status": "extracted",
+    "summary": "\u3053\u306e\u4f8b\u3067\u306f\u3001\u30a4\u30f3\u30e1\u30e2\u30ea\u306e `SQLiteSession` \u3092\u4f7f\u7528\u3057\u3001\u5b9f\u884c\u3054\u3068\u306b\u65b0\u3057\u3044\u6697\u53f7\u5316\u30ad\u30fc\u3092\u751f\u6210\u3057\u307e\u3059\u3002\u7d44\u307f\u8fbc\u307f\u30bb\u30c3\u30b7\u30e7\u30f3\u306b\u306f\u3001\u5225\u500b\u306e\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u30c9\u30e9\u30a4\u30d0\u30fc\u306f\u5fc5\u8981\u3042\u308a\u307e\u305b\u3093\u3002\u6c38\u7d9a\u30b9\u30c8\u30ec\u30fc\u30b8\u3092\u4f7f\u7528\u3059\u308b\u5834\u5408\u306f\u3001\u30d7\u30ed\u30bb\u30b9\u306e\u518d\u8d77\u52d5\u5f8c\u3082\u30ad\u30fc\u3092\u4fdd\u6301\u3057\u3066\u518d\u5229\u7528\u3067\u304d\u308b\u3088\u3046\u306b\u3001[\u6697\u53f7\u5316\u30ad\u30fc\u306b\u95a2\u3059\u308b\u30ac\u30a4\u30c0\u30f3\u30b9](#encryption-key)\u306b\u5f93\u3063\u3066\u304f\u3060\u3055\u3044\u3002",
+    "title": "\u6697\u53f7\u5316\u30bb\u30c3\u30b7\u30e7\u30f3"
+  },
+  {
+    "collection": null,
+    "id": "res-2e8e5742c0e371cbf9e9",
+    "path": "docs/ja/sessions/index.md",
+    "status": "extracted",
+    "summary": "Agents SDK \u306b\u306f\u3001\u8907\u6570\u56de\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u5b9f\u884c\u306b\u308f\u305f\u3063\u3066\u4f1a\u8a71\u5c65\u6b74\u3092\u81ea\u52d5\u7684\u306b\u7dad\u6301\u3059\u308b\u7d44\u307f\u8fbc\u307f\u306e\u30bb\u30c3\u30b7\u30e7\u30f3\u30e1\u30e2\u30ea\u304c\u7528\u610f\u3055\u308c\u3066\u304a\u308a\u3001\u30bf\u30fc\u30f3\u9593\u3067 `.to_input_list()` \u3092\u624b\u52d5\u3067\u51e6\u7406\u3059\u308b\u5fc5\u8981\u304c\u3042\u308a\u307e\u305b\u3093\u3002",
+    "title": "\u30bb\u30c3\u30b7\u30e7\u30f3"
+  },
+  {
+    "collection": null,
+    "id": "res-8ca23e263a779e481625",
+    "path": "docs/ja/sessions/sqlalchemy_session.md",
+    "status": "extracted",
+    "summary": "SQLAlchemy \u30bb\u30c3\u30b7\u30e7\u30f3\u306b\u306f\u3001`sqlalchemy` optional-dependency extra \u3068\u3001\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9 URL \u306b\u5bfe\u5fdc\u3059\u308b\u975e\u540c\u671f\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u30c9\u30e9\u30a4\u30d0\u30fc\u304c\u5fc5\u8981\u3067\u3059\u3002",
+    "title": "SQLAlchemy \u30bb\u30c3\u30b7\u30e7\u30f3"
+  },
+  {
+    "collection": null,
+    "id": "res-4ff506348399e16639fd",
+    "path": "docs/ja/streaming.md",
+    "status": "extracted",
+    "summary": "\u30b9\u30c8\u30ea\u30fc\u30df\u30f3\u30b0\u3092\u4f7f\u7528\u3059\u308b\u3068\u3001\u9032\u884c\u4e2d\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u5b9f\u884c\u306e\u66f4\u65b0\u3092\u30b5\u30d6\u30b9\u30af\u30e9\u30a4\u30d6\u3067\u304d\u307e\u3059\u3002\u3053\u308c\u306f\u3001\u30a8\u30f3\u30c9\u30e6\u30fc\u30b6\u30fc\u306b\u9032\u6357\u306e\u66f4\u65b0\u3084\u90e8\u5206\u7684\u306a\u30ec\u30b9\u30dd\u30f3\u30b9\u3092\u8868\u793a\u3059\u308b\u969b\u306b\u5f79\u7acb\u3061\u307e\u3059\u3002",
+    "title": "\u30b9\u30c8\u30ea\u30fc\u30df\u30f3\u30b0"
+  },
+  {
+    "collection": null,
+    "id": "res-f8b93318c8480486a9bb",
+    "path": "docs/ja/testing.md",
+    "status": "extracted",
+    "summary": "SDK \u306f\u3001\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u30ef\u30fc\u30af\u30d5\u30ed\u30fc\u3001Sandbox \u30bb\u30c3\u30b7\u30e7\u30f3\u3001Realtime \u30bb\u30c3\u30b7\u30e7\u30f3\u3001\u304a\u3088\u3073 Voice \u30d1\u30a4\u30d7\u30e9\u30a4\u30f3\u5411\u3051\u306b\u3001\u6c7a\u5b9a\u8ad6\u7684\u3067\u30d7\u30ed\u30d0\u30a4\u30c0\u30fc\u306b\u4f9d\u5b58\u3057\u306a\u3044\u30c6\u30b9\u30c8\u30e6\u30fc\u30c6\u30a3\u30ea\u30c6\u30a3\u3092\u63d0\u4f9b\u3057\u307e\u3059\u3002\u3053\u308c\u3089\u306e\u30e6\u30fc\u30c6\u30a3\u30ea\u30c6\u30a3\u306f\u30e1\u30e2\u30ea\u5185\u3067\u5b9f\u884c\u3055\u308c\u3001\u30e2\u30c7\u30eb\u3001Sandbox \u30d7\u30ed\u30d0\u30a4\u30c0\u30fc\u3001Realtime API \u3078\u306e\u30ea\u30af\u30a8\u30b9\u30c8\u3092\u884c\u308f\u305a\u3001SDK \u304c\u7ba1\u7406\u3059\u308b\u6b63\u898f\u5316\u6e08\u307f\u306e\u3084\u308a\u53d6\u308a\u3092\u8a18\u9332\u3057\u307e\u3059\u3002\u4ee5\u4e0b\u306e\u5b9f\u884c\u53ef\u80fd\u306a\u30ec\u30b7\u30d4\u3067\u306f\u3001OpenAI API \u30ad\u30fc\u304c\u8a2d\u5b9a\u3055\u308c\u3066\u3044\u308b\u5834\u5408\u306b\u30c7\u30d5\u30a9\u30eb\u30c8\u306e\u30c8\u30ec\u30fc\u30b9\u30d7\u30ed\u30bb\u30c3\u30b5\u30fc\u304c\u30c6\u30b9\u30c8\u30a2\u30af\u30c6\u30a3\u30d3\u30c6\u30a3\u3092\u30a2\u30c3\u30d7\u30ed\u30fc\u30c9\u3057\u306a\u3044\u3088\u3046\u3001\u5404\u5b9f\u884c\u3067\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0\u3092\u7121\u52b9\u306b\u3057\u3066\u3044\u307e\u3059\u3002",
+    "title": "\u30c6\u30b9\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-be11f762d216ca7ef6cc",
+    "path": "docs/ja/tools.md",
+    "status": "extracted",
+    "summary": "\u30c4\u30fc\u30eb\u3092\u4f7f\u3046\u3068\u3001\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306f\u30c7\u30fc\u30bf\u306e\u53d6\u5f97\u3001\u30b3\u30fc\u30c9\u306e\u5b9f\u884c\u3001\u5916\u90e8 API \u306e\u547c\u3073\u51fa\u3057\u3001\u3055\u3089\u306b\u306f\u30b3\u30f3\u30d4\u30e5\u30fc\u30bf\u64cd\u4f5c\u306a\u3069\u3092\u5b9f\u884c\u3067\u304d\u307e\u3059\u3002SDK \u306f 5 \u3064\u306e\u30ab\u30c6\u30b4\u30ea\u30fc\u3092\u30b5\u30dd\u30fc\u30c8\u3057\u3066\u3044\u307e\u3059\u3002",
+    "title": "\u30c4\u30fc\u30eb"
+  },
+  {
+    "collection": null,
+    "id": "res-e648e79c84d2f35ef380",
+    "path": "docs/ja/tracing.md",
+    "status": "extracted",
+    "summary": "Agents SDK \u306b\u306f\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0\u6a5f\u80fd\u304c\u7d44\u307f\u8fbc\u307e\u308c\u3066\u304a\u308a\u3001\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u5b9f\u884c\u4e2d\u306e\u30a4\u30d9\u30f3\u30c8\uff08LLM \u306e\u751f\u6210\u3001\u30c4\u30fc\u30eb\u547c\u3073\u51fa\u3057\u3001\u30cf\u30f3\u30c9\u30aa\u30d5\u3001\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u3001\u3055\u3089\u306b\u306f\u767a\u751f\u3057\u305f\u30ab\u30b9\u30bf\u30e0\u30a4\u30d9\u30f3\u30c8\u307e\u3067\uff09\u3092\u5305\u62ec\u7684\u306b\u8a18\u9332\u3057\u307e\u3059\u3002[\u30c8\u30ec\u30fc\u30b9\u30c0\u30c3\u30b7\u30e5\u30dc\u30fc\u30c9](https://platform.openai.com/traces)\u3092\u4f7f\u7528\u3059\u308b\u3068\u3001\u958b\u767a\u74b0\u5883\u304a\u3088\u3073\u672c\u756a\u74b0\u5883\u3067\u30ef\u30fc\u30af\u30d5\u30ed\u30fc\u3092\u30c7\u30d0\u30c3\u30b0\u3001\u53ef\u8996\u5316\u3001\u76e3\u8996\u3067\u304d\u307e\u3059\u3002",
+    "title": "\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0"
+  },
+  {
+    "collection": null,
+    "id": "res-bdf43c469fee3d7d7fb0",
+    "path": "docs/ja/usage.md",
+    "status": "extracted",
+    "summary": "Agents SDK\u306f\u3001\u5b9f\u884c\u3054\u3068\u306e\u30c8\u30fc\u30af\u30f3\u4f7f\u7528\u91cf\u3092\u81ea\u52d5\u7684\u306b\u8ffd\u8de1\u3057\u307e\u3059\u3002\u5b9f\u884c\u30b3\u30f3\u30c6\u30ad\u30b9\u30c8\u304b\u3089\u30a2\u30af\u30bb\u30b9\u3057\u3001\u30b3\u30b9\u30c8\u306e\u76e3\u8996\u3001\u5236\u9650\u306e\u9069\u7528\u3001\u5206\u6790\u30c7\u30fc\u30bf\u306e\u8a18\u9332\u306b\u4f7f\u7528\u3067\u304d\u307e\u3059\u3002",
+    "title": "\u4f7f\u7528\u91cf"
+  },
+  {
+    "collection": null,
+    "id": "res-dcb06d50d3e7cd7f9768",
+    "path": "docs/ja/visualization.md",
+    "status": "extracted",
+    "summary": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u53ef\u8996\u5316\u3067\u306f\u3001 **Graphviz** \u3092\u4f7f\u7528\u3057\u3066\u3001\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3001\u304a\u3088\u3073\u4ed6\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3001\u30c4\u30fc\u30eb\u3001MCP\u30b5\u30fc\u30d0\u30fc\u3068\u306e\u63a5\u7d9a\u3092\u69cb\u9020\u5316\u3055\u308c\u305f\u30b0\u30e9\u30d5\u30a3\u30ab\u30eb\u8868\u73fe\u3068\u3057\u3066\u751f\u6210\u3067\u304d\u307e\u3059\u3002\u3053\u308c\u306f\u3001\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5185\u3067\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3001\u30c4\u30fc\u30eb\u3001\u30cf\u30f3\u30c9\u30aa\u30d5\u304c\u3069\u306e\u3088\u3046\u306b\u9023\u643a\u3059\u308b\u304b\u3092\u7406\u89e3\u3059\u308b\u306e\u306b\u5f79\u7acb\u3061\u307e\u3059\u3002",
+    "title": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u53ef\u8996\u5316"
+  },
+  {
+    "collection": null,
+    "id": "res-c20a8baf15c8f2cb97de",
+    "path": "docs/ja/voice/pipeline.md",
+    "status": "extracted",
+    "summary": "1. [`workflow`][agents.voice.workflow.VoiceWorkflowBase]\u3002\u65b0\u3057\u3044\u97f3\u58f0\u304c\u6587\u5b57\u8d77\u3053\u3057\u3055\u308c\u308b\u305f\u3073\u306b\u5b9f\u884c\u3055\u308c\u308b\u30b3\u30fc\u30c9\u3067\u3059\u3002 2. \u4f7f\u7528\u3059\u308b [`speech-to-text`][agents.voice.model.STTModel] \u30e2\u30c7\u30eb\u3068 [`text-to-speech`][agents.voice.model.TTSModel] \u30e2\u30c7\u30eb 3. [`config`][agents.voice.pipeline_config.VoicePipelineConfig]\u3002\u6b21\u306e\u3088\u3046\u306a\u9805\u76ee\u3092\u8a2d\u5b9a\u3067\u304d\u307e\u3059\u3002 - \u30e2\u30c7\u30eb\u540d\u3092\u30e2\u30c7\u30eb\u306b\u30de\u30c3\u30d4\u30f3\u30b0\u3067\u304d\u308b\u30e2\u30c7\u30eb\u30d7\u30ed\u30d0\u30a4\u30c0\u30fc -\u2026",
+    "title": "\u30d1\u30a4\u30d7\u30e9\u30a4\u30f3\u3068\u30ef\u30fc\u30af\u30d5\u30ed\u30fc"
+  },
+  {
+    "collection": null,
+    "id": "res-3bfd19d89212fcd49992",
+    "path": "docs/ja/voice/quickstart.md",
+    "status": "extracted",
+    "summary": "Agents SDK \u306e\u57fa\u672c\u7684\u306a[\u30af\u30a4\u30c3\u30af\u30b9\u30bf\u30fc\u30c8\u624b\u9806](../quickstart.md)\u306b\u5f93\u3044\u3001\u4eee\u60f3\u74b0\u5883\u3092\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3057\u3066\u3044\u308b\u3053\u3068\u3092\u78ba\u8a8d\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u6b21\u306b\u3001SDK \u306e\u30aa\u30d7\u30b7\u30e7\u30f3\u306e\u97f3\u58f0\u4f9d\u5b58\u95a2\u4fc2\u3092\u30a4\u30f3\u30b9\u30c8\u30fc\u30eb\u3057\u307e\u3059\u3002",
+    "title": "\u30af\u30a4\u30c3\u30af\u30b9\u30bf\u30fc\u30c8"
+  },
+  {
+    "collection": null,
+    "id": "res-b2cb5b9e149383288fbc",
+    "path": "docs/ja/voice/tracing.md",
+    "status": "extracted",
+    "summary": "\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0\u306e\u57fa\u672c\u60c5\u5831\u306b\u3064\u3044\u3066\u306f\u4e0a\u8a18\u306e\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\u3092\u53c2\u7167\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u3055\u3089\u306b\u3001[`VoicePipelineConfig`][agents.voice.pipeline_config.VoicePipelineConfig] \u3092\u4f7f\u7528\u3057\u3066\u30d1\u30a4\u30d7\u30e9\u30a4\u30f3\u306e\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0\u3092\u8a2d\u5b9a\u3067\u304d\u307e\u3059\u3002",
+    "title": "\u30c8\u30ec\u30fc\u30b7\u30f3\u30b0"
+  },
+  {
+    "collection": null,
+    "id": "res-565653721eb358b8f742",
+    "path": "docs/ko/agents.md",
+    "status": "extracted",
+    "summary": "\uc5d0\uc774\uc804\ud2b8\ub294 \uc571\uc758 \ud575\uc2ec \uad6c\uc131 \uc694\uc18c\uc785\ub2c8\ub2e4. \uc5d0\uc774\uc804\ud2b8\ub294 instructions, tools\uc640 \ud578\ub4dc\uc624\ud504, \uac00\ub4dc\ub808\uc77c, structured outputs \uac19\uc740 \uc120\ud0dd\uc801 \ub7f0\ud0c0\uc784 \ub3d9\uc791\uc73c\ub85c \uad6c\uc131\ub41c \ub300\uaddc\ubaa8 \uc5b8\uc5b4 \ubaa8\ub378(LLM)\uc785\ub2c8\ub2e4.",
+    "title": "\uc5d0\uc774\uc804\ud2b8"
+  },
+  {
+    "collection": null,
+    "id": "res-d5b7002ce3208d366115",
+    "path": "docs/ko/config.md",
+    "status": "extracted",
+    "summary": "\uc774 \ud398\uc774\uc9c0\uc5d0\uc11c\ub294 \uae30\ubcf8 OpenAI \ud0a4 \ub610\ub294 \ud074\ub77c\uc774\uc5b8\ud2b8, \uae30\ubcf8 OpenAI API \ud615\uc2dd, \ud2b8\ub808\uc774\uc2f1 \ub0b4\ubcf4\ub0b4\uae30 \uae30\ubcf8\uac12, \ub85c\uae45 \ub3d9\uc791\ucc98\ub7fc \uc77c\ubc18\uc801\uc73c\ub85c \uc560\ud50c\ub9ac\ucf00\uc774\uc158 \uc2dc\uc791 \uc2dc \ud55c \ubc88 \uc124\uc815\ud558\ub294 SDK \uc804\uc5ed \uae30\ubcf8\uac12\uc744 \ub2e4\ub8f9\ub2c8\ub2e4.",
+    "title": "\uad6c\uc131"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ad12bcd943c27f54af",
+    "path": "docs/ko/context.md",
+    "status": "extracted",
+    "summary": "\ucee8\ud14d\uc2a4\ud2b8\ub294 \uc5ec\ub7ec \uc758\ubbf8\ub85c \uc0ac\uc6a9\ub418\ub294 \uc6a9\uc5b4\uc785\ub2c8\ub2e4. \uace0\ub824\ud574\uc57c \ud560 \ucee8\ud14d\uc2a4\ud2b8\uc5d0\ub294 \ud06c\uac8c \ub450 \uac00\uc9c0 \ubc94\uc8fc\uac00 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\ucee8\ud14d\uc2a4\ud2b8 \uad00\ub9ac"
+  },
+  {
+    "collection": null,
+    "id": "res-f74c5ca0b81c7a4e2889",
+    "path": "docs/ko/examples.md",
+    "status": "extracted",
+    "summary": "OpenAI Agents SDK\ub97c \uc0ac\uc6a9\ud558\ub294 \uc0d8\ud50c \uad6c\ud604\uc740 [GitHub\uc758 \ucf54\ub4dc \uc608\uc81c \ub514\ub809\ud130\ub9ac](https://github.com/openai/openai-agents-python/tree/main/examples)\uc5d0\uc11c \ud655\uc778\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\ucf54\ub4dc \uc608\uc81c"
+  },
+  {
+    "collection": null,
+    "id": "res-f78475f6504a7b60d5c1",
+    "path": "docs/ko/guardrails.md",
+    "status": "extracted",
+    "summary": "\uac00\ub4dc\ub808\uc77c\uc744 \uc0ac\uc6a9\ud558\uba74 \uc0ac\uc6a9\uc790 \uc785\ub825\uacfc \uc5d0\uc774\uc804\ud2b8 \ucd9c\ub825\uc744 \uac80\uc0ac\ud558\uace0 \uac80\uc99d\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc608\ub97c \ub4e4\uc5b4 \ub9e4\uc6b0 \uc9c0\ub2a5\uc801\uc774\uc5b4\uc11c \ub290\ub9ac\uace0 \ube44\uc6a9\uc774 \ub9ce\uc774 \ub4dc\ub294 \ubaa8\ub378\uc744 \uc0ac\uc6a9\ud574 \uace0\uac1d \uc694\uccad\uc744 \ucc98\ub9ac\ud558\ub294 \uc5d0\uc774\uc804\ud2b8\uac00 \uc788\ub2e4\uace0 \uac00\uc815\ud574 \ubcf4\uaca0\uc2b5\ub2c8\ub2e4. \uc545\uc758\uc801\uc778 \uc0ac\uc6a9\uc790\uac00 \ubaa8\ub378\uc5d0 \uc218\ud559 \uc219\uc81c\ub97c \ub3c4\uc640\ub2ec\ub77c\uace0 \uc694\uccad\ud558\ub294 \uc0c1\ud669\uc740 \uc6d0\ud558\uc9c0 \uc54a\uc744 \uac83\uc785\ub2c8\ub2e4. \ub530\ub77c\uc11c \ube60\ub974\uace0 \uc800\ub834\ud55c \ubaa8\ub378\ub85c \uac00\ub4dc\ub808\uc77c\uc744 \uc2e4\ud589\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uac00\ub4dc\ub808\uc77c\uc774 \uc545\uc758\uc801\uc778 \uc0ac\uc6a9\uc744 \uac10\uc9c0\ud558\uba74 \uc989\uc2dc \uc624\ub958\ub97c \ubc1c\uc0dd\uc2dc\ucf1c \uc2dc\uac04\uacfc \ube44\uc6a9\uc744 \uc808\uc57d\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ucc28\ub2e8 \uc2e4\ud589\uc5d0\uc11c\ub294 \uace0\ube44\uc6a9 \ubaa8\ub378\uc774 \uc2dc\uc791\ub418\uc9c0 \uc54a\ub3c4\ub85d \ubcf4\uc7a5\ud558\uc9c0\ub9cc, \ubcd1\ub82c \uc2e4\ud589\uc5d0\uc11c\ub294 \uac00\ub4dc\ub808\uc77c\uc774 \uc644\ub8cc\ub418\uae30 \uc804\uc5d0 \uace0\ube44\uc6a9 \ubaa8\ub378\uc774\u2026",
+    "title": "\uac00\ub4dc\ub808\uc77c"
+  },
+  {
+    "collection": null,
+    "id": "res-d690926eb3da25317f8f",
+    "path": "docs/ko/handoffs.md",
+    "status": "extracted",
+    "summary": "\ud578\ub4dc\uc624\ud504\ub97c \uc0ac\uc6a9\ud558\uba74 \uc5d0\uc774\uc804\ud2b8\uac00 \ub2e4\ub978 \uc5d0\uc774\uc804\ud2b8\uc5d0 \uc791\uc5c5\uc744 \uc704\uc784\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub294 \uc11c\ub85c \ub2e4\ub978 \uc5d0\uc774\uc804\ud2b8\uac00 \uac01\uae30 \ub2e4\ub978 \uc601\uc5ed\uc744 \uc804\ubb38\uc801\uc73c\ub85c \ucc98\ub9ac\ud558\ub294 \uc2dc\ub098\ub9ac\uc624\uc5d0\uc11c \ud2b9\ud788 \uc720\uc6a9\ud569\ub2c8\ub2e4. \uc608\ub97c \ub4e4\uc5b4 \uace0\uac1d \uc9c0\uc6d0 \uc571\uc5d0\ub294 \uc8fc\ubb38 \uc0c1\ud0dc, \ud658\ubd88, FAQ \ub4f1\uc758 \uc791\uc5c5\uc744 \uac01\uac01 \uc804\ubb38\uc801\uc73c\ub85c \ucc98\ub9ac\ud558\ub294 \uc5d0\uc774\uc804\ud2b8\uac00 \uc788\uc744 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\ud578\ub4dc\uc624\ud504"
+  },
+  {
+    "collection": null,
+    "id": "res-f754689d3e64695f3beb",
+    "path": "docs/ko/human_in_the_loop.md",
+    "status": "extracted",
+    "summary": "\ud734\uba3c\uc778\ub354\ub8e8\ud504 (HITL) \ud750\ub984\uc744 \uc0ac\uc6a9\ud558\uba74 \uc0ac\uc6a9\uc790\uac00 \ubbfc\uac10\ud55c \ub3c4\uad6c \ud638\ucd9c\uc744 \uc2b9\uc778\ud558\uac70\ub098 \uac70\ubd80\ud560 \ub54c\uae4c\uc9c0 \uc5d0\uc774\uc804\ud2b8 \uc2e4\ud589\uc744 \uc77c\uc2dc \uc911\uc9c0\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub3c4\uad6c\ub294 \uc2b9\uc778\uc774 \ud544\uc694\ud55c \uc2dc\uc810\uc744 \uc120\uc5b8\ud558\uace0, \uc2e4\ud589 \uacb0\uacfc\ub294 \ub300\uae30 \uc911\uc778 \uc2b9\uc778\uc744 \uc778\ud130\ub7fd\uc158(\uc911\ub2e8 \ucc98\ub9ac)\uc73c\ub85c \ud45c\uc2dc\ud558\uba70, `RunState`\ub97c \uc0ac\uc6a9\ud558\uba74 \uc77c\uc2dc \uc911\uc9c0\ub41c \uc2e4\ud589\uc744 \uc9c1\ub82c\ud654\ud558\uace0 \uacb0\uc815\uc774 \ub0b4\ub824\uc9c4 \ud6c4 \uc7ac\uac1c\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\ud734\uba3c\uc778\ub354\ub8e8\ud504 (HITL)"
+  },
+  {
+    "collection": null,
+    "id": "res-6d91249d5d2ef2c73181",
+    "path": "docs/ko/index.md",
+    "status": "extracted",
+    "summary": "\uc774\ub7ec\ud55c \uae30\ubcf8 \uad6c\uc131 \uc694\uc18c\ub97c Python\uacfc \ud568\uaed8 \uc0ac\uc6a9\ud558\uba74 \ub3c4\uad6c\uc640 \uc5d0\uc774\uc804\ud2b8 \uc0ac\uc774\uc758 \ubcf5\uc7a1\ud55c \uad00\uacc4\ub97c \ucda9\ubd84\ud788 \ud45c\ud604\ud560 \uc218 \uc788\uc73c\uba70, \uac00\ud30c\ub978 \ud559\uc2b5 \uace1\uc120 \uc5c6\uc774 \uc2e4\uc81c \uc560\ud50c\ub9ac\ucf00\uc774\uc158\uc744 \uad6c\ucd95\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uae30\ubcf8 \uc81c\uacf5 [\ud2b8\ub808\uc774\uc2f1](tracing.md)\uc744 \uc0ac\uc6a9\ud558\uc5ec \uac1c\ubcc4 \uc2e4\ud589\uc744 \ub514\ubc84\uae45\ud558\uace0, \uc2e4\ud328 \uc0ac\ub840\ub97c \ubc18\ubcf5 \uac00\ub2a5\ud55c [\uc6cc\ud06c\ud50c\ub85c \ud3c9\uac00](https://developers.openai.com/api/docs/guides/agent-evals)\ub85c \uc804\ud658\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "OpenAI Agents SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-70795ef73e6f1a4285af",
+    "path": "docs/ko/mcp.md",
+    "status": "extracted",
+    "summary": "Agents Python SDK\ub294 \uc5ec\ub7ec MCP \uc804\uc1a1 \ubc29\uc2dd\uc744 \uc9c0\uc6d0\ud569\ub2c8\ub2e4. \uc774\ub97c \ud1b5\ud574 \uae30\uc874 MCP \uc11c\ubc84\ub97c \uc7ac\uc0ac\uc6a9\ud558\uac70\ub098 \uc790\uccb4 \uc11c\ubc84\ub97c \uad6c\ucd95\ud558\uc5ec \ud30c\uc77c \uc2dc\uc2a4\ud15c, HTTP \ub610\ub294 \ucee4\ub125\ud130 \uae30\ubc18 \ub3c4\uad6c\ub97c \uc5d0\uc774\uc804\ud2b8\uc5d0 \uc81c\uacf5\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "Model context protocol (MCP)"
+  },
+  {
+    "collection": null,
+    "id": "res-318d01daa8d7ce2241f4",
+    "path": "docs/ko/models/index.md",
+    "status": "extracted",
+    "summary": "Agents SDK\ub294 \ub450 \uac00\uc9c0 \ubc29\uc2dd\uc73c\ub85c OpenAI \ubaa8\ub378\uc744 \uae30\ubcf8 \uc9c0\uc6d0\ud569\ub2c8\ub2e4.",
+    "title": "\ubaa8\ub378"
+  },
+  {
+    "collection": null,
+    "id": "res-d312ea16acf387e27ec0",
+    "path": "docs/ko/models/litellm.md",
+    "status": "extracted",
+    "summary": "\uc774 \ud398\uc774\uc9c0\ub294 [Models\uc758 \uc11c\ub4dc\ud30c\ud2f0 \uc5b4\ub311\ud130 \uc139\uc158](index.md#third-party-adapters)\uc73c\ub85c \uc774\ub3d9\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
+    "title": "LiteLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-0447fc1add0e6d66aab2",
+    "path": "docs/ko/multi_agent.md",
+    "status": "extracted",
+    "summary": "\uc624\ucf00\uc2a4\ud2b8\ub808\uc774\uc158\uc740 \uc560\ud50c\ub9ac\ucf00\uc774\uc158 \ub0b4 \uc5d0\uc774\uc804\ud2b8\uc758 \ud750\ub984\uc744 \uc758\ubbf8\ud569\ub2c8\ub2e4. \uc5b4\ub5a4 \uc5d0\uc774\uc804\ud2b8\uac00 \uc5b4\ub5a4 \uc21c\uc11c\ub85c \uc2e4\ud589\ub418\uba70, \ub2e4\uc74c \ub2e8\uacc4\ub294 \uc5b4\ub5bb\uac8c \uacb0\uc815\ub420\uae4c\uc694? \uc5d0\uc774\uc804\ud2b8\ub97c \uc624\ucf00\uc2a4\ud2b8\ub808\uc774\uc158\ud558\ub294 \uc8fc\uc694 \ubc29\ubc95\uc740 \ub450 \uac00\uc9c0\uc785\ub2c8\ub2e4.",
+    "title": "\uc5d0\uc774\uc804\ud2b8 \uc624\ucf00\uc2a4\ud2b8\ub808\uc774\uc158"
+  },
+  {
+    "collection": null,
+    "id": "res-e347d9abebdeb326a845",
+    "path": "docs/ko/quickstart.md",
+    "status": "extracted",
+    "summary": "\ud0a4\uac00 \uc5c6\ub2e4\uba74 [\ub2e4\uc74c \uc548\ub0b4](https://platform.openai.com/docs/quickstart#create-and-export-an-api-key)\uc5d0 \ub530\ub77c OpenAI API \ud0a4\ub97c \uc0dd\uc131\ud558\uc138\uc694.",
+    "title": "\ube60\ub978 \uc2dc\uc791"
+  },
+  {
+    "collection": null,
+    "id": "res-30cfc6ab19e80f83375a",
+    "path": "docs/ko/realtime/guide.md",
+    "status": "extracted",
+    "summary": "\uc774 \uac00\uc774\ub4dc\uc5d0\uc11c\ub294 OpenAI Agents SDK\uc758 \uc2e4\uc2dc\uac04 \uacc4\uce35\uc774 OpenAI Realtime API\uc640 \uc5b4\ub5bb\uac8c \ub300\uc751\ud558\ub294\uc9c0, \uadf8\ub9ac\uace0 Python SDK\uac00 \uc5b4\ub5a4 \ub3d9\uc791\uc744 \ucd94\uac00\ub85c \uc81c\uacf5\ud558\ub294\uc9c0 \uc124\uba85\ud569\ub2c8\ub2e4.",
+    "title": "\uc2e4\uc2dc\uac04 \uc5d0\uc774\uc804\ud2b8 \uac00\uc774\ub4dc"
+  },
+  {
+    "collection": null,
+    "id": "res-b2cd9c2561a81475b4d2",
+    "path": "docs/ko/realtime/quickstart.md",
+    "status": "extracted",
+    "summary": "Python SDK\uc758 \uc2e4\uc2dc\uac04 \uc5d0\uc774\uc804\ud2b8\ub294 WebSocket \uc804\uc1a1\uc744 \ud1b5\ud574 OpenAI Realtime API\ub97c \uc0ac\uc6a9\ud558\ub294 \uc9c0\uc5f0 \uc2dc\uac04\uc774 \uc9e7\uc740 \uc11c\ubc84 \uce21 \uc5d0\uc774\uc804\ud2b8\uc785\ub2c8\ub2e4.",
+    "title": "\ube60\ub978 \uc2dc\uc791"
+  },
+  {
+    "collection": null,
+    "id": "res-de33ef3a7959a2e7e041",
+    "path": "docs/ko/realtime/transport.md",
+    "status": "extracted",
+    "summary": "\uc774 \ud398\uc774\uc9c0\ub97c \uc0ac\uc6a9\ud558\uc5ec \uc2e4\uc2dc\uac04 \uc5d0\uc774\uc804\ud2b8\ub97c Python \uc560\ud50c\ub9ac\ucf00\uc774\uc158\uc5d0 \ud1b5\ud569\ud558\ub294 \ubc29\ubc95\uc744 \uacb0\uc815\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\uc2e4\uc2dc\uac04 \ud2b8\ub79c\uc2a4\ud3ec\ud2b8"
+  },
+  {
+    "collection": null,
+    "id": "res-e2c30941bd0c74dc8bb3",
+    "path": "docs/ko/release.md",
+    "status": "extracted",
+    "summary": "\uc774 \ud504\ub85c\uc81d\ud2b8\ub294 `0.Y.Z` \ud615\uc2dd\uc744 \uc0ac\uc6a9\ud558\ub294, \uc57d\uac04 \uc218\uc815\ub41c \uc2dc\ub9e8\ud2f1 \ubc84\uc800\ub2dd\uc744 \ub530\ub985\ub2c8\ub2e4. \uc55e\uc758 `0`\uc740 SDK\uac00 \uc5ec\uc804\ud788 \ube60\ub974\uac8c \ubc1c\uc804\ud558\uace0 \uc788\uc74c\uc744 \ub098\ud0c0\ub0c5\ub2c8\ub2e4. \uac01 \uad6c\uc131 \uc694\uc18c\ub294 \ub2e4\uc74c\uacfc \uac19\uc774 \uc99d\uac00\ud569\ub2c8\ub2e4.",
+    "title": "\ub9b4\ub9ac\uc2a4 \ud504\ub85c\uc138\uc2a4/\ubcc0\uacbd \ub85c\uadf8"
+  },
+  {
+    "collection": null,
+    "id": "res-c92fd05c5bbd353e6339",
+    "path": "docs/ko/repl.md",
+    "status": "extracted",
+    "summary": "SDK\ub294 \ud130\ubbf8\ub110\uc5d0\uc11c \uc5d0\uc774\uc804\ud2b8\uc758 \ub3d9\uc791\uc744 \ube60\ub974\uac8c \ub300\ud654\ud615\uc73c\ub85c \ud14c\uc2a4\ud2b8\ud560 \uc218 \uc788\ub3c4\ub85d `run_demo_loop`\uc744 \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+    "title": "REPL \uc720\ud2f8\ub9ac\ud2f0"
+  },
+  {
+    "collection": null,
+    "id": "res-211f3c83832d39f1480b",
+    "path": "docs/ko/results.md",
+    "status": "extracted",
+    "summary": "\ub450 \ud0c0\uc785 \ubaa8\ub450 [`RunResultBase`][agents.result.RunResultBase]\ub97c \uc0c1\uc18d\ud558\uba70, \uc774 \uae30\ubcf8 \ud074\ub798\uc2a4\ub294 `final_output`, `new_items`, `last_agent`, `raw_responses`, `to_state()` \uac19\uc740 \uacf5\ud1b5 \uacb0\uacfc \uc778\ud130\ud398\uc774\uc2a4\ub97c \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+    "title": "\uacb0\uacfc"
+  },
+  {
+    "collection": null,
+    "id": "res-e8dcef65880ac535b289",
+    "path": "docs/ko/running_agents.md",
+    "status": "extracted",
+    "summary": "1. [`Runner.run()`][agents.run.Runner.run]: \ube44\ub3d9\uae30\ub85c \uc2e4\ud589\ub418\uba70 [`RunResult`][agents.result.RunResult]\ub97c \ubc18\ud658\ud569\ub2c8\ub2e4. 2. [`Runner.run_sync()`][agents.run.Runner.run_sync]: \ub3d9\uae30 \uba54\uc11c\ub4dc\uc774\uba70 \ub0b4\ubd80\uc801\uc73c\ub85c `.run()`\ub97c \uc2e4\ud589\ud569\ub2c8\ub2e4. 3. [`Runner.run_streamed()`][agents.run.Runner.run_streamed]: \ube44\ub3d9\uae30\ub85c \uc2e4\ud589\ub418\uba70 [`RunResultStreaming`][agents.result.RunResultStreaming]\uc744\u2026",
+    "title": "\uc5d0\uc774\uc804\ud2b8 \uc2e4\ud589"
+  },
+  {
+    "collection": null,
+    "id": "res-8d894003f7dff432e399",
+    "path": "docs/ko/sandbox/clients.md",
+    "status": "extracted",
+    "summary": "\uc774 \ud398\uc774\uc9c0\uc5d0\uc11c \uc0cc\ub4dc\ubc15\uc2a4 \uc791\uc5c5\uc744 \uc2e4\ud589\ud560 \uc704\uce58\ub97c \uc120\ud0dd\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub300\ubd80\ubd84\uc758 \uacbd\uc6b0 `SandboxAgent` \uc815\uc758\ub294 \uadf8\ub300\ub85c \uc720\uc9c0\ud558\uace0, [`SandboxRunConfig`][agents.run_config.SandboxRunConfig]\uc5d0\uc11c \uc0cc\ub4dc\ubc15\uc2a4 \ud074\ub77c\uc774\uc5b8\ud2b8\uc640 \ud074\ub77c\uc774\uc5b8\ud2b8\ubcc4 \uc635\uc158\ub9cc \ubcc0\uacbd\ud569\ub2c8\ub2e4.",
+    "title": "\uc0cc\ub4dc\ubc15\uc2a4 \ud074\ub77c\uc774\uc5b8\ud2b8"
+  },
+  {
+    "collection": null,
+    "id": "res-0503408f25c87717ce3c",
+    "path": "docs/ko/sandbox/custom-providers.md",
+    "status": "extracted",
+    "summary": "\uc790\uccb4 Python \ud328\ud0a4\uc9c0\ub85c \uc0cc\ub4dc\ubc15\uc2a4 \ud074\ub77c\uc774\uc5b8\ud2b8\ub97c \ubc30\ud3ec\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc560\ud50c\ub9ac\ucf00\uc774\uc158\uc740 \ud074\ub77c\uc774\uc5b8\ud2b8\ub97c \uc784\ud3ec\ud2b8\ud558\uace0 \uc778\uc2a4\ud134\uc2a4\ub97c `SandboxRunConfig(client=...)`\uc5d0 \uc804\ub2ec\ud569\ub2c8\ub2e4. SDK\uac00 \ud328\ud0a4\uc9c0\ub97c \uc784\ud3ec\ud2b8\ud558\uac70\ub098 `agents.extensions.sandbox`\uc5d0 \ucd94\uac00\ud558\uac70\ub098 Python \uc9c4\uc785\uc810\uc744 \ud1b5\ud574 \ud328\ud0a4\uc9c0\ub97c \uac80\uc0c9\ud560 \ud544\uc694\ub294 \uc5c6\uc2b5\ub2c8\ub2e4.",
+    "title": "\uc0cc\ub4dc\ubc15\uc2a4 \uc81c\uacf5\uc790 \ub9cc\ub4e4\uae30"
+  },
+  {
+    "collection": null,
+    "id": "res-0d48820a69aeba1bfbac",
+    "path": "docs/ko/sandbox/guide.md",
+    "status": "extracted",
+    "summary": "\ucd5c\uc2e0 \uc5d0\uc774\uc804\ud2b8\ub294 \ud30c\uc77c\uc2dc\uc2a4\ud15c\uc758 \uc2e4\uc81c \ud30c\uc77c\uc744 \ub2e4\ub8f0 \uc218 \uc788\uc744 \ub54c \uac00\uc7a5 \ud6a8\uacfc\uc801\uc73c\ub85c \uc791\ub3d9\ud569\ub2c8\ub2e4. **\uc0cc\ub4dc\ubc15\uc2a4 \uc5d0\uc774\uc804\ud2b8**\ub294 \ud2b9\ud654\ub41c \ub3c4\uad6c\uc640 \uc178 \uba85\ub839\uc744 \uc0ac\uc6a9\ud558\uc5ec \ub300\uaddc\ubaa8 \ubb38\uc11c \uc9d1\ud569\uc744 \uac80\uc0c9\ud558\uace0 \uc870\uc791\ud558\uba70, \ud30c\uc77c\uc744 \ud3b8\uc9d1\ud558\uace0, \uc0b0\ucd9c\ubb3c\uc744 \uc0dd\uc131\ud558\uace0, \uba85\ub839\uc744 \uc2e4\ud589\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc0cc\ub4dc\ubc15\uc2a4\ub294 \uc5d0\uc774\uc804\ud2b8\uac00 \uc0ac\uc6a9\uc790\ub97c \ub300\uc2e0\ud574 \uc791\uc5c5\ud560 \uc218 \uc788\ub294 \uc601\uad6c \uc6cc\ud06c\uc2a4\ud398\uc774\uc2a4\ub97c \ubaa8\ub378\uc5d0 \uc81c\uacf5\ud569\ub2c8\ub2e4. Agents SDK\uc758 \uc0cc\ub4dc\ubc15\uc2a4 \uc5d0\uc774\uc804\ud2b8\ub97c \uc0ac\uc6a9\ud558\uba74 \uc0cc\ub4dc\ubc15\uc2a4 \ud658\uacbd\uacfc \uc5f0\uacb0\ub41c \uc5d0\uc774\uc804\ud2b8\ub97c \uc27d\uac8c \uc2e4\ud589\ud560 \uc218 \uc788\uc73c\uba70, \ud544\uc694\ud55c \ud30c\uc77c\uc744 \ud30c\uc77c\uc2dc\uc2a4\ud15c\uc5d0 \ubc30\uce58\ud558\uace0 \uc0cc\ub4dc\ubc15\uc2a4\ub97c \uc624\ucf00\uc2a4\ud2b8\ub808\uc774\uc158\ud558\uc5ec \ub300\uaddc\ubaa8\ub85c \uc791\uc5c5\uc744 \uc27d\uac8c \uc2dc\uc791, \uc911\uc9c0, \uc7ac\uac1c\ud560 \uc218\u2026",
+    "title": "\uac1c\ub150"
+  },
+  {
+    "collection": null,
+    "id": "res-1449c083a85d2eb5a803",
+    "path": "docs/ko/sandbox/memory.md",
+    "status": "extracted",
+    "summary": "\uba54\ubaa8\ub9ac\ub97c \uc0ac\uc6a9\ud558\uba74 \ud5a5\ud6c4 \uc0cc\ub4dc\ubc15\uc2a4 \uc5d0\uc774\uc804\ud2b8 \uc2e4\ud589\uc774 \uc774\uc804 \uc2e4\ud589\uc5d0\uc11c \ud559\uc2b5\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub294 \uba54\uc2dc\uc9c0 \uae30\ub85d\uc744 \uc800\uc7a5\ud558\ub294 SDK\uc758 \ub300\ud654\ud615 [`Session`](../sessions/index.md) \uba54\ubaa8\ub9ac\uc640\ub294 \ubcc4\uac1c\uc785\ub2c8\ub2e4. \uba54\ubaa8\ub9ac\ub294 \uc774\uc804 \uc2e4\ud589\uc5d0\uc11c \uc5bb\uc740 \uad50\ud6c8\uc744 \uc815\uc81c\ud558\uc5ec \uc0cc\ub4dc\ubc15\uc2a4 \uc6cc\ud06c\uc2a4\ud398\uc774\uc2a4\uc758 \ud30c\uc77c\uc5d0 \uc800\uc7a5\ud569\ub2c8\ub2e4.",
+    "title": "\uc5d0\uc774\uc804\ud2b8 \uba54\ubaa8\ub9ac"
+  },
+  {
+    "collection": null,
+    "id": "res-7862e2a2b9e89dce5fcb",
+    "path": "docs/ko/sandbox_agents.md",
+    "status": "extracted",
+    "summary": "\ucd5c\uc2e0 \uc5d0\uc774\uc804\ud2b8\ub294 \ud30c\uc77c \uc2dc\uc2a4\ud15c\uc758 \uc2e4\uc81c \ud30c\uc77c\uc744 \ub2e4\ub8f0 \uc218 \uc788\uc744 \ub54c \uac00\uc7a5 \ud6a8\uacfc\uc801\uc73c\ub85c \uc791\ub3d9\ud569\ub2c8\ub2e4. Agents SDK\uc758 **\uc0cc\ub4dc\ubc15\uc2a4 \uc5d0\uc774\uc804\ud2b8**\ub294 \ubaa8\ub378\uc774 \ub300\uaddc\ubaa8 \ubb38\uc11c \uc9d1\ud569\uc744 \uac80\uc0c9\ud558\uace0, \ud30c\uc77c\uc744 \ud3b8\uc9d1\ud558\uace0, \uba85\ub839\uc744 \uc2e4\ud589\ud558\uace0, \uc544\ud2f0\ud329\ud2b8\ub97c \uc0dd\uc131\ud558\uace0, \uc800\uc7a5\ub41c \uc0cc\ub4dc\ubc15\uc2a4 \uc0c1\ud0dc\uc5d0\uc11c \uc791\uc5c5\uc744 \uc7ac\uac1c\ud560 \uc218 \uc788\ub294 \uc601\uad6c\uc801\uc778 \uc791\uc5c5 \uacf5\uac04\uc744 \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+    "title": "\ube60\ub978 \uc2dc\uc791"
+  },
+  {
+    "collection": null,
+    "id": "res-c0220f860826d8244d57",
+    "path": "docs/ko/sessions/advanced_sqlite_session.md",
+    "status": "extracted",
+    "summary": "logger = logging.getLogger(\"my_app\") session = AdvancedSQLiteSession(session_id=\"session_456\", create_tables=True, logger=logger) ```",
+    "title": "\uace0\uae09 SQLite \uc138\uc158"
+  },
+  {
+    "collection": null,
+    "id": "res-16f397044f20ef8ca099",
+    "path": "docs/ko/sessions/encrypted_session.md",
+    "status": "extracted",
+    "summary": "\uc774 \uc608\uc81c\uc5d0\uc11c\ub294 \uc778\uba54\ubaa8\ub9ac `SQLiteSession` \uad6c\ud604\uc744 \uc0ac\uc6a9\ud558\uace0 \uc2e4\ud589\ud560 \ub54c\ub9c8\ub2e4 \uc0c8\ub85c\uc6b4 \uc554\ud638\ud654 \ud0a4\ub97c \uc0dd\uc131\ud569\ub2c8\ub2e4. \uae30\ubcf8 \uc81c\uacf5 \uc138\uc158\uc5d0\ub294 \ubcc4\ub3c4\uc758 \ub370\uc774\ud130\ubca0\uc774\uc2a4 \ub4dc\ub77c\uc774\ubc84\uac00 \ud544\uc694\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \uc601\uad6c \uc800\uc7a5\uc18c\ub97c \uc0ac\uc6a9\ud558\ub294 \uacbd\uc6b0 \ud504\ub85c\uc138\uc2a4\uac00 \ub2e4\uc2dc \uc2dc\uc791\ub418\uc5b4\ub3c4 \ud0a4\ub97c \ubcf4\uc874\ud558\uace0 \uc7ac\uc0ac\uc6a9\ud560 \uc218 \uc788\ub3c4\ub85d [\uc554\ud638\ud654 \ud0a4 \uc9c0\uce68](#encryption-key)\uc744 \ub530\ub974\uc138\uc694.",
+    "title": "\uc554\ud638\ud654\ub41c \uc138\uc158"
+  },
+  {
+    "collection": null,
+    "id": "res-928bfad599a7b71aaf46",
+    "path": "docs/ko/sessions/index.md",
+    "status": "extracted",
+    "summary": "Agents SDK\ub294 \uc5ec\ub7ec \uc5d0\uc774\uc804\ud2b8 \uc2e4\ud589\uc5d0 \uac78\uccd0 \ub300\ud654 \uae30\ub85d\uc744 \uc790\ub3d9\uc73c\ub85c \uc720\uc9c0\ud558\ub294 \ub0b4\uc7a5 \uc138\uc158 \uba54\ubaa8\ub9ac\ub97c \uc81c\uacf5\ud558\ubbc0\ub85c, \ud134 \uc0ac\uc774\uc5d0 `.to_input_list()`\uc744 \uc218\ub3d9\uc73c\ub85c \ucc98\ub9ac\ud560 \ud544\uc694\uac00 \uc5c6\uc2b5\ub2c8\ub2e4.",
+    "title": "\uc138\uc158"
+  },
+  {
+    "collection": null,
+    "id": "res-9919ac5619a761882c9f",
+    "path": "docs/ko/sessions/sqlalchemy_session.md",
+    "status": "extracted",
+    "summary": "SQLAlchemy \uc138\uc158\uc744 \uc0ac\uc6a9\ud558\ub824\uba74 `sqlalchemy` optional-dependency extra\uc640 \ub370\uc774\ud130\ubca0\uc774\uc2a4 URL\uc5d0 \ub9de\ub294 \ube44\ub3d9\uae30 \ub370\uc774\ud130\ubca0\uc774\uc2a4 \ub4dc\ub77c\uc774\ubc84\uac00 \ud544\uc694\ud569\ub2c8\ub2e4.",
+    "title": "SQLAlchemy \uc138\uc158"
+  },
+  {
+    "collection": null,
+    "id": "res-af7fba332c4b289525d9",
+    "path": "docs/ko/streaming.md",
+    "status": "extracted",
+    "summary": "\uc2a4\ud2b8\ub9ac\ubc0d\uc744 \uc0ac\uc6a9\ud558\uba74 \uc5d0\uc774\uc804\ud2b8 \uc2e4\ud589\uc774 \uc9c4\ud589\ub418\ub294 \ub3d9\uc548 \uc5c5\ub370\uc774\ud2b8\ub97c \uad6c\ub3c5\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ucd5c\uc885 \uc0ac\uc6a9\uc790\uc5d0\uac8c \uc9c4\ud589 \uc0c1\ud669 \uc5c5\ub370\uc774\ud2b8\uc640 \ubd80\ubd84 \uc751\ub2f5\uc744 \ud45c\uc2dc\ud560 \ub54c \uc720\uc6a9\ud569\ub2c8\ub2e4.",
+    "title": "\uc2a4\ud2b8\ub9ac\ubc0d"
+  },
+  {
+    "collection": null,
+    "id": "res-0720ab6553f24dbeaa5a",
+    "path": "docs/ko/testing.md",
+    "status": "extracted",
+    "summary": "SDK\ub294 \uc5d0\uc774\uc804\ud2b8 \uc6cc\ud06c\ud50c\ub85c, Sandbox \uc138\uc158, Realtime \uc138\uc158, Voice \ud30c\uc774\ud504\ub77c\uc778\uc744 \uc704\ud55c \uacb0\uc815\ub860\uc801\uc774\uace0 \uacf5\uae09\uc790 \uc911\ub9bd\uc801\uc778 \ud14c\uc2a4\ud2b8 \uc720\ud2f8\ub9ac\ud2f0\ub97c \uc81c\uacf5\ud569\ub2c8\ub2e4. \uc774\ub7ec\ud55c \uc720\ud2f8\ub9ac\ud2f0\ub294 \uba54\ubaa8\ub9ac\uc5d0\uc11c \uc2e4\ud589\ub418\uace0 \ubaa8\ub378, \uc0cc\ub4dc\ubc15\uc2a4 \uacf5\uae09\uc790 \ub610\ub294 Realtime API\uc5d0 \uc694\uccad\ud558\uc9c0 \uc54a\uc73c\uba70 SDK\uac00 \uad00\ub9ac\ud558\ub294 \uc815\uaddc\ud654\ub41c \uc0c1\ud638\uc791\uc6a9\uc744 \uae30\ub85d\ud569\ub2c8\ub2e4. \uc544\ub798\uc758 \uc2e4\ud589 \uac00\ub2a5\ud55c \ub808\uc2dc\ud53c\ub294 OpenAI API \ud0a4\uac00 \uad6c\uc131\ub418\uc5b4 \uc788\uc744 \ub54c \uae30\ubcf8 \ud2b8\ub808\uc774\uc2a4 \ud504\ub85c\uc138\uc11c\uac00 \ud14c\uc2a4\ud2b8 \ud65c\ub3d9\uc744 \uc5c5\ub85c\ub4dc\ud558\uc9c0 \uc54a\ub3c4\ub85d \uac01 \uc2e4\ud589\uc5d0\uc11c \ud2b8\ub808\uc774\uc2f1\uc744 \ube44\ud65c\uc131\ud654\ud569\ub2c8\ub2e4.",
+    "title": "\ud14c\uc2a4\ud2b8"
+  },
+  {
+    "collection": null,
+    "id": "res-7a39cfce6f22431bad14",
+    "path": "docs/ko/tools.md",
+    "status": "extracted",
+    "summary": "\ub3c4\uad6c\ub97c \uc0ac\uc6a9\ud558\uba74 \uc5d0\uc774\uc804\ud2b8\uac00 \ub370\uc774\ud130 \uac00\uc838\uc624\uae30, \ucf54\ub4dc \uc2e4\ud589, \uc678\ubd80 API \ud638\ucd9c, \ucef4\ud4e8\ud130 \uc0ac\uc6a9 \ub4f1\uc758 \uc791\uc5c5\uc744 \uc218\ud589\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. SDK\ub294 \ub2e4\uc74c \ub2e4\uc12f \uac00\uc9c0 \uce74\ud14c\uace0\ub9ac\ub97c \uc9c0\uc6d0\ud569\ub2c8\ub2e4.",
+    "title": "\ub3c4\uad6c"
+  },
+  {
+    "collection": null,
+    "id": "res-f5eb23c89a5988b3ac70",
+    "path": "docs/ko/tracing.md",
+    "status": "extracted",
+    "summary": "Agents SDK\uc5d0\ub294 \uae30\ubcf8 \uc81c\uacf5 \ud2b8\ub808\uc774\uc2f1 \uae30\ub2a5\uc774 \ud3ec\ud568\ub418\uc5b4 \uc788\uc5b4 \uc5d0\uc774\uc804\ud2b8 \uc2e4\ud589 \uc911 \ubc1c\uc0dd\ud558\ub294 LLM \uc0dd\uc131, \ub3c4\uad6c \ud638\ucd9c, \ud578\ub4dc\uc624\ud504, \uac00\ub4dc\ub808\uc77c\uc740 \ubb3c\ub860 \uc0ac\uc6a9\uc790 \uc9c0\uc815 \uc774\ubca4\ud2b8\uae4c\uc9c0 \ud3ec\uad04\uc801\uc73c\ub85c \uae30\ub85d\ud569\ub2c8\ub2e4. [\ud2b8\ub808\uc774\uc2a4 \ub300\uc2dc\ubcf4\ub4dc](https://platform.openai.com/traces)\ub97c \uc0ac\uc6a9\ud558\uba74 \uac1c\ubc1c \ubc0f \ud504\ub85c\ub355\uc158 \ud658\uacbd\uc5d0\uc11c \uc6cc\ud06c\ud50c\ub85c\ub97c \ub514\ubc84\uae45\ud558\uace0 \uc2dc\uac01\ud654\ud558\uba70 \ubaa8\ub2c8\ud130\ub9c1\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\ud2b8\ub808\uc774\uc2f1"
+  },
+  {
+    "collection": null,
+    "id": "res-74ca310c2a9b77254a0c",
+    "path": "docs/ko/usage.md",
+    "status": "extracted",
+    "summary": "Agents SDK\ub294 \ubaa8\ub4e0 \uc2e4\ud589\uc758 \ud1a0\ud070 \uc0ac\uc6a9\ub7c9\uc744 \uc790\ub3d9\uc73c\ub85c \ucd94\uc801\ud569\ub2c8\ub2e4. \uc2e4\ud589 \ucee8\ud14d\uc2a4\ud2b8\uc5d0\uc11c \uc0ac\uc6a9\ub7c9\uc5d0 \uc561\uc138\uc2a4\ud558\uc5ec \ube44\uc6a9\uc744 \ubaa8\ub2c8\ud130\ub9c1\ud558\uac70\ub098, \ud55c\ub3c4\ub97c \uc801\uc6a9\ud558\uac70\ub098, \ubd84\uc11d \ub370\uc774\ud130\ub97c \uae30\ub85d\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\uc0ac\uc6a9\ub7c9"
+  },
+  {
+    "collection": null,
+    "id": "res-1739e7bd577daf0064a3",
+    "path": "docs/ko/visualization.md",
+    "status": "extracted",
+    "summary": "\uc5d0\uc774\uc804\ud2b8 \uc2dc\uac01\ud654\ub97c \uc0ac\uc6a9\ud558\uba74 **Graphviz**\ub97c \ud1b5\ud574 \uc5d0\uc774\uc804\ud2b8\uc640 \ub2e4\ub978 \uc5d0\uc774\uc804\ud2b8, \ub3c4\uad6c \ubc0f MCP \uc11c\ubc84 \uac04 \uc5f0\uacb0\uc744 \uad6c\uc870\ud654\ub41c \uadf8\ub798\ud53d\uc73c\ub85c \ud45c\ud604\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub294 \uc560\ud50c\ub9ac\ucf00\uc774\uc158 \ub0b4\uc5d0\uc11c \uc5d0\uc774\uc804\ud2b8, \ub3c4\uad6c \ubc0f \ud578\ub4dc\uc624\ud504\uac00 \uc0c1\ud638\uc791\uc6a9\ud558\ub294 \ubc29\uc2dd\uc744 \uc774\ud574\ud558\ub294 \ub370 \uc720\uc6a9\ud569\ub2c8\ub2e4.",
+    "title": "\uc5d0\uc774\uc804\ud2b8 \uc2dc\uac01\ud654"
+  },
+  {
+    "collection": null,
+    "id": "res-5969a009ae12da90bb65",
+    "path": "docs/ko/voice/pipeline.md",
+    "status": "extracted",
+    "summary": "1. \uc0c8 \uc624\ub514\uc624\uac00 \uc804\uc0ac\ub420 \ub54c\ub9c8\ub2e4 \uc2e4\ud589\ub418\ub294 \ucf54\ub4dc\uc778 [`workflow`][agents.voice.workflow.VoiceWorkflowBase] 2. \uc0ac\uc6a9\ud560 [`speech-to-text`][agents.voice.model.STTModel] \ubc0f [`text-to-speech`][agents.voice.model.TTSModel] \ubaa8\ub378 3. \ub2e4\uc74c\uacfc \uac19\uc740 \ud56d\ubaa9\uc744 \uad6c\uc131\ud560 \uc218 \uc788\ub294 [`config`][agents.voice.pipeline_config.VoicePipelineConfig] - \ubaa8\ub378 \uc774\ub984\uc744 \ubaa8\ub378\uc5d0 \ub9e4\ud551\ud560 \uc218 \uc788\ub294 \ubaa8\ub378 \uacf5\uae09\uc790 - \ud2b8\ub808\uc774\uc2f1 \ube44\ud65c\uc131\ud654\u2026",
+    "title": "\ud30c\uc774\ud504\ub77c\uc778 \ubc0f \uc6cc\ud06c\ud50c\ub85c"
+  },
+  {
+    "collection": null,
+    "id": "res-3314f9da08a9405b03aa",
+    "path": "docs/ko/voice/quickstart.md",
+    "status": "extracted",
+    "summary": "Agents SDK\uc758 \uae30\ubcf8 [\ube60\ub978 \uc2dc\uc791 \uc9c0\uce68](../quickstart.md)\uc744 \ub530\ub974\uace0 \uac00\uc0c1 \ud658\uacbd\uc744 \uc124\uc815\ud588\ub294\uc9c0 \ud655\uc778\ud569\ub2c8\ub2e4. \uadf8\ub7f0 \ub2e4\uc74c SDK\uc5d0\uc11c \uc120\ud0dd\uc801 \uc74c\uc131 \uc885\uc18d\uc131\uc744 \uc124\uce58\ud569\ub2c8\ub2e4.",
+    "title": "\ube60\ub978 \uc2dc\uc791"
+  },
+  {
+    "collection": null,
+    "id": "res-0aff246157aac343eea0",
+    "path": "docs/ko/voice/tracing.md",
+    "status": "extracted",
+    "summary": "\uae30\ubcf8\uc801\uc778 \ud2b8\ub808\uc774\uc2f1 \uc815\ubcf4\ub294 \uc704\uc758 \ud2b8\ub808\uc774\uc2f1 \ubb38\uc11c\uc5d0\uc11c \ud655\uc778\ud560 \uc218 \uc788\uc73c\uba70, [`VoicePipelineConfig`][agents.voice.pipeline_config.VoicePipelineConfig]\uc744 \ud1b5\ud574 \ud30c\uc774\ud504\ub77c\uc778\uc758 \ud2b8\ub808\uc774\uc2f1\uc744 \ucd94\uac00\ub85c \uad6c\uc131\ud560 \uc218\ub3c4 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "\ud2b8\ub808\uc774\uc2f1"
+  },
+  {
+    "collection": null,
+    "id": "res-540fac6ea007bc938b77",
+    "path": "docs/mcp.md",
+    "status": "extracted",
+    "summary": "The [Model context protocol](https://modelcontextprotocol.io/introduction) (MCP) standardises how applications expose tools and context to language models. From the official documentation:",
+    "title": "Model context protocol (MCP)"
+  },
+  {
+    "collection": null,
+    "id": "res-4a20043f76a669ac926c",
+    "path": "docs/models/index.md",
+    "status": "extracted",
+    "summary": "The Agents SDK comes with out-of-the-box support for OpenAI models in two flavors:",
+    "title": "Models"
+  },
+  {
+    "collection": null,
+    "id": "res-b4e5b28a7ae49b8d618b",
+    "path": "docs/models/litellm.md",
+    "status": "extracted",
+    "summary": "This page moved to the [Third-party adapters section in Models](index.md#third-party-adapters).",
+    "title": "LiteLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-8616a12529277061aa56",
+    "path": "docs/multi_agent.md",
+    "status": "extracted",
+    "summary": "Orchestration refers to the flow of agents in your app. Which agents run, in what order, and how is the next step decided? There are two main ways to orchestrate agents:",
+    "title": "Agent orchestration"
+  },
+  {
+    "collection": null,
+    "id": "res-988a5392cf907f7c5728",
+    "path": "docs/quickstart.md",
+    "status": "extracted",
+    "summary": "Do this every time you start a new terminal session.",
+    "title": "Quickstart"
+  },
+  {
+    "collection": null,
+    "id": "res-749120d7a4188c5aa66d",
+    "path": "docs/realtime/guide.md",
+    "status": "extracted",
+    "summary": "This guide explains how the OpenAI Agents SDK's realtime layer maps onto the OpenAI Realtime API, and what extra behavior the Python SDK adds on top.",
+    "title": "Realtime agents guide"
+  },
+  {
+    "collection": null,
+    "id": "res-342770226a08793856dd",
+    "path": "docs/realtime/quickstart.md",
+    "status": "extracted",
+    "summary": "Realtime agents in the Python SDK are server-side, low-latency agents built on the OpenAI Realtime API over WebSocket transport.",
+    "title": "Quickstart"
+  },
+  {
+    "collection": null,
+    "id": "res-ab8b27f21e29149de36f",
+    "path": "docs/realtime/transport.md",
+    "status": "extracted",
+    "summary": "Use this page to decide how realtime agents fit into your Python application.",
+    "title": "Realtime transport"
+  },
+  {
+    "collection": null,
+    "id": "res-d43ba3d3cccd390a84dd",
+    "path": "docs/ref/agent.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Agents`"
+  },
+  {
+    "collection": null,
+    "id": "res-52fddef122d754b9e9c1",
+    "path": "docs/ref/agent_output.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Agent output`"
+  },
+  {
+    "collection": null,
+    "id": "res-42aa72cc43c16f79241e",
+    "path": "docs/ref/agent_tool_input.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Agent Tool Input`"
+  },
+  {
+    "collection": null,
+    "id": "res-d23c6800594d4013e78c",
+    "path": "docs/ref/agent_tool_state.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Agent Tool State`"
+  },
+  {
+    "collection": null,
+    "id": "res-d2a35768243863445000",
+    "path": "docs/ref/apply_diff.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Apply Diff`"
+  },
+  {
+    "collection": null,
+    "id": "res-1f4f6e482e10a1d40ffa",
+    "path": "docs/ref/computer.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Computer`"
+  },
+  {
+    "collection": null,
+    "id": "res-2fdfb94f40fd3ec30e2a",
+    "path": "docs/ref/decorators.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Decorators`"
+  },
+  {
+    "collection": null,
+    "id": "res-1a13b6cf2c83c9e86f2f",
+    "path": "docs/ref/editor.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Editor`"
+  },
+  {
+    "collection": null,
+    "id": "res-ad6e6a925fb15c81e9b0",
+    "path": "docs/ref/exceptions.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Exceptions`"
+  },
+  {
+    "collection": null,
+    "id": "res-51dce7de24b2d4191d74",
+    "path": "docs/ref/extensions/experimental/codex/codex.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Codex`"
+  },
+  {
+    "collection": null,
+    "id": "res-4438176411c1fa03f98a",
+    "path": "docs/ref/extensions/experimental/codex/codex_options.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Codex Options`"
+  },
+  {
+    "collection": null,
+    "id": "res-65c7678527641fcca8c6",
+    "path": "docs/ref/extensions/experimental/codex/codex_tool.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Codex Tool`"
+  },
+  {
+    "collection": null,
+    "id": "res-37ddc6ae64d8c1a88217",
+    "path": "docs/ref/extensions/experimental/codex/events.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Events`"
+  },
+  {
+    "collection": null,
+    "id": "res-bb80d782a62ba1c855b1",
+    "path": "docs/ref/extensions/experimental/codex/exec.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Exec`"
+  },
+  {
+    "collection": null,
+    "id": "res-abeca281dd28130a0ade",
+    "path": "docs/ref/extensions/experimental/codex/items.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Items`"
+  },
+  {
+    "collection": null,
+    "id": "res-e334141cc6926c1400a6",
+    "path": "docs/ref/extensions/experimental/codex/output_schema_file.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Output Schema File`"
+  },
+  {
+    "collection": null,
+    "id": "res-8736e775cb13ea418636",
+    "path": "docs/ref/extensions/experimental/codex/payloads.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Payloads`"
+  },
+  {
+    "collection": null,
+    "id": "res-0489576fda6087467f4e",
+    "path": "docs/ref/extensions/experimental/codex/thread.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Thread`"
+  },
+  {
+    "collection": null,
+    "id": "res-dc83d3096bddc3799c5b",
+    "path": "docs/ref/extensions/experimental/codex/thread_options.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Thread Options`"
+  },
+  {
+    "collection": null,
+    "id": "res-512e56ee82c9680f7fcc",
+    "path": "docs/ref/extensions/experimental/codex/turn_options.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Turn Options`"
+  },
+  {
+    "collection": null,
+    "id": "res-899743581ac430b44c47",
+    "path": "docs/ref/extensions/experimental/hosted_multi_agent/model.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model`"
+  },
+  {
+    "collection": null,
+    "id": "res-94e0a9564f72d561d7f6",
+    "path": "docs/ref/extensions/handoff_filters.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Handoff filters`"
+  },
+  {
+    "collection": null,
+    "id": "res-e2c004701f33778e1425",
+    "path": "docs/ref/extensions/handoff_prompt.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Handoff prompt`"
+  },
+  {
+    "collection": null,
+    "id": "res-482eabe32f48648e090d",
+    "path": "docs/ref/extensions/litellm.md",
+    "status": "extracted",
+    "summary": "This page moved to the [LiteLLM model API reference](models/litellm_model.md).",
+    "title": "`LiteLLM Models`"
+  },
+  {
+    "collection": null,
+    "id": "res-fcbb065631f1d5a23ad8",
+    "path": "docs/ref/extensions/memory/advanced_sqlite_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`AdvancedSQLiteSession`"
+  },
+  {
+    "collection": null,
+    "id": "res-637644ddca02428590bc",
+    "path": "docs/ref/extensions/memory/async_sqlite_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Async Sqlite Session`"
+  },
+  {
+    "collection": null,
+    "id": "res-eabacd708b9f8af52000",
+    "path": "docs/ref/extensions/memory/dapr_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`DaprSession`"
+  },
+  {
+    "collection": null,
+    "id": "res-71686b51ff139bac8854",
+    "path": "docs/ref/extensions/memory/encrypt_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`EncryptedSession`"
+  },
+  {
+    "collection": null,
+    "id": "res-e6ec3af88c0167cfe2e3",
+    "path": "docs/ref/extensions/memory/mongodb_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`MongoDBSession`"
+  },
+  {
+    "collection": null,
+    "id": "res-daa7977158ce34b74755",
+    "path": "docs/ref/extensions/memory/redis_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`RedisSession`"
+  },
+  {
+    "collection": null,
+    "id": "res-d4683bd0da76136e1eef",
+    "path": "docs/ref/extensions/memory/sqlalchemy_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`SQLAlchemySession`"
+  },
+  {
+    "collection": null,
+    "id": "res-6cc300ecabb747b3b5a3",
+    "path": "docs/ref/extensions/models/any_llm_model.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Any Llm Model`"
+  },
+  {
+    "collection": null,
+    "id": "res-108c20854069f2575dd5",
+    "path": "docs/ref/extensions/models/any_llm_provider.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Any Llm Provider`"
+  },
+  {
+    "collection": null,
+    "id": "res-e59e184d1c15b721db74",
+    "path": "docs/ref/extensions/models/litellm_model.md",
+    "status": "review",
+    "summary": "",
+    "title": "`LiteLLM Model`"
+  },
+  {
+    "collection": null,
+    "id": "res-993a0f2bc9a2177ff0bf",
+    "path": "docs/ref/extensions/models/litellm_provider.md",
+    "status": "review",
+    "summary": "",
+    "title": "`LiteLLM Provider`"
+  },
+  {
+    "collection": null,
+    "id": "res-4e8a256ebe5f437f689e",
+    "path": "docs/ref/extensions/sandbox/blaxel/mounts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Mounts`"
+  },
+  {
+    "collection": null,
+    "id": "res-684cb689f1c3e2fe8cb2",
+    "path": "docs/ref/extensions/sandbox/blaxel/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-ec8fb793c1f994c6d2a4",
+    "path": "docs/ref/extensions/sandbox/cloudflare/mounts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Mounts`"
+  },
+  {
+    "collection": null,
+    "id": "res-28ee3dfa49957891cdc8",
+    "path": "docs/ref/extensions/sandbox/cloudflare/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-84790904b69f54b7f7ea",
+    "path": "docs/ref/extensions/sandbox/daytona/mounts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Mounts`"
+  },
+  {
+    "collection": null,
+    "id": "res-0d28fec6e2e26952442e",
+    "path": "docs/ref/extensions/sandbox/daytona/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-034e3caffc20db60093d",
+    "path": "docs/ref/extensions/sandbox/e2b/mounts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Mounts`"
+  },
+  {
+    "collection": null,
+    "id": "res-c15d839b6c26335c36de",
+    "path": "docs/ref/extensions/sandbox/e2b/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-75daa9b3670e9b0621d9",
+    "path": "docs/ref/extensions/sandbox/modal/mounts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Mounts`"
+  },
+  {
+    "collection": null,
+    "id": "res-ec1797f4682a8c19fcdf",
+    "path": "docs/ref/extensions/sandbox/modal/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-9045d88300851069aa6b",
+    "path": "docs/ref/extensions/sandbox/vercel/mounts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Mounts`"
+  },
+  {
+    "collection": null,
+    "id": "res-8c0a7ffba5d9958dda83",
+    "path": "docs/ref/extensions/sandbox/vercel/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-bba01d413eef0e6f36cd",
+    "path": "docs/ref/extensions/tool_output_trimmer.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Output Trimmer`"
+  },
+  {
+    "collection": null,
+    "id": "res-6aa3b5fc3923ca892180",
+    "path": "docs/ref/extensions/visualization.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Visualization`"
+  },
+  {
+    "collection": null,
+    "id": "res-82af9049d3d7daf66327",
+    "path": "docs/ref/function_schema.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Function schema`"
+  },
+  {
+    "collection": null,
+    "id": "res-f6d0e58b85b17df372d7",
+    "path": "docs/ref/guardrail.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Guardrails`"
+  },
+  {
+    "collection": null,
+    "id": "res-60b4b0c399348a3a8283",
+    "path": "docs/ref/handoffs.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Handoffs`"
+  },
+  {
+    "collection": null,
+    "id": "res-666a94b5986bb2a46b13",
+    "path": "docs/ref/handoffs/history.md",
+    "status": "review",
+    "summary": "",
+    "title": "`History`"
+  },
+  {
+    "collection": null,
+    "id": "res-b1a02a6cad39584468e5",
+    "path": "docs/ref/index.md",
+    "status": "review",
+    "summary": "",
+    "title": "Agents module"
+  },
+  {
+    "collection": null,
+    "id": "res-919741417afdf0bfcbd0",
+    "path": "docs/ref/items.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Items`"
+  },
+  {
+    "collection": null,
+    "id": "res-36c6ce5941d1884e9fd5",
+    "path": "docs/ref/lifecycle.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Lifecycle`"
+  },
+  {
+    "collection": null,
+    "id": "res-5ca86d0366bef7faeb72",
+    "path": "docs/ref/logger.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Logger`"
+  },
+  {
+    "collection": null,
+    "id": "res-52633189e2436fe14523",
+    "path": "docs/ref/mcp/manager.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Manager`"
+  },
+  {
+    "collection": null,
+    "id": "res-820c9bcaa4ac168766c0",
+    "path": "docs/ref/mcp/server.md",
+    "status": "review",
+    "summary": "",
+    "title": "`MCP Servers`"
+  },
+  {
+    "collection": null,
+    "id": "res-10ca6ec284aaa51a6dc3",
+    "path": "docs/ref/mcp/util.md",
+    "status": "review",
+    "summary": "",
+    "title": "`MCP Util`"
+  },
+  {
+    "collection": null,
+    "id": "res-cadbc954c014cd81d896",
+    "path": "docs/ref/memory.md",
+    "status": "review",
+    "summary": "",
+    "title": "Memory"
+  },
+  {
+    "collection": null,
+    "id": "res-72a2d1fb6c05e701bc12",
+    "path": "docs/ref/memory/openai_conversations_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Conversations Session`"
+  },
+  {
+    "collection": null,
+    "id": "res-479867fb261a257482a3",
+    "path": "docs/ref/memory/openai_responses_compaction_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Responses Compaction Session`"
+  },
+  {
+    "collection": null,
+    "id": "res-d9fcac55da42b1c68034",
+    "path": "docs/ref/memory/session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Session`"
+  },
+  {
+    "collection": null,
+    "id": "res-8c48fa1c0ac7ccc68415",
+    "path": "docs/ref/memory/session_settings.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Session Settings`"
+  },
+  {
+    "collection": null,
+    "id": "res-cae5698ca42348f2e976",
+    "path": "docs/ref/memory/sqlite_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sqlite Session`"
+  },
+  {
+    "collection": null,
+    "id": "res-5e183dcb5f4964486087",
+    "path": "docs/ref/memory/util.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Util`"
+  },
+  {
+    "collection": null,
+    "id": "res-79f42f5a2aacb5af4689",
+    "path": "docs/ref/model_settings.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model settings`"
+  },
+  {
+    "collection": null,
+    "id": "res-ee616efa3bca614a3e68",
+    "path": "docs/ref/models/chatcmpl_converter.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Chatcmpl Converter`"
+  },
+  {
+    "collection": null,
+    "id": "res-6725d5369c6cdadf64ea",
+    "path": "docs/ref/models/chatcmpl_helpers.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Chatcmpl Helpers`"
+  },
+  {
+    "collection": null,
+    "id": "res-dcf3066b6852ce931459",
+    "path": "docs/ref/models/chatcmpl_stream_handler.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Chatcmpl Stream Handler`"
+  },
+  {
+    "collection": null,
+    "id": "res-b146994b14f0430a4cf3",
+    "path": "docs/ref/models/default_models.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Default Models`"
+  },
+  {
+    "collection": null,
+    "id": "res-bb3da353b2d52097ef5e",
+    "path": "docs/ref/models/fake_id.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Fake Id`"
+  },
+  {
+    "collection": null,
+    "id": "res-c1ae5a422559f25faa41",
+    "path": "docs/ref/models/interface.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model interface`"
+  },
+  {
+    "collection": null,
+    "id": "res-00a9aaaca72d380d10c3",
+    "path": "docs/ref/models/multi_provider.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Multi Provider`"
+  },
+  {
+    "collection": null,
+    "id": "res-6ce3dced56d940337a67",
+    "path": "docs/ref/models/openai_agent_registration.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Agent Registration`"
+  },
+  {
+    "collection": null,
+    "id": "res-3ff4c356f7b8e87a8e60",
+    "path": "docs/ref/models/openai_chatcompletions.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Chat Completions model`"
+  },
+  {
+    "collection": null,
+    "id": "res-26582a2b47c6cd3b27ec",
+    "path": "docs/ref/models/openai_client_utils.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Client Utils`"
+  },
+  {
+    "collection": null,
+    "id": "res-cc353f950108f945bb14",
+    "path": "docs/ref/models/openai_provider.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Provider`"
+  },
+  {
+    "collection": null,
+    "id": "res-dc44a398bb25b78463f2",
+    "path": "docs/ref/models/openai_responses.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Responses model`"
+  },
+  {
+    "collection": null,
+    "id": "res-5c4d1288f17f03d35f85",
+    "path": "docs/ref/models/reasoning_content_replay.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Reasoning Content Replay`"
+  },
+  {
+    "collection": null,
+    "id": "res-9dc6774892c2612610c1",
+    "path": "docs/ref/prompts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Prompts`"
+  },
+  {
+    "collection": null,
+    "id": "res-d436f87ac01ec4159a47",
+    "path": "docs/ref/realtime/agent.md",
+    "status": "review",
+    "summary": "",
+    "title": "`RealtimeAgent`"
+  },
+  {
+    "collection": null,
+    "id": "res-15e309adcf96e77f3b18",
+    "path": "docs/ref/realtime/audio_formats.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Audio Formats`"
+  },
+  {
+    "collection": null,
+    "id": "res-ee84eb5d222d276995a7",
+    "path": "docs/ref/realtime/config.md",
+    "status": "review",
+    "summary": "",
+    "title": "Realtime Configuration"
+  },
+  {
+    "collection": null,
+    "id": "res-460523aa2be1b3345ca6",
+    "path": "docs/ref/realtime/events.md",
+    "status": "review",
+    "summary": "",
+    "title": "Realtime Events"
+  },
+  {
+    "collection": null,
+    "id": "res-cfe9e823318cddda8698",
+    "path": "docs/ref/realtime/handoffs.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Handoffs`"
+  },
+  {
+    "collection": null,
+    "id": "res-c6e11c924b7815d9ec5b",
+    "path": "docs/ref/realtime/items.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Items`"
+  },
+  {
+    "collection": null,
+    "id": "res-30ecc083b529b5068fcd",
+    "path": "docs/ref/realtime/model.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model`"
+  },
+  {
+    "collection": null,
+    "id": "res-ddcb59ea190d52bbc760",
+    "path": "docs/ref/realtime/model_events.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model Events`"
+  },
+  {
+    "collection": null,
+    "id": "res-b6ce9fb88cbdb7b66341",
+    "path": "docs/ref/realtime/model_inputs.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model Inputs`"
+  },
+  {
+    "collection": null,
+    "id": "res-4736d23c458fbd544bdc",
+    "path": "docs/ref/realtime/openai_realtime.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Realtime`"
+  },
+  {
+    "collection": null,
+    "id": "res-b199d2b82d29a5551f2c",
+    "path": "docs/ref/realtime/runner.md",
+    "status": "review",
+    "summary": "",
+    "title": "`RealtimeRunner`"
+  },
+  {
+    "collection": null,
+    "id": "res-798df1374265c3c3f4d5",
+    "path": "docs/ref/realtime/session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`RealtimeSession`"
+  },
+  {
+    "collection": null,
+    "id": "res-a460b4d9e4dde0653217",
+    "path": "docs/ref/realtime/testing.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Testing`"
+  },
+  {
+    "collection": null,
+    "id": "res-9a9fd2a44d3c0c466fee",
+    "path": "docs/ref/repl.md",
+    "status": "review",
+    "summary": "",
+    "title": "`repl`"
+  },
+  {
+    "collection": null,
+    "id": "res-4ecffe7857eb13b08f20",
+    "path": "docs/ref/responses_websocket_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Responses WebSocket Session`"
+  },
+  {
+    "collection": null,
+    "id": "res-64ce8ec09b853a50027b",
+    "path": "docs/ref/result.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Results`"
+  },
+  {
+    "collection": null,
+    "id": "res-ac97de9327701c14bb0b",
+    "path": "docs/ref/retry.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Retry`"
+  },
+  {
+    "collection": null,
+    "id": "res-c6f0a6a1805e739b48f9",
+    "path": "docs/ref/run.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Runner`"
+  },
+  {
+    "collection": null,
+    "id": "res-a039af32729e3b749b50",
+    "path": "docs/ref/run_config.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Run Config`"
+  },
+  {
+    "collection": null,
+    "id": "res-cdb0c91b80d31885a0bc",
+    "path": "docs/ref/run_context.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Run context`"
+  },
+  {
+    "collection": null,
+    "id": "res-30c06062818d9ac80dae",
+    "path": "docs/ref/run_error_handlers.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Run Error Handlers`"
+  },
+  {
+    "collection": null,
+    "id": "res-0b8f8498eb1e2a12dffc",
+    "path": "docs/ref/run_internal/agent_bindings.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Agent Bindings`"
+  },
+  {
+    "collection": null,
+    "id": "res-aff50027617a28d961e8",
+    "path": "docs/ref/run_internal/agent_runner_helpers.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Agent Runner Helpers`"
+  },
+  {
+    "collection": null,
+    "id": "res-4190f2530cd9f8bd5cc9",
+    "path": "docs/ref/run_internal/agent_tool_configuration.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Agent Tool Configuration`"
+  },
+  {
+    "collection": null,
+    "id": "res-4c2070e24f1140c29e15",
+    "path": "docs/ref/run_internal/approvals.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Approvals`"
+  },
+  {
+    "collection": null,
+    "id": "res-45e914f1dc16d2dcc591",
+    "path": "docs/ref/run_internal/blocked_output.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Blocked Output`"
+  },
+  {
+    "collection": null,
+    "id": "res-45db6e7308751e78f094",
+    "path": "docs/ref/run_internal/error_handlers.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Error Handlers`"
+  },
+  {
+    "collection": null,
+    "id": "res-504c0ff0c800be22c531",
+    "path": "docs/ref/run_internal/guardrails.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Guardrails`"
+  },
+  {
+    "collection": null,
+    "id": "res-2fe2dd3c27df89b656ca",
+    "path": "docs/ref/run_internal/items.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Items`"
+  },
+  {
+    "collection": null,
+    "id": "res-a4d169a54a7d95524e92",
+    "path": "docs/ref/run_internal/model_provider_lifecycle.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model Provider Lifecycle`"
+  },
+  {
+    "collection": null,
+    "id": "res-db33610650f64277146a",
+    "path": "docs/ref/run_internal/model_retry.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model Retry`"
+  },
+  {
+    "collection": null,
+    "id": "res-18bfec6aa007e38be0a0",
+    "path": "docs/ref/run_internal/oai_conversation.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Oai Conversation`"
+  },
+  {
+    "collection": null,
+    "id": "res-97812df67e41e96bac65",
+    "path": "docs/ref/run_internal/prompt_cache_key.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Prompt Cache Key`"
+  },
+  {
+    "collection": null,
+    "id": "res-7e5851bfed014c2488e1",
+    "path": "docs/ref/run_internal/run_grouping.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Run Grouping`"
+  },
+  {
+    "collection": null,
+    "id": "res-767020a2717fa476a855",
+    "path": "docs/ref/run_internal/run_loop.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Run Loop`"
+  },
+  {
+    "collection": null,
+    "id": "res-da1bf2460e761c02b2a3",
+    "path": "docs/ref/run_internal/run_steps.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Run Steps`"
+  },
+  {
+    "collection": null,
+    "id": "res-4b7ce25921f03de7e7c9",
+    "path": "docs/ref/run_internal/session_persistence.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Session Persistence`"
+  },
+  {
+    "collection": null,
+    "id": "res-9fca01c0a4b225f3282b",
+    "path": "docs/ref/run_internal/streaming.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Streaming`"
+  },
+  {
+    "collection": null,
+    "id": "res-f7812a29ee5d8eaadc6f",
+    "path": "docs/ref/run_internal/tool_actions.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Actions`"
+  },
+  {
+    "collection": null,
+    "id": "res-db49960a82c23e078153",
+    "path": "docs/ref/run_internal/tool_caller.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Caller`"
+  },
+  {
+    "collection": null,
+    "id": "res-3e76a1a33a66f25d1381",
+    "path": "docs/ref/run_internal/tool_execution.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Execution`"
+  },
+  {
+    "collection": null,
+    "id": "res-cf63cb84baf6980c1e61",
+    "path": "docs/ref/run_internal/tool_planning.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Planning`"
+  },
+  {
+    "collection": null,
+    "id": "res-ec3a0a3f02f2698980b3",
+    "path": "docs/ref/run_internal/tool_use_tracker.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Use Tracker`"
+  },
+  {
+    "collection": null,
+    "id": "res-c9e732d681298ddb3d91",
+    "path": "docs/ref/run_internal/turn_preparation.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Turn Preparation`"
+  },
+  {
+    "collection": null,
+    "id": "res-091ab9bc1c4a304ad310",
+    "path": "docs/ref/run_internal/turn_resolution.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Turn Resolution`"
+  },
+  {
+    "collection": null,
+    "id": "res-4082af86d5b82547252e",
+    "path": "docs/ref/run_state.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Run State`"
+  },
+  {
+    "collection": null,
+    "id": "res-72721ba9f47513b77a05",
+    "path": "docs/ref/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-8601bd3897a3980c96c2",
+    "path": "docs/ref/sandbox/apply_patch.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Apply Patch`"
+  },
+  {
+    "collection": null,
+    "id": "res-8729c9f73b84fcd34f6d",
+    "path": "docs/ref/sandbox/capabilities/capabilities.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Capabilities`"
+  },
+  {
+    "collection": null,
+    "id": "res-e294ca0a02575bc05774",
+    "path": "docs/ref/sandbox/capabilities/capability.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Capability`"
+  },
+  {
+    "collection": null,
+    "id": "res-c1285bed51798dfac63c",
+    "path": "docs/ref/sandbox/capabilities/compaction.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Compaction`"
+  },
+  {
+    "collection": null,
+    "id": "res-79c7f5fd3773e9bb9eac",
+    "path": "docs/ref/sandbox/capabilities/filesystem.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Filesystem`"
+  },
+  {
+    "collection": null,
+    "id": "res-6e8db41199336c410de5",
+    "path": "docs/ref/sandbox/capabilities/memory.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Memory`"
+  },
+  {
+    "collection": null,
+    "id": "res-4ab6d14927d6b02f5a6f",
+    "path": "docs/ref/sandbox/capabilities/shell.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Shell`"
+  },
+  {
+    "collection": null,
+    "id": "res-059b1f290dd3d3d4a62f",
+    "path": "docs/ref/sandbox/capabilities/skills.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Skills`"
+  },
+  {
+    "collection": null,
+    "id": "res-146dc3326aeda63911c2",
+    "path": "docs/ref/sandbox/capabilities/tools/apply_patch_tool.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Apply Patch Tool`"
+  },
+  {
+    "collection": null,
+    "id": "res-55f80469045d6d236658",
+    "path": "docs/ref/sandbox/capabilities/tools/shell_tool.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Shell Tool`"
+  },
+  {
+    "collection": null,
+    "id": "res-21d1471409505bf41274",
+    "path": "docs/ref/sandbox/capabilities/tools/view_image.md",
+    "status": "review",
+    "summary": "",
+    "title": "`View Image`"
+  },
+  {
+    "collection": null,
+    "id": "res-48a7632f968eff2835ad",
+    "path": "docs/ref/sandbox/config.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Config`"
+  },
+  {
+    "collection": null,
+    "id": "res-975aac190deb017fe2d9",
+    "path": "docs/ref/sandbox/entries.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Workspace entries`"
+  },
+  {
+    "collection": null,
+    "id": "res-a70d6568450492a4e717",
+    "path": "docs/ref/sandbox/entries/artifacts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Artifacts`"
+  },
+  {
+    "collection": null,
+    "id": "res-f9951732335702fe8667",
+    "path": "docs/ref/sandbox/entries/base.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Base`"
+  },
+  {
+    "collection": null,
+    "id": "res-17528e5ee014b19461a8",
+    "path": "docs/ref/sandbox/entries/mounts/base.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Base`"
+  },
+  {
+    "collection": null,
+    "id": "res-1e89c5e7da5c171c1892",
+    "path": "docs/ref/sandbox/entries/mounts/patterns.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Patterns`"
+  },
+  {
+    "collection": null,
+    "id": "res-0c97a8f56364f63042c8",
+    "path": "docs/ref/sandbox/entries/mounts/providers/azure_blob.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Azure Blob`"
+  },
+  {
+    "collection": null,
+    "id": "res-6f4ff56ac0ef91638dfb",
+    "path": "docs/ref/sandbox/entries/mounts/providers/base.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Base`"
+  },
+  {
+    "collection": null,
+    "id": "res-b83cd9a67c5e172acc00",
+    "path": "docs/ref/sandbox/entries/mounts/providers/box.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Box`"
+  },
+  {
+    "collection": null,
+    "id": "res-c91025415cdf697b8065",
+    "path": "docs/ref/sandbox/entries/mounts/providers/gcs.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Gcs`"
+  },
+  {
+    "collection": null,
+    "id": "res-f000025fe9204df67b05",
+    "path": "docs/ref/sandbox/entries/mounts/providers/r2.md",
+    "status": "review",
+    "summary": "",
+    "title": "`R2`"
+  },
+  {
+    "collection": null,
+    "id": "res-4e09e5967dc8327bc4f9",
+    "path": "docs/ref/sandbox/entries/mounts/providers/s3.md",
+    "status": "review",
+    "summary": "",
+    "title": "`S3`"
+  },
+  {
+    "collection": null,
+    "id": "res-49ca430913fc27c9bfc7",
+    "path": "docs/ref/sandbox/entries/mounts/providers/s3_files.md",
+    "status": "review",
+    "summary": "",
+    "title": "`S3 Files`"
+  },
+  {
+    "collection": null,
+    "id": "res-a8f2ca0e3779ecfcea90",
+    "path": "docs/ref/sandbox/errors.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Errors`"
+  },
+  {
+    "collection": null,
+    "id": "res-22c180963b14f946a907",
+    "path": "docs/ref/sandbox/files.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Files`"
+  },
+  {
+    "collection": null,
+    "id": "res-5812a607f3173ddb88aa",
+    "path": "docs/ref/sandbox/manifest.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Manifest`"
+  },
+  {
+    "collection": null,
+    "id": "res-d85a58c352099f1c4634",
+    "path": "docs/ref/sandbox/manifest_render.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Manifest Render`"
+  },
+  {
+    "collection": null,
+    "id": "res-0114409e1e2f994f161d",
+    "path": "docs/ref/sandbox/materialization.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Materialization`"
+  },
+  {
+    "collection": null,
+    "id": "res-d336ab26969740c05016",
+    "path": "docs/ref/sandbox/memory/interface.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Interface`"
+  },
+  {
+    "collection": null,
+    "id": "res-0ca385027730694d46ed",
+    "path": "docs/ref/sandbox/memory/manager.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Manager`"
+  },
+  {
+    "collection": null,
+    "id": "res-d8271f0d8e99cafb8569",
+    "path": "docs/ref/sandbox/memory/phase_one.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Phase One`"
+  },
+  {
+    "collection": null,
+    "id": "res-eb55c093695dba0ad530",
+    "path": "docs/ref/sandbox/memory/phase_two.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Phase Two`"
+  },
+  {
+    "collection": null,
+    "id": "res-c0d513556a4cead1598e",
+    "path": "docs/ref/sandbox/memory/prompts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Prompts`"
+  },
+  {
+    "collection": null,
+    "id": "res-a33b72978d737fe3ee1a",
+    "path": "docs/ref/sandbox/memory/rollouts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Rollouts`"
+  },
+  {
+    "collection": null,
+    "id": "res-4ec77a96f8292d00e3ac",
+    "path": "docs/ref/sandbox/memory/storage.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Storage`"
+  },
+  {
+    "collection": null,
+    "id": "res-2b01ce30977528947e04",
+    "path": "docs/ref/sandbox/permissions.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Permissions`"
+  },
+  {
+    "collection": null,
+    "id": "res-7a228e3f5d8dde908fc2",
+    "path": "docs/ref/sandbox/remote_mount_policy.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Remote Mount Policy`"
+  },
+  {
+    "collection": null,
+    "id": "res-9cf3c71700844f53c16a",
+    "path": "docs/ref/sandbox/runtime.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Runtime`"
+  },
+  {
+    "collection": null,
+    "id": "res-5d8d6cd2072a0be12b35",
+    "path": "docs/ref/sandbox/runtime_agent_preparation.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Runtime Agent Preparation`"
+  },
+  {
+    "collection": null,
+    "id": "res-61b78b7f9bea76ee8a4e",
+    "path": "docs/ref/sandbox/runtime_session_manager.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Runtime Session Manager`"
+  },
+  {
+    "collection": null,
+    "id": "res-7c12aa6c6f2521248fac",
+    "path": "docs/ref/sandbox/sandbox_agent.md",
+    "status": "review",
+    "summary": "",
+    "title": "`SandboxAgent`"
+  },
+  {
+    "collection": null,
+    "id": "res-0b3879cb68d2f3304bd3",
+    "path": "docs/ref/sandbox/sandboxes/docker.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Docker sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-6e9988b65ea3ab69e020",
+    "path": "docs/ref/sandbox/sandboxes/docker_removal.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Docker Removal`"
+  },
+  {
+    "collection": null,
+    "id": "res-a51804e547e53a7f7d23",
+    "path": "docs/ref/sandbox/sandboxes/unix_local.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Unix local sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-13fe3c6a8d175faaec1b",
+    "path": "docs/ref/sandbox/session/archive_extraction.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Archive Extraction`"
+  },
+  {
+    "collection": null,
+    "id": "res-aac9abd0469224a8f813",
+    "path": "docs/ref/sandbox/session/archive_ops.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Archive Ops`"
+  },
+  {
+    "collection": null,
+    "id": "res-620ead4fbb5d847a7233",
+    "path": "docs/ref/sandbox/session/base_sandbox_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Base Sandbox Session`"
+  },
+  {
+    "collection": null,
+    "id": "res-00756290a7a7b4a7ddab",
+    "path": "docs/ref/sandbox/session/bounded_read.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Bounded Read`"
+  },
+  {
+    "collection": null,
+    "id": "res-eae9a65375879ed54caa",
+    "path": "docs/ref/sandbox/session/dependencies.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Dependencies`"
+  },
+  {
+    "collection": null,
+    "id": "res-748cf827bb6f02de97b4",
+    "path": "docs/ref/sandbox/session/events.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Events`"
+  },
+  {
+    "collection": null,
+    "id": "res-529953cf128489b6b725",
+    "path": "docs/ref/sandbox/session/manager.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Manager`"
+  },
+  {
+    "collection": null,
+    "id": "res-407111c92e891a7a4091",
+    "path": "docs/ref/sandbox/session/manifest_application.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Manifest Application`"
+  },
+  {
+    "collection": null,
+    "id": "res-f373d9f8310c4ea64dee",
+    "path": "docs/ref/sandbox/session/manifest_ops.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Manifest Ops`"
+  },
+  {
+    "collection": null,
+    "id": "res-82944cd070ff62a17a3c",
+    "path": "docs/ref/sandbox/session/mount_lifecycle.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Mount Lifecycle`"
+  },
+  {
+    "collection": null,
+    "id": "res-3ce41c092b01d2779929",
+    "path": "docs/ref/sandbox/session/pty_output.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Pty Output`"
+  },
+  {
+    "collection": null,
+    "id": "res-82e519b1a51d2eb86d1c",
+    "path": "docs/ref/sandbox/session/pty_types.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Pty Types`"
+  },
+  {
+    "collection": null,
+    "id": "res-e0d1fe2f3dd98d2e4c58",
+    "path": "docs/ref/sandbox/session/runtime_helpers.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Runtime Helpers`"
+  },
+  {
+    "collection": null,
+    "id": "res-71290a61be417c0658cc",
+    "path": "docs/ref/sandbox/session/sandbox_client.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox clients`"
+  },
+  {
+    "collection": null,
+    "id": "res-fc1da47c847bd284efe1",
+    "path": "docs/ref/sandbox/session/sandbox_session.md",
+    "status": "review",
+    "summary": "",
+    "title": "`SandboxSession`"
+  },
+  {
+    "collection": null,
+    "id": "res-3b304daa22b8bf908497",
+    "path": "docs/ref/sandbox/session/sandbox_session_state.md",
+    "status": "review",
+    "summary": "",
+    "title": "`SandboxSessionState`"
+  },
+  {
+    "collection": null,
+    "id": "res-eb84ebb18f2a3b91a248",
+    "path": "docs/ref/sandbox/session/sinks.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sinks`"
+  },
+  {
+    "collection": null,
+    "id": "res-347789fa96de3e147d3e",
+    "path": "docs/ref/sandbox/session/snapshot_lifecycle.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Snapshot Lifecycle`"
+  },
+  {
+    "collection": null,
+    "id": "res-faaed1da0097c932ffe8",
+    "path": "docs/ref/sandbox/session/tar_workspace.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tar Workspace`"
+  },
+  {
+    "collection": null,
+    "id": "res-9aea284db54e97779d09",
+    "path": "docs/ref/sandbox/session/utils.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Utils`"
+  },
+  {
+    "collection": null,
+    "id": "res-5e93a748bffec4fed344",
+    "path": "docs/ref/sandbox/session/workspace_payloads.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Workspace Payloads`"
+  },
+  {
+    "collection": null,
+    "id": "res-bc06ad4eef5dcd9bc2bc",
+    "path": "docs/ref/sandbox/snapshot.md",
+    "status": "review",
+    "summary": "",
+    "title": "`SnapshotSpec`"
+  },
+  {
+    "collection": null,
+    "id": "res-9d763442397370c43b2f",
+    "path": "docs/ref/sandbox/snapshot_defaults.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Snapshot Defaults`"
+  },
+  {
+    "collection": null,
+    "id": "res-de35c68793e05c4fd5b2",
+    "path": "docs/ref/sandbox/types.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Types`"
+  },
+  {
+    "collection": null,
+    "id": "res-7ec9f79464cbb4c0a542",
+    "path": "docs/ref/sandbox/util/blocking_io.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Blocking Io`"
+  },
+  {
+    "collection": null,
+    "id": "res-e2ce93e68d94217d6e15",
+    "path": "docs/ref/sandbox/util/checksums.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Checksums`"
+  },
+  {
+    "collection": null,
+    "id": "res-fd96769ac03d3c054d94",
+    "path": "docs/ref/sandbox/util/deep_merge.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Deep Merge`"
+  },
+  {
+    "collection": null,
+    "id": "res-bd9b466fb832d5a30715",
+    "path": "docs/ref/sandbox/util/github.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Github`"
+  },
+  {
+    "collection": null,
+    "id": "res-cc232d5c7710d7da5e81",
+    "path": "docs/ref/sandbox/util/iterator_io.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Iterator Io`"
+  },
+  {
+    "collection": null,
+    "id": "res-7e398d226044826b5eae",
+    "path": "docs/ref/sandbox/util/parse_utils.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Parse Utils`"
+  },
+  {
+    "collection": null,
+    "id": "res-995e3f29f6e394b95f4b",
+    "path": "docs/ref/sandbox/util/retry.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Retry`"
+  },
+  {
+    "collection": null,
+    "id": "res-3532321f064656981b59",
+    "path": "docs/ref/sandbox/util/tar_utils.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tar Utils`"
+  },
+  {
+    "collection": null,
+    "id": "res-f97918f6366ba4727d3b",
+    "path": "docs/ref/sandbox/util/token_truncation.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Token Truncation`"
+  },
+  {
+    "collection": null,
+    "id": "res-08896d237440d2bcfe19",
+    "path": "docs/ref/sandbox/workspace_paths.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Workspace Paths`"
+  },
+  {
+    "collection": null,
+    "id": "res-69c572421d0ee9604615",
+    "path": "docs/ref/stream_events.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Streaming events`"
+  },
+  {
+    "collection": null,
+    "id": "res-ea10cefd5b02a95a9227",
+    "path": "docs/ref/strict_schema.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Strict Schema`"
+  },
+  {
+    "collection": null,
+    "id": "res-5ff8583574a4c3c3d79a",
+    "path": "docs/ref/testing.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Testing`"
+  },
+  {
+    "collection": null,
+    "id": "res-68d577e708184acd8b23",
+    "path": "docs/ref/testing/model.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model`"
+  },
+  {
+    "collection": null,
+    "id": "res-904d33cbe5fa162e74ae",
+    "path": "docs/ref/testing/sandbox.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Sandbox`"
+  },
+  {
+    "collection": null,
+    "id": "res-be465afc45842fc043e3",
+    "path": "docs/ref/tool.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tools`"
+  },
+  {
+    "collection": null,
+    "id": "res-4f19722f6ff8079e12c8",
+    "path": "docs/ref/tool_context.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Context`"
+  },
+  {
+    "collection": null,
+    "id": "res-3584c1aa869d7bcc321e",
+    "path": "docs/ref/tool_guardrails.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Tool Guardrails`"
+  },
+  {
+    "collection": null,
+    "id": "res-11eb829704980eb12a18",
+    "path": "docs/ref/tracing/config.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Config`"
+  },
+  {
+    "collection": null,
+    "id": "res-914446c7ea8ddb8e6058",
+    "path": "docs/ref/tracing/context.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Context`"
+  },
+  {
+    "collection": null,
+    "id": "res-d697ff46131ad8cc1943",
+    "path": "docs/ref/tracing/create.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Creating traces/spans`"
+  },
+  {
+    "collection": null,
+    "id": "res-cc304e2ed48e672d1e1b",
+    "path": "docs/ref/tracing/index.md",
+    "status": "review",
+    "summary": "",
+    "title": "Tracing module"
+  },
+  {
+    "collection": null,
+    "id": "res-fd3a3681d73e1f08b3ac",
+    "path": "docs/ref/tracing/logger.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Logger`"
+  },
+  {
+    "collection": null,
+    "id": "res-57234d6ae5ec362aa971",
+    "path": "docs/ref/tracing/model_tracing.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model Tracing`"
+  },
+  {
+    "collection": null,
+    "id": "res-7c08464999b188f0f2e1",
+    "path": "docs/ref/tracing/processor_interface.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Processor interface`"
+  },
+  {
+    "collection": null,
+    "id": "res-39f8b8d28fc44e3d23b0",
+    "path": "docs/ref/tracing/processors.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Processors`"
+  },
+  {
+    "collection": null,
+    "id": "res-463f715b0ec3c988e56d",
+    "path": "docs/ref/tracing/provider.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Provider`"
+  },
+  {
+    "collection": null,
+    "id": "res-e54b669d4e4b5e9fa3b9",
+    "path": "docs/ref/tracing/scope.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Scope`"
+  },
+  {
+    "collection": null,
+    "id": "res-880c2c8de2da676a9d8e",
+    "path": "docs/ref/tracing/setup.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Setup`"
+  },
+  {
+    "collection": null,
+    "id": "res-4b492ca7cb3e9b89b7b4",
+    "path": "docs/ref/tracing/span_data.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Span data`"
+  },
+  {
+    "collection": null,
+    "id": "res-1f7dbbd0e5e5aa448691",
+    "path": "docs/ref/tracing/spans.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Spans`"
+  },
+  {
+    "collection": null,
+    "id": "res-da6940e54e41d4a3e9a1",
+    "path": "docs/ref/tracing/traces.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Traces`"
+  },
+  {
+    "collection": null,
+    "id": "res-0ac81bf477d9610acee8",
+    "path": "docs/ref/tracing/util.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Util`"
+  },
+  {
+    "collection": null,
+    "id": "res-f12698cf740153c15dc1",
+    "path": "docs/ref/usage.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Usage`"
+  },
+  {
+    "collection": null,
+    "id": "res-dbe4fc7e00eb36e45681",
+    "path": "docs/ref/version.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Version`"
+  },
+  {
+    "collection": null,
+    "id": "res-6d3938a2e69b0bbc0c9c",
+    "path": "docs/ref/voice/events.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Events`"
+  },
+  {
+    "collection": null,
+    "id": "res-fac076394473ff20aafd",
+    "path": "docs/ref/voice/exceptions.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Exceptions`"
+  },
+  {
+    "collection": null,
+    "id": "res-625f4c6b763bdf8fafa7",
+    "path": "docs/ref/voice/imports.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Imports`"
+  },
+  {
+    "collection": null,
+    "id": "res-1bb264536113a5b0e214",
+    "path": "docs/ref/voice/input.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Input`"
+  },
+  {
+    "collection": null,
+    "id": "res-111be068dfa48155c95c",
+    "path": "docs/ref/voice/model.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Model`"
+  },
+  {
+    "collection": null,
+    "id": "res-ed6125c8b128d8950234",
+    "path": "docs/ref/voice/models/openai_model_provider.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI Model Provider`"
+  },
+  {
+    "collection": null,
+    "id": "res-07e6095b55aabf48a8c1",
+    "path": "docs/ref/voice/models/openai_provider.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAIVoiceModelProvider`"
+  },
+  {
+    "collection": null,
+    "id": "res-6fd41ccb402e4532ba79",
+    "path": "docs/ref/voice/models/openai_stt.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI STT`"
+  },
+  {
+    "collection": null,
+    "id": "res-4dbd36ad664d77174958",
+    "path": "docs/ref/voice/models/openai_tts.md",
+    "status": "review",
+    "summary": "",
+    "title": "`OpenAI TTS`"
+  },
+  {
+    "collection": null,
+    "id": "res-3368a193267f6cc51e6f",
+    "path": "docs/ref/voice/pipeline.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Pipeline`"
+  },
+  {
+    "collection": null,
+    "id": "res-96aa82b1357b91f4dd96",
+    "path": "docs/ref/voice/pipeline_config.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Pipeline Config`"
+  },
+  {
+    "collection": null,
+    "id": "res-76245beb87701bba0401",
+    "path": "docs/ref/voice/result.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Result`"
+  },
+  {
+    "collection": null,
+    "id": "res-6f509350df7e515ce7b2",
+    "path": "docs/ref/voice/testing.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Testing`"
+  },
+  {
+    "collection": null,
+    "id": "res-cc3572ac0e8bdea86deb",
+    "path": "docs/ref/voice/utils.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Utils`"
+  },
+  {
+    "collection": null,
+    "id": "res-8ff78fdc32653e07bf50",
+    "path": "docs/ref/voice/workflow.md",
+    "status": "review",
+    "summary": "",
+    "title": "`Workflow`"
+  },
+  {
+    "collection": null,
+    "id": "res-87479ac9ea16cec5ceaf",
+    "path": "docs/release.md",
+    "status": "extracted",
+    "summary": "The project follows a slightly modified version of semantic versioning using the form `0.Y.Z`. The leading `0` indicates the SDK is still evolving rapidly. Increment the components as follows:",
+    "title": "Release process/changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-7d089c8d22ff63e4abec",
+    "path": "docs/repl.md",
+    "status": "extracted",
+    "summary": "The SDK provides `run_demo_loop` for quick, interactive testing of an agent's behavior directly in your terminal.",
+    "title": "REPL utility"
+  },
+  {
+    "collection": null,
+    "id": "res-3b2a9872a8d2d0442202",
+    "path": "docs/results.md",
+    "status": "extracted",
+    "summary": "When you call the `Runner.run` methods, you receive one of two result types:",
+    "title": "Results"
+  },
+  {
+    "collection": null,
+    "id": "res-f01f5ab7d686b61ca2fd",
+    "path": "docs/running_agents.md",
+    "status": "extracted",
+    "summary": "You can run agents via the [`Runner`][agents.run.Runner] class. You have 3 options:",
+    "title": "Running agents"
+  },
+  {
+    "collection": null,
+    "id": "res-4697f636644fc6a3defd",
+    "path": "docs/sandbox/clients.md",
+    "status": "extracted",
+    "summary": "Use this page to choose where sandbox work should run. In most cases, the `SandboxAgent` definition stays the same while the sandbox client and client-specific options change in [`SandboxRunConfig`][agents.run_config.SandboxRunConfig].",
+    "title": "Sandbox clients"
+  },
+  {
+    "collection": null,
+    "id": "res-68cdf2ff6d8a32196013",
+    "path": "docs/sandbox/custom-providers.md",
+    "status": "extracted",
+    "summary": "You can distribute a sandbox client in your own Python package. Applications import your client and pass an instance to `SandboxRunConfig(client=...)`. The SDK does not need to import your package, add it to `agents.extensions.sandbox`, or discover it through Python entry points.",
+    "title": "Build a sandbox provider"
+  },
+  {
+    "collection": null,
+    "id": "res-09c6fefa57f53dc8344a",
+    "path": "docs/sandbox/guide.md",
+    "status": "extracted",
+    "summary": "Modern agents work best when they can operate on real files in a filesystem. **Sandbox Agents** can make use of specialized tools and shell commands to search over and manipulate large document sets, edit files, generate artifacts, and run commands. The sandbox provides the model with a persistent workspace that\u2026",
+    "title": "Concepts"
+  },
+  {
+    "collection": null,
+    "id": "res-1ea041d202441b2c06d6",
+    "path": "docs/sandbox/memory.md",
+    "status": "extracted",
+    "summary": "Memory lets future sandbox-agent runs learn from prior runs. It is separate from the SDK's conversational [`Session`](../sessions/index.md) memory, which stores message history. Memory distills lessons from prior runs into files in the sandbox workspace.",
+    "title": "Agent memory"
+  },
+  {
+    "collection": null,
+    "id": "res-c04a120f35799c566b84",
+    "path": "docs/sandbox_agents.md",
+    "status": "extracted",
+    "summary": "Modern agents work best when they can operate on real files in a filesystem. **Sandbox Agents** in the Agents SDK give the model a persistent workspace where it can search large document sets, edit files, run commands, generate artifacts, and pick work back up from saved sandbox state.",
+    "title": "Quickstart"
+  },
+  {
+    "collection": null,
+    "id": "res-4037e1342d13c0f42933",
+    "path": "docs/sessions/advanced_sqlite_session.md",
+    "status": "extracted",
+    "summary": "logger = logging.getLogger(\"my_app\") session = AdvancedSQLiteSession(session_id=\"session_456\", create_tables=True, logger=logger) ```",
+    "title": "Advanced SQLite sessions"
+  },
+  {
+    "collection": null,
+    "id": "res-3c116bbf7617f6b82bba",
+    "path": "docs/sessions/encrypted_session.md",
+    "status": "extracted",
+    "summary": "Encrypted sessions require the `encrypt` extra:",
+    "title": "Encrypted sessions"
+  },
+  {
+    "collection": null,
+    "id": "res-e9af3095d35a049e389c",
+    "path": "docs/sessions/index.md",
+    "status": "extracted",
+    "summary": "The Agents SDK provides built-in session memory to automatically maintain conversation history across multiple agent runs, eliminating the need to manually handle `.to_input_list()` between turns.",
+    "title": "Sessions"
+  },
+  {
+    "collection": null,
+    "id": "res-fd00af7c452b535063ad",
+    "path": "docs/sessions/sqlalchemy_session.md",
+    "status": "extracted",
+    "summary": "SQLAlchemy sessions require the `sqlalchemy` optional-dependency extra and an async database driver that matches your database URL.",
+    "title": "SQLAlchemy sessions"
+  },
+  {
+    "collection": null,
+    "id": "res-60d7ce1b00c7296d823b",
+    "path": "docs/streaming.md",
+    "status": "extracted",
+    "summary": "Streaming lets you subscribe to updates of the agent run as it proceeds. This can be useful for showing the end-user progress updates and partial responses.",
+    "title": "Streaming"
+  },
+  {
+    "collection": null,
+    "id": "res-c22885d97fa21ad974a3",
+    "path": "docs/testing.md",
+    "status": "extracted",
+    "summary": "The SDK provides deterministic, provider-neutral testing utilities for Agent workflows, Sandbox sessions, Realtime sessions, and Voice pipelines. These utilities run in memory, make no model, sandbox-provider, or Realtime API requests, and record the normalized interactions that the SDK owns. The runnable recipes\u2026",
+    "title": "Testing"
+  },
+  {
+    "collection": null,
+    "id": "res-1f2a047633300b387d1d",
+    "path": "docs/tools.md",
+    "status": "extracted",
+    "summary": "Tools let agents take actions: things like fetching data, running code, calling external APIs, and even using a computer. The SDK supports five categories:",
+    "title": "Tools"
+  },
+  {
+    "collection": null,
+    "id": "res-4fe19a5aa6df7475c7b0",
+    "path": "docs/tracing.md",
+    "status": "extracted",
+    "summary": "The Agents SDK includes built-in tracing, collecting a comprehensive record of events during an agent run: LLM generations, tool calls, handoffs, guardrails, and even custom events that occur. Using the [Traces dashboard](https://platform.openai.com/traces), you can debug, visualize, and monitor your workflows\u2026",
+    "title": "Tracing"
+  },
+  {
+    "collection": null,
+    "id": "res-72376d0b487d7231cf31",
+    "path": "docs/usage.md",
+    "status": "extracted",
+    "summary": "The Agents SDK automatically tracks token usage for every run. You can access it from the run context and use it to monitor costs, enforce limits, or record analytics.",
+    "title": "Usage"
+  },
+  {
+    "collection": null,
+    "id": "res-4930ef191171ffe17a17",
+    "path": "docs/visualization.md",
+    "status": "extracted",
+    "summary": "Agent visualization allows you to generate a structured graphical representation of agents and their connections to other agents, tools, and MCP servers using **Graphviz**. This is useful for understanding how agents, tools, and handoffs interact within an application.",
+    "title": "Agent visualization"
+  },
+  {
+    "collection": null,
+    "id": "res-710ce58893b35f0c9e82",
+    "path": "docs/voice/pipeline.md",
+    "status": "extracted",
+    "summary": "When you create a pipeline, you can set a few things:",
+    "title": "Pipelines and workflows"
+  },
+  {
+    "collection": null,
+    "id": "res-123171e03e30b1b8665c",
+    "path": "docs/voice/quickstart.md",
+    "status": "extracted",
+    "summary": "Make sure you've followed the base [quickstart instructions](../quickstart.md) for the Agents SDK, and set up a virtual environment. Then, install the optional voice dependencies from the SDK:",
+    "title": "Quickstart"
+  },
+  {
+    "collection": null,
+    "id": "res-61d6aa9426dec2b44ea9",
+    "path": "docs/voice/tracing.md",
+    "status": "extracted",
+    "summary": "Just like the way [agents are traced](../tracing.md), voice pipelines are also automatically traced.",
+    "title": "Tracing"
+  },
+  {
+    "collection": null,
+    "id": "res-5cf985cecc7c0b97e7ff",
+    "path": "docs/zh/agents.md",
+    "status": "extracted",
+    "summary": "\u667a\u80fd\u4f53\u662f\u5e94\u7528\u4e2d\u7684\u6838\u5fc3\u6784\u5efa\u6a21\u5757\u3002\u667a\u80fd\u4f53\u662f\u4e00\u4e2a\u5927\u8bed\u8a00\u6a21\u578b\uff08LLM\uff09\uff0c\u914d\u7f6e\u6709\u6307\u4ee4\u3001\u5de5\u5177\uff0c\u4ee5\u53ca\u4efb\u52a1\u8f6c\u79fb\u3001\u5b89\u5168\u9632\u62a4\u63aa\u65bd\u548cstructured outputs\u7b49\u53ef\u9009\u7684\u8fd0\u884c\u65f6\u884c\u4e3a\u3002",
+    "title": "\u667a\u80fd\u4f53"
+  },
+  {
+    "collection": null,
+    "id": "res-5de3f02f84ee6d23b4b0",
+    "path": "docs/zh/config.md",
+    "status": "extracted",
+    "summary": "\u672c\u9875\u4ecb\u7ecd\u901a\u5e38\u5728\u5e94\u7528\u542f\u52a8\u65f6\u4e00\u6b21\u6027\u8bbe\u7f6e\u7684 SDK \u5168\u5c40\u9ed8\u8ba4\u503c\uff0c\u4f8b\u5982\u9ed8\u8ba4 OpenAI \u5bc6\u94a5\u6216\u5ba2\u6237\u7aef\u3001\u9ed8\u8ba4 OpenAI API \u5f62\u5f0f\u3001\u8ffd\u8e2a\u5bfc\u51fa\u9ed8\u8ba4\u503c\u4ee5\u53ca\u65e5\u5fd7\u8bb0\u5f55\u884c\u4e3a\u3002",
+    "title": "\u914d\u7f6e"
+  },
+  {
+    "collection": null,
+    "id": "res-148d0a15b68902bf6bbc",
+    "path": "docs/zh/context.md",
+    "status": "extracted",
+    "summary": "1. \u4ee3\u7801\u672c\u5730\u53ef\u7528\u7684\u4e0a\u4e0b\u6587\uff1a\u8fd9\u662f\u5de5\u5177\u51fd\u6570\u8fd0\u884c\u3001\u6267\u884c `on_handoff` \u7b49\u56de\u8c03\u3001\u8c03\u7528\u751f\u547d\u5468\u671f\u94a9\u5b50\u65f6\u53ef\u80fd\u9700\u8981\u7684\u6570\u636e\u548c\u4f9d\u8d56\u9879\u3002 2. LLM \u53ef\u7528\u7684\u4e0a\u4e0b\u6587\uff1a\u8fd9\u662f LLM \u751f\u6210\u54cd\u5e94\u65f6\u80fd\u591f\u770b\u5230\u7684\u6570\u636e\u3002",
+    "title": "\u4e0a\u4e0b\u6587\u7ba1\u7406"
+  },
+  {
+    "collection": null,
+    "id": "res-c61e6713cdf7175ab1ab",
+    "path": "docs/zh/examples.md",
+    "status": "extracted",
+    "summary": "\u6d4f\u89c8 [GitHub \u4e0a\u7684\u4ee3\u7801\u793a\u4f8b\u76ee\u5f55](https://github.com/openai/openai-agents-python/tree/main/examples)\uff0c\u67e5\u770b\u4f7f\u7528 OpenAI Agents SDK \u7684\u793a\u4f8b\u5b9e\u73b0\u3002",
+    "title": "\u4ee3\u7801\u793a\u4f8b"
+  },
+  {
+    "collection": null,
+    "id": "res-2f61414064b832943e2d",
+    "path": "docs/zh/guardrails.md",
+    "status": "extracted",
+    "summary": "\u5b89\u5168\u9632\u62a4\u63aa\u65bd\u53ef\u7528\u4e8e\u68c0\u67e5\u548c\u9a8c\u8bc1\u7528\u6237\u8f93\u5165\u53ca\u667a\u80fd\u4f53\u8f93\u51fa\u3002\u4f8b\u5982\uff0c\u5047\u8bbe\u4f60\u6709\u4e00\u4e2a\u4f7f\u7528\u975e\u5e38\u667a\u80fd\uff08\u56e0\u800c\u901f\u5ea6\u8f83\u6162\u3001\u6210\u672c\u8f83\u9ad8\uff09\u7684\u6a21\u578b\u6765\u5904\u7406\u5ba2\u6237\u8bf7\u6c42\u7684\u667a\u80fd\u4f53\u3002\u4f60\u4e0d\u4f1a\u5e0c\u671b\u6076\u610f\u7528\u6237\u8981\u6c42\u8be5\u6a21\u578b\u5e2e\u52a9\u4ed6\u4eec\u5b8c\u6210\u6570\u5b66\u4f5c\u4e1a\u3002\u56e0\u6b64\uff0c\u4f60\u53ef\u4ee5\u4f7f\u7528\u5feb\u901f\u3001\u4f4e\u6210\u672c\u7684\u6a21\u578b\u8fd0\u884c\u5b89\u5168\u9632\u62a4\u63aa\u65bd\u3002\u5982\u679c\u5b89\u5168\u9632\u62a4\u63aa\u65bd\u68c0\u6d4b\u5230\u6076\u610f\u4f7f\u7528\uff0c\u5c31\u53ef\u4ee5\u7acb\u5373\u5f15\u53d1\u9519\u8bef\uff0c\u4ece\u800c\u8282\u7701\u65f6\u95f4\u548c\u6210\u672c\u3002\u963b\u585e\u6267\u884c\u53ef\u4fdd\u8bc1\u9ad8\u6210\u672c\u6a21\u578b\u4e0d\u4f1a\u542f\u52a8\uff1b\u4f7f\u7528\u5e76\u884c\u6267\u884c\u65f6\uff0c\u9ad8\u6210\u672c\u6a21\u578b\u53ef\u80fd\u5728\u5b89\u5168\u9632\u62a4\u63aa\u65bd\u5b8c\u6210\u524d\u5c31\u5df2\u542f\u52a8\u3002\u6709\u5173\u8be6\u7ec6\u4fe1\u606f\uff0c\u8bf7\u53c2\u9605\u4e0b\u6587\u7684\u201c\u6267\u884c\u6a21\u5f0f\u201d\u3002",
+    "title": "\u5b89\u5168\u9632\u62a4\u63aa\u65bd"
+  },
+  {
+    "collection": null,
+    "id": "res-acdf32fb6c8718f94da9",
+    "path": "docs/zh/handoffs.md",
+    "status": "extracted",
+    "summary": "\u4efb\u52a1\u8f6c\u79fb\u5141\u8bb8\u4e00\u4e2a\u667a\u80fd\u4f53\u5c06\u4efb\u52a1\u59d4\u6d3e\u7ed9\u53e6\u4e00\u4e2a\u667a\u80fd\u4f53\u3002\u8fd9\u5728\u4e0d\u540c\u667a\u80fd\u4f53\u5404\u81ea\u4e13\u6ce8\u4e8e\u4e0d\u540c\u9886\u57df\u7684\u573a\u666f\u4e2d\u7279\u522b\u6709\u7528\u3002\u4f8b\u5982\uff0c\u4e00\u4e2a\u5ba2\u6237\u652f\u6301\u5e94\u7528\u53ef\u4ee5\u5305\u542b\u591a\u4e2a\u667a\u80fd\u4f53\uff0c\u5206\u522b\u4e13\u95e8\u5904\u7406\u8ba2\u5355\u72b6\u6001\u3001\u9000\u6b3e\u3001\u5e38\u89c1\u95ee\u9898\u7b49\u4efb\u52a1\u3002",
+    "title": "\u4efb\u52a1\u8f6c\u79fb"
+  },
+  {
+    "collection": null,
+    "id": "res-f72dccc6170b060d7445",
+    "path": "docs/zh/human_in_the_loop.md",
+    "status": "extracted",
+    "summary": "\u4f7f\u7528\u4eba\u5728\u56de\u8def\uff08HITL\uff09\u6d41\u7a0b\u6682\u505c\u667a\u80fd\u4f53\u6267\u884c\uff0c\u76f4\u5230\u6709\u4eba\u6279\u51c6\u6216\u62d2\u7edd\u654f\u611f\u7684\u5de5\u5177\u8c03\u7528\u3002\u5de5\u5177\u4f1a\u58f0\u660e\u4f55\u65f6\u9700\u8981\u6279\u51c6\uff0c\u8fd0\u884c\u7ed3\u679c\u4f1a\u5c06\u5f85\u5904\u7406\u7684\u6279\u51c6\u5448\u73b0\u4e3a\u4e2d\u65ad\uff0c\u800c `RunState` \u53ef\u8ba9\u4f60\u5e8f\u5217\u5316\u5df2\u6682\u505c\u7684\u8fd0\u884c\uff0c\u5e76\u5728\u4f5c\u51fa\u51b3\u5b9a\u540e\u6062\u590d\u8fd0\u884c\u3002",
+    "title": "\u4eba\u5728\u56de\u8def"
+  },
+  {
+    "collection": null,
+    "id": "res-3e62baacd844a4d5b904",
+    "path": "docs/zh/index.md",
+    "status": "extracted",
+    "summary": "\u8fd9\u4e9b\u57fa\u7840\u7ec4\u4ef6\u4e0e Python \u7ed3\u5408\u540e\uff0c\u8db3\u4ee5\u8868\u8fbe\u5de5\u5177\u4e0e\u667a\u80fd\u4f53\u4e4b\u95f4\u7684\u590d\u6742\u5173\u7cfb\uff0c\u8ba9\u4f60\u65e0\u987b\u7ecf\u5386\u9661\u5ced\u7684\u5b66\u4e60\u66f2\u7ebf\u5373\u53ef\u6784\u5efa\u5b9e\u9645\u5e94\u7528\u3002\u4f7f\u7528\u5185\u7f6e\u7684[\u8ffd\u8e2a](tracing.md)\u529f\u80fd\u8c03\u8bd5\u5355\u6b21\u8fd0\u884c\uff0c\u5e76\u5c06\u5931\u8d25\u8f6c\u5316\u4e3a\u53ef\u91cd\u590d\u6267\u884c\u7684[\u5de5\u4f5c\u6d41\u8bc4\u4f30](https://developers.openai.com/api/docs/guides/agent-evals)\u3002",
+    "title": "OpenAI Agents SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-bd701c2ad28f658bf0b8",
+    "path": "docs/zh/mcp.md",
+    "status": "extracted",
+    "summary": "Agents Python SDK\u652f\u6301\u591a\u79cdMCP\u4f20\u8f93\u65b9\u5f0f\u3002\u56e0\u6b64\uff0c\u4f60\u53ef\u4ee5\u590d\u7528\u73b0\u6709\u7684MCP\u670d\u52a1\u5668\uff0c\u4e5f\u53ef\u4ee5\u81ea\u884c\u6784\u5efa\u670d\u52a1\u5668\uff0c\u5411\u667a\u80fd\u4f53\u516c\u5f00\u7531\u6587\u4ef6\u7cfb\u7edf\u3001HTTP\u6216\u8fde\u63a5\u5668\u652f\u6301\u7684\u5de5\u5177\u3002",
+    "title": "Model context protocol (MCP)"
+  },
+  {
+    "collection": null,
+    "id": "res-f5c6e4eb4ff26c787466",
+    "path": "docs/zh/models/index.md",
+    "status": "extracted",
+    "summary": "Agents SDK \u5f00\u7bb1\u5373\u7528\u5730\u652f\u6301\u4ee5\u4e0b\u4e24\u79cd OpenAI \u6a21\u578b\u9002\u914d\u65b9\u5f0f\uff1a",
+    "title": "\u6a21\u578b"
+  },
+  {
+    "collection": null,
+    "id": "res-a34a301ec61e5501a1dd",
+    "path": "docs/zh/models/litellm.md",
+    "status": "extracted",
+    "summary": "\u6b64\u9875\u9762\u5df2\u79fb\u81f3[\u6a21\u578b\u4e2d\u7684\u7b2c\u4e09\u65b9\u9002\u914d\u5668\u90e8\u5206](index.md#third-party-adapters)\u3002",
+    "title": "LiteLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-56254f61495a744a6a7b",
+    "path": "docs/zh/multi_agent.md",
+    "status": "extracted",
+    "summary": "\u7f16\u6392\u662f\u6307\u5e94\u7528\u4e2d\u667a\u80fd\u4f53\u7684\u8fd0\u884c\u6d41\u7a0b\uff1a\u8fd0\u884c\u54ea\u4e9b\u667a\u80fd\u4f53\u3001\u4ee5\u4ec0\u4e48\u987a\u5e8f\u8fd0\u884c\uff0c\u4ee5\u53ca\u5982\u4f55\u51b3\u5b9a\u4e0b\u4e00\u6b65\uff1f\u667a\u80fd\u4f53\u7f16\u6392\u4e3b\u8981\u6709\u4e24\u79cd\u65b9\u5f0f\uff1a",
+    "title": "\u667a\u80fd\u4f53\u7f16\u6392"
+  },
+  {
+    "collection": null,
+    "id": "res-6c183c09e154e9047666",
+    "path": "docs/zh/quickstart.md",
+    "status": "extracted",
+    "summary": "\u5982\u679c\u60a8\u8fd8\u6ca1\u6709\u5bc6\u94a5\uff0c\u8bf7\u6309\u7167[\u8fd9\u4e9b\u8bf4\u660e](https://platform.openai.com/docs/quickstart#create-and-export-an-api-key)\u521b\u5efa OpenAI API \u5bc6\u94a5\u3002",
+    "title": "\u5feb\u901f\u5165\u95e8"
+  },
+  {
+    "collection": null,
+    "id": "res-112918f2d46ccb2e6c13",
+    "path": "docs/zh/realtime/guide.md",
+    "status": "extracted",
+    "summary": "\u672c\u6307\u5357\u4ecb\u7ecdOpenAI Agents SDK\u7684\u5b9e\u65f6\u5c42\u5982\u4f55\u4e0eRealtime API\u5bf9\u5e94\uff0c\u4ee5\u53ca Python SDK \u5728\u6b64\u57fa\u7840\u4e0a\u63d0\u4f9b\u4e86\u54ea\u4e9b\u989d\u5916\u884c\u4e3a\u3002",
+    "title": "\u5b9e\u65f6\u667a\u80fd\u4f53\u6307\u5357"
+  },
+  {
+    "collection": null,
+    "id": "res-e3c8ee226972ced6f467",
+    "path": "docs/zh/realtime/quickstart.md",
+    "status": "extracted",
+    "summary": "Python SDK \u4e2d\u7684\u5b9e\u65f6\u667a\u80fd\u4f53\u662f\u57fa\u4e8e Realtime API \u6784\u5efa\u7684\u4f4e\u5ef6\u8fdf\u670d\u52a1\u7aef\u667a\u80fd\u4f53\uff0c\u901a\u8fc7 WebSocket \u8fdb\u884c\u901a\u4fe1\u3002",
+    "title": "\u5feb\u901f\u5165\u95e8"
+  },
+  {
+    "collection": null,
+    "id": "res-4b6bc80d30d70c935863",
+    "path": "docs/zh/realtime/transport.md",
+    "status": "extracted",
+    "summary": "\u9664\u975e\u4f20\u5165\u81ea\u5b9a\u4e49 `RealtimeModel`\uff0c\u5426\u5219 `RealtimeRunner` \u4f1a\u4f7f\u7528 `OpenAIRealtimeWebSocketModel`\u3002",
+    "title": "\u5b9e\u65f6\u4f20\u8f93"
+  },
+  {
+    "collection": null,
+    "id": "res-7c3fd536f26f05e8cb8b",
+    "path": "docs/zh/release.md",
+    "status": "extracted",
+    "summary": "\u672c\u9879\u76ee\u91c7\u7528\u7565\u4f5c\u4fee\u6539\u7684\u8bed\u4e49\u5316\u7248\u672c\u63a7\u5236\uff0c\u683c\u5f0f\u4e3a `0.Y.Z`\u3002\u5f00\u5934\u7684 `0` \u8868\u793a SDK \u4ecd\u5728\u5feb\u901f\u6f14\u8fdb\u3002\u5404\u90e8\u5206\u6309\u4ee5\u4e0b\u65b9\u5f0f\u9012\u589e\uff1a",
+    "title": "\u53d1\u5e03\u6d41\u7a0b/\u53d8\u66f4\u65e5\u5fd7"
+  },
+  {
+    "collection": null,
+    "id": "res-a927a441aa08a2aaeb0a",
+    "path": "docs/zh/repl.md",
+    "status": "extracted",
+    "summary": "SDK \u63d0\u4f9b\u4e86 `run_demo_loop`\uff0c\u7528\u4e8e\u76f4\u63a5\u5728\u7ec8\u7aef\u4e2d\u5feb\u901f\u3001\u4ea4\u4e92\u5f0f\u5730\u6d4b\u8bd5\u667a\u80fd\u4f53\u7684\u884c\u4e3a\u3002",
+    "title": "REPL \u5b9e\u7528\u5de5\u5177"
+  },
+  {
+    "collection": null,
+    "id": "res-9fe3942406c3e4115941",
+    "path": "docs/zh/results.md",
+    "status": "extracted",
+    "summary": "\u4e24\u8005\u90fd\u7ee7\u627f\u81ea [`RunResultBase`][agents.result.RunResultBase]\uff0c\u540e\u8005\u63d0\u4f9b\u5171\u4eab\u7684\u7ed3\u679c\u63a5\u53e3\uff0c\u4f8b\u5982 `final_output`\u3001`new_items`\u3001`last_agent`\u3001`raw_responses` \u548c `to_state()`\u3002",
+    "title": "\u7ed3\u679c"
+  },
+  {
+    "collection": null,
+    "id": "res-51b3fb4862102071c759",
+    "path": "docs/zh/running_agents.md",
+    "status": "extracted",
+    "summary": "\u4f60\u53ef\u4ee5\u901a\u8fc7 [`Runner`][agents.run.Runner] \u7c7b\u8fd0\u884c\u667a\u80fd\u4f53\u3002\u4f60\u6709 3 \u79cd\u9009\u62e9\uff1a",
+    "title": "\u667a\u80fd\u4f53\u8fd0\u884c"
+  },
+  {
+    "collection": null,
+    "id": "res-a2c5600aa618859b9421",
+    "path": "docs/zh/sandbox/clients.md",
+    "status": "extracted",
+    "summary": "\u4f7f\u7528\u672c\u9875\u9009\u62e9\u6c99\u7bb1\u5de5\u4f5c\u5e94\u5728\u4f55\u5904\u8fd0\u884c\u3002\u5728\u5927\u591a\u6570\u60c5\u51b5\u4e0b\uff0c`SandboxAgent` \u5b9a\u4e49\u4fdd\u6301\u4e0d\u53d8\uff0c\u4ec5\u66f4\u6539 [`SandboxRunConfig`][agents.run_config.SandboxRunConfig] \u4e2d\u7684\u6c99\u7bb1\u5ba2\u6237\u7aef\u53ca\u5ba2\u6237\u7aef\u7279\u5b9a\u9009\u9879\u3002",
+    "title": "\u6c99\u7bb1\u5ba2\u6237\u7aef"
+  },
+  {
+    "collection": null,
+    "id": "res-d5cc3a589fd1ffdd3125",
+    "path": "docs/zh/sandbox/custom-providers.md",
+    "status": "extracted",
+    "summary": "\u4f60\u53ef\u4ee5\u901a\u8fc7\u81ea\u5df1\u7684 Python \u5305\u5206\u53d1\u6c99\u7bb1\u5ba2\u6237\u7aef\u3002\u5e94\u7528\u5bfc\u5165\u4f60\u7684\u5ba2\u6237\u7aef\uff0c\u5e76\u5c06\u5176\u5b9e\u4f8b\u4f20\u9012\u7ed9 `SandboxRunConfig(client=...)`\u3002SDK \u65e0\u9700\u5bfc\u5165\u4f60\u7684\u5305\u3001\u5c06\u5176\u6dfb\u52a0\u5230 `agents.extensions.sandbox` \u6216\u901a\u8fc7 Python \u5165\u53e3\u70b9\u53d1\u73b0\u5b83\u3002",
+    "title": "\u6c99\u7bb1\u63d0\u4f9b\u7a0b\u5e8f\u7684\u6784\u5efa"
+  },
+  {
+    "collection": null,
+    "id": "res-a1bdaecb5054db0d52f1",
+    "path": "docs/zh/sandbox/guide.md",
+    "status": "extracted",
+    "summary": "\u73b0\u4ee3\u667a\u80fd\u4f53\u5728\u80fd\u591f\u76f4\u63a5\u64cd\u4f5c\u6587\u4ef6\u7cfb\u7edf\u4e2d\u7684\u771f\u5b9e\u6587\u4ef6\u65f6\u8868\u73b0\u6700\u4f73\u3002**\u6c99\u76d2\u667a\u80fd\u4f53**\u53ef\u4ee5\u5229\u7528\u4e13\u7528\u5de5\u5177\u548c shell \u547d\u4ee4\u641c\u7d22\u548c\u5904\u7406\u5927\u578b\u6587\u6863\u96c6\u3001\u7f16\u8f91\u6587\u4ef6\u3001\u751f\u6210\u5de5\u4ef6\u5e76\u8fd0\u884c\u547d\u4ee4\u3002\u6c99\u76d2\u4e3a\u6a21\u578b\u63d0\u4f9b\u4e86\u6301\u4e45\u5de5\u4f5c\u533a\uff0c\u667a\u80fd\u4f53\u53ef\u5728\u5176\u4e2d\u4ee3\u60a8\u5b8c\u6210\u5de5\u4f5c\u3002Agents SDK \u4e2d\u7684\u6c99\u76d2\u667a\u80fd\u4f53\u53ef\u5e2e\u52a9\u60a8\u8f7b\u677e\u8fd0\u884c\u4e0e\u6c99\u76d2\u73af\u5883\u914d\u5bf9\u7684\u667a\u80fd\u4f53\uff0c\u4fbf\u4e8e\u5c06\u6b63\u786e\u7684\u6587\u4ef6\u653e\u5165\u6587\u4ef6\u7cfb\u7edf\uff0c\u5e76\u901a\u8fc7\u7f16\u6392\u6c99\u76d2\u8f7b\u677e\u5927\u89c4\u6a21\u542f\u52a8\u3001\u505c\u6b62\u548c\u6062\u590d\u4efb\u52a1\u3002",
+    "title": "\u6982\u5ff5"
+  },
+  {
+    "collection": null,
+    "id": "res-b313e931e78792fb2752",
+    "path": "docs/zh/sandbox/memory.md",
+    "status": "extracted",
+    "summary": "\u8bb0\u5fc6\u4f7f\u540e\u7eed\u6c99\u76d2\u667a\u80fd\u4f53\u7684\u8fd0\u884c\u80fd\u591f\u4ece\u4ee5\u5f80\u7684\u8fd0\u884c\u4e2d\u5b66\u4e60\u3002\u5b83\u4e0d\u540c\u4e8e SDK \u7684\u5bf9\u8bdd\u5f0f [`Session`](../sessions/index.md) \u8bb0\u5fc6\uff0c\u540e\u8005\u7528\u4e8e\u5b58\u50a8\u6d88\u606f\u5386\u53f2\u3002\u8bb0\u5fc6\u4f1a\u5c06\u4ee5\u5f80\u8fd0\u884c\u4e2d\u7684\u7ecf\u9a8c\u63d0\u70bc\u5230\u6c99\u76d2\u5de5\u4f5c\u533a\u7684\u6587\u4ef6\u4e2d\u3002",
+    "title": "\u667a\u80fd\u4f53\u8bb0\u5fc6"
+  },
+  {
+    "collection": null,
+    "id": "res-06ab224e1df9ca29d231",
+    "path": "docs/zh/sandbox_agents.md",
+    "status": "extracted",
+    "summary": "\u73b0\u4ee3\u667a\u80fd\u4f53\u82e5\u80fd\u76f4\u63a5\u64cd\u4f5c\u6587\u4ef6\u7cfb\u7edf\u4e2d\u7684\u771f\u5b9e\u6587\u4ef6\uff0c\u4fbf\u53ef\u53d1\u6325\u6700\u4f73\u6548\u679c\u3002Agents SDK \u4e2d\u7684**\u6c99\u7bb1\u667a\u80fd\u4f53**\u4e3a\u6a21\u578b\u63d0\u4f9b\u6301\u4e45\u5316\u5de5\u4f5c\u533a\uff0c\u4f7f\u5176\u80fd\u591f\u68c0\u7d22\u5927\u578b\u6587\u6863\u96c6\u3001\u7f16\u8f91\u6587\u4ef6\u3001\u8fd0\u884c\u547d\u4ee4\u3001\u751f\u6210\u4ea7\u7269\uff0c\u5e76\u4ece\u5df2\u4fdd\u5b58\u7684\u6c99\u7bb1\u72b6\u6001\u7ee7\u7eed\u5de5\u4f5c\u3002",
+    "title": "\u5feb\u901f\u5165\u95e8"
+  },
+  {
+    "collection": null,
+    "id": "res-68b96d60c6c01635b6de",
+    "path": "docs/zh/sessions/advanced_sqlite_session.md",
+    "status": "extracted",
+    "summary": "logger = logging.getLogger(\"my_app\") session = AdvancedSQLiteSession(session_id=\"session_456\", create_tables=True, logger=logger) ```",
+    "title": "\u9ad8\u7ea7 SQLite \u4f1a\u8bdd"
+  },
+  {
+    "collection": null,
+    "id": "res-a1128245da5f5415c024",
+    "path": "docs/zh/sessions/encrypted_session.md",
+    "status": "extracted",
+    "summary": "\u6b64\u793a\u4f8b\u4f7f\u7528\u5185\u5b58\u4e2d\u7684 `SQLiteSession`\uff0c\u5e76\u5728\u6bcf\u6b21\u6267\u884c\u65f6\u751f\u6210\u65b0\u7684\u52a0\u5bc6\u5bc6\u94a5\u3002\u5185\u7f6e\u4f1a\u8bdd\u4e0d\u9700\u8981\u5355\u72ec\u7684\u6570\u636e\u5e93\u9a71\u52a8\u7a0b\u5e8f\u3002\u5bf9\u4e8e\u6301\u4e45\u5316\u5b58\u50a8\uff0c\u8bf7\u9075\u5faa[\u52a0\u5bc6\u5bc6\u94a5\u6307\u5357](#encryption-key)\uff0c\u4ee5\u4fbf\u5728\u8fdb\u7a0b\u91cd\u542f\u540e\u4fdd\u7559\u5e76\u590d\u7528\u5bc6\u94a5\u3002",
+    "title": "\u52a0\u5bc6\u4f1a\u8bdd"
+  },
+  {
+    "collection": null,
+    "id": "res-44a54823622c2485ce20",
+    "path": "docs/zh/sessions/index.md",
+    "status": "extracted",
+    "summary": "Agents SDK\u63d0\u4f9b\u5185\u7f6e\u4f1a\u8bdd\u8bb0\u5fc6\uff0c\u53ef\u5728\u591a\u6b21\u667a\u80fd\u4f53\u8fd0\u884c\u4e4b\u95f4\u81ea\u52a8\u7ef4\u62a4\u5bf9\u8bdd\u5386\u53f2\uff0c\u65e0\u9700\u5728\u5404\u8f6e\u6b21\u4e4b\u95f4\u624b\u52a8\u5904\u7406`.to_input_list()`\u3002",
+    "title": "\u4f1a\u8bdd"
+  },
+  {
+    "collection": null,
+    "id": "res-774c1a6578639b7d10f1",
+    "path": "docs/zh/sessions/sqlalchemy_session.md",
+    "status": "extracted",
+    "summary": "SQLAlchemy \u4f1a\u8bdd\u9700\u8981 `sqlalchemy` \u53ef\u9009\u4f9d\u8d56 extra\uff0c\u4ee5\u53ca\u4e0e\u6570\u636e\u5e93 URL \u5339\u914d\u7684\u5f02\u6b65\u6570\u636e\u5e93\u9a71\u52a8\u7a0b\u5e8f\u3002",
+    "title": "SQLAlchemy \u4f1a\u8bdd"
+  },
+  {
+    "collection": null,
+    "id": "res-3c11927efd86185a1850",
+    "path": "docs/zh/streaming.md",
+    "status": "extracted",
+    "summary": "\u6d41\u5f0f\u4f20\u8f93\u53ef\u8ba9\u4f60\u8ba2\u9605\u667a\u80fd\u4f53\u8fd0\u884c\u8fc7\u7a0b\u4e2d\u7684\u66f4\u65b0\u3002\u8fd9\u5bf9\u4e8e\u5411\u6700\u7ec8\u7528\u6237\u663e\u793a\u8fdb\u5ea6\u66f4\u65b0\u548c\u90e8\u5206\u54cd\u5e94\u975e\u5e38\u6709\u7528\u3002",
+    "title": "\u6d41\u5f0f\u4f20\u8f93"
+  },
+  {
+    "collection": null,
+    "id": "res-38b4905e51105a5db7be",
+    "path": "docs/zh/testing.md",
+    "status": "extracted",
+    "summary": "SDK \u4e3a\u667a\u80fd\u4f53\u5de5\u4f5c\u6d41\u3001\u6c99\u7bb1\u4f1a\u8bdd\u3001\u5b9e\u65f6\u4f1a\u8bdd\u548c\u8bed\u97f3\u7ba1\u7ebf\u63d0\u4f9b\u4e86\u786e\u5b9a\u6027\u4e14\u4e0e\u63d0\u4f9b\u5546\u65e0\u5173\u7684\u6d4b\u8bd5\u5de5\u5177\u3002\u8fd9\u4e9b\u5de5\u5177\u5728\u5185\u5b58\u4e2d\u8fd0\u884c\uff0c\u4e0d\u4f1a\u53d1\u51fa\u4efb\u4f55\u6a21\u578b\u3001\u6c99\u7bb1\u63d0\u4f9b\u5546\u6216 Realtime API \u8bf7\u6c42\uff0c\u5e76\u4f1a\u8bb0\u5f55 SDK \u6240\u8d1f\u8d23\u7684\u89c4\u8303\u5316\u4ea4\u4e92\u3002\u4ee5\u4e0b\u53ef\u8fd0\u884c\u65b9\u6848\u4f1a\u5728\u6bcf\u6b21\u8fd0\u884c\u65f6\u7981\u7528\u8ffd\u8e2a\uff0c\u907f\u514d\u5728\u914d\u7f6e\u4e86 OpenAI API \u5bc6\u94a5\u65f6\uff0c\u9ed8\u8ba4\u8ffd\u8e2a\u5904\u7406\u5668\u4e0a\u4f20\u6d4b\u8bd5\u6d3b\u52a8\u3002",
+    "title": "\u6d4b\u8bd5"
+  },
+  {
+    "collection": null,
+    "id": "res-5155d456089c6895762b",
+    "path": "docs/zh/tools.md",
+    "status": "extracted",
+    "summary": "\u5de5\u5177\u8ba9\u667a\u80fd\u4f53\u80fd\u591f\u6267\u884c\u64cd\u4f5c\uff0c\u4f8b\u5982\u83b7\u53d6\u6570\u636e\u3001\u8fd0\u884c\u4ee3\u7801\u3001\u8c03\u7528\u5916\u90e8 API\uff0c\u751a\u81f3\u64cd\u4f5c\u8ba1\u7b97\u673a\u3002SDK \u652f\u6301\u4e94\u7c7b\u5de5\u5177\uff1a",
+    "title": "\u5de5\u5177"
+  },
+  {
+    "collection": null,
+    "id": "res-057454a64de9459fb2d4",
+    "path": "docs/zh/tracing.md",
+    "status": "extracted",
+    "summary": "Agents SDK \u5185\u7f6e\u4e86\u8ffd\u8e2a\u529f\u80fd\uff0c\u53ef\u6536\u96c6\u667a\u80fd\u4f53\u8fd0\u884c\u671f\u95f4\u5404\u7c7b\u4e8b\u4ef6\u7684\u5b8c\u6574\u8bb0\u5f55\uff1aLLM \u751f\u6210\u3001\u5de5\u5177\u8c03\u7528\u3001\u4efb\u52a1\u8f6c\u79fb\u3001\u5b89\u5168\u9632\u62a4\u63aa\u65bd\uff0c\u751a\u81f3\u5305\u62ec\u53d1\u751f\u7684\u81ea\u5b9a\u4e49\u4e8b\u4ef6\u3002\u501f\u52a9[\u8ffd\u8e2a\u63a7\u5236\u9762\u677f](https://platform.openai.com/traces)\uff0c\u4f60\u53ef\u4ee5\u5728\u5f00\u53d1\u548c\u751f\u4ea7\u73af\u5883\u4e2d\u8c03\u8bd5\u3001\u53ef\u89c6\u5316\u53ca\u76d1\u63a7\u5de5\u4f5c\u6d41\u3002",
+    "title": "\u8ffd\u8e2a"
+  },
+  {
+    "collection": null,
+    "id": "res-98f4549660b1b6e7fee2",
+    "path": "docs/zh/usage.md",
+    "status": "extracted",
+    "summary": "Agents SDK\u4f1a\u81ea\u52a8\u8ffd\u8e2a\u6bcf\u6b21\u8fd0\u884c\u7684 token \u7528\u91cf\u3002\u4f60\u53ef\u4ee5\u4ece\u8fd0\u884c\u4e0a\u4e0b\u6587\u4e2d\u8bbf\u95ee\u8fd9\u4e9b\u6570\u636e\uff0c\u7528\u4e8e\u76d1\u63a7\u6210\u672c\u3001\u5b9e\u65bd\u9650\u5236\u6216\u8bb0\u5f55\u5206\u6790\u6570\u636e\u3002",
+    "title": "\u7528\u91cf"
+  },
+  {
+    "collection": null,
+    "id": "res-346f81b3b797c390597a",
+    "path": "docs/zh/visualization.md",
+    "status": "extracted",
+    "summary": "\u667a\u80fd\u4f53\u53ef\u89c6\u5316\u5141\u8bb8\u4f60\u4f7f\u7528 **Graphviz** \u751f\u6210\u667a\u80fd\u4f53\u53ca\u5176\u4e0e\u5176\u4ed6\u667a\u80fd\u4f53\u3001\u5de5\u5177\u548c MCP\u670d\u52a1\u5668\u4e4b\u95f4\u8fde\u63a5\u5173\u7cfb\u7684\u7ed3\u6784\u5316\u56fe\u5f62\u8868\u793a\u3002\u8fd9\u6709\u52a9\u4e8e\u7406\u89e3\u5e94\u7528\u7a0b\u5e8f\u4e2d\u7684\u667a\u80fd\u4f53\u3001\u5de5\u5177\u548c\u4efb\u52a1\u8f6c\u79fb\u5982\u4f55\u4ea4\u4e92\u3002",
+    "title": "\u667a\u80fd\u4f53\u53ef\u89c6\u5316"
+  },
+  {
+    "collection": null,
+    "id": "res-cf10dac354f23b5e899c",
+    "path": "docs/zh/voice/pipeline.md",
+    "status": "extracted",
+    "summary": "1. [`workflow`][agents.voice.workflow.VoiceWorkflowBase]\uff0c\u5373\u6bcf\u6b21\u8f6c\u5f55\u65b0\u97f3\u9891\u65f6\u8fd0\u884c\u7684\u4ee3\u7801\u3002 2. \u6240\u4f7f\u7528\u7684 [`speech-to-text`][agents.voice.model.STTModel] \u548c [`text-to-speech`][agents.voice.model.TTSModel] \u6a21\u578b\u3002 3. [`config`][agents.voice.pipeline_config.VoicePipelineConfig]\uff0c\u53ef\u7528\u4e8e\u914d\u7f6e\u4ee5\u4e0b\u5185\u5bb9\uff1a - \u6a21\u578b\u63d0\u4f9b\u5546\uff0c\u53ef\u5c06\u6a21\u578b\u540d\u79f0\u6620\u5c04\u5230\u6a21\u578b - \u8ffd\u8e2a\uff0c\u5305\u62ec\u662f\u5426\u7981\u7528\u8ffd\u8e2a\u3001\u662f\u5426\u4e0a\u4f20\u97f3\u9891\u6587\u4ef6\u3001\u5de5\u4f5c\u6d41\u540d\u79f0\u3001\u8ffd\u8e2a ID \u7b49 -\u2026",
+    "title": "\u7ba1\u9053\u4e0e\u5de5\u4f5c\u6d41"
+  },
+  {
+    "collection": null,
+    "id": "res-d10bcf513559b3c7bd71",
+    "path": "docs/zh/voice/quickstart.md",
+    "status": "extracted",
+    "summary": "\u8bf7\u786e\u4fdd\u5df2\u6309\u7167 Agents SDK \u7684\u57fa\u7840[\u5feb\u901f\u5165\u95e8\u8bf4\u660e](../quickstart.md)\u5b8c\u6210\u64cd\u4f5c\uff0c\u5e76\u8bbe\u7f6e\u597d\u865a\u62df\u73af\u5883\u3002\u7136\u540e\uff0c\u4ece SDK \u5b89\u88c5\u53ef\u9009\u7684\u8bed\u97f3\u4f9d\u8d56\u9879\uff1a",
+    "title": "\u5feb\u901f\u5165\u95e8"
+  },
+  {
+    "collection": null,
+    "id": "res-ac0af29e0b59e1d959e2",
+    "path": "docs/zh/voice/tracing.md",
+    "status": "extracted",
+    "summary": "\u4e0e[\u667a\u80fd\u4f53\u8ffd\u8e2a](../tracing.md)\u7c7b\u4f3c\uff0c\u8bed\u97f3\u7ba1\u7ebf\u4e5f\u4f1a\u81ea\u52a8\u8fdb\u884c\u8ffd\u8e2a\u3002",
+    "title": "\u8ffd\u8e2a"
+  },
+  {
+    "collection": null,
+    "id": "res-24ea309b5029a16ff1b4",
+    "path": "src/agents/sandbox/instructions/prompt.md",
+    "status": "extracted",
+    "summary": "You are a general computer-use agent operating in a terminal-based assistant environment. You are expected to be precise, safe, and helpful.",
+    "title": "How you work"
+  },
+  {
+    "collection": null,
+    "id": "res-4b039e23afb5e655447a",
+    "path": "src/agents/sandbox/memory/prompts/memory_consolidation_prompt.md",
+    "status": "extracted",
+    "summary": "Your job: consolidate raw memories and rollout summaries into a local, file-based \"agent memory\" folder that supports **progressive disclosure**.",
+    "title": "Task Group: <project / workflow / detail-task family; broad but distinguishable>"
+  },
+  {
+    "collection": null,
+    "id": "res-1b330fbf90cb3aa1ab53",
+    "path": "src/agents/sandbox/memory/prompts/memory_read_prompt.md",
+    "status": "extracted",
+    "summary": "You have access to a memory folder with guidance from prior runs in this sandbox workspace. It can save time and help you stay consistent. Use it whenever it is likely to help.",
+    "title": "memory_read_prompt.md"
+  },
+  {
+    "collection": null,
+    "id": "res-1375c357a8c7816559e6",
+    "path": "src/agents/sandbox/memory/prompts/rollout_extraction_prompt.md",
+    "status": "extracted",
+    "summary": "Your job: convert raw memory rollouts into useful raw memories and rollout summaries.",
+    "title": "rollout_extraction_prompt.md"
+  },
+  {
+    "collection": null,
+    "id": "res-ada91d8f9eb85adb9920",
+    "path": "src/agents/sandbox/memory/prompts/rollout_extraction_user_message.md",
+    "status": "extracted",
+    "summary": "Analyze this memory rollout and produce JSON with `raw_memory`, `rollout_summary`, and `rollout_slug` (use empty string when unknown).",
+    "title": "rollout_extraction_user_message.md"
+  }
+]

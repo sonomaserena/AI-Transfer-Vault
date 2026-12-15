@@ -1,0 +1,66 @@
+[
+  {
+    "collection": null,
+    "id": "res-59a0facf5498d52eff81",
+    "path": ".claude/",
+    "status": "review",
+    "summary": "",
+    "title": ".claude"
+  },
+  {
+    "collection": null,
+    "id": "res-2e6cc0dc9cc5c65327fd",
+    "path": "skills-ref/src/skills_ref/__init__.py",
+    "status": "extracted",
+    "summary": "Reference library for Agent Skills.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d1c9c56c513c18d2b312",
+    "path": "skills-ref/src/skills_ref/cli.py",
+    "status": "extracted",
+    "summary": "CLI for skills-ref library.",
+    "title": "cli.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9a987120587943d873d3",
+    "path": "skills-ref/src/skills_ref/errors.py",
+    "status": "extracted",
+    "summary": "Skill-related exceptions.",
+    "title": "errors.py"
+  },
+  {
+    "collection": null,
+    "id": "res-0b7fdfff15f0beeaeb56",
+    "path": "skills-ref/src/skills_ref/models.py",
+    "status": "extracted",
+    "summary": "Data models for Agent Skills.",
+    "title": "models.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c12e95f44535a610f937",
+    "path": "skills-ref/src/skills_ref/parser.py",
+    "status": "extracted",
+    "summary": "YAML frontmatter parsing for SKILL.md files.",
+    "title": "parser.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cc6130e890d1d5325e5d",
+    "path": "skills-ref/src/skills_ref/prompt.py",
+    "status": "extracted",
+    "summary": "Generate <available_skills> XML prompt block for agent system prompts.",
+    "title": "prompt.py"
+  },
+  {
+    "collection": null,
+    "id": "res-129708251a1ea3e62f8f",
+    "path": "skills-ref/src/skills_ref/validator.py",
+    "status": "extracted",
+    "summary": "Skill validation logic.",
+    "title": "validator.py"
+  }
+]

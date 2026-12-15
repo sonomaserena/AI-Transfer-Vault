@@ -1,0 +1,194 @@
+[
+  {
+    "collection": null,
+    "id": "res-b8b1bc38d8bdf067bca2",
+    "path": "plugins/react-native-to-swiftui/fixtures/synthetic/README.md",
+    "status": "extracted",
+    "summary": "These small examples are owned, neutral test material for the plugin's deterministic checks. They model a counter feature and an intentionally ambiguous export without depending on any external application, repository, asset, service, or package installation.",
+    "title": "Synthetic fixture set"
+  },
+  {
+    "collection": null,
+    "id": "res-2e6520e6ecf53d2561ce",
+    "path": "plugins/reviewops-auditor-benchmark/fixtures/synthetic/README.md",
+    "status": "extracted",
+    "summary": "This fixture is original synthetic data authored for ReviewOps v0.1.0 tests. It contains no customer code, prompts, diffs, comments, logs, URLs, accounts, credentials, provider responses, or real prices. It is licensed under Apache-2.0 with the rest of this plugin.",
+    "title": "Synthetic fixture"
+  },
+  {
+    "collection": null,
+    "id": "res-87ae4e4bae763b64dfd0",
+    "path": "tests/autodesk-fusion/README.md",
+    "status": "extracted",
+    "summary": "Run the cold package suite from the repository root with Node.js 22.19 or newer:",
+    "title": "Autodesk Fusion marketplace tests"
+  },
+  {
+    "collection": null,
+    "id": "res-84eed28188a45d78a263",
+    "path": "tests/grafana-observability/README.md",
+    "status": "extracted",
+    "summary": "Run from the repository root with Node.js 22.19+ and Git. Default tests need no `npm install`. Integration tests use disposable local services and credentials, never a production Grafana instance.",
+    "title": "Grafana plugin tests"
+  },
+  {
+    "collection": null,
+    "id": "res-96d8d6459a46e7a14831",
+    "path": "tests/grafana-observability/support/authenticated-stack/README.md",
+    "status": "extracted",
+    "summary": "Run `npm run test:grafana:auth` (or `GRAFANA_E2E_AUTH=1 node --test tests/grafana-observability/authenticated.test.mjs`) from the repository root. Ordinary `npm test` skips this Docker-only suite.",
+    "title": "Disposable authenticated Grafana tests"
+  },
+  {
+    "collection": null,
+    "id": "res-1d3bee2baa5ebdaf6502",
+    "path": "tests/grafana-observability/support/live-stack/README.md",
+    "status": "extracted",
+    "summary": "This opt-in test runs the **actual copied Grafana Observability plugin**, its MCP stdio server, signed provider worker, and all five capability packs against real, disposable Grafana, Prometheus, Loki, Tempo, and PostgreSQL containers. The telemetry is synthetic and every evidence artifact remains `SIMULATED`. It\u2026",
+    "title": "Real Grafana packaged-plugin E2E"
+  },
+  {
+    "collection": null,
+    "id": "res-0d61795f5185c1152f85",
+    "path": "tests/local-review-workbench/README.md",
+    "status": "extracted",
+    "summary": "Run the complete automated package suite from the repository root:",
+    "title": "Local Review Workbench verification"
+  },
+  {
+    "collection": null,
+    "id": "res-7a2998952239f3917d70",
+    "path": "tests/marketplace/README.md",
+    "status": "extracted",
+    "summary": "Run the repository dispatcher through npm:",
+    "title": "Marketplace runner contracts"
+  },
+  {
+    "collection": null,
+    "id": "res-1b65807d92f873692a85",
+    "path": "tests/pcba-engineering/README.md",
+    "status": "extracted",
+    "summary": "From a checkout, use Node 22.19 or newer and Python 3.12 or newer. No npm dependencies need to be installed for this plugin's suite:",
+    "title": "PCBA qualification"
+  },
+  {
+    "collection": null,
+    "id": "res-fd440dcc1ddc6d254168",
+    "path": "tests/pcba-engineering/fixtures/README.md",
+    "status": "review",
+    "summary": "These are data-only snapshots for assembly-record tests. Each dataset's `source-manifest.json` lists the retained upstream files, exact revisions, SHA-256 hashes, source URLs and licensing. Retained upstream bytes are unchanged. Canonical JSON and CSV files are derived test data and preserve source attribution. No\u2026",
+    "title": "Public PCBA reference fixtures"
+  },
+  {
+    "collection": null,
+    "id": "res-439c2822a4475c031206",
+    "path": "tests/pcba-engineering/fixtures/libresolar-bms/README.md",
+    "status": "review",
+    "summary": "This example uses unmodified public source files from [LibreSolar/bms-8s50-ic](https://github.com/LibreSolar/bms-8s50-ic), pinned in `source-manifest.json`. Keep the upstream CC BY-SA 4.0 license and attribution with these source and derived files.",
+    "title": "Libre Solar BMS revision reconciliation"
+  },
+  {
+    "collection": null,
+    "id": "res-9a0ad1e662d79d400f48",
+    "path": "tests/pcba-engineering/fixtures/libresolar-bms/source/current/README.md",
+    "status": "review",
+    "summary": "Schematic: [PDF file](https://github.com/LibreSolar/bms-8s50-ic/raw/master/build/bms-8s50-ic_schematic.pdf)",
+    "title": "BMS 8S50 IC"
+  },
+  {
+    "collection": null,
+    "id": "res-23024c836fd6ed444cfd",
+    "path": "tests/pcba-engineering/fixtures/sparkfun-stcc4/source/README.md",
+    "status": "review",
+    "summary": "The SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic) is a compact, plug-and-play air quality breakout built around the STCC4 CO\u2082 sensor paired with a Sensirion SHT41 temperature and humidity sensor for on-board environmental compensation. Connect via the Qwiic connector or the PTH header (GND, 3V3, SDA, SCL) and start\u2026",
+    "title": "SparkFun CO2 Sensor - STCC4/SHT41 (Qwiic)"
+  },
+  {
+    "collection": null,
+    "id": "res-c157f1c5f91fcb215351",
+    "path": "tests/physical-engineering/README.md",
+    "status": "extracted",
+    "summary": "Run the single master suite from the repository root:",
+    "title": "Physical Engineering tests"
+  },
+  {
+    "collection": null,
+    "id": "res-b9a68e315da4936c043d",
+    "path": "tests/physical-engineering/support/README.md",
+    "status": "extracted",
+    "summary": "These operator tools record actual `codex exec --json` processes and render an explicitly labeled event replay with the CAD files observed during that take. They do not capture or imitate a native Codex desktop screen. The full replay keeps elapsed time and waits. The teaching cut trims idle setup and shortens long\u2026",
+    "title": "Record a real Codex CLI workflow"
+  },
+  {
+    "collection": null,
+    "id": "res-59a0cc96fbe0aab4027f",
+    "path": "tests/physical-engineering/support/pip/README.md",
+    "status": "extracted",
+    "summary": "First [build Pip](../../../../plugins/physical-engineering/references/pip/README.md) with KiCad and the CAD runtime. Set `PIP` to the resulting directory containing `board/` and `model/`. Run these optional commands from this directory. The plugin builds its own interactive viewer. These extra tools are only for\u2026",
+    "title": "Reproduce the Pip illustrations"
+  },
+  {
+    "collection": null,
+    "id": "res-e23cb43676db584c5e71",
+    "path": "tests/physical-engineering/support/showcase/README.md",
+    "status": "extracted",
+    "summary": "This two-minute repository companion follows brief \u2192 build \u2192 check \u2192 adapt \u2192 deliver. Start with the battery, board and mounting requirements, build the tray and bridge through actual source operations, then check the assembled fit. A wider battery exposes a failed fit; the revised tray preserves the mounting\u2026",
+    "title": "CAD construction and engineering-change showcase"
+  },
+  {
+    "collection": null,
+    "id": "res-4a21ef8a1ff18bd749cd",
+    "path": "tests/physical-engineering/support/showcase/package.json",
+    "status": "extracted",
+    "summary": "Presentation renderer for verified Physical Engineering CAD artifacts",
+    "title": "physical-engineering-showcase"
+  },
+  {
+    "collection": null,
+    "id": "res-e3f0de6f232d77e4dfa1",
+    "path": "tests/physical-engineering/support/showcase/narration/README.md",
+    "status": "extracted",
+    "summary": "This path was executed on macOS arm64 with Python 3.12.13, kokoro-onnx 0.6.1, and CPU ONNX Runtime 1.31.1. Other hosts have not been qualified by that run. The 16 package versions and distribution hashes are fixed in `requirements.lock`. There is no Torch dependency. Keep this optional runtime outside the installed\u2026",
+    "title": "Optional local neural narration"
+  },
+  {
+    "collection": null,
+    "id": "res-e15f80b3121297040f6c",
+    "path": "tests/react-native-to-swiftui/README.md",
+    "status": "extracted",
+    "summary": "The React Native to SwiftUI suite is synthetic, offline, and deterministic. It validates a bounded contract-first workflow without copying any application source, requiring credentials, or installing Apple tooling.",
+    "title": "React Native to SwiftUI tests"
+  },
+  {
+    "collection": null,
+    "id": "res-51581f90374fa12b6fbe",
+    "path": "tests/react-native-to-swiftui/unit/readme.test.mjs",
+    "status": "extracted",
+    "summary": "import assert from \"node:assert/strict\"; import fs from \"node:fs\"; import path from \"node:path\"; import test from \"node:test\"; import { fileURLToPath } from \"node:url\";",
+    "title": "readme.test.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-5b72e96a788d596ecceb",
+    "path": "tests/reviewops-auditor-benchmark/README.md",
+    "status": "extracted",
+    "summary": "The ReviewOps suite is synthetic, offline, and deterministic. The revised v0.1.0 contract covers four explicit skills and five CLI commands: `validate-config`, `normalize`, `audit-eval`, `benchmark`, and `recommend-architecture`.",
+    "title": "ReviewOps Auditor + Benchmark tests"
+  },
+  {
+    "collection": null,
+    "id": "res-015f489f813e2eb2b062",
+    "path": "tests/siemens-nx/README.md",
+    "status": "extracted",
+    "summary": "Run the master command from the repository root with Node.js 22.19 or newer and Python 3.11\u20133.14 on PATH.",
+    "title": "Siemens NX verification"
+  },
+  {
+    "collection": null,
+    "id": "res-9e37cefc7e942bf0f13d",
+    "path": "tests/siemens-nx/geometry/README.md",
+    "status": "extracted",
+    "summary": "From the repository root, set `PE_RUNTIME` to that prepared environment and run the master suite.",
+    "title": "Rebuild the Port Shift reference"
+  }
+]

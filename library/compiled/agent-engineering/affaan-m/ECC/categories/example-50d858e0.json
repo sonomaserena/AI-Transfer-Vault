@@ -1,0 +1,50 @@
+[
+  {
+    "collection": null,
+    "id": "res-b79bfaa0af3beb778594",
+    "path": "docs/es/examples/README.md",
+    "status": "extracted",
+    "summary": "Este directorio contiene archivos de configuraci\u00f3n de ejemplo para Claude Code.",
+    "title": "Archivos de Configuraci\u00f3n de Ejemplo"
+  },
+  {
+    "collection": null,
+    "id": "res-020518df500fdbc8bca2",
+    "path": "docs/tr/examples/README.md",
+    "status": "extracted",
+    "summary": "Bu dizin, Claude Code i\u00e7in \u00f6rnek konfig\u00fcrasyon dosyalar\u0131n\u0131 i\u00e7erir.",
+    "title": "\u00d6rnek Konfig\u00fcrasyon Dosyalar\u0131"
+  },
+  {
+    "collection": null,
+    "id": "res-de1dc380da26d6de9bf8",
+    "path": "examples/coordination-inventory/README.md",
+    "status": "extracted",
+    "summary": "One local JSON report joins declared task IDs and parent IDs, heartbeat age, optional process metadata, OS RAM, declared resource leases and path/import warnings. It reuses ECC's orchestration status parser and agent-proximity scoring. It does not start a server or send messages.",
+    "title": "Read-only coordination inventory"
+  },
+  {
+    "collection": null,
+    "id": "res-19fa50f17542b7c8e51a",
+    "path": "examples/eval-harness/README.md",
+    "status": "extracted",
+    "summary": "The example verifies that candidate execution is unavailable, inspects source without loading it, records and replays a locally declared fixture function, and builds an offline capsule receipt. It changes a journal value in a copy and checks that verification detects the changed entry. All five capsule lineages\u2026",
+    "title": "Eval Harness Example"
+  },
+  {
+    "collection": null,
+    "id": "res-b5d99c6df6d8dabaf4e0",
+    "path": "examples/gan-harness/README.md",
+    "status": "extracted",
+    "summary": "Examples showing how to use the Generator-Evaluator harness for different project types.",
+    "title": "GAN-Style Harness Examples"
+  },
+  {
+    "collection": null,
+    "id": "res-e66fc109ddb1972c628b",
+    "path": "examples/unified-memory/README.md",
+    "status": "extracted",
+    "summary": "Run the existing ECC CLI and local stdio MCP server against one disposable synthetic vault. The example checks that the same scoped query returns the same ordered records, scores, excerpts, and provenance for each configured identity.",
+    "title": "Cross-harness memory conformance example"
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "collection": null,
+    "id": "res-5ee9ea45aed4255025db",
+    "path": "plugins/cloudflare/skills/cloudflare/references/agents-sdk/README.md",
+    "status": "extracted",
+    "summary": "Cloudflare Agents SDK enables building AI-powered agents on Durable Objects with state, WebSockets, SQL, scheduling, and AI integration.",
+    "title": "Cloudflare Agents SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-21af53452603d4d8531e",
+    "path": "plugins/cloudflare/skills/cloudflare/references/ai-gateway/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for implementing Cloudflare AI Gateway - a universal gateway for AI model providers with analytics, caching, rate limiting, and routing capabilities.",
+    "title": "Cloudflare AI Gateway"
+  },
+  {
+    "collection": null,
+    "id": "res-c59bdcdb14cf52e75ace",
+    "path": "plugins/cloudflare/skills/cloudflare/references/ai-search/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for implementing Cloudflare AI Search (formerly AutoRAG), Cloudflare's managed semantic search and RAG service.",
+    "title": "Cloudflare AI Search Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-206f425cee29fd0e39b7",
+    "path": "plugins/cloudflare/skills/cloudflare/references/analytics-engine/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for implementing unlimited-cardinality analytics at scale using Cloudflare Workers Analytics Engine.",
+    "title": "Cloudflare Workers Analytics Engine Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-c313515c23feab2e4324",
+    "path": "plugins/cloudflare/skills/cloudflare/references/api-shield/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for API Shield - comprehensive API security suite for discovery, protection, and monitoring.",
+    "title": "Cloudflare API Shield Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-351d166ef0323f6d9cfc",
+    "path": "plugins/cloudflare/skills/cloudflare/references/api/README.md",
+    "status": "extracted",
+    "summary": "Guide for working with Cloudflare's REST API - authentication, SDK usage, common patterns, and troubleshooting.",
+    "title": "Cloudflare API Integration"
+  },
+  {
+    "collection": null,
+    "id": "res-466d3291fb075f03c53a",
+    "path": "plugins/cloudflare/skills/cloudflare/references/argo-smart-routing/README.md",
+    "status": "extracted",
+    "summary": "Cloudflare Argo Smart Routing is a performance optimization service that detects real-time network issues and routes web traffic across the most efficient network path. It continuously monitors network conditions and intelligently routes traffic through the fastest, most reliable routes in Cloudflare's network.",
+    "title": "Cloudflare Argo Smart Routing Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-aaf0c981717af6a9b26f",
+    "path": "plugins/cloudflare/skills/cloudflare/references/bindings/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance on Cloudflare Workers Bindings - the runtime APIs that connect Workers to Cloudflare platform resources.",
+    "title": "Cloudflare Bindings Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-51c76f2981414575e5b5",
+    "path": "plugins/cloudflare/skills/cloudflare/references/bot-management/README.md",
+    "status": "extracted",
+    "summary": "Enterprise-grade bot detection, protection, and mitigation using ML/heuristics, bot scores, JavaScript detections, and verified bot handling.",
+    "title": "Cloudflare Bot Management"
+  },
+  {
+    "collection": null,
+    "id": "res-e41236de0994a2b4dee3",
+    "path": "plugins/cloudflare/skills/cloudflare/references/browser-rendering/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "Cloudflare Browser Rendering Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-81e3d1e8a184d49e1e52",
+    "path": "plugins/cloudflare/skills/cloudflare/references/c3/README.md",
+    "status": "extracted",
+    "summary": "Official CLI for scaffolding Cloudflare Workers and Pages projects with templates, TypeScript, and instant deployment.",
+    "title": "C3 (create-cloudflare)"
+  },
+  {
+    "collection": null,
+    "id": "res-cc64a448dae10910fb73",
+    "path": "plugins/cloudflare/skills/cloudflare/references/cache-reserve/README.md",
+    "status": "extracted",
+    "summary": "Cache Reserve is part of **Smart Shield**, Cloudflare's comprehensive security and performance suite:",
+    "title": "Cloudflare Cache Reserve"
+  },
+  {
+    "collection": null,
+    "id": "res-bbf563ff805f13457d09",
+    "path": "plugins/cloudflare/skills/cloudflare/references/containers/README.md",
+    "status": "extracted",
+    "summary": "Use when working with Cloudflare Containers: deploying containerized apps on Workers platform, configuring container-enabled Durable Objects, managing container lifecycle, or implementing stateful/stateless container patterns.",
+    "title": "Cloudflare Containers Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-3feb57fc8d62dcc88380",
+    "path": "plugins/cloudflare/skills/cloudflare/references/cron-triggers/README.md",
+    "status": "extracted",
+    "summary": "Schedule Workers execution using cron expressions. Runs on Cloudflare's global network during underutilized periods.",
+    "title": "Cloudflare Cron Triggers"
+  },
+  {
+    "collection": null,
+    "id": "res-9a24fe0b2962cfe10ed7",
+    "path": "plugins/cloudflare/skills/cloudflare/references/d1/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for Cloudflare D1, a serverless SQLite database designed for horizontal scale-out across multiple databases.",
+    "title": "Cloudflare D1 Database"
+  },
+  {
+    "collection": null,
+    "id": "res-3f2ad83d7528c5bba1be",
+    "path": "plugins/cloudflare/skills/cloudflare/references/ddos/README.md",
+    "status": "extracted",
+    "summary": "Autonomous, always-on protection against DDoS attacks across L3/4 and L7.",
+    "title": "Cloudflare DDoS Protection"
+  },
+  {
+    "collection": null,
+    "id": "res-3f3cf400a7a033a91c3a",
+    "path": "plugins/cloudflare/skills/cloudflare/references/do-storage/README.md",
+    "status": "extracted",
+    "summary": "Persistent storage API for Durable Objects with SQLite and KV backends, PITR, and automatic concurrency control.",
+    "title": "Cloudflare Durable Objects Storage"
+  },
+  {
+    "collection": null,
+    "id": "res-269da3caeee0df878369",
+    "path": "plugins/cloudflare/skills/cloudflare/references/durable-objects/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for building stateful applications with Cloudflare Durable Objects.",
+    "title": "Cloudflare Durable Objects"
+  },
+  {
+    "collection": null,
+    "id": "res-014ca9359357b3013343",
+    "path": "plugins/cloudflare/skills/cloudflare/references/email-routing/README.md",
+    "status": "extracted",
+    "summary": "Cloudflare Email Routing enables custom email addresses for your domain that route to verified destination addresses. It's free, privacy-focused (no storage/access), and includes Email Workers for programmatic email processing.",
+    "title": "Cloudflare Email Routing Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-d3dc3e6d17c014c2c14a",
+    "path": "plugins/cloudflare/skills/cloudflare/references/email-workers/README.md",
+    "status": "extracted",
+    "summary": "Process incoming emails programmatically using Cloudflare Workers runtime.",
+    "title": "Cloudflare Email Workers"
+  },
+  {
+    "collection": null,
+    "id": "res-c610627a2deb6551f9b9",
+    "path": "plugins/cloudflare/skills/cloudflare/references/graphql-api/README.md",
+    "status": "extracted",
+    "summary": "Query analytics data across all Cloudflare products via a single GraphQL endpoint. Covers HTTP requests, Workers metrics, DNS, Firewall events, Network Analytics, and 70+ other datasets.",
+    "title": "Cloudflare GraphQL Analytics API"
+  },
+  {
+    "collection": null,
+    "id": "res-420dacf3514e68722935",
+    "path": "plugins/cloudflare/skills/cloudflare/references/hyperdrive/README.md",
+    "status": "extracted",
+    "summary": "Accelerates database queries from Workers via connection pooling, edge setup, query caching.",
+    "title": "Hyperdrive"
+  },
+  {
+    "collection": null,
+    "id": "res-1696d0b384bf9ab0dfc5",
+    "path": "plugins/cloudflare/skills/cloudflare/references/images/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "Cloudflare Images Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-165f3c6eb54b73db37bb",
+    "path": "plugins/cloudflare/skills/cloudflare/references/kv/README.md",
+    "status": "extracted",
+    "summary": "Globally-distributed, eventually-consistent key-value store optimized for high read volume and low latency.",
+    "title": "Cloudflare Workers KV"
+  },
+  {
+    "collection": null,
+    "id": "res-ecbf69bebec911b45d74",
+    "path": "plugins/cloudflare/skills/cloudflare/references/miniflare/README.md",
+    "status": "extracted",
+    "summary": "Local simulator for Cloudflare Workers development/testing. Runs Workers in workerd sandbox implementing runtime APIs - no internet required.",
+    "title": "Miniflare"
+  },
+  {
+    "collection": null,
+    "id": "res-4483dfce3ab1eb349b2b",
+    "path": "plugins/cloudflare/skills/cloudflare/references/network-interconnect/README.md",
+    "status": "extracted",
+    "summary": "Private, high-performance connectivity to Cloudflare's network. **Enterprise-only**.",
+    "title": "Cloudflare Network Interconnect (CNI)"
+  },
+  {
+    "collection": null,
+    "id": "res-fc206e143400f2656f90",
+    "path": "plugins/cloudflare/skills/cloudflare/references/observability/README.md",
+    "status": "extracted",
+    "summary": "Use this to route to the correct file without loading all content:",
+    "title": "Cloudflare Observability Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-01e83708a1a3177571a9",
+    "path": "plugins/cloudflare/skills/cloudflare/references/pages-functions/README.md",
+    "status": "extracted",
+    "summary": "Serverless functions on Cloudflare Pages using Workers runtime. Full-stack dev with file-based routing.",
+    "title": "Cloudflare Pages Functions"
+  },
+  {
+    "collection": null,
+    "id": "res-afe74f1a3db57b058254",
+    "path": "plugins/cloudflare/skills/cloudflare/references/pages/README.md",
+    "status": "extracted",
+    "summary": "JAMstack platform for full-stack apps on Cloudflare's global network.",
+    "title": "Cloudflare Pages"
+  },
+  {
+    "collection": null,
+    "id": "res-3032e6abe4c4709cd796",
+    "path": "plugins/cloudflare/skills/cloudflare/references/pipelines/README.md",
+    "status": "extracted",
+    "summary": "ETL streaming platform for ingesting, transforming, and loading data into R2 with SQL transformations.",
+    "title": "Cloudflare Pipelines"
+  },
+  {
+    "collection": null,
+    "id": "res-6a852ea12dbf216dba9f",
+    "path": "plugins/cloudflare/skills/cloudflare/references/pulumi/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for Cloudflare Pulumi Provider (@pulumi/cloudflare).",
+    "title": "Cloudflare Pulumi Provider"
+  },
+  {
+    "collection": null,
+    "id": "res-5658f2e16d1dabcd369b",
+    "path": "plugins/cloudflare/skills/cloudflare/references/queues/README.md",
+    "status": "extracted",
+    "summary": "Flexible message queuing for async task processing with guaranteed at-least-once delivery and configurable batching.",
+    "title": "Cloudflare Queues"
+  },
+  {
+    "collection": null,
+    "id": "res-c25bac3c3e0dd4508d88",
+    "path": "plugins/cloudflare/skills/cloudflare/references/r2-data-catalog/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for Cloudflare R2 Data Catalog - Apache Iceberg catalog built into R2 buckets.",
+    "title": "Cloudflare R2 Data Catalog Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-490df9376591dbd5ddcc",
+    "path": "plugins/cloudflare/skills/cloudflare/references/r2-sql/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for Cloudflare R2 SQL - serverless distributed query engine for Apache Iceberg tables.",
+    "title": "Cloudflare R2 SQL Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-b013544b8ce250b1e2b0",
+    "path": "plugins/cloudflare/skills/cloudflare/references/r2/README.md",
+    "status": "extracted",
+    "summary": "S3-compatible object storage with zero egress fees, optimized for large file storage and delivery.",
+    "title": "Cloudflare R2 Object Storage"
+  },
+  {
+    "collection": null,
+    "id": "res-79f779e326c26a709723",
+    "path": "plugins/cloudflare/skills/cloudflare/references/realtime-sfu/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for building real-time audio/video/data applications using Cloudflare Realtime SFU (Selective Forwarding Unit).",
+    "title": "Cloudflare Realtime SFU Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-f6110472ccaebb537ffe",
+    "path": "plugins/cloudflare/skills/cloudflare/references/realtimekit/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for building real-time video and audio applications using **Cloudflare RealtimeKit** - a comprehensive SDK suite for adding customizable live video and voice to web or mobile applications.",
+    "title": "Cloudflare RealtimeKit"
+  },
+  {
+    "collection": null,
+    "id": "res-d1306ac4441320d88380",
+    "path": "plugins/cloudflare/skills/cloudflare/references/sandbox/README.md",
+    "status": "extracted",
+    "summary": "Secure isolated code execution in containers on Cloudflare's edge. Run untrusted code, manage files, expose services, integrate with AI agents.",
+    "title": "Cloudflare Sandbox SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-461140b132b908127fe3",
+    "path": "plugins/cloudflare/skills/cloudflare/references/secrets-store/README.md",
+    "status": "extracted",
+    "summary": "Account-level encrypted secret management for Workers and AI Gateway.",
+    "title": "Cloudflare Secrets Store"
+  },
+  {
+    "collection": null,
+    "id": "res-15346ad3c65f0c35d278",
+    "path": "plugins/cloudflare/skills/cloudflare/references/smart-placement/README.md",
+    "status": "extracted",
+    "summary": "Automatic workload placement optimization to minimize latency by running Workers closer to backend infrastructure rather than end users.",
+    "title": "Cloudflare Workers Smart Placement"
+  },
+  {
+    "collection": null,
+    "id": "res-6bece778a17fcf66081d",
+    "path": "plugins/cloudflare/skills/cloudflare/references/snippets/README.md",
+    "status": "extracted",
+    "summary": "Snippets execute synchronously in the request path - performance is critical.",
+    "title": "Cloudflare Snippets Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-122547d067a44aa0bb02",
+    "path": "plugins/cloudflare/skills/cloudflare/references/spectrum/README.md",
+    "status": "extracted",
+    "summary": "Cloudflare Spectrum provides security and acceleration for ANY TCP or UDP-based application. It's a global Layer 4 (L4) reverse proxy running on Cloudflare's edge nodes that routes MQTT, email, file transfer, version control, games, and more through Cloudflare to mask origins and protect from DDoS attacks.",
+    "title": "Cloudflare Spectrum Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-14b355f93d587234ab13",
+    "path": "plugins/cloudflare/skills/cloudflare/references/static-assets/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for deploying and configuring static assets with Cloudflare Workers. This skill covers configuration patterns, routing architectures, asset binding usage, and best practices for SPAs, SSG sites, and full-stack applications.",
+    "title": "Cloudflare Static Assets Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-53c7c14bb26f3e224a22",
+    "path": "plugins/cloudflare/skills/cloudflare/references/stream/README.md",
+    "status": "extracted",
+    "summary": "Serverless live and on-demand video streaming platform with one API.",
+    "title": "Cloudflare Stream"
+  },
+  {
+    "collection": null,
+    "id": "res-26d59b9da18364ae8413",
+    "path": "plugins/cloudflare/skills/cloudflare/references/tail-workers/README.md",
+    "status": "extracted",
+    "summary": "Specialized Workers that consume execution events from producer Workers for logging, debugging, analytics, and observability.",
+    "title": "Cloudflare Tail Workers"
+  },
+  {
+    "collection": null,
+    "id": "res-8b1ed23700dd8b446fb4",
+    "path": "plugins/cloudflare/skills/cloudflare/references/terraform/README.md",
+    "status": "extracted",
+    "summary": "provider \"cloudflare\" { api_token = var.cloudflare_api_token # or CLOUDFLARE_API_TOKEN env var } ```",
+    "title": "Cloudflare Terraform Provider"
+  },
+  {
+    "collection": null,
+    "id": "res-e741cb1063452aac37bb",
+    "path": "plugins/cloudflare/skills/cloudflare/references/tunnel/README.md",
+    "status": "extracted",
+    "summary": "Secure outbound-only connections between infrastructure and Cloudflare's global network.",
+    "title": "Cloudflare Tunnel"
+  },
+  {
+    "collection": null,
+    "id": "res-c414900ed73a9f2ee8c9",
+    "path": "plugins/cloudflare/skills/cloudflare/references/turn/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for implementing Cloudflare TURN Service in WebRTC applications.",
+    "title": "Cloudflare TURN Service"
+  },
+  {
+    "collection": null,
+    "id": "res-ba7f5d315d653c114ceb",
+    "path": "plugins/cloudflare/skills/cloudflare/references/turnstile/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for implementing Cloudflare Turnstile - a smart CAPTCHA alternative that protects websites from bots without showing traditional CAPTCHA puzzles.",
+    "title": "Cloudflare Turnstile Implementation Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-f9bb0392592262d79b69",
+    "path": "plugins/cloudflare/skills/cloudflare/references/vectorize/README.md",
+    "status": "extracted",
+    "summary": "Globally distributed vector database for AI applications. Store and query vector embeddings for semantic search, recommendations, RAG, and classification.",
+    "title": "Cloudflare Vectorize"
+  },
+  {
+    "collection": null,
+    "id": "res-fe56645bc979fefd59d9",
+    "path": "plugins/cloudflare/skills/cloudflare/references/waf/README.md",
+    "status": "extracted",
+    "summary": "Cloudflare WAF protects web applications from attacks through managed rulesets and custom rules.",
+    "title": "Cloudflare WAF Expert Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-43d6b65e1484df957e5d",
+    "path": "plugins/cloudflare/skills/cloudflare/references/web-analytics/README.md",
+    "status": "extracted",
+    "summary": "Privacy-first web analytics providing Core Web Vitals, traffic metrics, and user insights without compromising visitor privacy.",
+    "title": "Cloudflare Web Analytics"
+  },
+  {
+    "collection": null,
+    "id": "res-691f9f8d661f1344d668",
+    "path": "plugins/cloudflare/skills/cloudflare/references/workerd/README.md",
+    "status": "extracted",
+    "summary": "V8-based JS/Wasm runtime powering Cloudflare Workers. Use as app server, dev tool, or HTTP proxy.",
+    "title": "Workerd Runtime"
+  },
+  {
+    "collection": null,
+    "id": "res-5d9441131f28378085f4",
+    "path": "plugins/cloudflare/skills/cloudflare/references/workers-ai/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for Cloudflare Workers AI - serverless GPU-powered AI inference at the edge.",
+    "title": "Cloudflare Workers AI"
+  },
+  {
+    "collection": null,
+    "id": "res-b74cf510ff9fd0a21b24",
+    "path": "plugins/cloudflare/skills/cloudflare/references/workers-for-platforms/README.md",
+    "status": "extracted",
+    "summary": "Multi-tenant platform with isolated customer code execution at scale.",
+    "title": "Cloudflare Workers for Platforms"
+  },
+  {
+    "collection": null,
+    "id": "res-638b1bd39a5507bdec16",
+    "path": "plugins/cloudflare/skills/cloudflare/references/workers-playground/README.md",
+    "status": "extracted",
+    "summary": "Cloudflare Workers Playground is a browser-based sandbox for instantly experimenting with, testing, and deploying Cloudflare Workers without authentication or setup. This skill provides patterns, APIs, and best practices specifically for Workers Playground development.",
+    "title": "Cloudflare Workers Playground Skill Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-ceefe3cede94a8b23a60",
+    "path": "plugins/cloudflare/skills/cloudflare/references/workers-vpc/README.md",
+    "status": "extracted",
+    "summary": "Connect Cloudflare Workers to private networks and internal infrastructure using TCP Sockets.",
+    "title": "Workers VPC Connectivity"
+  },
+  {
+    "collection": null,
+    "id": "res-0a6979a0a10386e37400",
+    "path": "plugins/cloudflare/skills/cloudflare/references/workers/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for building, deploying, and optimizing Cloudflare Workers applications.",
+    "title": "Cloudflare Workers"
+  },
+  {
+    "collection": null,
+    "id": "res-ecf93b7c84def2a8cb0f",
+    "path": "plugins/cloudflare/skills/cloudflare/references/workflows/README.md",
+    "status": "extracted",
+    "summary": "Durable multi-step applications with automatic retries, state persistence, and long-running execution.",
+    "title": "Cloudflare Workflows"
+  },
+  {
+    "collection": null,
+    "id": "res-9122dcd4509e023dacd0",
+    "path": "plugins/cloudflare/skills/cloudflare/references/wrangler/README.md",
+    "status": "extracted",
+    "summary": "Official CLI for Cloudflare Workers - develop, manage, and deploy Workers from the command line.",
+    "title": "Cloudflare Wrangler"
+  },
+  {
+    "collection": null,
+    "id": "res-d2ff2f2abeb8eea4ae9e",
+    "path": "plugins/cloudflare/skills/cloudflare/references/zaraz/README.md",
+    "status": "extracted",
+    "summary": "Expert guidance for Cloudflare Zaraz - server-side tag manager for loading third-party tools at the edge.",
+    "title": "Cloudflare Zaraz"
+  },
+  {
+    "collection": null,
+    "id": "res-99ecab47ca96cb46c796",
+    "path": "plugins/expo/README.md",
+    "status": "extracted",
+    "summary": "Official AI agent skills from the Expo team for building, deploying, upgrading, and debugging Expo apps.",
+    "title": "Expo"
+  },
+  {
+    "collection": null,
+    "id": "res-906a2e518bef91d97c67",
+    "path": "plugins/mixpanel-headless/README.md",
+    "status": "extracted",
+    "summary": "Analyze Mixpanel data from Codex with the `mixpanel_headless` Python SDK.",
+    "title": "Mixpanel Headless"
+  },
+  {
+    "collection": null,
+    "id": "res-3f4a16166ee852d859d1",
+    "path": "plugins/notion/skills/notion-knowledge-capture/evaluations/README.md",
+    "status": "extracted",
+    "summary": "Evaluation scenarios for testing the Knowledge Capture skill across different model configurations.",
+    "title": "Knowledge Capture Skill Evaluations"
+  },
+  {
+    "collection": null,
+    "id": "res-3345eee3288242745415",
+    "path": "plugins/notion/skills/notion-meeting-intelligence/evaluations/README.md",
+    "status": "extracted",
+    "summary": "Evaluation scenarios for testing the Meeting Intelligence skill across different model configurations.",
+    "title": "Meeting Intelligence Skill Evaluations"
+  },
+  {
+    "collection": null,
+    "id": "res-48a07d1aae832f2b9ff4",
+    "path": "plugins/notion/skills/notion-research-documentation/evaluations/README.md",
+    "status": "extracted",
+    "summary": "Evaluation scenarios for testing the Research & Documentation skill across different model configurations.",
+    "title": "Research & Documentation Skill Evaluations"
+  },
+  {
+    "collection": null,
+    "id": "res-ace2244c67f9989860fa",
+    "path": "plugins/notion/skills/notion-spec-to-implementation/evaluations/README.md",
+    "status": "extracted",
+    "summary": "Evaluation scenarios for testing the Spec to Implementation skill across different model configurations.",
+    "title": "Spec to Implementation Skill Evaluations"
+  },
+  {
+    "collection": null,
+    "id": "res-aac9de268413cfc6f7f3",
+    "path": "plugins/supabase/README.md",
+    "status": "extracted",
+    "summary": "The Supabase plugin for [Codex](https://codex.openai.com) gives Codex the tools and skills needed to work effectively with Supabase projects.",
+    "title": "Supabase Plugin for Codex"
+  },
+  {
+    "collection": null,
+    "id": "res-2139996a41503854a0b8",
+    "path": "plugins/superpowers/README.md",
+    "status": "extracted",
+    "summary": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.",
+    "title": "Superpowers"
+  },
+  {
+    "collection": null,
+    "id": "res-d190853630d88437d798",
+    "path": "plugins/zoom/README.md",
+    "status": "described",
+    "summary": "Zoom plugin for Codex: brings meeting context through the Zoom app connector and supports planning, building, debugging and reviewing Zoom integrations across APIs, SDKs, webhooks and bots.",
+    "title": "Zoom"
+  }
+]

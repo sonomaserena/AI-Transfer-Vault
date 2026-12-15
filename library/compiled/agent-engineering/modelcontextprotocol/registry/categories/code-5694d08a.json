@@ -1,0 +1,218 @@
+[
+  {
+    "collection": null,
+    "id": "res-76ed074a9305c04054cd",
+    "path": "Makefile",
+    "status": "review",
+    "summary": "",
+    "title": "Makefile"
+  },
+  {
+    "collection": null,
+    "id": "res-c28fe6ac1ceac2c20115",
+    "path": "cmd/",
+    "status": "review",
+    "summary": "",
+    "title": "cmd"
+  },
+  {
+    "collection": null,
+    "id": "res-bbca4a6c6843a6ecb831",
+    "path": "deploy/scripts/check_production_scaling.py",
+    "status": "extracted",
+    "summary": "Read-only transition guard. Never print Kubernetes objects or stack values.",
+    "title": "check_production_scaling.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e5fdc9666ca765129059",
+    "path": "deploy/scripts/check_usage_permissions.py",
+    "status": "extracted",
+    "summary": "Run inside a temporary GKE Pod with the usage KSA under test. See deploy/README.md.",
+    "title": "check_usage_permissions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-94d40ee68ba72f97883b",
+    "path": "deploy/scripts/deploy_stack.py",
+    "status": "extracted",
+    "summary": "Normal full-stack GitOps preview/apply, using the exact saved preview plan. No migration-specific resource allowlist. Raw events and plans can contain private state, so they stay in an owner-only temporary directory and are deleted on exit. The log contains resource identities/operations, never inputs or secret values.",
+    "title": "deploy_stack.py"
+  },
+  {
+    "collection": null,
+    "id": "res-288cbf50fad3329ad738",
+    "path": "deploy/scripts/detach_production_gateway_certificates.py",
+    "status": "extracted",
+    "summary": "Review or detach production Certificate owners after the managed preparation. Read-only by default. --apply removes only the verified old Ingress owner, with UID/owner preconditions and public certificate-byte verification. No private key is read. Run from deploy/ with the production Pulumi backend/passphrase selected.",
+    "title": "detach_production_gateway_certificates.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6cfe55b20f9f61feda86",
+    "path": "deploy/scripts/probe_production_gateway.py",
+    "status": "extracted",
+    "summary": "Low-volume public connectivity checks, before and after a production cutover. Uses normal DNS and certificate verification. Does not exercise writes, OAuth, rate-limit exhaustion, cache staleness, certificate renewal or peak capacity.",
+    "title": "probe_production_gateway.py"
+  },
+  {
+    "collection": null,
+    "id": "res-25dd1ab8f9014c41d46c",
+    "path": "deploy/scripts/production_apply.py",
+    "status": "extracted",
+    "summary": "Sanitized CI entry point for the bounded production scaling promotion. Raw child output and plans exist only in an owner-only temporary directory, outside the checkout, and are deleted on exit. Never upload these as artifacts. The public result contains only fixed validation labels, never resource data.",
+    "title": "production_apply.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f1770e86ca76d5f844b1",
+    "path": "deploy/scripts/production_gateway.py",
+    "status": "extracted",
+    "summary": "Read-only production Gateway transition checks; never read private keys.",
+    "title": "production_gateway.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c5338ae6216a20b2ce6d",
+    "path": "deploy/scripts/retire_k8up.py",
+    "status": "extracted",
+    "summary": "One-time K8up retirement inventory; remove completed historical Jobs left after CRD retirement. Run before the Pulumi apply to archive historical API metadata and check that CRD garbage collection cannot reach retained volumes. Pulumi removes the idle operator/CRDs and their historical owned objects. Run again with --c",
+    "title": "retire_k8up.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f2fec73688353ec7f609",
+    "path": "deploy/scripts/staging_image.py",
+    "status": "extracted",
+    "summary": "Validate a ko build digest, or resolve the public main image for manual runs.",
+    "title": "staging_image.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4ab9b4339f362f3792d3",
+    "path": "deploy/scripts/test_deploy_stack.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_deploy_stack.py"
+  },
+  {
+    "collection": null,
+    "id": "res-43d7ffb3862fdb694773",
+    "path": "deploy/scripts/test_detach_production_gateway_certificates.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_detach_production_gateway_certificates.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c1de78bd442a198a70dc",
+    "path": "deploy/scripts/test_production_apply.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_production_apply.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2c3ca88a85f9037ab095",
+    "path": "deploy/scripts/test_production_gateway.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_production_gateway.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b76307fb15e0f27698bc",
+    "path": "deploy/scripts/test_production_scaling.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_production_scaling.py"
+  },
+  {
+    "collection": null,
+    "id": "res-71a739937e18c2c6da5f",
+    "path": "deploy/scripts/test_retire_k8up.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_retire_k8up.py"
+  },
+  {
+    "collection": null,
+    "id": "res-08677fa1f3bf5826be46",
+    "path": "deploy/scripts/test_staging_restore.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_staging_restore.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d10e71b4440811181a3c",
+    "path": "deploy/scripts/test_usage_key_retirement.py",
+    "status": "review",
+    "summary": "",
+    "title": "test_usage_key_retirement.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8953e85fd2d1c0360761",
+    "path": "deploy/scripts/usage_key_retirement.py",
+    "status": "extracted",
+    "summary": "Read-only checks before the normal saved-plan apply revokes the usage key.",
+    "title": "usage_key_retirement.py"
+  },
+  {
+    "collection": null,
+    "id": "res-79dee9ce50b4b9619b48",
+    "path": "internal/",
+    "status": "review",
+    "summary": "",
+    "title": "internal"
+  },
+  {
+    "collection": null,
+    "id": "res-d6c2748b707502f0328a",
+    "path": "pkg/",
+    "status": "review",
+    "summary": "",
+    "title": "pkg"
+  },
+  {
+    "collection": null,
+    "id": "res-05dcafdef1ee55928934",
+    "path": "scripts/test_endpoints.sh",
+    "status": "review",
+    "summary": "",
+    "title": "test_endpoints.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-980f60eba074be80b642",
+    "path": "scripts/test_publish.sh",
+    "status": "review",
+    "summary": "",
+    "title": "test_publish.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-203f933b75cb77b4437d",
+    "path": "tools/",
+    "status": "review",
+    "summary": "",
+    "title": "tools"
+  },
+  {
+    "collection": null,
+    "id": "res-4cb72453594f9d75391b",
+    "path": "tools/validate-examples.sh",
+    "status": "review",
+    "summary": "",
+    "title": "validate-examples.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-ad8b9e1a30366a89e0de",
+    "path": "tools/validate-schemas.sh",
+    "status": "review",
+    "summary": "",
+    "title": "validate-schemas.sh"
+  }
+]

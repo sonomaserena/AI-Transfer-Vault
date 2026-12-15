@@ -1,0 +1,66 @@
+[
+  {
+    "collection": null,
+    "id": "res-7ae45ad102eab3b6d7e7",
+    "path": "package.json",
+    "status": "extracted",
+    "summary": "Model Context Protocol servers",
+    "title": "@modelcontextprotocol/servers"
+  },
+  {
+    "collection": null,
+    "id": "res-6e94b62f9bcf255436c0",
+    "path": "src/everything/package.json",
+    "status": "extracted",
+    "summary": "MCP server that exercises all the features of the MCP protocol",
+    "title": "@modelcontextprotocol/server-everything"
+  },
+  {
+    "collection": null,
+    "id": "res-9ebddfcba72039508888",
+    "path": "src/fetch/pyproject.toml",
+    "status": "review",
+    "summary": "A Model Context Protocol server providing tools to fetch and convert web content for usage by LLMs",
+    "title": "mcp-server-fetch"
+  },
+  {
+    "collection": null,
+    "id": "res-c843856b90ba629bccdd",
+    "path": "src/filesystem/package.json",
+    "status": "extracted",
+    "summary": "MCP server for filesystem access",
+    "title": "@modelcontextprotocol/server-filesystem"
+  },
+  {
+    "collection": null,
+    "id": "res-0258d4dd5dd89355c4fe",
+    "path": "src/git/pyproject.toml",
+    "status": "review",
+    "summary": "A Model Context Protocol server providing tools to read, search, and manipulate Git repositories programmatically via LLMs",
+    "title": "mcp-server-git"
+  },
+  {
+    "collection": null,
+    "id": "res-83a5116b5b4df477fd8b",
+    "path": "src/memory/package.json",
+    "status": "extracted",
+    "summary": "MCP server for enabling memory for Claude through a knowledge graph",
+    "title": "@modelcontextprotocol/server-memory"
+  },
+  {
+    "collection": null,
+    "id": "res-dd1755bce04c379b06ac",
+    "path": "src/sequentialthinking/package.json",
+    "status": "extracted",
+    "summary": "MCP server for sequential thinking and problem solving",
+    "title": "@modelcontextprotocol/server-sequential-thinking"
+  },
+  {
+    "collection": null,
+    "id": "res-6463bc847e7a4a1c35b8",
+    "path": "src/time/pyproject.toml",
+    "status": "review",
+    "summary": "A Model Context Protocol server providing tools for time queries and timezone conversions for LLMs",
+    "title": "mcp-server-time"
+  }
+]

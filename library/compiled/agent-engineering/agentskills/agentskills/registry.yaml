@@ -1,0 +1,545 @@
+collections: []
+resources:
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+    data: 1
+  files: 2
+  fingerprint: 6c781af1c8107869a33d09aae4120cb33a15cf0a18769f61cca3e3a58bfb4247
+  id: res-59a0facf5498d52eff81
+  issues:
+  - needs description
+  kind: support-set
+  path: .claude/
+  status: review
+  summary: ''
+  title: .claude
+- basis: structure only
+  category: package
+  collection: null
+  file_kinds:
+    configuration: 1
+    package: 1
+    rights: 1
+  files: 3
+  fingerprint: da915895901ba720e03c3fa14e51b9c8194428099277587027a857921304b18c
+  id: res-7ae45ad102eab3b6d7e7
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: agentskills
+  path: package.json
+  status: review
+  summary: ''
+  title: agentskills
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: df7cff8a286f36c3518eebeb5e7ae3b1e14d611e2ebadfb58f5b3bfbfb99dd83
+  id: res-a54ff182c7e8acf56acf
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Agent Skills is a small, portable, client-neutral format. Keep the format small: new requirements
+      impose costs on every implementation and should address demonstrated interoperability needs, not
+      hypothetical completeness.'
+    title: Agent Instructions
+  path: AGENTS.md
+  status: extracted
+  summary: 'Agent Skills is a small, portable, client-neutral format. Keep the format small: new requirements
+    impose costs on every implementation and should address demonstrated interoperability needs, not hypothetical
+    completeness.'
+  title: Agent Instructions
+- basis: structure only
+  category: symlink
+  collection: null
+  file_kinds:
+    symlink: 1
+  files: 1
+  fingerprint: a490e85236fc3782e9424b775f9c739d3e4103c55f4b0331db322a04cd2d42d6
+  id: res-6ebdb617a8104a7756d0
+  issues:
+  - needs description
+  kind: symlink
+  metadata:
+    target: AGENTS.md
+  path: CLAUDE.md
+  status: review
+  summary: ''
+  title: CLAUDE.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 046653762aa3b6c2f12272b63f79773343c7b9a51f9649a4d3ed4394c4634596
+  id: res-eca12c0a30e25b4b4652
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Thank you for your interest in contributing to Agent Skills! This document explains how to
+      contribute and where different types of feedback belong.
+    title: Contributing to Agent Skills
+  path: CONTRIBUTING.md
+  status: extracted
+  summary: Thank you for your interest in contributing to Agent Skills! This document explains how to
+    contribute and where different types of feedback belong.
+  title: Contributing to Agent Skills
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9cad37ed6a83a6ae635406c7bd5d7114213ce55e692f6def76a8915aa126d977
+  id: res-b60c6a93e9f74ee52e71
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Agent Skills is a lightweight, open format for extending AI agent capabilities with specialized
+      knowledge and workflows. The project maintains the specification, its documentation at agentskills.io,
+      and a reference validation library. This document describes how the project is organized, who makes
+      which decisions,\u2026"
+    title: Agent Skills Governance
+  path: GOVERNANCE.md
+  status: extracted
+  summary: "Agent Skills is a lightweight, open format for extending AI agent capabilities with specialized
+    knowledge and workflows. The project maintains the specification, its documentation at agentskills.io,
+    and a reference validation library. This document describes how the project is organized, who makes
+    which decisions,\u2026"
+  title: Agent Skills Governance
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d203f63defaaade6ee778e6aa671d5cbae21d614743d109ff7e28c9b53bb3779
+  id: res-39da3bd6270d44ea37b6
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This document lists the current role holders in the Agent Skills project. Roles and the way
+      people are appointed to them are described in GOVERNANCE.md. Membership belongs to the individual,
+      not the employer.
+    title: Agent Skills Maintainers
+  path: MAINTAINERS.md
+  status: extracted
+  summary: This document lists the current role holders in the Agent Skills project. Roles and the way
+    people are appointed to them are described in GOVERNANCE.md. Membership belongs to the individual,
+    not the employer.
+  title: Agent Skills Maintainers
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: README.md
+    fingerprint: c90f4a334af1698c40cb092f93fe5c643b3b6960fd964f6ccf27f1a1b397671d
+    summary: 'Home of the Agent Skills open format: a skill is a folder whose SKILL.md carries a name,
+      a description and instructions, optionally with scripts, references and assets; the repository holds
+      the specification documentation and governance.'
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: c90f4a334af1698c40cb092f93fe5c643b3b6960fd964f6ccf27f1a1b397671d
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: A standardized way to give AI agents new capabilities and expertise.
+    references:
+    - https://github.com/anthropics/skills
+    title: Agent Skills
+  path: README.md
+  status: described
+  summary: 'Home of the Agent Skills open format: a skill is a folder whose SKILL.md carries a name, a
+    description and instructions, optionally with scripts, references and assets; the repository holds
+    the specification documentation and governance.'
+  title: Agent Skills
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    asset: 98
+    code: 5
+    data: 1
+    guide: 1
+    rights: 1
+  files: 106
+  fingerprint: c1c8bc21ee1c4edb28fcc9e814366f40a2606986a3986bb876a79d2d079344b7
+  id: res-0b5ca119d2be595aa307
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This directory contains the source code for the Agent Skills [documentation site](https://agentskills.io/),
+      which is built using [Mintlify](https://mintlify.com).
+    title: Agent Skills Documentation
+  path: docs/README.md
+  status: extracted
+  summary: This directory contains the source code for the Agent Skills [documentation site](https://agentskills.io/),
+    which is built using [Mintlify](https://mintlify.com).
+  title: Agent Skills Documentation
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 130ff0d5491c8bf9c9140665e65757ae97f03d9f7631928f07b279d29983d583
+  id: res-31b954f982eadc4971dc
+  issues: []
+  kind: document
+  metadata:
+    description: A guide for adding Agent Skills support to an AI agent or development tool.
+    excerpt: 'This guide walks through how to add Agent Skills support to an AI agent or development tool.
+      It covers the full lifecycle: discovering skills, telling the model about them, loading their content
+      into context, and keeping that content effective over time.'
+    title: How to add skills support to your agent
+  path: docs/client-implementation/adding-skills-support.mdx
+  status: extracted
+  summary: A guide for adding Agent Skills support to an AI agent or development tool.
+  title: How to add skills support to your agent
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 918861beced133392893564c26353f3fd2d55255983747ee4ec7c336c94484ea
+  id: res-c300a5867f701b6128fb
+  issues: []
+  kind: document
+  metadata:
+    description: Agent products that support the Agent Skills format.
+    excerpt: import { clients } from '/snippets/clients.jsx'; import { ClientShowcase } from '/snippets/ClientShowcase.jsx';
+    title: Client Showcase
+  path: docs/clients.mdx
+  status: extracted
+  summary: Agent products that support the Agent Skills format.
+  title: Client Showcase
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 348b2ba2d5d6357ce9da720b59127c48a362b2df1bfc99d44721fb17d00c94d7
+  id: res-436e5786873236631d89
+  issues: []
+  kind: document
+  metadata:
+    description: A standardized way to give AI agents new capabilities and expertise.
+    excerpt: import { clients } from '/snippets/clients.jsx'; import { LogoCarousel } from '/snippets/LogoCarousel.jsx';
+    title: Agent Skills Overview
+  path: docs/home.mdx
+  status: extracted
+  summary: A standardized way to give AI agents new capabilities and expertise.
+  title: Agent Skills Overview
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 566ca8cab5f730faff8193f8b903f548a387cd78b399e649420dd64d2f2a17c9
+  id: res-36143ea4c1c8238b19af
+  issues: []
+  kind: document
+  metadata:
+    description: How to write skills that are well-scoped and calibrated to the task.
+    excerpt: "A common pitfall in skill creation is asking an LLM to generate a skill without providing
+      domain-specific context \u2014 relying solely on the LLM's general training knowledge. The result
+      is vague, generic procedures (\"handle errors appropriately,\" \"follow best practices for authentication\")
+      rather than the specific API\u2026"
+    title: Best practices for skill creators
+  path: docs/skill-creation/best-practices.mdx
+  status: extracted
+  summary: How to write skills that are well-scoped and calibrated to the task.
+  title: Best practices for skill creators
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8c5c553cb76c028ef8b2a817dc2249ef92fe31f236cf3351f8baa89b4e14fb2d
+  id: res-63dc011d2e7a202522d2
+  issues: []
+  kind: document
+  metadata:
+    description: How to test whether your skill produces good outputs using eval-driven iteration.
+    excerpt: "You wrote a skill, tried it on a prompt, and it seemed to work. But does it work reliably
+      \u2014 across varied prompts, in edge cases, better than no skill at all? Running structured evaluations
+      (evals) answers these questions and gives you a feedback loop for improving the skill systematically."
+    title: Evaluating skill output quality
+  path: docs/skill-creation/evaluating-skills.mdx
+  status: extracted
+  summary: How to test whether your skill produces good outputs using eval-driven iteration.
+  title: Evaluating skill output quality
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 22094eda6d447795ac0913d1ecb9bc1f0ffde52c1f64699b62aed806fe499f6e
+  id: res-c9460bf3aa77fb4ac1a7
+  issues: []
+  kind: document
+  metadata:
+    description: How to improve your skill's description so it triggers reliably on relevant prompts.
+    excerpt: "A skill only helps if it gets activated. The `description` field in your `SKILL.md` frontmatter
+      is the primary mechanism agents use to decide whether to load a skill for a given task. An under-specified
+      description means the skill won't trigger when it should; an over-broad description means it triggers
+      when it\u2026"
+    title: Optimizing skill descriptions
+  path: docs/skill-creation/optimizing-descriptions.mdx
+  status: extracted
+  summary: How to improve your skill's description so it triggers reliably on relevant prompts.
+  title: Optimizing skill descriptions
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1a7494eb0c1a1d3c04cf6ffad7e1490a461ac46f18564dfba92a136f0eb5617a
+  id: res-0f72a086d47a8492bbc9
+  issues: []
+  kind: document
+  metadata:
+    description: Create your first Agent Skill and see it work in VS Code.
+    excerpt: In this tutorial, you'll create a skill that gives an agent the capability to roll dice using
+      a random number generator.
+    title: Quickstart
+  path: docs/skill-creation/quickstart.mdx
+  status: extracted
+  summary: Create your first Agent Skill and see it work in VS Code.
+  title: Quickstart
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5fab4a6fe296add814c603758da1956e0d79ef16f25e8cdf8ff335cc51689d43
+  id: res-d650e566ed35693f213b
+  issues: []
+  kind: document
+  metadata:
+    description: How to run commands and bundle executable scripts in your skills.
+    excerpt: Skills can instruct agents to run shell commands and bundle reusable scripts in a `scripts/`
+      directory. This guide covers one-off commands, self-contained scripts with their own dependencies,
+      and how to design script interfaces for agentic use.
+    title: Using scripts in skills
+  path: docs/skill-creation/using-scripts.mdx
+  status: extracted
+  summary: How to run commands and bundle executable scripts in your skills.
+  title: Using scripts in skills
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 95e0f77413eb087a62671104cb8138b07b595e670901a7b8610b75ced6162fda
+  id: res-b3481060ff4152d15168
+  issues: []
+  kind: document
+  metadata:
+    description: The complete format specification for Agent Skills.
+    excerpt: 'A skill is a directory containing, at minimum, a `SKILL.md` file:'
+    title: Specification
+  path: docs/specification.mdx
+  status: extracted
+  summary: The complete format specification for Agent Skills.
+  title: Specification
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    code: 4
+    configuration: 2
+    package: 1
+    rights: 1
+  files: 8
+  fingerprint: cac9f08e828f0c0227c105dc2e0499b848773c34550b27df84c8a7b2cdffdd6b
+  id: res-a40a6c3550c339e3df3f
+  issues: []
+  kind: package
+  metadata:
+    description: Reference library for Agent Skills
+    license: Apache-2.0
+    name: skills-ref
+    version: 0.1.0
+  path: skills-ref/pyproject.toml
+  status: extracted
+  summary: Reference library for Agent Skills
+  title: skills-ref
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: skills-ref/README.md
+    fingerprint: 574051c6e28ec94f8fbc17808b1f42d7052568a4ee869be66708b796b8ba1603
+    summary: skills-ref, a Python reference library for Agent Skills intended for demonstration only,
+      not production.
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 574051c6e28ec94f8fbc17808b1f42d7052568a4ee869be66708b796b8ba1603
+  id: res-0862af24d6596412dc14
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Or using [uv](https://docs.astral.sh/uv/):'
+    title: skills-ref
+  path: skills-ref/README.md
+  status: described
+  summary: skills-ref, a Python reference library for Agent Skills intended for demonstration only, not
+    production.
+  title: skills-ref
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: caf7ff5ec26423f09261db603380c0cd8411f4e1d6a69f47acb4ba80136d9d2c
+  id: res-2e6cc0dc9cc5c65327fd
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Reference library for Agent Skills.
+  path: skills-ref/src/skills_ref/__init__.py
+  status: extracted
+  summary: Reference library for Agent Skills.
+  title: __init__.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: dd8a5106b3b2c4d6c0525f558a6a51c0d2b97577d423a22766a05360ca81e8d4
+  id: res-d1c9c56c513c18d2b312
+  issues: []
+  kind: code
+  metadata:
+    excerpt: CLI for skills-ref library.
+  path: skills-ref/src/skills_ref/cli.py
+  status: extracted
+  summary: CLI for skills-ref library.
+  title: cli.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3695e2c070204af0ee0adb2cce278e6d42a2339faa9196c7f4196d626e5cc875
+  id: res-9a987120587943d873d3
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Skill-related exceptions.
+  path: skills-ref/src/skills_ref/errors.py
+  status: extracted
+  summary: Skill-related exceptions.
+  title: errors.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 6a52a206ec1ef24987e9431e321fc8c76197f5fe1fd60c200f811fa74b31c98f
+  id: res-0b7fdfff15f0beeaeb56
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Data models for Agent Skills.
+  path: skills-ref/src/skills_ref/models.py
+  status: extracted
+  summary: Data models for Agent Skills.
+  title: models.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: f566a48f1afc3b850e92094e1e00dc337f7d0bff27112de8ad48646a05f1798d
+  id: res-c12e95f44535a610f937
+  issues: []
+  kind: code
+  metadata:
+    excerpt: YAML frontmatter parsing for SKILL.md files.
+  path: skills-ref/src/skills_ref/parser.py
+  status: extracted
+  summary: YAML frontmatter parsing for SKILL.md files.
+  title: parser.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: dbd297a8e984e535bdd7e2ed2e26e46b988a9507f7df310993824acc63febdd5
+  id: res-cc6130e890d1d5325e5d
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Generate <available_skills> XML prompt block for agent system prompts.
+  path: skills-ref/src/skills_ref/prompt.py
+  status: extracted
+  summary: Generate <available_skills> XML prompt block for agent system prompts.
+  title: prompt.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1b2eeab756eafa10e13841e15ca0715c18f31fab010a4660475e8b5a56a513da
+  id: res-129708251a1ea3e62f8f
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Skill validation logic.
+  path: skills-ref/src/skills_ref/validator.py
+  status: extracted
+  summary: Skill validation logic.
+  title: validator.py
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: d41434f3430d9acf7b63f060e82ce51af229ad22e88f9ae596a7cbeb8d9a2ce1
+  id: ref-82a901da1b9bedec6f38
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/anthropics/skills
+  provenance:
+    repository: https://github.com/anthropics/skills
+    source: README.md
+    status: linked
+    upstream: https://github.com/anthropics/skills
+  status: review
+  summary: ''
+  title: https://github.com/anthropics/skills
+snapshots: {}
+source:
+  commit: 83021e2be457a9b6679148719c1f6074f0ad975e
+  tree: 4887e8fa23c1fc0aaf43343b2016c182e1238c52
+version: 1

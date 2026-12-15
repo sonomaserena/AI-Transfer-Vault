@@ -1,0 +1,514 @@
+[
+  {
+    "collection": null,
+    "id": "res-227c2c26cb2ee0ce0f46",
+    "path": ".github/copilot-instructions.md",
+    "status": "extracted",
+    "summary": "The `data/seed.json` file is seed data for local development only. Do NOT create pull requests that add or modify server entries in `data/seed.json` to publish a server.",
+    "title": "Copilot Instructions for MCP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-6ebdb617a8104a7756d0",
+    "path": "CLAUDE.md",
+    "status": "extracted",
+    "summary": "Publishing an MCP server does NOT happen through a pull request to this repository. Do NOT create a PR that adds a `server.json` or a server directory anywhere in this repository to publish or list a server, including under a namespace such as `io.example/my-server/server.json`. Even merging such a PR would not\u2026",
+    "title": "CLAUDE.md"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "Thank you for your interest in contributing!",
+    "title": "Contributing to the MCP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ed156e4bf5c7916806",
+    "path": "SECURITY.md",
+    "status": "extracted",
+    "summary": "Thank you for helping keep the Model Context Protocol and its ecosystem secure.",
+    "title": "Security Policy"
+  },
+  {
+    "collection": null,
+    "id": "res-80b553d1a82ea6672d96",
+    "path": "deploy/gateway-canary/compact-staging.md",
+    "status": "extracted",
+    "summary": "The worker pool has minimum=maximum=1; the database pool contains one node. Both use zero-surge node upgrades, so planned upgrades can interrupt staging rather than provision an extra VM. Application and Gateway HPAs are fixed at one replica. The Gateway PDB allows singleton eviction. A worker failure interrupts\u2026",
+    "title": "Two-node staging and production qualification"
+  },
+  {
+    "collection": null,
+    "id": "res-61e5cddf80492a23b744",
+    "path": "deploy/gateway-canary/handoff-validation.md",
+    "status": "extracted",
+    "summary": "Staging public traffic now uses the OSS Gateway Fabric data plane. The original Service UID, public IP `35.222.36.75`, node ports and health-check port were retained. The previously ephemeral IP is now a protected Pulumi-managed reservation. Both Gateway replicas and the existing Vector collectors run on the same\u2026",
+    "title": "Staging Gateway handoff validation \u2014 2026-11-08"
+  },
+  {
+    "collection": null,
+    "id": "res-1c9348092eb81e3498c2",
+    "path": "deploy/gateway-canary/handoff.md",
+    "status": "extracted",
+    "summary": "The staging handoff is opt-in and restricted to `mcp-registry-staging`. Production and the image/release workflows are unchanged. `gatewayStagingHandoff: legacy` prepares the new data plane but leaves public traffic on ingress-nginx. The validated staging configuration now uses `gateway` for public traffic.",
+    "title": "Staging public-IP handoff"
+  },
+  {
+    "collection": null,
+    "id": "res-965aca8c2876cc7048ce",
+    "path": "deploy/gateway-canary/monitoring-validation.md",
+    "status": "extracted",
+    "summary": "The existing staging canary now reconstructs GKE CRI fragments and records retry/group timing totals while preserving the single-attempt histograms. The existing VictoriaMetrics and Grafana stack remains in use. No production apply was run and no nodes were added. Machine-readable evidence is in\u2026",
+    "title": "Monitoring follow-up: 2026-11-08"
+  },
+  {
+    "collection": null,
+    "id": "res-c4e6bfa6a978312cac4e",
+    "path": "deploy/gateway-canary/monitoring.md",
+    "status": "extracted",
+    "summary": "The existing VictoriaMetrics/vmagent/Grafana stack remains the monitoring backend. These changes use the existing single-threaded Vector DaemonSet, with unchanged CPU/memory requests and limits. Canary node autoscaling is capped at the existing two nodes. Managed GKE upgrades retain their existing temporary surge\u2026",
+    "title": "Canary monitoring contract"
+  },
+  {
+    "collection": null,
+    "id": "res-8ca37be1b8cf34a00d84",
+    "path": "deploy/gateway-canary/production-completion.md",
+    "status": "extracted",
+    "summary": "Production now uses OSS NGINX Gateway Fabric, Gateway API, Vector, cert-manager, VictoriaMetrics and Grafana. The final configuration was merged in [PR #1829](https://github.com/modelcontextprotocol/registry/pull/1829), after endpoint adoption in [#1827](https://github.com/modelcontextprotocol/registry/pull/1827)\u2026",
+    "title": "Production Gateway migration completion \u2014 2026-11-09"
+  },
+  {
+    "collection": null,
+    "id": "res-72f680e7e1d38bc2d725",
+    "path": "deploy/gateway-canary/production-migration.md",
+    "status": "extracted",
+    "summary": "The [production parity review](production-parity.md) is the behavioral baseline, including corrections and explicit differences. Staging validates those settings; its reduced capacity is not a production sizing recommendation.",
+    "title": "Production Gateway migration"
+  },
+  {
+    "collection": null,
+    "id": "res-ab293a7a5c7d6247ef8c",
+    "path": "deploy/gateway-canary/production-parity.md",
+    "status": "extracted",
+    "summary": "Production's deployed ingress is the baseline. Staging is the validation environment, not the source of production sizing or behavior. This review uses production and staging `nginx -T`, production's installed Lua balancer, the committed Pulumi inputs, and bounded staging fixtures. Production is not modified.",
+    "title": "Production behavior parity"
+  },
+  {
+    "collection": null,
+    "id": "res-89d118b0fed55157d265",
+    "path": "deploy/gateway-canary/standalone-validation.md",
+    "status": "extracted",
+    "summary": "This is a historical four-node qualification record. Everyday staging now uses the [two-node compact profile](compact-staging.md); the capacity measurements below do not describe that smaller layout.",
+    "title": "Standalone staging qualification \u2014 2026-11-08"
+  },
+  {
+    "collection": null,
+    "id": "res-2b4a3a24b99747dac502",
+    "path": "deploy/gateway-canary/standalone.md",
+    "status": "extracted",
+    "summary": "This is the staging completion gate before any production migration. Production keeps its existing ingress and release flow. Staging uses OSS Gateway Fabric, Vector, cert-manager, VictoriaMetrics and Grafana on the existing nodes.",
+    "title": "Standalone staging Gateway qualification"
+  },
+  {
+    "collection": null,
+    "id": "res-aea92bbed536d39c5be9",
+    "path": "deploy/gateway-canary/validation.md",
+    "status": "extracted",
+    "summary": "The parallel OSS canary is serving the existing staging and Grafana hostnames at its own IP. Public DNS and ingress-nginx remain unchanged. The production preview contains no gateway changes, and no production apply was performed. The normal release workflows and staging image selection are unchanged; local\u2026",
+    "title": "Pulumi staging canary qualification \u2014 2026-11-06"
+  },
+  {
+    "collection": null,
+    "id": "res-f33b541daa91cdaa0192",
+    "path": "deploy/release-flow-validation.md",
+    "status": "extracted",
+    "summary": "Validated against both live stacks on 2026-11-06 with Pulumi **3.188.0**, matching GitHub Actions. These were refreshed, read-only previews. No deployment, merge, release publication or Kubernetes mutation was performed. The restoration takes effect after the workflow/code change is merged to `main`.",
+    "title": "Normal release flow restoration"
+  },
+  {
+    "collection": null,
+    "id": "res-a3a3d878b6ebfa4b0615",
+    "path": "docs/administration/admin-operations.md",
+    "status": "extracted",
+    "summary": "This is a brief guide for admins and moderators managing content on the registry. All actions should be taken in line with the [moderation policy](../modelcontextprotocol-io/moderation-policy.mdx).",
+    "title": "Admin Operations"
+  },
+  {
+    "collection": null,
+    "id": "res-272d5d6ef6b205c9537e",
+    "path": "docs/administration/maintainer-onboarding.md",
+    "status": "extracted",
+    "summary": "This guide covers onboarding new maintainers to the MCP Registry project.",
+    "title": "Registry Maintainer Onboarding"
+  },
+  {
+    "collection": null,
+    "id": "res-2a04c501dd3a8196fcec",
+    "path": "docs/administration/performance-observability.md",
+    "status": "extracted",
+    "summary": "Use a shared time window to compare arrivals, completions, in-flight requests, pool acquisition, query execution, cache outcomes, and node CPU pressure. Record the deployed application version and ingress configuration alongside the window. Do not infer incoming demand from the existing request-rate graph: its\u2026",
+    "title": "Diagnosing production overload"
+  },
+  {
+    "collection": null,
+    "id": "res-6ee99fa005ee58b46703",
+    "path": "docs/community-projects.md",
+    "status": "extracted",
+    "summary": "The following is a list of notable community-driven projects in the ecosystem related to the MCP Registry.",
+    "title": "Community Projects"
+  },
+  {
+    "collection": null,
+    "id": "res-5e2b71c3cbc3ed9f341c",
+    "path": "docs/contributing/add-package-registry.md",
+    "status": "extracted",
+    "summary": "The MCP Registry project is a **metaregistry**, meaning that it hosts metadata for MCP servers but does not host the code for the servers directly.",
+    "title": "Adding a new package registry"
+  },
+  {
+    "collection": null,
+    "id": "res-c5175610592ce29ea849",
+    "path": "docs/contributing/releasing.md",
+    "status": "extracted",
+    "summary": "1. **Go to GitHub**: Navigate to https://github.com/modelcontextprotocol/registry/releases 2. **Click \"Draft a new release\"** 3. **Choose a tag**: Click \"Choose a tag\" and type a new semantic version that follows the last one available (e.g., `v1.0.0`) 4. **Generate notes**: Click \"Generate release notes\" to\u2026",
+    "title": "Release Guide"
+  },
+  {
+    "collection": null,
+    "id": "res-590e8f686a8d6f9acacf",
+    "path": "docs/design/design-principles.md",
+    "status": "extracted",
+    "summary": "These are the core constraints that guide the design of the MCP Registry. They are not exhaustive, but they are the most important principles that we will use to evaluate design decisions.",
+    "title": "MCP Registry Design Principles"
+  },
+  {
+    "collection": null,
+    "id": "res-ce5f63bd56142fb670c8",
+    "path": "docs/design/dev-summit-2025-05-registry-goals-presentation.pdf",
+    "status": "review",
+    "summary": "",
+    "title": "dev-summit-2025-05-registry-goals-presentation.pdf"
+  },
+  {
+    "collection": null,
+    "id": "res-1a60664aca54efa358ac",
+    "path": "docs/design/dev-summit-2025-10-registry-status-presentation.pdf",
+    "status": "review",
+    "summary": "",
+    "title": "dev-summit-2025-10-registry-status-presentation.pdf"
+  },
+  {
+    "collection": null,
+    "id": "res-7eda86965c055954991b",
+    "path": "docs/design/ecosystem-vision.md",
+    "status": "extracted",
+    "summary": "How the MCP Registry fits into the broader ecosystem and our vision for the future.",
+    "title": "Ecosystem Vision"
+  },
+  {
+    "collection": null,
+    "id": "res-b1e0f6036bb22e2c4217",
+    "path": "docs/design/proposed-enhanced-validation.md",
+    "status": "extracted",
+    "summary": "NOTE: This document describes a proposed direction for improving validation of server.json data in the Official Registry. This work is in progress (including open PRs and discussions) in a collaborative process and may change significantly or be abandoned.",
+    "title": "Enhanced Server Validation Design"
+  },
+  {
+    "collection": null,
+    "id": "res-6a17656d764b8e193035",
+    "path": "docs/design/roadmap.md",
+    "status": "extracted",
+    "summary": "This is a high-level roadmap for the MCP Registry. It is subject to change and not exhaustive, but it outlines the general thinking of the sequencing and scope of our work in this repository.",
+    "title": "MCP Registry Roadmap"
+  },
+  {
+    "collection": null,
+    "id": "res-140eef3ba41bdcf401d5",
+    "path": "docs/design/tech-architecture.md",
+    "status": "extracted",
+    "summary": "This document describes the technical architecture of the MCP Registry, including system components, deployment strategies, and data flows.",
+    "title": "MCP Registry Technical Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-48c1be0054f67036d995",
+    "path": "docs/modelcontextprotocol-io/about.mdx",
+    "status": "extracted",
+    "summary": "The MCP Registry is the official centralized metadata repository for publicly accessible MCP servers, backed by major trusted contributors to the MCP ecosystem such as Anthropic, GitHub, PulseMCP, and Microsoft.",
+    "title": "The MCP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-e50f0931e615cfb5923a",
+    "path": "docs/modelcontextprotocol-io/authentication.mdx",
+    "status": "extracted",
+    "summary": "You must authenticate before publishing to the official MCP Registry. The MCP Registry supports different authentication methods. Which authentication method you choose determines the namespace of your server's name.",
+    "title": "How to Authenticate When Publishing to the Official MCP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-feda882bf0065dca776b",
+    "path": "docs/modelcontextprotocol-io/faq.mdx",
+    "status": "extracted",
+    "summary": "Yes, you can change your server's status to `deleted` using the `mcp-publisher status` command:",
+    "title": "Frequently Asked Questions"
+  },
+  {
+    "collection": null,
+    "id": "res-f1bab4ebf3ed53618c27",
+    "path": "docs/modelcontextprotocol-io/github-actions.mdx",
+    "status": "extracted",
+    "summary": "In your server project directory, create a `.github/workflows/publish-mcp.yml` file. Here is an example for npm-based local server, but the MCP Registry publishing steps are the same for all package types:",
+    "title": "How to Automate Publishing with GitHub Actions"
+  },
+  {
+    "collection": null,
+    "id": "res-3c62e765161b81f5c130",
+    "path": "docs/modelcontextprotocol-io/moderation-policy.mdx",
+    "status": "extracted",
+    "summary": "This policy applies to the official MCP Registry at `registry.modelcontextprotocol.io`.",
+    "title": "The MCP Registry Moderation Policy"
+  },
+  {
+    "collection": null,
+    "id": "res-fc4459d649720dcef930",
+    "path": "docs/modelcontextprotocol-io/package-types.mdx",
+    "status": "extracted",
+    "summary": "The MCP Registry supports several different package types, and each package type has its own verification method.",
+    "title": "MCP Registry Supported Package Types"
+  },
+  {
+    "collection": null,
+    "id": "res-4d81876d7c7346d8438c",
+    "path": "docs/modelcontextprotocol-io/quickstart.mdx",
+    "status": "extracted",
+    "summary": "This tutorial will show you how to publish an MCP server written in TypeScript to the MCP Registry using the official `mcp-publisher` CLI tool.",
+    "title": "Quickstart: Publish an MCP Server to the MCP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-75b3b91866698052e201",
+    "path": "docs/modelcontextprotocol-io/registry-aggregators.mdx",
+    "status": "extracted",
+    "summary": "Aggregators are downstream consumers of the MCP Registry that provide additional value. For example, a server marketplace that provides user ratings and security scanning.",
+    "title": "MCP Registry Aggregators"
+  },
+  {
+    "collection": null,
+    "id": "res-7934d6d39cf19d22035c",
+    "path": "docs/modelcontextprotocol-io/remote-servers.mdx",
+    "status": "extracted",
+    "summary": "The MCP Registry supports remote MCP servers via the `remotes` property in `server.json`:",
+    "title": "Publishing Remote Servers"
+  },
+  {
+    "collection": null,
+    "id": "res-d9c1c2a6b02b9c690a3f",
+    "path": "docs/modelcontextprotocol-io/terms-of-service.mdx",
+    "status": "extracted",
+    "summary": "These terms (\u201cTerms\u201d) govern your access to and use of the official MCP Registry (the service hosted at [https://registry.modelcontextprotocol.io/](https://registry.modelcontextprotocol.io/) or a successor location) (\u201cRegistry\u201d), including submissions or publications of MCP servers, references to MCP servers or to\u2026",
+    "title": "Official MCP Registry Terms of Service"
+  },
+  {
+    "collection": null,
+    "id": "res-2d5bf6e400dff3a44f25",
+    "path": "docs/modelcontextprotocol-io/versioning.mdx",
+    "status": "extracted",
+    "summary": "MCP servers **MUST** define a version string in `server.json`. For example:",
+    "title": "Versioning Published MCP Servers"
+  },
+  {
+    "collection": null,
+    "id": "res-4899b237cb5f01c0e65d",
+    "path": "docs/reference/api/CHANGELOG.md",
+    "status": "extracted",
+    "summary": "Changes to the REST API endpoints and responses.",
+    "title": "Registry API Changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-7fb544c88e00917cb2d4",
+    "path": "docs/reference/api/extensions.md",
+    "status": "extracted",
+    "summary": "A standardized way for registries to provide experimental or community-driven features without committing them to the core API specification.",
+    "title": "Registry Extensions Specification"
+  },
+  {
+    "collection": null,
+    "id": "res-37bfcb6c2e64ad668f92",
+    "path": "docs/reference/api/generic-registry-api.md",
+    "status": "extracted",
+    "summary": "A standardized RESTful HTTP API for MCP registries to provide consistent endpoints for discovering and retrieving MCP servers.",
+    "title": "Generic Registry API Specification"
+  },
+  {
+    "collection": null,
+    "id": "res-f3ebd7df96556f79edb2",
+    "path": "docs/reference/api/official-registry-api.md",
+    "status": "extracted",
+    "summary": "This document describes the API for the official MCP Registry hosted at `registry.modelcontextprotocol.io`.",
+    "title": "Official MCP Registry API"
+  },
+  {
+    "collection": null,
+    "id": "res-2097f519243766c5bd12",
+    "path": "docs/reference/api/registry-authorization.md",
+    "status": "extracted",
+    "summary": "MCP registries wishing to implement authentication SHOULD follow the [MCP Authorization Specification](https://modelcontextprotocol.io/specification/draft/basic/authorization).",
+    "title": "Registry Authorization"
+  },
+  {
+    "collection": null,
+    "id": "res-b4a47b17da73881683f5",
+    "path": "docs/reference/cli/commands.md",
+    "status": "extracted",
+    "summary": "Complete command reference for the `mcp-publisher` CLI tool.",
+    "title": "Publisher CLI Commands Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-c309630bbdf6cc06f83c",
+    "path": "docs/reference/server-json/CHANGELOG.md",
+    "status": "extracted",
+    "summary": "Changes to the server.json schema and format.",
+    "title": "Server JSON Schema Changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-6951798440acfde34e4a",
+    "path": "docs/reference/server-json/CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "This document describes the process for making and releasing changes to the `server.json` schema.",
+    "title": "Contributing to server.json Schema"
+  },
+  {
+    "collection": null,
+    "id": "res-85ed17b4d1631e793d39",
+    "path": "docs/reference/server-json/generic-server-json.md",
+    "status": "extracted",
+    "summary": "A `server.json` file is a standardized way to describe MCP servers for registry publishing, client discovery, and package management.",
+    "title": "server.json Format Specification"
+  },
+  {
+    "collection": null,
+    "id": "res-ac4aae83bf4d301f0ff4",
+    "path": "docs/reference/server-json/official-registry-requirements.md",
+    "status": "extracted",
+    "summary": "This document describes the additional requirements and validation rules that apply when publishing to the official MCP Registry at `registry.modelcontextprotocol.io`.",
+    "title": "Official Registry Server.json Requirements"
+  },
+  {
+    "collection": null,
+    "id": "res-0a7a7a048c233538daa1",
+    "path": "tools/ingressbench/CONNECTION_CPU_VALIDATION.md",
+    "status": "extracted",
+    "summary": "The CPU comparison changed only the app CPU request from 250m to 1 CPU, using the same connection-release image. Both runs retained two app replicas, pools of max 60/min 10 per replica, a 1-GiB app memory limit, and no app CPU limit. PostgreSQL retained its 2-CPU request, 3-CPU limit, 4-GiB memory limit, 512-MB\u2026",
+    "title": "Connection lifetime and app CPU validation \u2014 2026-10-28"
+  },
+  {
+    "collection": null,
+    "id": "res-c7cbae66df61f2af15be",
+    "path": "tools/ingressbench/COORDINATED_CAPACITY.md",
+    "status": "extracted",
+    "summary": "Follow-up: the [production workload qualification](WORKLOAD_PROFILE.md) found material API/page-size, cache-locality and duration differences in this stress scenario. Its failed gate remains a failed gate, but it is not a validated acceptance test for the actual production cycle. Qualify the workload baseline\u2026",
+    "title": "Coordinated CPU capacity candidate \u2014 2026-10-28"
+  },
+  {
+    "collection": null,
+    "id": "res-972a17a4145979035be5",
+    "path": "tools/ingressbench/DELIVERY_VALIDATION.md",
+    "status": "extracted",
+    "summary": "The instrumented driver now records scheduler, worker-queue, connection, TLS, first-byte and response-transfer timings by request kind and bounded cache outcome. Scheduled-to-completion latency remains available, so client delays are not silently excluded. CPU profiles are optional and remain local.",
+    "title": "Generator calibration and DB isolation \u2014 2026-10-28"
+  },
+  {
+    "collection": null,
+    "id": "res-13c54b5ecd6c6e92d2ee",
+    "path": "tools/ingressbench/ISOLATED_PLACEMENT.md",
+    "status": "extracted",
+    "summary": "The placement candidate is running in staging. This verifies rollout and placement only; it has **not passed the representative burst/publish/recovery acceptance test**. Production and public networking were not changed.",
+    "title": "Isolated database placement \u2014 2026-10-29"
+  },
+  {
+    "collection": null,
+    "id": "res-070c46ca537bbec8ac5e",
+    "path": "tools/ingressbench/PROFILE_VALIDATION.md",
+    "status": "extracted",
+    "summary": "The subsequent [fixed-budget two-versus-four app comparison](REPLICA_CAPACITY_VALIDATION.md) tests the replica/placement hypothesis below. It improves origin latency but does not pass the complete offered-load gate.",
+    "title": "Listing CPU diagnosis \u2014 2026-10-28"
+  },
+  {
+    "collection": null,
+    "id": "res-673ec0155c7be5b9a39e",
+    "path": "tools/ingressbench/REPLICA_CAPACITY_VALIDATION.md",
+    "status": "extracted",
+    "summary": "Follow-up [generator calibration and DB isolation](DELIVERY_VALIDATION.md) establish local generator limitations and continued app CPU contention with a larger generator. The older results below remain bounded observations.",
+    "title": "Fixed-budget app replica comparison \u2014 2026-10-28"
+  },
+  {
+    "collection": null,
+    "id": "res-f5cbfb86bf60bc4b3441",
+    "path": "tools/ingressbench/VALIDATION.md",
+    "status": "extracted",
+    "summary": "Follow-up: [connection lifetime and app CPU comparison](CONNECTION_CPU_VALIDATION.md) records the next two burst/recovery tests, including their remaining capacity and idle-node limitations.",
+    "title": "Staging autoscaling experiment \u2014 2026-10-27"
+  },
+  {
+    "collection": null,
+    "id": "res-ae4c47028f420a038bfd",
+    "path": "tools/ingressbench/WARM_CAPACITY_VALIDATION.md",
+    "status": "extracted",
+    "summary": "Both arms used two connection-release application replicas with a 250m CPU request, no CPU limit, and max60/min10 connections per replica. The application pod UIDs and placement on the original two nodes were identical. PostgreSQL retained its 2-CPU request, 3-CPU quota, 4-GiB memory budget, 512-MB shared buffers\u2026",
+    "title": "Ready capacity versus autoscaling \u2014 2026-10-28"
+  },
+  {
+    "collection": null,
+    "id": "res-5a998843959ce9c90d2e",
+    "path": "tools/ingressbench/WORKLOAD_COMPARISON.md",
+    "status": "extracted",
+    "summary": "The prepared-listing app reduced measured CPU use and startup delivery losses. The coordinated infrastructure candidate scaled from two to four nodes, but neither candidate passed the short delivery gate. Production was not changed. This is a four-minute broad-crawl comparison, not a completed production-cycle or\u2026",
+    "title": "Production read-trace comparison \u2014 2026-10-29"
+  },
+  {
+    "collection": null,
+    "id": "res-c3232e638614fd76e6ca",
+    "path": "tools/ingressbench/WORKLOAD_PROFILE.md",
+    "status": "extracted",
+    "summary": "Follow-up: [the ordered read-trace comparison](WORKLOAD_COMPARISON.md) qualifies a final-minute broad-crawl read mix and compares the app and infrastructure candidates. Its cold-start limitations prevent treating it as a full-cycle pass.",
+    "title": "Production workload qualification \u2014 2026-10-28"
+  },
+  {
+    "collection": null,
+    "id": "res-64ac516071dfd90b38fa",
+    "path": "tools/readbench/CONSTRAINED_RESULTS.md",
+    "status": "extracted",
+    "summary": "The local test reproduced CPU throttling, multi-second search latency, pool contention and slower publishing. A namespace suffix index plus an equivalent search predicate removed that overload in the tested workload. Forcing custom plans alone did not. Production and staging were not modified or load-tested.",
+    "title": "Constrained search/crawl benchmark \u2014 2026-10-27"
+  },
+  {
+    "collection": null,
+    "id": "res-da24f18cc82814ade557",
+    "path": "tools/readbench/CYCLIC_RESULTS.md",
+    "status": "extracted",
+    "summary": "The three-character search minimum rejects short searches before service/database work. It **did not demonstrate a bulk-crawl capacity improvement**. Both versions completed the same crawl workload, including the local 10\u00d7 scenario. These runs did not reproduce the sustained production queueing incident.",
+    "title": "Cyclic crawl benchmark \u2014 2026-10-27"
+  },
+  {
+    "collection": null,
+    "id": "res-5674e752f256842e462f",
+    "path": "tools/readbench/RESULTS.md",
+    "status": "extracted",
+    "summary": "See [the harness documentation](README.md) for prerequisites and safeguards. [Machine-readable evidence](results/2026-10-26.json) contains every final trial, build/fixture hashes, database settings, statement deltas and plan summaries. The final run completed from a fresh database through cleanup without invalid\u2026",
+    "title": "Local read-path results \u2014 26 October 2026"
+  },
+  {
+    "collection": null,
+    "id": "res-e86b1eab2fc4282d1232",
+    "path": "tools/readbench/STAGING_SEARCH_RESULTS.md",
+    "status": "extracted",
+    "summary": "The tested combination passes this workload: select page keys using covering indexes before fetching records, plan searches for their actual parameter values, and give PostgreSQL a **3-CPU quota on the existing nodes**. The query change alone at 1.5 CPUs did not pass. Increasing the connection pool is not part of\u2026",
+    "title": "Staging broad-search validation \u2014 2026-10-27"
+  }
+]

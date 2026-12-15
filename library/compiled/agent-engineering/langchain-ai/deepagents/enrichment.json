@@ -1,0 +1,20 @@
+{
+  "res-34194a117b05d75d22ca": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "libs/README.md",
+    "fingerprint": "acfd12197f8b2ab27f805ebb779f01a25654d581a5ce88c758536c2977813d75",
+    "summary": "Index of the independently versioned packages in the libs monorepo, starting with deepagents-code, the ready-made terminal coding agent."
+  },
+  "res-4db4eb84a731b8bf92a1": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "libs/ARCHITECTURE.md",
+    "fingerprint": "9fbeb8f241d100a74c37b9f5dc78275d4a9170d6404f69466fcc2e897baf9e00",
+    "summary": "Maintainer's map of how a deep agent is assembled: the three layers Deep Agents adds over LangChain and LangGraph, and what happens during construction and execution."
+  },
+  "res-b335630551682c19a781": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "README.md",
+    "fingerprint": "9dc2acb7ef9b01ab25bdd70b4bc118c5b5c02abe13c19fa0766d7cf4ad6b3803",
+    "summary": "LangChain's batteries-included agent harness on LangGraph: create_deep_agent supplies planning, sub-agents with isolated context, a pluggable filesystem, shell access, context summarization, persistent memory, human approval of tool calls, skills and MCP tools for any tool-calling model."
+  }
+}

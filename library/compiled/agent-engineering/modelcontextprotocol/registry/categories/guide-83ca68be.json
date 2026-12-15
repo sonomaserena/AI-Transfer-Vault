@@ -1,0 +1,90 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "Source of the official MCP Registry, an app-store-style Go service that lists MCP servers for clients; its API entered a v0.1 freeze in October 2025.",
+    "title": "MCP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-0da1539513b542ba3a4a",
+    "path": "cmd/publisher/README.md",
+    "status": "extracted",
+    "summary": "CLI tool for publishing MCP servers to the registry.",
+    "title": "MCP Publisher Tool - Development"
+  },
+  {
+    "collection": null,
+    "id": "res-3585b3deaf3f1828fc70",
+    "path": "cmd/usage-collector/README.md",
+    "status": "extracted",
+    "summary": "Records how the hosted registry was used on each full UTC day, and what was published to it.",
+    "title": "usage-collector"
+  },
+  {
+    "collection": null,
+    "id": "res-0db16276644fc4f21eae",
+    "path": "deploy/README.md",
+    "status": "described",
+    "summary": "Pulumi code that deploys the MCP Registry to Kubernetes, either locally with an existing kubeconfig such as minikube or on Google Cloud.",
+    "title": "MCP Registry Kubernetes Deployment"
+  },
+  {
+    "collection": null,
+    "id": "res-f75df34bd5615c651e4d",
+    "path": "deploy/gateway-canary/README.md",
+    "status": "extracted",
+    "summary": "Staging and production use OSS Gateway Fabric with no running ingress-nginx or duplicate canary. See [production completion](production-completion.md) for final checks, [compact staging](compact-staging.md) for the everyday two-node topology, and [production recovery](production-migration.md#rollback) for Git-based\u2026",
+    "title": "Gateway Fabric operations"
+  },
+  {
+    "collection": null,
+    "id": "res-0b5ca119d2be595aa307",
+    "path": "docs/README.md",
+    "status": "extracted",
+    "summary": "The MCP registry provides MCP clients with a list of MCP servers, like an app store for MCP servers.",
+    "title": "MCP Registry Documentation"
+  },
+  {
+    "collection": null,
+    "id": "res-72db60f9730e86ffd042",
+    "path": "docs/reference/README.md",
+    "status": "extracted",
+    "summary": "Technical specifications and quick lookups for the MCP Registry.",
+    "title": "Reference Documentation"
+  },
+  {
+    "collection": null,
+    "id": "res-3b32687053d36067b257",
+    "path": "internal/validators/schemas/README.md",
+    "status": "extracted",
+    "summary": "This directory contains JSON Schema files that are embedded into the Go binary (using the `go:embed` directive) for runtime validation.",
+    "title": "Schema Files"
+  },
+  {
+    "collection": null,
+    "id": "res-9a76db5cb7e9ed7844e3",
+    "path": "scripts/mirror_data/README.md",
+    "status": "extracted",
+    "summary": "Tools to fetch and load production registry data for local testing and migration debugging.",
+    "title": "Mirror Production Data"
+  },
+  {
+    "collection": null,
+    "id": "res-40122f72edf61773738f",
+    "path": "tools/ingressbench/README.md",
+    "status": "extracted",
+    "summary": "The [production workload audit](WORKLOAD_PROFILE.md) found that the earlier stress workload does not reproduce the observed production cycle closely enough to serve as its acceptance test. Read that qualification before choosing rates or interpreting capacity results.",
+    "title": "Public-ingress staging benchmark"
+  },
+  {
+    "collection": null,
+    "id": "res-1147cfed3ff463e418a6",
+    "path": "tools/readbench/README.md",
+    "status": "extracted",
+    "summary": "This harness measures the real registry HTTP routes with PostgreSQL 17 and an isolated synthetic dataset. It does not contact production or staging, and does not provision cloud resources. Every database and HTTP target must use a literal loopback IP; the database must be named `registry_bench`. The development\u2026",
+    "title": "Local read-path benchmark"
+  }
+]

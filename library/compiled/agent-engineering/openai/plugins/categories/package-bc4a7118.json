@@ -1,0 +1,82 @@
+[
+  {
+    "collection": null,
+    "id": "res-7ea7ddee88425d926e7c",
+    "path": "plugins/boltz-api-cli/.codex-plugin/plugin.json",
+    "status": "described",
+    "summary": "Codex plugin manifest for structure prediction, molecule and protein screening and binder design through the Boltz API CLI.",
+    "title": "boltz-api-cli"
+  },
+  {
+    "collection": null,
+    "id": "res-03400a01834a79fcb1f9",
+    "path": "plugins/defense-factory/.codex-plugin/plugin.json",
+    "status": "described",
+    "summary": "Codex plugin manifest for Daybreak security review: check a security policy, scan the checkout and fix findings from Codex chat.",
+    "title": "defense-factory"
+  },
+  {
+    "collection": null,
+    "id": "res-c88e08e16af6ff5b9b99",
+    "path": "plugins/defense-factory/mcp/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "package.json"
+  },
+  {
+    "collection": null,
+    "id": "res-aa82a7c9789c14e6f957",
+    "path": "plugins/expo/.codex-plugin/plugin.json",
+    "status": "described",
+    "summary": "Codex plugin manifest for Expo's official skills for building, deploying, upgrading and debugging Expo and React Native apps.",
+    "title": "expo"
+  },
+  {
+    "collection": null,
+    "id": "res-1989fb5a9da7fa3148c1",
+    "path": "plugins/expo/skills/expo-cicd-workflows/scripts/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "@expo/cicd-workflows-skill"
+  },
+  {
+    "collection": null,
+    "id": "res-74e3c10aaa28832e80ac",
+    "path": "plugins/mixpanel-headless/.codex-plugin/plugin.json",
+    "status": "described",
+    "summary": "Codex plugin manifest for analyzing Mixpanel data with the mixpanel_headless Python SDK and accompanying skills.",
+    "title": "mixpanel-headless"
+  },
+  {
+    "collection": null,
+    "id": "res-37954732b5471ad52c86",
+    "path": "plugins/supabase/.codex-plugin/plugin.json",
+    "status": "described",
+    "summary": "Codex plugin manifest for Supabase: run SQL against Postgres, design schemas, deploy edge functions, configure authentication and read logs.",
+    "title": "supabase"
+  },
+  {
+    "collection": null,
+    "id": "res-d6893ead4d976715bd2d",
+    "path": "plugins/superpowers/.codex-plugin/plugin.json",
+    "status": "described",
+    "summary": "Codex plugin manifest packaging the Superpowers skills methodology for planning, test-driven development, debugging and collaboration.",
+    "title": "superpowers"
+  },
+  {
+    "collection": null,
+    "id": "res-981135f98a9ab806ebdc",
+    "path": "plugins/temporal/.codex-plugin/plugin.json",
+    "status": "described",
+    "summary": "Codex plugin manifest for a Temporal skill covering application development, the Temporal CLI, server operation and Temporal Cloud.",
+    "title": "temporal"
+  },
+  {
+    "collection": null,
+    "id": "res-efe80088acf476f79b00",
+    "path": "plugins/zoom/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Smart meeting insights from Zoom",
+    "title": "zoom"
+  }
+]

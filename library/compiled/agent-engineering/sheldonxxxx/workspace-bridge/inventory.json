@@ -1,0 +1,3512 @@
+{
+  "directories": {
+    ".agents": "313c97cd17591f2353915d7205575e7e49a61a73",
+    ".agents/skills": "4ab413c50f2a6c3ce3f3cb0f6973484834835467",
+    ".agents/skills/frontend-design": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+    ".agents/skills/shadcn-ui": "0fee40b691811cc4d3a252fc399c4dee2994cd66",
+    ".agents/skills/shadcn-ui/examples": "240275421d1299f27eb88b6d3a186d2d089f6ab5",
+    ".agents/skills/shadcn-ui/resources": "26550be52f7026fab34cee1dc223ba5e40726fb6",
+    ".agents/skills/shadcn-ui/scripts": "69fd6d5d89a0daf6729f829ca537fde6a4e0bd00",
+    ".agents/skills/web-design-guidelines": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
+    ".github": "3bca9914ac07457e019bd2c680d77083046fc8ff",
+    ".github/ISSUE_TEMPLATE": "6ce235601067e80533670f741645c69fccd2b32f",
+    ".github/workflows": "3a97163b714fb571e375fdaf222bddde2db70621",
+    "docs": "3ae469f8ca2193ff3f36f85a16f5f0f5b540239f",
+    "docs/assets": "6e5fefcdf4874520f79a7921ab7f25d7e8e8280b",
+    "hashi": "d761e3045c92c281bde05fbfba9c1fc5a78a4749",
+    "hashi/opencode_permission_plugin": "361fba6c1cf977a4bcc0328c26cedf90de460da8",
+    "hashi/plugins": "2eb77f7bb20ed57d164043cf2b30048cd8b04c65",
+    "hashi/skills": "7a66a2c0d231410e3c917b27d1fcbc4d57e212d5",
+    "hashi/skills/project-lead": "da348bb4334af391ab4e8d4279663a59b9445ca1",
+    "hashi/static": "1759c61e19c6dd0a6ab0071aafc9cb23ff0a6688",
+    "hashi/static/dist": "d9f925e5f509f6022701b7abd317e1689bf16a19",
+    "hashi/static/dist/assets": "1e3cae1ccc49e6caa921514491e2bf4aea002304",
+    "packaging": "d9f4338ec8340a28cd31eb512dc884f3e362bd9e",
+    "packaging/chatgpt": "27101fc4f0932b961641733588bd480e9a1db6c8",
+    "runtime": "45e72b0453c86f003c1da2a2f392de3278bc32fe",
+    "runtime/pi-host-adapter": "aef32413157df75e3d7fbce14a010c6ac03a3392",
+    "runtime/pi-host-adapter/test": "57cec386c8222e0faa447aff803738f73a5339b1",
+    "scripts": "95cc13a7a48cc73880c0ae3604574e42673ec3af",
+    "tests": "2dc1f4162c1d7af33debe8d30658135841c25071",
+    "tests/fixtures": "6c7d7912c248078d86d9d7e979f766a848b2da2e",
+    "tests/plugins": "be7c713af3d2625bd20f703bf752563c166b208e",
+    "web": "50bcd2686a015a378182294d3145f91763401fa5",
+    "web/public": "e04d8e7ca915c0884fc4d7e99e3ea8ebe7a7afd4",
+    "web/src": "77bb9766b4fd99bf6772e58478a497869b9fd8b4",
+    "web/src/components": "1cf6d57d3c61f20dab9c2e426f811f88eb19867a",
+    "web/src/components/ui": "dec360803f69177de8aeb33799348dcf44a9144b",
+    "web/src/features": "d0baf017a3d5d3b8166a1d107509934a999b7e9e",
+    "web/src/features/runs": "978e594e0f5c44820e602d1398b463f054ecffeb",
+    "web/src/lib": "28c72a32315793471dd31f9a7eed6c1aa8274179",
+    "web/tests": "61fa6485d05900eecbffe181d26e406ed99f0018"
+  },
+  "entries": [
+    {
+      "bytes": 10174,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "path": ".agents/skills/frontend-design/LICENSE.txt",
+      "resource_id": "res-4fb235f6882c37fecb0f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9390,
+      "kind": "skill",
+      "metadata": {
+        "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+        "license": "Complete terms in LICENSE.txt",
+        "name": "frontend-design",
+        "title": "Frontend Design"
+      },
+      "mode": "100644",
+      "oid": "a5333457c414d20d625f307df945842c0952ecc3",
+      "path": ".agents/skills/frontend-design/SKILL.md",
+      "resource_id": "res-4fb235f6882c37fecb0f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6836,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This skill provides expert guidance for integrating shadcn/ui components into your React applications. It helps you discover, install, customize, and optimize shadcn/ui components while following best practices.",
+        "references": [
+          "https://github.com/shadcn-ui/ui"
+        ],
+        "title": "shadcn/ui Integration Skill"
+      },
+      "mode": "100644",
+      "oid": "eac4ee3e37cdd895447e00070604845b85df5336",
+      "path": ".agents/skills/shadcn-ui/README.md",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9207,
+      "kind": "skill",
+      "metadata": {
+        "description": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices.",
+        "name": "shadcn-ui",
+        "title": "shadcn/ui Component Integration"
+      },
+      "mode": "100644",
+      "oid": "0a53d6ca54f46de3a79857fbdc6f84b988e0d692",
+      "path": ".agents/skills/shadcn-ui/SKILL.md",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5770,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7d0763259f72381fc5a8ae9662c3094e44c925f4",
+      "path": ".agents/skills/shadcn-ui/examples/auth-layout.tsx",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8903,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "033f79259952965430483b306432be26c377eac8",
+      "path": ".agents/skills/shadcn-ui/examples/data-table.tsx",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4954,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ee202489065cedbbba5578938a844c76c3cfbcd5",
+      "path": ".agents/skills/shadcn-ui/examples/form-pattern.tsx",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12254,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Complete reference of all available shadcn/ui components, organized by category.",
+        "title": "shadcn/ui Component Catalog"
+      },
+      "mode": "100644",
+      "oid": "cfc583e891414837ff410995a4c5082d901a4f2d",
+      "path": ".agents/skills/shadcn-ui/resources/component-catalog.md",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12100,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Learn how to customize shadcn/ui components to match your brand and design requirements.",
+        "title": "shadcn/ui Customization Guide"
+      },
+      "mode": "100644",
+      "oid": "01b29055ed6556695fb6c28427e19820314c31da",
+      "path": ".agents/skills/shadcn-ui/resources/customization-guide.md",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10945,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide helps you migrate from other UI libraries to shadcn/ui.",
+        "title": "Migration Guide to shadcn/ui"
+      },
+      "mode": "100644",
+      "oid": "43794b5b70eb3833b3da1ccbd80f5380b21077ec",
+      "path": ".agents/skills/shadcn-ui/resources/migration-guide.md",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9866,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide walks you through setting up shadcn/ui in both new and existing projects.",
+        "title": "shadcn/ui Setup Guide"
+      },
+      "mode": "100644",
+      "oid": "c7b2168d652404ddaf60d515033e67cd7671eafb",
+      "path": ".agents/skills/shadcn-ui/resources/setup-guide.md",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4511,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "83eb30a3dd98fc68b68a22fbce2d50ed71384011",
+      "path": ".agents/skills/shadcn-ui/scripts/verify-setup.sh",
+      "resource_id": "res-0c06571b1f4d8193380a",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1231,
+      "kind": "skill",
+      "metadata": {
+        "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+        "name": "web-design-guidelines",
+        "title": "Web Interface Guidelines"
+      },
+      "mode": "100644",
+      "oid": "ceae92ab319216a68274168fba9b63b998b65997",
+      "path": ".agents/skills/web-design-guidelines/SKILL.md",
+      "resource_id": "res-6f8ac1fe91f882dca096",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1225,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "de4d8b571ab4788eefacc59cf5365b02b1729c63",
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 385,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "c4e7216430b4328fc4604f201405b72063bbe0ab",
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 439,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "40de36547104d1c8e9854af63313ecb948e05dda",
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1532,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Hashi connects a remote model to files and agents on your machine, so we treat security reports as the highest priority.",
+        "title": "Security policy"
+      },
+      "mode": "100644",
+      "oid": "d02770fe5cac8babf1e84dd675b9490fbcae6e05",
+      "path": ".github/SECURITY.md",
+      "resource_id": "res-ac3050733d58345444c2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3467,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "006dbb6e792f7c08f53a90fb7b55e6088d81853b",
+      "path": ".github/workflows/ci.yml",
+      "resource_id": "res-b803fcb7f17ed9235f1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11161,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "478d295d1f6692a0887505f5a9953167e8e65139",
+      "path": ".github/workflows/release.yml",
+      "resource_id": "res-87db21a973eed4fef5f3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 310,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "3c5f695e87f4e21555321ba137f81caacd16028d",
+      "path": ".gitignore",
+      "resource_id": "res-50c86b7ed8ac2cf95bd4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5100,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Instructions for AI/coding agents contributing to this repository. For installing or configuring Hashi on behalf of a user, follow [docs/AGENT_SETUP.md](docs/AGENT_SETUP.md). For human contributor detail, see [CONTRIBUTING.md](CONTRIBUTING.md).",
+        "title": "AGENTS.md"
+      },
+      "mode": "100644",
+      "oid": "5cdb3919844914631ab679c477c2b7fdff44ecc3",
+      "path": "AGENTS.md",
+      "resource_id": "res-a54ff182c7e8acf56acf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 28208,
+      "kind": "document",
+      "metadata": {
+        "title": "Changelog"
+      },
+      "mode": "100644",
+      "oid": "faf35850301d7ae317fd189f0d010fb4eb591c9a",
+      "path": "CHANGELOG.md",
+      "resource_id": "res-06572a96a58dc510037d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4708,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Human contributor guide for Hashi. Agents contributing to this repository follow [AGENTS.md](AGENTS.md) plus the relevant sections below. End-user installation is covered by [docs/SETUP.md](docs/SETUP.md), not here.",
+        "title": "Contributing"
+      },
+      "mode": "100644",
+      "oid": "1107cd378a9d5c97fdfcd2e92e7306f5d9fe6359",
+      "path": "CONTRIBUTING.md",
+      "resource_id": "res-eca12c0a30e25b4b4652",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1075,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "ce1f83301c4f5d89288c2be44324090d4c00d2c1",
+      "path": "LICENSE",
+      "resource_id": "res-50c86b7ed8ac2cf95bd4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7999,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Hashi lets ChatGPT read the real code on your machine, plan the work, hand bounded tasks to Claude Code, Codex, OpenCode v2, or Pi running locally, and then review what they changed. You keep the strongest model for thinking and reviewing, a cheaper local agent does the typing, and nothing runs that you have not\u2026",
+        "title": "Hashi \u6a4b"
+      },
+      "mode": "100644",
+      "oid": "4cd120392bbe52eb65d0fd931a40f8e46ffeab82",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11967,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use this runbook when a user asks an AI/coding agent to install or configure Hashi. [Setup](SETUP.md) is the canonical human guide; [Contributing](../CONTRIBUTING.md) covers repository development.",
+        "title": "Agent setup runbook"
+      },
+      "mode": "100644",
+      "oid": "5c58fc25b91af436448fea041a216a7db023fe2f",
+      "path": "docs/AGENT_SETUP.md",
+      "resource_id": "res-08ed73dd6a1db0a253f6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18612,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Source-accurate reference for Hashi: Bridge control plane plus local Manager, authoritative Nodes, Node-supervised agent plugins (Claude Code, Codex, OpenCode, Pi), exact workspace routes, Agent Protocol v2, optional secure MCP tunnel, native services on macOS and Linux, manual package updates, and bounded logs.",
+        "title": "Architecture"
+      },
+      "mode": "100644",
+      "oid": "49845f9498f35dbbf697ebd5f88598e408a550d2",
+      "path": "docs/ARCHITECTURE.md",
+      "resource_id": "res-ff21b6b9a3a33e9d9056",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9059,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Hashi implements the webhook contract documented in [OpenAI MCP Events](https://developers.openai.com/plugins/build/mcp-events). ChatGPT can monitor run completion and pending interactions in Work chats on ChatGPT web, Work chats with Cloud selected in the desktop app, and dots. Workspace plugin and event-task\u2026",
+        "title": "MCP run events for ChatGPT"
+      },
+      "mode": "100644",
+      "oid": "519d0a10ee4199c6651ff83b1c90fb9b8b75a47c",
+      "path": "docs/EVENTS.md",
+      "resource_id": "res-fd3a4b4ff41f41a8f780",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8280,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "All paths are relative to the selected workspace, for example `path=\"src/main.py\"`. Handoffs are kept in Bridge state, not in the workspace; read them with `list_handoffs`. Image uploads are kept in Node state, not in the workspace.",
+        "title": "General file tools and write policy"
+      },
+      "mode": "100644",
+      "oid": "ba4c5936bc58152aed32e6594e80717c726ea16b",
+      "path": "docs/FILE_ACCESS.md",
+      "resource_id": "res-48035b931d949a1f1aa2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5781,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "ChatGPT owns understanding, technical decisions, scoped instructions, acceptance criteria and code review. The local agent implements and runs checks. After publishing or dispatching a handoff, ChatGPT reports the handoff id and next step directly to the user; it does not need to watch implementation. For manual\u2026",
+        "title": "Handoff protocol"
+      },
+      "mode": "100644",
+      "oid": "78c1e7c503b890f1a5fcc236febb4113fefa8207",
+      "path": "docs/HANDOFF_PROTOCOL.md",
+      "resource_id": "res-94a83988f059300af779",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8082,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "No separate image reader or tunnel. `representation` defaults to `auto`: supported raster bytes yield an image; other files keep the existing UTF-8 text behavior. Use `text` to explicitly select text or `image` to require a supported raster. Omit `offset` and `limit` for images; non-default text pagination is\u2026",
+        "title": "Image support"
+      },
+      "mode": "100644",
+      "oid": "1d723a669bf9a00206a4fa47140c847cbd872d95",
+      "path": "docs/IMAGE_SUPPORT.md",
+      "resource_id": "res-59ec411268af0fdaa1c7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 45465,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "One endpoint: `/mcp`, served by the official MCP Python SDK in stateless JSON mode. It answers the 2025 protocol versions and 2026-07-28; the `MCP-Protocol-Version` header selects the era. Header: `X-Bridge-Token`. This header belongs in the local tunnel configuration/environment, not tool arguments. A request\u2026",
+        "title": "MCP tool reference"
+      },
+      "mode": "100644",
+      "oid": "843b190fe6091fc4500e8c51ee72ecb5b586be10",
+      "path": "docs/MCP_TOOLS.md",
+      "resource_id": "res-5d13ebe4a737c4999162",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 29218,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Public operator guide for Hashi: state, services, manual upgrades, release identity, logging, notifications, recovery, and troubleshooting. For installation see [Setup](SETUP.md); for architecture see [Architecture](ARCHITECTURE.md).",
+        "title": "Operations"
+      },
+      "mode": "100644",
+      "oid": "e35435d16c2d84d045a0fdf3ba1b71dde2a29087",
+      "path": "docs/OPERATIONS.md",
+      "resource_id": "res-3b441db82a6aa05a4005",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19579,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use this workflow for a private, local, or workspace plugin that combines one self-contained skill with an already registered MCP app. Normal builds resolve the app's technical ID from dedicated configuration, environment, or CLI, without a downloaded plugin ZIP. The builder does not call OpenAI APIs, upload\u2026",
+        "title": "Package a skill with an existing ChatGPT MCP app"
+      },
+      "mode": "100644",
+      "oid": "65e0f1788ff5fa2d8f420895d3f4d21a7ed26120",
+      "path": "docs/PLUGIN_SKILL_PACKAGING.md",
+      "resource_id": "res-5be709ec12fa74ec7d5b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3135,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Start here and follow only the guide that matches your role. Source, CLI parsers, package metadata, tests, and Compose files are the behavioral authority; prose never overrides them.",
+        "title": "Documentation index"
+      },
+      "mode": "100644",
+      "oid": "0c3c6726c6924017a8368c1a67db966d90523e4b",
+      "path": "docs/README.md",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2223,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "References establish external interfaces, not proof of a real deployment.",
+        "title": "Primary references"
+      },
+      "mode": "100644",
+      "oid": "51c3359e18eee2cd099990550bb955718853c249",
+      "path": "docs/REFERENCES.md",
+      "resource_id": "res-8d461432b25b3fd68dad",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7804,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Consolidated Pi, Codex, Claude Code, and OpenCode runtime notes for Hashi `1.1.0`. For the wire contract see [Runtime Protocol](RUNTIME_PROTOCOL.md); for service commands see [Setup](SETUP.md) and [Operations](OPERATIONS.md).",
+        "title": "Runtimes"
+      },
+      "mode": "100644",
+      "oid": "1fb49f96b222111cd4bff4a79c2ab37d07308d67",
+      "path": "docs/RUNTIMES.md",
+      "resource_id": "res-38724995128c296843f8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24675,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Hashi owns workspace authorization, handoffs, model policy, run records, and audit. An authoritative Node owns the workspace filesystem/Git/ handoff data plane and supervises its agent plugins. An agent plugin owns its native process or SDK, session files, model syntax, and security enforcement. Pi, Codex, Claude\u2026",
+        "title": "Runtime protocol"
+      },
+      "mode": "100644",
+      "oid": "68e4a9637f7c12528dbd29d1e5310b9c63cac019",
+      "path": "docs/RUNTIME_PROTOCOL.md",
+      "resource_id": "res-756c457c330ac2330823",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 30100,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Restrict a remote ChatGPT tool connection to explicitly enabled project mappings, with no arbitrary command execution and read-only access by default. Only local administrators may explicitly enable bounded source-text writes, name the checks ChatGPT may run, and, separately, opt in to Runtime Protocol agent\u2026",
+        "title": "Security model"
+      },
+      "mode": "100644",
+      "oid": "f1b2edc637f24716ad1cdd25d998130d91cb5e7f",
+      "path": "docs/SECURITY.md",
+      "resource_id": "res-2605206b7e64be69186f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15620,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Single canonical human installation and configuration guide for Hashi. Follow it top to bottom. For daily operation see [Operations](OPERATIONS.md); for Pi/Codex/Claude Code specifics see [Runtimes](RUNTIMES.md).",
+        "title": "Setup"
+      },
+      "mode": "100644",
+      "oid": "dc0c908ef2b20a93cf90d61130c862b4033f905e",
+      "path": "docs/SETUP.md",
+      "resource_id": "res-22495e73839073b1b84e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1239890,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "219a80077372486792173ed47447394d0de33fe1",
+      "path": "docs/assets/hashi-banner.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1309406,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "afaebda81c82b19995dba676012a33bc4d419c37",
+      "path": "docs/assets/hashi-manager.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 22,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a82b376d2d72e66e1eb1b713f181f287dcea47a1",
+      "path": "hashi/__init__.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5916,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bounded Runtime Protocol event hints; snapshots remain authoritative."
+      },
+      "mode": "100644",
+      "oid": "869041bb7192bc04509db1721d5ed1b994243344",
+      "path": "hashi/adapter_events.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4945,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Sanitized Bridge cache for Node-owned runtime adapter configurations."
+      },
+      "mode": "100644",
+      "oid": "756751c896379d5a0cf1d9aaca2380cb175e05a7",
+      "path": "hashi/adapter_registry.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4322,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Private single-admin credential storage, independent of MCP credentials."
+      },
+      "mode": "100644",
+      "oid": "92dd6310c4595df031ee629f1348a3013c414aa6",
+      "path": "hashi/admin_account.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 95881,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The MCP endpoint and the Manager API. MCP runs on the official SDK: stateless Streamable HTTP with JSON responses, for 2025 clients and the 2026-07-28 request model. MCP 2.0 event subscriptions use signed outbound HTTPS webhooks. The separate authenticated Manager API pushes invalidation hints over one WebSocket. No sa"
+      },
+      "mode": "100644",
+      "oid": "f7f236b1f7f2f963e4a868476f06306c0220eb38",
+      "path": "hashi/api.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12463,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bounded code-browsing tools. No shell, subprocess, native glob, or file writes. Globs filter a SafeRoot inventory, never resolve paths themselves. Regex matching has per-line and overall time budgets. Signed cursors bind a query to one workspace and one observed inventory; they cannot be reused to switch workspaces."
+      },
+      "mode": "100644",
+      "oid": "07f62303e0f5e4f50bb3ec2d38d785c475ef3087",
+      "path": "hashi/browse.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 28008,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Node-owned run checkpoints in a private shadow Git store. The Node reads workspace files through SafeRoot, with the same exclusions and per-file limit as ``read_file``, and streams them into one bare repository per workspace under its own state directory. Git writes only that shadow store. The workspace and its ``.git`"
+      },
+      "mode": "100644",
+      "oid": "f6cc95d5f807e25c361bd2fb008b7555030c0213",
+      "path": "hashi/checkpoint_store.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20151,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "924c98c8e34cafca01e8da0d4321f9b9a97e9706",
+      "path": "hashi/checks.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 81643,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Claude Code host adapter speaking Runtime Protocol v1 through the Claude Agent SDK. Run this as a separate host process. The Bridge service contacts only its token-authenticated HTTP surface; it never imports SDK types. Each run drives one Claude Code CLI child through ``ClaudeSDKClient``, including accepted live corre"
+      },
+      "mode": "100644",
+      "oid": "23b1b537b0123b5a96cc437293e68a46948f010d",
+      "path": "hashi/claude_host_adapter.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 29911,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "632427acaee4ed0a1b86c996c5d1339a9cc7cebe",
+      "path": "hashi/cli.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 103580,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Dedicated Codex app-server v2 host adapter speaking Runtime Protocol v1. Run this as a separate host process. The Bridge service contacts only its token-authenticated HTTP surface; it does not import Codex RPC types. A run under a Bridge security profile keeps its Codex thread on the read-only permission profile with o"
+      },
+      "mode": "100644",
+      "oid": "9542c6809c31fe6aa8b923a21c782222300a3112",
+      "path": "hashi/codex_host_adapter.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13987,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Private stdio JSON-RPC transport owned by the Codex host adapter process. The Bridge control plane never imports this module. One dedicated app-server process owns only Bridge-created threads; Desktop/TUI control sockets are not used. Server requests remain pending until the exact live callback is answered."
+      },
+      "mode": "100644",
+      "oid": "21d25c1d3b241a7f77994e7dd0c5570ef1c5e8fa",
+      "path": "hashi/codex_rpc.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 29220,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Canonical diagnostics keyed by exact workspace and AdapterInstance routes."
+      },
+      "mode": "100644",
+      "oid": "2beec095fcaf168a020b82d9e3f67d7b027961c9",
+      "path": "hashi/diagnostics.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6426,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Owner-only local access to the running Bridge's canonical diagnostics. The socket's private parent directory and 0600 mode authenticate the local service account. There is no TCP listener, credential, or mutation method. Unavailable, older, or stopped services fall back to standalone observations."
+      },
+      "mode": "100644",
+      "oid": "270ca6f26432146e34eb23377973d3626b57c2b2",
+      "path": "hashi/doctor_rpc.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 26647,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Atomic multi-file patches and the Node's edit journal. A patch is checked in full first: every path against the write policy, every existing file against its hash, every new text against the binary and secret checks. The before-content of each touched file is then journaled durably, each new file is staged next to its "
+      },
+      "mode": "100644",
+      "oid": "86d41e4b9447e252543dcafb4c03e567cdbd1113",
+      "path": "hashi/edit_journal.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2124,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Package-owned project-lead guidance; never loaded from a mapped workspace. Served through the MCP Skills extension (``skills/list``, ``skills/get`` and ``resources/read`` on ``skill://`` URIs), not as a tool."
+      },
+      "mode": "100644",
+      "oid": "102eeea339da81e71767f5380f923b4d37e7e7de",
+      "path": "hashi/embedded_skill.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 24442,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Durable run-event subscriptions and a separate signed-webhook outbox. The notification journal remains canonical. Events contain identifiers and state only, and delivery never starts a run or replays a prompt/approval."
+      },
+      "mode": "100644",
+      "oid": "e0a2b3c022d0970243071f97b504a9e99ba4f778",
+      "path": "hashi/event_broker.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2464,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Thin MCP 2.0 mapping for the OpenAI-documented webhook event contract."
+      },
+      "mode": "100644",
+      "oid": "a37befa1a9b9b92beb2b06f3cdbede4975ffaf06",
+      "path": "hashi/event_protocol.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 33659,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bounded, read-only Git evidence for one mapped workspace. This module deliberately exposes only porcelain status and three fixed diff modes. It never accepts a Git command, revision, or option from the caller. Repository metadata stays behind SafeRoot's ordinary ``.git`` exclusion."
+      },
+      "mode": "100644",
+      "oid": "84184fdc05dfe2522050086f279f433d2a0cd54e",
+      "path": "hashi/git_evidence.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3712,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Handoff documents and the prompts built from them. Handoffs live in Bridge state. The agent's prompt and the manual-dispatch prompt carry the full TASK, CONTEXT and ACCEPTANCE text, so nothing is written into the workspace and nothing appears in git status. The Node also keeps a read-only copy in its own state (``plan_"
+      },
+      "mode": "100644",
+      "oid": "6ac3608670f7c0f1ee998df59e70fbb258c2ecbb",
+      "path": "hashi/handoffs.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5772,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Fixed, isolated image decoder. Receives authorized bytes on stdin, never paths. Executed by the bridge with `python -I -B <this installed file> <dimension>`. It is resource-bounded, NOT an OS/network sandbox against decoder vulnerabilities. No user command, path, URL, plugin, or converter is accepted."
+      },
+      "mode": "100644",
+      "oid": "4e5df08251d7eab758df8c967321eb8298c0942e",
+      "path": "hashi/image_worker.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1610,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Reentrant locks created on demand per key and dropped when unused. The Bridge serializes work per run, per route and per workspace rather than globally, so one slow Node or adapter only delays work on the same key. The database lock (``Service.lock``) is always acquired after, never before, a keyed lock and is never he"
+      },
+      "mode": "100644",
+      "oid": "1f2f1113079025440f8a60d1a8791680a7da0f52",
+      "path": "hashi/keyed_locks.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19278,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bounded interactive-login-shell executable search path resolution. Obtains only the final ``PATH`` value from the current OS user's configured login shell (``pwd`` user database, ``$SHELL`` fallback, ``/bin/sh`` last resort) by spawning that shell once in interactive + login + command mode and printing ``$PATH`` betwee"
+      },
+      "mode": "100644",
+      "oid": "d3fa9002711bbc3b31983516220e8d5177245b25",
+      "path": "hashi/login_path.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4468,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bounded, process-local invalidation hints for the authenticated Manager. Durable REST projections remain authoritative. Every connection starts with a reset, so neither reconnects nor slow clients depend on replaying event bodies. This transport is independent of the MCP webhook journal and contains only run IDs: `run."
+      },
+      "mode": "100644",
+      "oid": "1fbfe250745337df843b21f13d10f9421f9a1121",
+      "path": "hashi/manager_events.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10147,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Native image results and a bounded, fixed decoder subprocess; no workspace I/O."
+      },
+      "mode": "100644",
+      "oid": "158b625b907cb000e70cd17910d2ab3afbef5c4b",
+      "path": "hashi/media.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6988,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Private Node request handling, shared by every Bridge-to-Node transport. The same ``handle`` serves requests that arrive over a paired Node's outbound connection and the Node embedded in the Bridge process. Authentication belongs to each transport; the handler only routes and bounds requests."
+      },
+      "mode": "100644",
+      "oid": "97a6d14f03bc0f9895b010c396c06957c696bf9b",
+      "path": "hashi/node_api.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12566,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Command line entry point for the private hashi-node service."
+      },
+      "mode": "100644",
+      "oid": "599bc46a6f24d82f7571917d3c271ee94e987651",
+      "path": "hashi/node_cli.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13312,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge-side authenticated client and Runtime Protocol proxy for a Node."
+      },
+      "mode": "100644",
+      "oid": "d04997bd5acbe9e2454eb2ab84f162628f9c9d19",
+      "path": "hashi/node_client.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17996,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge-side gateway for paired Nodes that dial in over TLS WebSockets. The gateway runs on its own event loop and thread. Bridge worker threads wait on that loop for Node replies, sometimes while holding the service lock, so the gateway loop must never block on that lock itself. A paired Node opens one outbound connect"
+      },
+      "mode": "100644",
+      "oid": "462753f4108616d55fe356a32b9b5f3c1eb96de8",
+      "path": "hashi/node_gateway.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12161,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Node side of pairing: one outbound connection to the Bridge's Node gateway. ``pair`` redeems a one-time pairing string: it pins the gateway certificate by fingerprint, proves possession of a fresh Ed25519 key, and records the Bridge in the Node config. ``run_link`` keeps the authenticated connection open, reconnecting "
+      },
+      "mode": "100644",
+      "oid": "acc48349f1c9f53e6eeb0dcfb9d9ae2609cb4175",
+      "path": "hashi/node_link.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10736,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge-side inventory of paired and embedded Nodes."
+      },
+      "mode": "100644",
+      "oid": "4956d10bbf4091521406253e64bfdcde474c2a4d",
+      "path": "hashi/node_registry.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 51315,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Private workspace data-plane service hosted by one authoritative Node. The Node owns filesystem policy, search cursors, Git evidence, and runtime adapter connection secrets. Bridge communicates with it through ``node_api``."
+      },
+      "mode": "100644",
+      "oid": "7b2febc3d71182e68fd0791cbf49932f19761a32",
+      "path": "hashi/node_service.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 36203,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge-owned, runtime-neutral notifications with a durable channel outbox. Events contain bounded display metadata only. Runtime orchestration writes the event and per-channel delivery intent to SQLite before any channel is called; channel adapters own formatting, network behavior, and retry policy."
+      },
+      "mode": "100644",
+      "oid": "43803942c157d19fc2d9379f31fa86c178b16649",
+      "path": "hashi/notifications.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 54406,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "OpenCode v2 host adapter, with shared native storage and exact message ownership. The stdio server does not automatically resume suspended sessions. Admission is journalled before native submission; ambiguous writes are only observed, never repeated. The bundled plugin is an application permission boundary, not an OS s"
+      },
+      "mode": "100644",
+      "oid": "5eba259b12ae1bb06e1c686f6032535ece30cc77",
+      "path": "hashi/opencode_host_adapter.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2568,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0463c89a221311ae73fd4975c7a3423c3adeec39",
+      "path": "hashi/opencode_permission_plugin/index.mjs",
+      "resource_id": "res-7cd7cd594d6643d164b9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 102,
+      "kind": "package",
+      "metadata": {
+        "name": "hashi-opencode-permissions",
+        "version": "1.0.0"
+      },
+      "mode": "100644",
+      "oid": "d3bdedc3e665944e72739830ff6c6afafc24450d",
+      "path": "hashi/opencode_permission_plugin/package.json",
+      "resource_id": "res-7cd7cd594d6643d164b9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8165,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Owned OpenCode v2 stdio server. Credentials never cross the WBRP boundary."
+      },
+      "mode": "100644",
+      "oid": "39d8e56f27374d1bfcafade75ec08ee6c7de5be3",
+      "path": "hashi/opencode_transport.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7775,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Operational logging contract (Python side). One-line JSON records on stderr in the foreground; a managed service (``HASHI_SERVICE=1``) writes them to its own size-capped file under ``<state>/logs`` instead. No logging dependency beyond the standard library. Shared level semantics (Python Bridge and native adapters): - "
+      },
+      "mode": "100644",
+      "oid": "52ec853baee48a309d8586c07251e07c098c72bc",
+      "path": "hashi/oplog.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18791,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "One OS service definition for the Bridge and the Node (launchd or systemd). User scope is the default: a LaunchAgent in the login session on macOS, a systemd user unit on Linux. ``--root`` is the explicit opt-in for a system-wide LaunchDaemon or system unit that starts at boot; it must be run as root (for example under"
+      },
+      "mode": "100644",
+      "oid": "9c5a5494c0e2cd666277fc51ada4ceacdf0534e9",
+      "path": "hashi/os_service.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8820,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Node pairing material: the Bridge gateway certificate, Node keys, signatures. A paired Node dials the Bridge's Node gateway over TLS and pins the gateway's self-signed certificate by SHA-256 fingerprint; there is no CA and no hostname check. The Node proves its identity by signing a fresh gateway challenge with its Ed2"
+      },
+      "mode": "100644",
+      "oid": "be5f1273fddfafb35b58c5c145a8ca3108fd021d",
+      "path": "hashi/pairing.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7023,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Handoff files in Node state: read-only plan copies and uploaded images. The Bridge keeps each handoff's text. The Node writes a copy under ``<state>/handoffs/<workspace>/<job>/`` so an agent that lost its context can re-read its plan, and a run gets read access to its own handoff's folder and nothing else in Node state"
+      },
+      "mode": "100644",
+      "oid": "7e07cd5b9cf2e76213fe82de4c68804f95bd102a",
+      "path": "hashi/plan_files.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 24299,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Conformance kit for Agent Protocol v2 plugins. ``hashi plugin test <manifest>`` starts a plugin the way a Node does, in a throwaway projects root, and drives it through the Bridge's own strict client. Protocol checks never reach a model. Live checks (``--live``) send a few short prompts to the real agent to prove idle-"
+      },
+      "mode": "100644",
+      "oid": "aef1e5a931c71fc23d3f959f01a2ad7c56295a4f",
+      "path": "hashi/plugin_conformance.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13444,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Plugin side of Agent Protocol v2 for the built-in Python agents. ``python -m hashi.plugin_host claude|codex|opencode`` serves one agent over stdin/stdout for a supervising Node. Requests run on a small worker pool, so a long native call never blocks the pipe; responses and pushed events are written whole, one line each"
+      },
+      "mode": "100644",
+      "oid": "867e3612465d004b2472e4b3e204699d984e141d",
+      "path": "hashi/plugin_host.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8570,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Agent Protocol v2: JSON-RPC between a Node and an agent plugin over stdio. The Node starts each plugin as a child process and owns its stdin and stdout. Every message is one UTF-8 JSON object on one line. The Node sends ``initialize`` first, then named requests; the plugin answers each request by id and pushes ``event`"
+      },
+      "mode": "100644",
+      "oid": "1fae1caa26914810adc8ba142ad891f8ea83579c",
+      "path": "hashi/plugin_protocol.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14297,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Node side of Agent Protocol v2: start, supervise and talk to agent plugins. Each plugin adapter on a Node is one child process started from its manifest's command, in its own process group, with a private state folder. The Node writes requests to the child's stdin and reads responses and pushed events from its stdout; "
+      },
+      "mode": "100644",
+      "oid": "1bcd0fbf2293590ec197315c980bb5ce661e4bce",
+      "path": "hashi/plugin_supervisor.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 885,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "832f3c79addb30fe6bba536635d5e007ced11153",
+      "path": "hashi/plugins/claude.toml",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 598,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "91ba5697bdf3a973f240e4bf83123570eaf80d97",
+      "path": "hashi/plugins/codex.toml",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 505,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "0da2b7d1c5d523262c41239e563efec309904a17",
+      "path": "hashi/plugins/opencode.toml",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 671,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "3cdad46aa105ee288403e99ce90b82ae112cc244",
+      "path": "hashi/plugins/pi.toml",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9302,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge-owned security profiles and the route checks that use them. The built-in profiles are fixed; custom profiles live in the Bridge state. A route names one profile (or ``native`` for an agent that governs itself), and every run carries that profile's rules at the moment it starts. An edit therefore reaches new runs"
+      },
+      "mode": "100644",
+      "oid": "6bc472caa866cb9757e3b1e00acac109e114ee8b",
+      "path": "hashi/profile_registry.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18913,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge side of run checkpoints: lifecycle, durable post capture, retention. The Bridge keeps only checkpoint IDs, statuses, bounded change summaries and error codes; file content stays in the owning Node's shadow store. A capture failure never blocks, retries or alters a run. It only makes that run's checkpoint unavail"
+      },
+      "mode": "100644",
+      "oid": "98b2dc660816f2597d33b29db7891329e472a228",
+      "path": "hashi/run_checkpoints.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13464,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "After-run checks: the Bridge side of the Node's checks.toml. A workspace may name checks to run after every run that succeeds or fails. The run's finished notice waits for them, so ChatGPT's run.finished event and the Discord notice carry the pass/fail count. The post-run snapshot is taken first, so the checks' own out"
+      },
+      "mode": "100644",
+      "oid": "b809dacfdb0749d9212dea350d68c1e40aaf9146",
+      "path": "hashi/run_checks.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 108566,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Runtime Protocol v1 run coordination and durable Bridge-side snapshots. Only this module knows the protocol client. It contains no Pi or Codex names. Handoff and workspace authorization remain in Service. Snapshots, rather than events, decide state after disconnection or adapter restart."
+      },
+      "mode": "100644",
+      "oid": "ce695407e99bbce0c54bebce7e92b01122c60264",
+      "path": "hashi/run_coordinator.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1154,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Small path-only run image references. The authoritative Node decodes bytes."
+      },
+      "mode": "100644",
+      "oid": "61cb15b468366f6ee193dd980f994d6101b78a6d",
+      "path": "hashi/run_images.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1322,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Which folders a plugin may start an agent in."
+      },
+      "mode": "100644",
+      "oid": "810399bba8b6e3d2d48cc050bdccf2e34f36c14d",
+      "path": "hashi/run_roots.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12418,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "20f12847d761c5006235a4c480cca04b1bf4df26",
+      "path": "hashi/run_worktrees.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1142,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Shared errors and identity validation for Runtime Protocol adapters."
+      },
+      "mode": "100644",
+      "oid": "2a1f1b5dc32803453594dac8519744c72d2aaf5b",
+      "path": "hashi/runtime.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15596,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "POSIX descriptor-relative filesystem policy; never follow workspace symlinks. This is an application access boundary, not a sandbox for hostile same-user processes. A separate OS identity/container is required for that threat model."
+      },
+      "mode": "100644",
+      "oid": "2b55fffe16acd7c3899fa4430e4d07911c61feec",
+      "path": "hashi/security.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20846,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "One security profile format for every agent plugin. Profiles are Bridge-owned and assigned per workspace route. Every run carries the rules it started with; the plugin compiles them to its own mechanism and enforces them on every tool call. A plugin's manifest lists the keys it can enforce, and a route whose profile re"
+      },
+      "mode": "100644",
+      "oid": "2620726edb1f6d5b606957e57bf7d26d8379da6a",
+      "path": "hashi/security_profiles.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 86041,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3df6f2213a2b094ef12cb8fb4ee0da7c30a4ff89",
+      "path": "hashi/service.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16362,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use only in ChatGPT web sessions connected to the Hashi app to plan coding tasks in mapped workspaces, delegate to a less-capable coding model, and audit the results. Do not use in local Codex, Codex CLI, IDE agents, or direct local repository work, including after context loss; use native local tools there.",
+        "name": "project-lead",
+        "title": "Project lead",
+        "version": "4.1.0"
+      },
+      "mode": "100644",
+      "oid": "8be57d0de552882a2e9427837e45450756ee106d",
+      "path": "hashi/skills/project-lead/SKILL.md",
+      "resource_id": "res-aa1eebf813229f94ffcb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 105560,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2695f189ac55454dd4e007062f895fc1d0ee103e",
+      "path": "hashi/static/dist/assets/index-BEq3I3NY.css",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 444067,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "df27803e5c356a26ace226fe25006970a38286f7",
+      "path": "hashi/static/dist/assets/index-DjQBcIEv.js",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12108,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8ee2d708552044aa780be4ebb12ecee30f98b709",
+      "path": "hashi/static/dist/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9004,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "6084d39345d0e1afab32ce2d6214bd9ae1c56db5",
+      "path": "hashi/static/dist/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15196,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "01769d9e63d89d35d21547fdcfe84382a68cfe7c",
+      "path": "hashi/static/dist/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 40404,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cd5102a44c763f1cfe9f2b199fd5d7257491c0dd",
+      "path": "hashi/static/dist/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7504,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b6a3fa10343ee406e1cf44474d4c7ce018e9f80b",
+      "path": "hashi/static/dist/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 369,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "80ccac56d3633fb45b552c02f7f38899e5a999e2",
+      "path": "hashi/static/dist/favicon.svg",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 545,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "2cb8332cd972fdb2ec6612b7a7a98a2d747f8e84",
+      "path": "hashi/static/dist/index.html",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25792,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bounded client and validation for the agent resource protocol. This module knows only Bridge resource names. Native Pi/Codex wire formats stay inside their adapters. No adapter endpoint accepts an arbitrary command."
+      },
+      "mode": "100644",
+      "oid": "dfaa1bd382917e2f70e2499db01c727b30bc008b",
+      "path": "hashi/wbrp.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8153,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Standard Webhooks signing and HTTPS callbacks pinned to public DNS answers. No proxy, redirects, raw response logging, or second hostname resolution is used. Callback URLs and signing keys never appear in exceptions or diagnostics."
+      },
+      "mode": "100644",
+      "oid": "c5868f0c19f39661ad02198a057a4bdcae0e09f6",
+      "path": "hashi/webhook_transport.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17947,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b949d4456c5da0323f283451f678c88f69d96dee",
+      "path": "hashi/worktrees.py",
+      "resource_id": "res-d37d9889959b25262529",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 911,
+      "kind": "package",
+      "metadata": {
+        "description": "Plan in ChatGPT, build with local agents, and review real workspace evidence.",
+        "homepage": "https://github.com/sheldonxxxx/Hashi",
+        "license": "MIT",
+        "name": "hashi",
+        "version": "0.0.0"
+      },
+      "mode": "100644",
+      "oid": "bffa5f92b817318145b1696c9bbab58bd0311aca",
+      "path": "packaging/chatgpt/plugin.json",
+      "resource_id": "res-82f514593e5fe14c53bb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1187,
+      "kind": "template",
+      "mode": "100644",
+      "oid": "c86175bd3a0d1181a2df100708d954f3f0804503",
+      "path": "packaging/chatgpt/skill-plugin.env.example",
+      "resource_id": "res-82f514593e5fe14c53bb",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2086,
+      "kind": "package",
+      "metadata": {
+        "description": "Plan in ChatGPT, build with your local agents: a safe MCP bridge to your workspace and Claude Code, Codex, OpenCode v2, or Pi",
+        "license": "MIT",
+        "name": "hashi-app",
+        "version": "1.1.1"
+      },
+      "mode": "100644",
+      "oid": "9eb53475128a5464ee72005f44199dfc0c1f4d5a",
+      "path": "pyproject.toml",
+      "resource_id": "res-50c86b7ed8ac2cf95bd4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4421,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The Pi agent plugin for [Hashi](https://github.com/sheldonxxxx/Hashi): plan in ChatGPT, build with your local agents. Install it on any host where you want ChatGPT to start bounded Pi runs through Hashi.",
+        "references": [
+          "https://github.com/sheldonxxxx/Hashi"
+        ],
+        "title": "Pi plugin"
+      },
+      "mode": "100644",
+      "oid": "ce70a1adee8f1175195f0a92767ecdc4116d2c5f",
+      "path": "runtime/pi-host-adapter/README.md",
+      "resource_id": "res-e793030a110ee2aea179",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 67298,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "df61321961959c0041ef4ee4d1018e1b437bb85b",
+      "path": "runtime/pi-host-adapter/adapter.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9575,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d798c9a620352c74bcb04e8b94cfe3561841a3ce",
+      "path": "runtime/pi-host-adapter/config.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12930,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a8d1822a83205caaa537c9ec80775a72c54675e1",
+      "path": "runtime/pi-host-adapter/execution-store.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 37692,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "79e977108272a8798c04ce29269bbc6326f41582",
+      "path": "runtime/pi-host-adapter/executions.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 33457,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "45bedd68ef963c07c10d5966cd9bc835d91a905f",
+      "path": "runtime/pi-host-adapter/extensions.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1704,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5368a288ac282814ec85b8f631953623e3b7c201",
+      "path": "runtime/pi-host-adapter/fingerprint.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6644,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8e29532cc886a6af69ca3348bf307a0cbbc2c4f6",
+      "path": "runtime/pi-host-adapter/logging.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12361,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6edcecb459ac488a0c8cb68cdbb292cac084ad1b",
+      "path": "runtime/pi-host-adapter/login-path.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5328,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ad02aaafbc7eddfc2cd0fdb404c4c04ada59bd48",
+      "path": "runtime/pi-host-adapter/main.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 58295,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "38d273050cd336867fa13d7c9aea3b3e39d36453",
+      "path": "runtime/pi-host-adapter/package-lock.json",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1329,
+      "kind": "package",
+      "metadata": {
+        "description": "Pi runtime adapter for Hashi: let ChatGPT plan and review while Pi builds on your machine.",
+        "homepage": "https://github.com/sheldonxxxx/Hashi/blob/main/docs/RUNTIMES.md",
+        "license": "MIT",
+        "name": "hashi-pi-host-adapter",
+        "version": "1.1.1"
+      },
+      "mode": "100644",
+      "oid": "d3983bcfc9420055939a3c059371d84cd1c5ffc4",
+      "path": "runtime/pi-host-adapter/package.json",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3868,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "06d56596873ac6532206a34c41e103c37042b3e3",
+      "path": "runtime/pi-host-adapter/paths.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 467,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "1c1fefc236ac23757d3d06d8df0944f9eefbe839",
+      "path": "runtime/pi-host-adapter/pi-adapter.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 27444,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4bad79be8f8f42ced97ea8990f71487d412161c6",
+      "path": "runtime/pi-host-adapter/policy.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8477,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "654af1160d0e46bebb67c735af87ecb65f465780",
+      "path": "runtime/pi-host-adapter/sdk-events.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15732,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a0358de9627041a5d540a1c3acb153459f3fa16c",
+      "path": "runtime/pi-host-adapter/sdk-transport.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5582,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b33e74b3d06c3399fc97851d71024630f5d1a5b5",
+      "path": "runtime/pi-host-adapter/stdio.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15562,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ceacb7d5a0c9a029dbc23098fbee46e4735c7e18",
+      "path": "runtime/pi-host-adapter/test/adapter.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6201,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b558584a4336a08d9d3423b191b1803b8cb5ad3e",
+      "path": "runtime/pi-host-adapter/test/config.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12526,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "391b472da92e5cf02b2a204e74c2467dcc2a7364",
+      "path": "runtime/pi-host-adapter/test/corrections.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3922,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0013f111317947466d189d3d9269d59965475eff",
+      "path": "runtime/pi-host-adapter/test/durable-crash-child.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11703,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e63b8896f2652cf4f0c0547606575f75313002b5",
+      "path": "runtime/pi-host-adapter/test/durable-crash.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2121,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d6d7984ae07e8b66244ee732b98356eb38650f2f",
+      "path": "runtime/pi-host-adapter/test/durable-fixture.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16825,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0b02cc1e7da9d08990e9b2e404472de159a4bec3",
+      "path": "runtime/pi-host-adapter/test/execution-store.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 23743,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c75ea9d19507cdf5c497514d90ccfd0079a10aff",
+      "path": "runtime/pi-host-adapter/test/executions.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 53371,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "34ab47179daa4d82160b1487be08da8ab7d6e6d9",
+      "path": "runtime/pi-host-adapter/test/extensions.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6278,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "913afd397592d350c914b7c04b3460dbff7753a8",
+      "path": "runtime/pi-host-adapter/test/fake-sdk.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13140,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "68b69167de36bfe39d4bf0da1282ecef9c8b68ce",
+      "path": "runtime/pi-host-adapter/test/input-controls.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3382,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7bda5680cb89f048c9fa3dbe37a38b1559f3d230",
+      "path": "runtime/pi-host-adapter/test/lifecycle.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7492,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "416e6a3d0c14c03f3d46d2e7016a70004a9e58b4",
+      "path": "runtime/pi-host-adapter/test/logging.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9519,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e611a4ce951316f8ebae37163b7aad030d3d8675",
+      "path": "runtime/pi-host-adapter/test/login-path.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3838,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "006ea3d57e2b1921da13f7db1ea50c4a4b9250b7",
+      "path": "runtime/pi-host-adapter/test/paths.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7462,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "680b39d92877531120bccdcc7ea7639fb2b98f6e",
+      "path": "runtime/pi-host-adapter/test/permissions-sdk.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16186,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "115badf8f43bdc3c366e8ab2d3dab7d519fa801d",
+      "path": "runtime/pi-host-adapter/test/permissions.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6953,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "853ce4df6090ebc79702d7409c7d522669c42947",
+      "path": "runtime/pi-host-adapter/test/policy.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17344,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "54c682b241b2799f9045040473a07357e96a88df",
+      "path": "runtime/pi-host-adapter/test/retry.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8895,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c1938a53419aa1f8452e2931ee561221e8e52c49",
+      "path": "runtime/pi-host-adapter/test/sdk-events.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3574,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "eb240b7bd134e2ffbbafc7aa6765cbc6dc171ab9",
+      "path": "runtime/pi-host-adapter/test/sdk-loadout.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8779,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "83aecb9fb375f6bd9889cbf52556fbc191aa559f",
+      "path": "runtime/pi-host-adapter/test/sdk-regression.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3829,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fa625d6e9f65c22b7640867e801655496389bb51",
+      "path": "runtime/pi-host-adapter/test/sdk-smoke.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 373,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9f384d5dabfe06a5260de2c012f990ec4024958e",
+      "path": "runtime/pi-host-adapter/test/security-block.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3674,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b6edb518d95a609f9ef78167f03927db3f394ec9",
+      "path": "runtime/pi-host-adapter/test/stdio.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16659,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "89d3f370ca83a1e5655cb6ff94df9847bc4d98a6",
+      "path": "runtime/pi-host-adapter/test/usage.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16643,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ed88f26e3208b44fd6e994270f22b02e693a6320",
+      "path": "runtime/pi-host-adapter/test/wbrp.test.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8174,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3034dff2c771b3ef701cc3c634ec8ebc8eda25a2",
+      "path": "runtime/pi-host-adapter/trusted-permission-extension.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 29006,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e1e2f8b39a6d9ab0dfbcfca7d39c51493bf0f8f6",
+      "path": "runtime/pi-host-adapter/wbrp.mjs",
+      "resource_id": "res-7f0125b514268295ea8e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 28217,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Build an app-bound, single-skill plugin with private local identity/version state. Initialize once with the exact existing package name and version. Settings can come from .env.skill-plugin, process environment, or CLI overrides. Byte-identical skills produce no replacement ZIP. Only --init selects initialization. No O"
+      },
+      "mode": "100644",
+      "oid": "263a654052e6dc15558815620d08f45b2c5d7529",
+      "path": "scripts/build_skill_plugin.py",
+      "resource_id": "res-0c7b688cf3b5d080166f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2828,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read-only local MCP image transport check. Does NOT test model-visible pixels."
+      },
+      "mode": "100644",
+      "oid": "d0c0e30a694b102ee9447446b26ac9b3a0062051",
+      "path": "scripts/check_image_mcp.py",
+      "resource_id": "res-00a47386799113a3027c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1714,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Create a fresh local visual marker. Do not paste the answer printed here into ChatGPT."
+      },
+      "mode": "100644",
+      "oid": "9a6b78024ea6b07955046ba723ac0128be94e292",
+      "path": "scripts/create_image_probe.py",
+      "resource_id": "res-538740cb4c640c8afbc8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6212,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Regenerate tests/fixtures/profile_vectors.json from the Python rules. Usage: uv run python scripts/gen_profile_vectors.py tests/fixtures/profile_vectors.json Review the diff by hand: the vectors are the contract the Pi evaluator is checked against, so a changed expectation is a behavior change on both sides."
+      },
+      "mode": "100644",
+      "oid": "3692bb481da61d8ed38544482b4e8489346ac8b6",
+      "path": "scripts/gen_profile_vectors.py",
+      "resource_id": "res-f20043e3d3d527c64d33",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2113,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Explicit local-only launcher for the official OpenAI tunnel client. Never imported by the MCP server. Secrets stay out of command arguments/history."
+      },
+      "mode": "100644",
+      "oid": "eaddeb84ad92eb6326d8dfd74f4e178c58563807",
+      "path": "scripts/run_tunnel.py",
+      "resource_id": "res-1380d4f78c4ac8eef006",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7518,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read-only real-HTTP smoke checks for both supported MCP protocol eras."
+      },
+      "mode": "100644",
+      "oid": "93272464c441fb34b0df6e8ea12aeb733085876d",
+      "path": "scripts/smoke_mcp.py",
+      "resource_id": "res-bd8b0f3b1343c008ba1b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21440,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Creates two temporary synthetic projects, starts a local server and cleans up. Optional UI component checks use real assets and a clearly labeled fetch relay. No tunnel, model or coding agent is invoked."
+      },
+      "mode": "100644",
+      "oid": "db4f20efc7cc0c4727fa83d7c21d60ecb20c6335",
+      "path": "scripts/validate_synthetic.py",
+      "resource_id": "res-b56a89316d45bf90ffb3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 621,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "6f9894b96f28c642ded6ddeb3a0fb37d291d9df3",
+      "path": "skills-lock.json",
+      "resource_id": "res-24f818c99965183008b7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 873,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Authenticate tests through the actual account and first-login endpoints."
+      },
+      "mode": "100644",
+      "oid": "f627a76839957962b506f955472f772c8b58603a",
+      "path": "tests/admin_helpers.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5465,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "40ab646053887260b156025de0d0506319d1edf6",
+      "path": "tests/conftest.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1081,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Deterministic callback receiver; no network or ambient credentials."
+      },
+      "mode": "100644",
+      "oid": "e558a3cd689ab24f3b0504f9764b1870d3a6be48",
+      "path": "tests/event_fakes.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 39099,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "606782b47f81224a7c32ef8b48db88eb0afec8cd",
+      "path": "tests/fixtures/profile_vectors.json",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1702,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Drive the SDK-based MCP app in-process."
+      },
+      "mode": "100644",
+      "oid": "a0f22a2ffd8128db8760c8e475d8a7878f41af58",
+      "path": "tests/mcp_helpers.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 676,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Notification-channel fakes for outbox tests."
+      },
+      "mode": "100644",
+      "oid": "e33719d2f02f9c473ddeefdc6235372938558024",
+      "path": "tests/notification_fakes.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11786,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "A scripted agent plugin that follows the whole contract, for the conformance kit. A prompt containing ``echo wb-conformance`` asks for approval of that command; any other prompt replies at once. State survives restarts in one JSON file. The ``flaw`` setting breaks exactly one rule so tests can see the kit catch it."
+      },
+      "mode": "100644",
+      "oid": "ce2601c892f90f614f538a4c82218e832415584e",
+      "path": "tests/plugins/conformance_agent.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3985,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "A minimal agent plugin for protocol tests: one conversation, scripted runs."
+      },
+      "mode": "100644",
+      "oid": "afe22a7111258ca26beba78371f725af810247cf",
+      "path": "tests/plugins/fake_agent.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 754,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The real Codex adapter as a plugin, backed by the test suite's fake app-server."
+      },
+      "mode": "100644",
+      "oid": "93bcd1a3b5f92b0d8475d7d1910bdffc2132237e",
+      "path": "tests/plugins/fake_codex.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5742,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ebe35bc0b3d34851e30f5bc25e569065bc07abcd",
+      "path": "tests/test_admin_account.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18824,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "461b9539909d9afa560b5fbee12a0e3dbbe55d02",
+      "path": "tests/test_api.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15169,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "apply_patch, the Node edit journal, undo_edit, the diff-based secret check and deny overrides."
+      },
+      "mode": "100644",
+      "oid": "d457afd5da65964703a2baee187f2a57c0f646de",
+      "path": "tests/test_apply_patch.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12051,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The approval relay: one answer per interaction, recorded with who decided."
+      },
+      "mode": "100644",
+      "oid": "8d838ced19482f4661ea47c34e06c00a84ef7192",
+      "path": "tests/test_approval_relay.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9162,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a99d95d20921fb6e7ccf2074435e13aa8b468d8f",
+      "path": "tests/test_browse.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11943,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Node shadow checkpoint store: capture, comparison, retention and isolation."
+      },
+      "mode": "100644",
+      "oid": "389defe1b973ba79f2e87b73ddc5570dd01a5d8d",
+      "path": "tests/test_checkpoint_store.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13852,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "checks.toml on the Node, run_checks, and after-run checks on finished notices."
+      },
+      "mode": "100644",
+      "oid": "41e06c9784fb61fd6d104000131977d2ddfffa54",
+      "path": "tests/test_checks.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7014,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The Bridge coordinator drives the Claude adapter through Runtime Protocol v1."
+      },
+      "mode": "100644",
+      "oid": "96f4bdce5c446d2ada7d14074e82c15cd05c4f9c",
+      "path": "tests/test_claude_bridge_integration.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 54501,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Claude adapter contract checks with a scripted SDK, no model calls."
+      },
+      "mode": "100644",
+      "oid": "b208c65c15207f6d762f19f38c8a09115c418e16",
+      "path": "tests/test_claude_host_adapter.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 46758,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Codex adapter contract checks with a scripted app-server, no model calls."
+      },
+      "mode": "100644",
+      "oid": "a097ae3d95a51c6fdded03e4b6f29feaa65b5eeb",
+      "path": "tests/test_codex_host_adapter.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8593,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Codex stdio transport bounds and sanitizes native diagnostics."
+      },
+      "mode": "100644",
+      "oid": "9da0c9eda0d1a1418b74db8659d05a2c12441295",
+      "path": "tests/test_codex_rpc.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6666,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "One slow Node call or native start only delays work on its own key."
+      },
+      "mode": "100644",
+      "oid": "21728ab99f593b695d5573c979dbe528192cbf08",
+      "path": "tests/test_concurrency.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14376,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Diagnostics and schema checks for exact workspace/adapter routes."
+      },
+      "mode": "100644",
+      "oid": "1415497279349b8ea193b1ade987bb04b9698ef4",
+      "path": "tests/test_diagnostics.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9276,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "CLI diagnostics observe the owning service, never a second adapter owner."
+      },
+      "mode": "100644",
+      "oid": "9f69e2caecfd7580c285cac6b82b87b0e5a0b7f0",
+      "path": "tests/test_doctor_rpc.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9033,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Skill delivery and trust boundary, not a behavioral evaluation of an LLM."
+      },
+      "mode": "100644",
+      "oid": "e7b218386bb9b39bba28ad2a472f61e26a09b783",
+      "path": "tests/test_embedded_skill.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12756,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Durable webhook lifecycle, delivery isolation and safe canonical events."
+      },
+      "mode": "100644",
+      "oid": "7260e5b096a8e93ca7d7cc35ed2cc2777fb3f692",
+      "path": "tests/test_event_broker.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2217,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "RunCoordinator completion and interaction snapshots reach signed webhooks."
+      },
+      "mode": "100644",
+      "oid": "d254bec37266029fb85f8be35317202322cc8b50",
+      "path": "tests/test_event_integration.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7093,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "MCP 2.0 discovery and the documented ChatGPT webhook subscription shape."
+      },
+      "mode": "100644",
+      "oid": "88f8e02c9a7055e59efc0f1d899643e274eae4d1",
+      "path": "tests/test_event_protocol.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19261,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read-only Git evidence policy, dispatch, and bounded subprocess regression tests."
+      },
+      "mode": "100644",
+      "oid": "081c445cc2985c6e07c3eb180b5685116f4b21d3",
+      "path": "tests/test_git_evidence.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13299,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Image uploads kept in Node state and image references in handoffs. Uploads go through the real MCP and Node APIs into isolated temporary Node state; nothing is written into the workspace."
+      },
+      "mode": "100644",
+      "oid": "4358ebf4cd6bc81508ec87c964cfe607a5ec9e9a",
+      "path": "tests/test_handoff_images.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 24587,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Image parsing/delivery and access tests; not ChatGPT/tunnel vision validation."
+      },
+      "mode": "100644",
+      "oid": "52648979708a28f4b6cb2d5e79b8b0c34e42ddb7",
+      "path": "tests/test_images.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25494,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Adapter hints accelerate authoritative snapshots without becoming state."
+      },
+      "mode": "100644",
+      "oid": "d81bdd68d16943134ed788a914cd658f9d77b4e8",
+      "path": "tests/test_live_run_events.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2836,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Production logging contract v2: severity mapping and redaction. Covers structured boundary rejection, sanitized request errors, and orphaned vs unexpected dispatch failure severity. No secrets or paths are asserted as logged."
+      },
+      "mode": "100644",
+      "oid": "602e8048079c64a88e346f6f1b7859743d100dd1",
+      "path": "tests/test_logging_contract_v2.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12280,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Focused login-shell PATH resolution and Codex child-env injection."
+      },
+      "mode": "100644",
+      "oid": "d01c85c569d8352a8361289e0db380981d1ef6b0",
+      "path": "tests/test_login_path.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10509,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Manager WebSocket boundaries, revocation, recovery and bounded delivery."
+      },
+      "mode": "100644",
+      "oid": "70dd70801141188b9501e3cfb86942dae14bafd9",
+      "path": "tests/test_manager_stream.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4463,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dda79cd75916c2d305162ff1f5af3299e623463c",
+      "path": "tests/test_modern_mcp.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9388,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ce59c6697da5d440cd02f2a5d651bb81beaf7521",
+      "path": "tests/test_multi_workspace.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6968,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e423759b19e9a26f24fab941721eb95059412253",
+      "path": "tests/test_node_authority.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4372,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Native event reads preserve Node admission and asynchronous responsiveness."
+      },
+      "mode": "100644",
+      "oid": "7fd96c671e0bedf8734e5efcaf6f58b91f24a426",
+      "path": "tests/test_node_event_stream.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20340,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Paired Nodes dial the Bridge gateway; the embedded local Node runs in-process."
+      },
+      "mode": "100644",
+      "oid": "224263c4927065e9fb22963e9b752f662dbecc0a",
+      "path": "tests/test_node_pairing.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14316,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Runtime-neutral notification outbox and safe Discord channel behavior."
+      },
+      "mode": "100644",
+      "oid": "76ce9ad8bba7f870dc8bd88f70195ada3e9c5987",
+      "path": "tests/test_notifications.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19642,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "OpenCode native ownership, closed permissions and private WBRP contract."
+      },
+      "mode": "100644",
+      "oid": "3124c6c3891269ff31a23c503ead6bec72d2c192",
+      "path": "tests/test_opencode_host_adapter.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7589,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Opt-in installed OpenCode v2 acceptance using only a local fake provider."
+      },
+      "mode": "100644",
+      "oid": "5b649a1cb62f302cc1e2a7f4b52c9083f0049f2e",
+      "path": "tests/test_opencode_native.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5241,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Operational container logging contract and redaction."
+      },
+      "mode": "100644",
+      "oid": "8dc59e29ba3a458b52b7e9481b8e067f821c070e",
+      "path": "tests/test_oplog.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12866,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "One service module runs the Bridge and the Node under launchd or systemd."
+      },
+      "mode": "100644",
+      "oid": "ec84649ef7978d664867fc83c8f3f9e72384d372",
+      "path": "tests/test_os_service.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18663,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "apply_patch safety at the file level: paths, policy, staging and races."
+      },
+      "mode": "100644",
+      "oid": "64602908fffa075697b513e13d0d2bb25b51872b",
+      "path": "tests/test_patch_safety.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6468,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read-only plan files in Node state that a run can re-read after losing context."
+      },
+      "mode": "100644",
+      "oid": "499dadd939e4965db22b8548b007802d40b17f9a",
+      "path": "tests/test_plan_files.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2764,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The plugin conformance kit against a scripted agent, clean and with one flaw each."
+      },
+      "mode": "100644",
+      "oid": "53a6bac9565252170b7f07afbafca57c9c4faba5",
+      "path": "tests/test_plugin_conformance.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 46520,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "App-bound single-skill packaging with synthetic bindings and isolated state."
+      },
+      "mode": "100644",
+      "oid": "e9121cb0316b4ec7863a6efdf6473192e3e7c23f",
+      "path": "tests/test_plugin_skill_packaging.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15486,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Agent Protocol v2: Node-supervised stdio plugins."
+      },
+      "mode": "100644",
+      "oid": "4e8e336339426e7a618e425a38aaff85701818cb",
+      "path": "tests/test_plugins.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6294,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Public documentation surface: links resolve, working notes stay out. Proves the public docs consolidation: no tracked public Markdown links to removed first-party docs, and no internal working markers leak into tracked public docs. Scans the repo checkout only; never `.workspace-handoff/` or vendored `.agents/skills` c"
+      },
+      "mode": "100644",
+      "oid": "b37813f847c6f3781ee84063e595a69feafb223b",
+      "path": "tests/test_public_docs.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 21955,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "CI and release distribution contracts (no live publish)."
+      },
+      "mode": "100644",
+      "oid": "62a7dea28e6db7c861aad159099ef89da7f27e70",
+      "path": "tests/test_release_distribution.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5525,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Negative surface: removed updater/backup/admission code is gone. Proves the manual-update simplification: no remote/automatic update planning, deployment installer probing, remote backup, admission locking, release bundles or Node HTTP API remain in product runtime."
+      },
+      "mode": "100644",
+      "oid": "377c92412917acd914d08b7bf7b6933646086cf3",
+      "path": "tests/test_removed_update_surface.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2789,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The Node remains the filesystem authority across Bridge restarts/remounts."
+      },
+      "mode": "100644",
+      "oid": "3bdb11015c528bb75738d9e91319ba1ff43a9975",
+      "path": "tests/test_root_remount.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15559,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge run checkpoints: lifecycle hooks, durable post capture and retention."
+      },
+      "mode": "100644",
+      "oid": "02e4fcfd227ffe33458438d878f1fc14cb0a530e",
+      "path": "tests/test_run_checkpoints.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 63775,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "One coordinator drives a conforming adapter without native runtime types."
+      },
+      "mode": "100644",
+      "oid": "e471d27e4caae8d5ca8f3abacb069c76c7c3b064",
+      "path": "tests/test_run_coordinator.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2972,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Node-owned image decoding at exact adapter admission, no Bridge file access."
+      },
+      "mode": "100644",
+      "oid": "fcdd6bedde6b5669a48f10e2b70186c9ba97ec1b",
+      "path": "tests/test_run_images.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19617,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Input admission, receipts, and Manager/MCP transport boundaries."
+      },
+      "mode": "100644",
+      "oid": "7e313027ade573046fe56ef372b8a8b6d9a40a88",
+      "path": "tests/test_run_input.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 32512,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Per-run native token usage accounting across WBRP, adapters and Bridge."
+      },
+      "mode": "100644",
+      "oid": "299df5a22d85b3a457c935031dda79fc26ec2fb2",
+      "path": "tests/test_run_usage.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7046,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The runtime client validates what a plugin returns, whatever the transport."
+      },
+      "mode": "100644",
+      "oid": "7b9638889bce7941c6d500528921c33ff91bd0fa",
+      "path": "tests/test_runtime_client.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1275,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "210178678ed3ae026ae99a785a6249cb0004bb1f",
+      "path": "tests/test_scripts.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4668,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1ec52a9d8328f8bb98e43955cafae734ee0c66e3",
+      "path": "tests/test_security.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9777,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Bridge security profiles: the shared rule vectors and the profile registry."
+      },
+      "mode": "100644",
+      "oid": "0873b406f8c918966f822628b464c8c6463087d3",
+      "path": "tests/test_security_profiles.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25095,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Security-simplification milestone regressions. Covers: terminal failed/cancelled/interrupted continuation when the native conversation is still owned and idle; model change on continuation; benign Node/adapter revision drift with an owned idle conversation; missing/unowned conversations failing before any prompt; optio"
+      },
+      "mode": "100644",
+      "oid": "a33742cfe44846d6ddca998b08ecdb9e26d684cf",
+      "path": "tests/test_security_simplification.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8856,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "88dfccf54d083ec5bd1405ab769f83ebaa1caaa3",
+      "path": "tests/test_simple_workflow.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 28421,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "05b1a7eed2f099272ff7de7db3d186042a6d020b",
+      "path": "tests/test_usage_limits.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6685,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Wire signatures, challenge verification and DNS-pinned SSRF boundaries."
+      },
+      "mode": "100644",
+      "oid": "1d40019f3e4fd416ef424cc0423453cea69ec4a5",
+      "path": "tests/test_webhook_transport.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5916,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "48e3b33e4f1aaa57cd0b3bd56d57f4d57baf1e43",
+      "path": "tests/test_workflow.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19451,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Worktree isolation: the Node's worktree store and isolated runs through the Bridge."
+      },
+      "mode": "100644",
+      "oid": "db79f06d3d6eb207a5e2545259d1e3c83647d0a6",
+      "path": "tests/test_worktrees.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12313,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1fabc0629204105cb7a7fa902139ae4ec77b3b0d",
+      "path": "tests/test_write_policy.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 256408,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "1305f372a4b9d5db1d4ee38377e001bfd6dc459c",
+      "path": "uv.lock",
+      "resource_id": "res-50c86b7ed8ac2cf95bd4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 284,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "ade41832307d0abe4bfe72330224b002c1a32a44",
+      "path": "web/.gitignore",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 245,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "6fa991dad24b57eb19c9cefba8ea12fd1870ed07",
+      "path": "web/.oxlintrc.json",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 872,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "React and TypeScript UI for the loopback administrator console. Vite builds into `hashi/static/dist`; Starlette serves those assets and the API on the same origin. Component files under `src/components/ui` are owned source.",
+        "title": "Hashi manager"
+      },
+      "mode": "100644",
+      "oid": "af57fabb94496060caec2446ff8f7979c2d0d5bf",
+      "path": "web/README.md",
+      "resource_id": "res-4a534cf0dab53faad7a1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 516,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "5c23ec49120d22a89a3907b1338c372f9a710894",
+      "path": "web/components.json",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 420,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "d1d6f605dc865f7591ff955923d869494ba37919",
+      "path": "web/index.html",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 279023,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "161cf8ce403c003039201c56907b3c363e94a371",
+      "path": "web/package-lock.json",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1188,
+      "kind": "package",
+      "metadata": {
+        "name": "web",
+        "version": "1.1.1"
+      },
+      "mode": "100644",
+      "oid": "d3dfa953677c48225f298d2dfeaebcb0610464e8",
+      "path": "web/package.json",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 474,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5a33fca3c7b3bf439729d655a43ec21713764ea7",
+      "path": "web/playwright.config.ts",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 369,
+      "duplicate_of": "hashi/static/dist/favicon.svg",
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "80ccac56d3633fb45b552c02f7f38899e5a999e2",
+      "path": "web/public/favicon.svg",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 140065,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "df45c84176f4fccb3df3c0213f4c8684db5d07e1",
+      "path": "web/src/App.tsx",
+      "resource_id": "res-2e5aec0d80c33c218d97",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3902,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bf25f969df548d4b8ca36531bcf46421d4462473",
+      "path": "web/src/ApprovalLog.tsx",
+      "resource_id": "res-5b0afa2184e97ed26cc3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4842,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d28eac4eb4f46d72602682a529041f40db45cc18",
+      "path": "web/src/CommandPalette.tsx",
+      "resource_id": "res-9e08ad04524a8d468375",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3762,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c546952467ea8fc02647a7f2922280973973c524",
+      "path": "web/src/EditHandoffDialog.tsx",
+      "resource_id": "res-19b96f4bcac2ce8bf202",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7007,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cdf03c921afa2e0e2dfdce44f23e2a259cb15cc9",
+      "path": "web/src/ProfileAssignment.tsx",
+      "resource_id": "res-5ded41407ba1219167af",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 26040,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e8abe4b8c8f5db7f5caa89974cd8d6043e315265",
+      "path": "web/src/ProfileEditor.tsx",
+      "resource_id": "res-8e05e0fcca4a01451698",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14291,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "39fff49a85bcf673abc71d46b87dfcefbc184da7",
+      "path": "web/src/SetupDialogs.tsx",
+      "resource_id": "res-a5b238b416939731e93b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7308,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "42abb8026182b77738498e8dbb3c0da10a358bbf",
+      "path": "web/src/StartRunDialog.tsx",
+      "resource_id": "res-1f7db864a4e70e8f461f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 64960,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ff1fd876321f05accd0f4912d358080852442fec",
+      "path": "web/src/app.css",
+      "resource_id": "res-1f098020a4093fcfba62",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 219,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a7a887a8b5093ebe5f189a67f2b9a9b7de95053c",
+      "path": "web/src/components/manager-types.ts",
+      "resource_id": "res-41cd13d24fbee1b84555",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5629,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6a1ce6b041a37212c1f16c00d7ac16c8c748d12b",
+      "path": "web/src/components/ui/alert-dialog.tsx",
+      "resource_id": "res-786c776daebabf14516c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1855,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "837196ca26a6382662bb5d60c661f71605462ed9",
+      "path": "web/src/components/ui/badge.tsx",
+      "resource_id": "res-2476d6514570f06b3532",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3375,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "18407c9c49e4499a6bcb018a780ef72ad2fb84de",
+      "path": "web/src/components/ui/button.tsx",
+      "resource_id": "res-ef6a4f275920768932bf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4211,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "db53f219eb54fb06e328cd22ce4b13b77530d17a",
+      "path": "web/src/components/ui/dialog.tsx",
+      "resource_id": "res-49b0ea03dce7d436278a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 958,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7aa671b8616521b253353547db474097e502fdf0",
+      "path": "web/src/components/ui/input.tsx",
+      "resource_id": "res-85e45b5a13dbf8907c15",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 582,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "425b3b5119856392c8dc5600f63f00fbd03af0ba",
+      "path": "web/src/components/ui/label.tsx",
+      "resource_id": "res-063988adcf5cae5a6e4b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6669,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cdd962b57e703492b8318292eb78c8c7206d267e",
+      "path": "web/src/components/ui/select.tsx",
+      "resource_id": "res-25f2d405f8983f370f0f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 634,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c340a95405a9bfe6eb34c29c7018583db1b29d25",
+      "path": "web/src/components/ui/separator.tsx",
+      "resource_id": "res-fc201292acd3c72b0ba9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4547,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "da32aa1afe726d1618570d5bf403063d06ecfa5c",
+      "path": "web/src/components/ui/sheet.tsx",
+      "resource_id": "res-686ca5838706dd24df2e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 266,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b7f61b3aa51edcfcce89bb38fb161fc251cf983c",
+      "path": "web/src/components/ui/skeleton.tsx",
+      "resource_id": "res-534c504cd0d19f45e401",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1828,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "408bc5dced4870e798d30f77129e7abcfb1e2e1f",
+      "path": "web/src/components/ui/switch.tsx",
+      "resource_id": "res-ad8070538d7921ed95bd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 832,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5141de794cdc57aa317c8beba328a7284475d767",
+      "path": "web/src/components/ui/textarea.tsx",
+      "resource_id": "res-062294862ddb55be3214",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1341,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8850cf2e54a704f2005fac366fb3aef073f6455d",
+      "path": "web/src/features/runs/ExecutionStatus.tsx",
+      "resource_id": "res-31788680651eb1358f9d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7263,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "250e662010fd687d2d84dd79f00f9b2be989828c",
+      "path": "web/src/features/runs/ManualControl.tsx",
+      "resource_id": "res-98dabfdd70ac3ab0dddd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5537,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4d200a9c70f7a0aa04a64808e12041003faafa19",
+      "path": "web/src/features/runs/RunChanges.tsx",
+      "resource_id": "res-83ff05edf766eb2a6b16",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 28552,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dde95a9ecd94842a618cdb1f27e80727f7acb13a",
+      "path": "web/src/features/runs/RunInspector.tsx",
+      "resource_id": "res-69bb25184f698ab6b7c4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2487,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a1aabc6c85fc34e0d0cfdd40601465c33a2298fa",
+      "path": "web/src/features/runs/WorkspaceCheckpoints.tsx",
+      "resource_id": "res-75e3d08eee8bb52d603b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3462,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b536b50672157a13dfd8ad87516af35f95867df4",
+      "path": "web/src/features/runs/api.ts",
+      "resource_id": "res-f4a1b54839f218f46f3d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3659,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "faaef20d3e62f4585946badd29773d7e1a357c69",
+      "path": "web/src/features/runs/feed-preview.ts",
+      "resource_id": "res-90d7cd99f19ae45127f9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 850,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4865f60eccd87ae2ee4fd1c43027eb231fc19838",
+      "path": "web/src/features/runs/feed-state.ts",
+      "resource_id": "res-44b9a691e93f8ab9f82e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1218,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6f0108c42bfea4e5ce447f9ddc3430d19f61ea9c",
+      "path": "web/src/features/runs/refresh-queue.ts",
+      "resource_id": "res-150b07462738b1b3ead6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 963,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dfe2fd4487c307a274141c4259d7ac4069a5967d",
+      "path": "web/src/features/runs/useManagerEvents.ts",
+      "resource_id": "res-cad725d4c64fc5baf525",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8077,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "66c78f98a4e0302fddfdf45b45a3ffc2086b4fd7",
+      "path": "web/src/features/runs/useRunInspector.ts",
+      "resource_id": "res-6418379d7c4db07e1e53",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4693,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9167b6f15f5653f6ead1f6084b882b5c1fc633e5",
+      "path": "web/src/index.css",
+      "resource_id": "res-ad53ce3f831bc815455b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10298,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "442473d65e9c8e8e748a963147e0848ef30308c6",
+      "path": "web/src/lib/api.ts",
+      "resource_id": "res-af490ef10b2e4da7f805",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2598,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2da1771afd7051debeb6947064cd6b228cb12ef5",
+      "path": "web/src/lib/manager-socket.ts",
+      "resource_id": "res-cccc98dc640c36d2d16e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f815ded4d7865413255682a8b1f8f95beb620d0a",
+      "path": "web/src/lib/utils.ts",
+      "resource_id": "res-a1f003999bc03ab432bc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 230,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bef5202a32cbd0632c43de40f6e908532903fd42",
+      "path": "web/src/main.tsx",
+      "resource_id": "res-20da45cb8443d5036aea",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 26390,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3fca2c2b4b57e0dddde71aace65bdf2d8b1747bb",
+      "path": "web/tests/live-runs.spec.ts",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 70012,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "15e91cb656f50cfd398ff2f986d7dc62e7c43c04",
+      "path": "web/tests/manager.spec.ts",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 692,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3cd4630fd1c67664744d35f50c34bb2977395e86",
+      "path": "web/tsconfig.app.json",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 177,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "f51cbfd3ebf856998c94278906de71a850c15cc0",
+      "path": "web/tsconfig.json",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 558,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8455dcbc2c947322adef8783a42741878edaea9c",
+      "path": "web/tsconfig.node.json",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1195,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e8fb6c881bdd5d0de1c759ad4e92147b0f17a087",
+      "path": "web/vite.config.ts",
+      "resource_id": "res-b861012a5dd72b8a9f32",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "44cef62623a6f346e3fa0721b40929d345237213",
+    "tree": "6f66507f3dc6143da59ee34887ec66f72bce70b9"
+  }
+}

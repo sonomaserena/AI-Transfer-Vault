@@ -1,0 +1,4469 @@
+{
+  "directories": {
+    ".claude-plugin": "4cbb870ff735b727e67a2fa2b4102855fc90c734",
+    ".cursor": "cacfd9cb3973c601bec9f3d0f340579497095add",
+    ".cursor/rules": "c7075157594a3e69b3b6f79d3ba13cca201e6cd3",
+    ".github": "aa51a53213f5ca35e4a27fbeba97dc7d7eb4ba4a",
+    ".github/ISSUE_TEMPLATE": "6a2029308f8a71628d6dedf99e4dd0915c0ee6f3",
+    ".github/workflows": "fd7503378c0ccd96bf4a5ac6e88e349e0aa61353",
+    "agents": "c7874f263e602f71347709fe1ca01b5186751a80",
+    "assets": "45951480b98800f20e9f6b776975d9b577a81f7e",
+    "attributes": "dd5fa1c79434069d0942cc92b8b7a31426f1f476",
+    "comparisons": "3c30a5d5ea51626e652ec445f9b54d3ad076f555",
+    "config": "422209fae1808012116bbcfe2afd7922128cfc3f",
+    "mcp": "d0dfdfb133d24758f6ba5b975fb7c8675fc9ad8c",
+    "playbooks": "4a7c0c9c42f8ca8d71c2bc1dece31c71e6341db1",
+    "scripts": "cda4bfbf81a813e85757de2332726be8c706474c",
+    "skills": "27b35b55ffdef2a3192deb96e2d6be9738b1a141",
+    "skills/agents-md-checker": "88cb24b5ad7910454e6f51b3ca6cb1b018a72e64",
+    "skills/agents-md-checker/references": "50b5ab8057b280da3447fedc832b14aa771608af",
+    "skills/agents-md-checker/scripts": "e2c4ed8433f0bb6619ef080b3e46cf537d0cdad2",
+    "skills/claim-check": "fe153e57c8a2a4e518fb443a794cbcd553a81b2a",
+    "skills/claim-check/references": "50ed73eec215076ab4943bb76d03d901e22b2e01",
+    "skills/claim-check/scripts": "021ee09d5f473077f6c405ab574ceff6e4f523ae",
+    "skills/evals": "3e41fcdf877bf3e23add7825084de28726e189fd",
+    "skills/evals/agents-md-checker": "ee44221fe10cd82c5484a3b44d600600d0eff7f0",
+    "skills/evals/claim-check": "794235b12c44b72d07546cf19c353f1489dcc5c8",
+    "skills/evals/guardrail-tester": "6ac95be65cb107a0f444c6509b3cf0ed36a53d9a",
+    "skills/evals/harness-test-drive": "fde23a9264aed3089633eadd05846e44ad800277",
+    "skills/evals/regression-finder": "f02629791e1f80300544eb9d7160dea44a452d70",
+    "skills/evals/rules-to-guards": "966fe945f9235c79d64f6b2b1ee05843b84fc437",
+    "skills/evals/runaway-guard": "61085aa057ced149aa61f83a5b5d31d825d59e3a",
+    "skills/evals/sandbox-check": "e3a212933bb07ebf3d854d1973eb00920bd1f96f",
+    "skills/evals/session-waste-report": "aeb9642a169a040ff78561862dc7a0a958f67670",
+    "skills/evals/shared": "d6ea14f56b83ab9e65ed1163ee28b8dd1115c746",
+    "skills/evals/tool-design-checker": "60bd1800bbbb1f30d1166677acaef20ccc509da5",
+    "skills/evals/tools": "732e0eb62b9512b8a09fc8674ddb6cedc3b695c3",
+    "skills/guardrail-tester": "fcee297707a9586b3579ffc7e996442cec21493c",
+    "skills/guardrail-tester/references": "8d97f3022b195ad49fa1b3a0b1a2eadd4d1617f6",
+    "skills/guardrail-tester/scripts": "9a007451ba903a6986179a3f2d03e85933c79fac",
+    "skills/harness-test-drive": "59cf4a363a473ea5416f3e926bf3d46a10baec5c",
+    "skills/harness-test-drive/references": "a63a25dfb005bc77008b8a430200054981e42923",
+    "skills/harness-test-drive/scripts": "6151829ebeb328928f34b887b42e9c5cbc4880d9",
+    "skills/regression-finder": "f77b5b551648da318a96aaaaafeee984155f32a0",
+    "skills/regression-finder/references": "581cfb0bbba9c9d270b82d10c05b7d44326ab262",
+    "skills/regression-finder/scripts": "06173fe7b5a33d7bbe9b6828733ed16eb49bcfa5",
+    "skills/rules-to-guards": "b99de270e61e89de5d80cf8a2d2b3727107f69d9",
+    "skills/rules-to-guards/references": "43cf55dc9c8118a26e031cad169d2a948ec9ce7d",
+    "skills/rules-to-guards/scripts": "14601fb61906690e95be3d914c28a5f5025f7a2e",
+    "skills/runaway-guard": "011e580796bd25fb5daa343632531ab86372f66e",
+    "skills/runaway-guard/references": "ec555f984f481016d0118299fd6da7edffd6d319",
+    "skills/runaway-guard/scripts": "c045ab33663443eda8486f3019e0b54b4f90e2db",
+    "skills/sandbox-check": "68d23f55114ce180e3c77f6ed8b242f9663ec725",
+    "skills/sandbox-check/references": "39abb356180091366305c656bcd2ba81cde6308f",
+    "skills/sandbox-check/scripts": "60785722fd836d9efa9e02975da4530c8fe7b437",
+    "skills/session-waste-report": "e2aafa48c6f0cf2796120e5b519e4e00c1e03775",
+    "skills/session-waste-report/references": "6c604cfeab129480a97ecd46b5aeb37f585ba136",
+    "skills/session-waste-report/scripts": "0c7074d50850859900433e6a8138509cff964744",
+    "skills/tool-design-checker": "983ffaa6f7fcecb758f196a7265a740dcb4e485a",
+    "skills/tool-design-checker/references": "552d4587fc8447686d17e7bbc674a775b2854d9e",
+    "skills/tool-design-checker/scripts": "d4bfbeac6d6e49745152378e2c601b0f8b947453",
+    "templates": "f0ae41676311842c89dd1125fcc123f6a961f121",
+    "templates/agents-md": "0099a14d60f8417942f0f36ba2597acfdf7ec8dc",
+    "templates/agents-md/.gemini": "b586e5f9877c96682e10e410221dd34609b9dc69",
+    "templates/claude-code-safe-settings": "f4f12d1271df4fa96c719f0c47e382baf41c844b",
+    "templates/claude-code-safe-settings/.claude": "2968faaaae3fd264eb014d9f33733a8137e56824",
+    "templates/claude-code-safe-settings/.claude/hooks": "87a600ddbf71ecc4d2c2d9e4e12fedc8b39876e0",
+    "templates/minimal-harness": "fbfd5d3847aa283422b6f7b8538dfcbe15823cd9",
+    "tests": "940e3c56fbaaa4d91e188f3e2fc1783d5798c99b"
+  },
+  "entries": [
+    {
+      "bytes": 1519,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "96cd9a428fe4f9b9fa55a547eb7a78a4c8fbfcc3",
+      "path": ".claude-plugin/marketplace.json",
+      "resource_id": "res-8e054013b5a0dd7e780f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 975,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "499933f3cf3497c5747ac9cd1fbda6a2e79a3713",
+      "path": ".cursor/rules/git-author.mdc",
+      "resource_id": "res-8eccfa7176719d537163",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3349,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, sex characteristics, gender identity and expression,\u2026",
+        "title": "Contributor Covenant Code of Conduct"
+      },
+      "mode": "100644",
+      "oid": "81575e6cfdfe10841f2ce61631e72fac2f8ce97c",
+      "path": ".github/CODE_OF_CONDUCT.md",
+      "resource_id": "res-b2396aff8b9801c5504d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3257,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "fd09f256362aa70c4252766f4877876c119e3c22",
+      "path": ".github/ISSUE_TEMPLATE/01_suggest-project.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 686,
+      "kind": "document",
+      "metadata": {
+        "name": "\u270f\ufe0f Update a project",
+        "title": "Update project:"
+      },
+      "mode": "100644",
+      "oid": "8a143ca4e7b6ca74129db4324e845be0b0d33f65",
+      "path": ".github/ISSUE_TEMPLATE/02_update-project.md",
+      "resource_id": "res-c16ce46f91a9e444b88d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 602,
+      "kind": "document",
+      "metadata": {
+        "name": "\ud83c\udff7 Add or update a category",
+        "title": ""
+      },
+      "mode": "100644",
+      "oid": "f3b4be0609059717fce51f25a6867f66e0600cbc",
+      "path": ".github/ISSUE_TEMPLATE/03_update-category.md",
+      "resource_id": "res-483856db523c47c6c9aa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 296,
+      "kind": "document",
+      "metadata": {
+        "name": "\u2699\ufe0f Change configuration",
+        "title": ""
+      },
+      "mode": "100644",
+      "oid": "70a77bb6ba23dee34ec5d33276f1a51072953caf",
+      "path": ".github/ISSUE_TEMPLATE/04_change-configuration.md",
+      "resource_id": "res-09c4fbea912050af0eea",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 608,
+      "kind": "document",
+      "metadata": {
+        "name": "\ud83d\udcac Anything else?",
+        "title": ""
+      },
+      "mode": "100644",
+      "oid": "430a82ec8355def6f5ed084015c5262377166353",
+      "path": ".github/ISSUE_TEMPLATE/05_anything-else.md",
+      "resource_id": "res-703d7eea4d99dcbcf21f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2554,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Below the bar today? Say so directly \u2014 promising projects get pinned to \ud83d\udd2d On the radar instead of declined, and graduate as they grow."
+      },
+      "mode": "100644",
+      "oid": "7d824e5551fee9e90f99e07f99854b8a712bac29",
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "resource_id": "res-18813c86948efc57e661",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 428,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "abb6a6ec7097d163935b8608f20c6c02f7be55fb",
+      "path": ".github/dependabot.yaml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1242,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "73fc8cdd7866e8d68efe9a2322d269aa87f24277",
+      "path": ".github/labels.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 562,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "b95a7b1905116cea6c5df6b5e9043e0bb931db68",
+      "path": ".github/workflows/ci.yml",
+      "resource_id": "res-b803fcb7f17ed9235f1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1795,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "ab40dfe289402fc9948402d4f9d61dcfe6bc9ae1",
+      "path": ".github/workflows/pages.yml",
+      "resource_id": "res-267452bb53d388a7b145",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2129,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "59899e11fb85c12ee9e8a2d981036c34b907963a",
+      "path": ".github/workflows/publish-mcp.yml",
+      "resource_id": "res-09e23a19cac148a66350",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3617,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "d0816a345e55e51161d133cc46cfad8e1472c7d7",
+      "path": ".github/workflows/update-best-of-list.yml",
+      "resource_id": "res-886d463ae24c087d0844",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5918,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "c93e8c91b542ccfbfabee9eb2ce403e84a5969f5",
+      "path": ".github/workflows/weekly-rescore.yml",
+      "resource_id": "res-c12582609b03fc49033d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1415,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "bbc493c49b69156dc8664468454437cece0626b4",
+      "path": ".gitignore",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 938,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "dcc1ebfe417a9176a6dfdde961cb3392d50aaae6",
+      "path": "CITATION.cff",
+      "resource_id": "res-9b9f76394a441ff40bf8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4855,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "All commits in this repo must be authored as:",
+        "title": "Repo notes for AI coding agents"
+      },
+      "mode": "100644",
+      "oid": "83e059ca4f1307f4b468de554208574f20c6a84a",
+      "path": "CLAUDE.md",
+      "resource_id": "res-6ebdb617a8104a7756d0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4779,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Thanks for helping curate the list. One thing to know before anything else:",
+        "title": "Contribution Guidelines"
+      },
+      "mode": "100644",
+      "oid": "99bd938e89c3067c11e7bde41b2c51650e014619",
+      "path": "CONTRIBUTING.md",
+      "resource_id": "res-eca12c0a30e25b4b4652",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20137,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "cc3e2459dc5c46f1936b6e3b54137099063818e0",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 159177,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A model answers; an agent acts. An agent harness is the runtime that turns one into the other: the model thinks, the harness decides what that thinking is allowed to touch.",
+        "references": [
+          "https://github.com/1jehuang/jcode",
+          "https://github.com/2FastLabs/agent-squad",
+          "https://github.com/5dive-ai/5dive",
+          "https://github.com/777genius/agent-teams-ai",
+          "https://github.com/Aider-AI/aider",
+          "https://github.com/AmariahAK/atlarix-releases",
+          "https://github.com/Arize-ai/phoenix",
+          "https://github.com/BerriAI/litellm",
+          "https://github.com/BloopAI/vibe-kanban",
+          "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "https://github.com/ComposioHQ/composio",
+          "https://github.com/Continuum-AI-Corp/OrcaReplay",
+          "https://github.com/EverMind-AI/Raven",
+          "https://github.com/EvoMap/evolver",
+          "https://github.com/FellouAI/eko",
+          "https://github.com/FlowiseAI/Flowise",
+          "https://github.com/Fosowl/agenticSeek",
+          "https://github.com/FoundationAgents/MetaGPT",
+          "https://github.com/FoundationAgents/OpenManus",
+          "https://github.com/GAIR-NLP/AgencyBench",
+          "https://github.com/HKUDS/OpenHarness",
+          "https://github.com/HKUDS/nanobot",
+          "https://github.com/HarnessLab/claw-code-agent",
+          "https://github.com/HarnessRouter/harnessrouter",
+          "https://github.com/Human-Agent-Society/reef",
+          "https://github.com/IBM/mcp-context-forge",
+          "https://github.com/ITW-Creative-Works/workkit",
+          "https://github.com/Infisical/agent-vault",
+          "https://github.com/JakeSelby/model-citizen",
+          "https://github.com/JanYork/llm-wiki-cli",
+          "https://github.com/Kilo-Org/kilocode",
+          "https://github.com/MaxGfeller/open-harness",
+          "https://github.com/MervinPraison/PraisonAI",
+          "https://github.com/MinorJerry/WebVoyager",
+          "https://github.com/Mintplex-Labs/anything-llm",
+          "https://github.com/Mirix-AI/MIRIX",
+          "https://github.com/MiroMindAI/MiroThinker",
+          "https://github.com/NanmiCoder/cc-haha",
+          "https://github.com/NousResearch/hermes-agent",
+          "https://github.com/OpenAgentsInc/openagents",
+          "https://github.com/OpenBMB/AgentVerse",
+          "https://github.com/OpenBMB/ChatDev",
+          "https://github.com/OpenHands/OpenHands",
+          "https://github.com/Orkas-AI/Orkas",
+          "https://github.com/OthmanAdi/planning-with-files",
+          "https://github.com/PatrickJS/awesome-cursorrules",
+          "https://github.com/PrimeIntellect-ai/prime-agent",
+          "https://github.com/Q00/ouroboros",
+          "https://github.com/QuantaAlpha/RepoMaster",
+          "https://github.com/QwenLM/qwen-code",
+          "https://github.com/RasaHQ/rasa",
+          "https://github.com/RasaHQ/rasa-demo",
+          "https://github.com/Reason-Wang/ToolGen",
+          "https://github.com/RooCodeInc/Roo-Code",
+          "https://github.com/RyanAlberts/agentlog",
+          "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
+          "https://github.com/RyanAlberts/pmstack",
+          "https://github.com/S1LV3RJ1NX/mcp-guardian",
+          "https://github.com/SWE-Gym/SWE-Gym",
+          "https://github.com/SWE-agent/SWE-agent",
+          "https://github.com/SWE-bench/SWE-bench",
+          "https://github.com/SWE-bench/SWE-smith",
+          "https://github.com/SciPhi-AI/R2R",
+          "https://github.com/SeanHogg/BuilderForceAgents",
+          "https://github.com/Significant-Gravitas/AutoGPT",
+          "https://github.com/THUDM/AgentBench",
+          "https://github.com/THUDM/AgentRL",
+          "https://github.com/TIGER-AI-Lab/ClawBench",
+          "https://github.com/TencentCloudADP/youtu-agent",
+          "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "https://github.com/UKGovernmentBEIS/inspect_evals",
+          "https://github.com/aai-labs/agent-barn",
+          "https://github.com/aaif-goose/goose",
+          "https://github.com/addyosmani/agent-skills",
+          "https://github.com/aden-hive/hive",
+          "https://github.com/affaan-m/ECC",
+          "https://github.com/ag2ai/ag2",
+          "https://github.com/agent0ai/agent-zero",
+          "https://github.com/agentscope-ai/agentscope-java",
+          "https://github.com/agentsmd/agents.md",
+          "https://github.com/agentstack-ai/AgentStack",
+          "https://github.com/agno-agi/agno",
+          "https://github.com/aiming-lab/AutoHarness",
+          "https://github.com/aiming-lab/AutoResearchClaw",
+          "https://github.com/ajhcs/Better-OpenCodeMCP",
+          "https://github.com/algorithmicsuperintelligence/openevolve",
+          "https://github.com/allenai/super-benchmark",
+          "https://github.com/anomalyco/opencode",
+          "https://github.com/anthropics/claude-agent-sdk-demos",
+          "https://github.com/anthropics/claude-agent-sdk-python",
+          "https://github.com/anthropics/claude-agent-sdk-typescript",
+          "https://github.com/anthropics/claude-quickstarts",
+          "https://github.com/anthropics/skills",
+          "https://github.com/antl3x/ToolRAG",
+          "https://github.com/arcprize/ARC-AGI-2",
+          "https://github.com/arcprize/arc-agi-benchmarking",
+          "https://github.com/assafelovic/gpt-researcher",
+          "https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks",
+          "https://github.com/bigfish1913/pi-rust",
+          "https://github.com/botpress/botpress",
+          "https://github.com/brandonhimpfen/awesome-ai-agents",
+          "https://github.com/browser-use/browser-use",
+          "https://github.com/browserbase/stagehand",
+          "https://github.com/bytedance/deer-flow",
+          "https://github.com/can1357/oh-my-pi",
+          "https://github.com/charmbracelet/crush",
+          "https://github.com/cline/cline",
+          "https://github.com/cloudflare/agents",
+          "https://github.com/cloudflare/vibesdk",
+          "https://github.com/cocoindex-io/cocoindex-code",
+          "https://github.com/codewhale-hq/Codewhale",
+          "https://github.com/comet-ml/opik",
+          "https://github.com/continuedev/continue",
+          "https://github.com/crestalnetwork/intentkit",
+          "https://github.com/crewAIInc/crewAI",
+          "https://github.com/cuga-project/cuga-agent",
+          "https://github.com/cuga-project/cuga-apps",
+          "https://github.com/daytonaio/daytona",
+          "https://github.com/deepseek-ai/deepseek-harness",
+          "https://github.com/deepset-ai/haystack",
+          "https://github.com/demeyer1/Autobot",
+          "https://github.com/denggui-ai/minimal-harness",
+          "https://github.com/desplega-ai/agent-swarm",
+          "https://github.com/docker/mcp-gateway",
+          "https://github.com/e2b-dev/E2B",
+          "https://github.com/earendil-works/pi",
+          "https://github.com/eigent-ai/eigent",
+          "https://github.com/elizaOS/eliza",
+          "https://github.com/esengine/DeepSeek-Reasonix",
+          "https://github.com/garrytan/gstack",
+          "https://github.com/gastownhall/beads",
+          "https://github.com/getzep/graphiti",
+          "https://github.com/github/github-mcp-server",
+          "https://github.com/google-antigravity/antigravity-sdk-python",
+          "https://github.com/google-gemini/gemini-cli",
+          "https://github.com/google/adk-python",
+          "https://github.com/google/agents-cli",
+          "https://github.com/harbor-framework/terminal-bench",
+          "https://github.com/hardness1020/learn-agent-architecture",
+          "https://github.com/headroomlabs-ai/headroom",
+          "https://github.com/hesreallyhim/awesome-claude-code",
+          "https://github.com/hjqcan/GoodMemory",
+          "https://github.com/howl-anderson/agentsilex",
+          "https://github.com/huggingface/smolagents",
+          "https://github.com/huiliyi37/Tianshu-harness",
+          "https://github.com/i-am-bee/beeai-framework",
+          "https://github.com/iflytek/skillhub",
+          "https://github.com/jackispm/nausicaa-harness",
+          "https://github.com/jaroslavsoucek-art/Giovanni",
+          "https://github.com/khoj-ai/khoj",
+          "https://github.com/kubernetes-sigs/agent-sandbox",
+          "https://github.com/labmimors/dsh-mcp-lens",
+          "https://github.com/langchain-ai/deepagents",
+          "https://github.com/langchain-ai/langchain",
+          "https://github.com/langchain-ai/langgraph",
+          "https://github.com/langchain-ai/langgraph-bigtool",
+          "https://github.com/langflow-ai/langflow",
+          "https://github.com/langfuse/langfuse",
+          "https://github.com/langgenius/dify",
+          "https://github.com/letta-ai/letta",
+          "https://github.com/letta-ai/letta-evals",
+          "https://github.com/looptroop-ai/LoopTroop",
+          "https://github.com/madarco/agentbox",
+          "https://github.com/masakaai/jet-browser",
+          "https://github.com/mastra-ai/mastra",
+          "https://github.com/mb-mal/awesome-ai-agents-frameworks",
+          "https://github.com/meituan-longcat/vitabench",
+          "https://github.com/mem0ai/mem0",
+          "https://github.com/microsoft/agent-framework",
+          "https://github.com/microsoft/agent-governance-toolkit",
+          "https://github.com/microsoft/agent-lightning",
+          "https://github.com/microsoft/autogen",
+          "https://github.com/microsoft/playwright-mcp",
+          "https://github.com/microsoft/semantic-kernel",
+          "https://github.com/mksglu/context-mode",
+          "https://github.com/mlflow/mlflow",
+          "https://github.com/mnemoverse/mcp-memory-server",
+          "https://github.com/modelcontextprotocol/inspector",
+          "https://github.com/modelcontextprotocol/python-sdk",
+          "https://github.com/modelcontextprotocol/registry",
+          "https://github.com/modelcontextprotocol/servers",
+          "https://github.com/modelcontextprotocol/typescript-sdk",
+          "https://github.com/msaleme/red-team-blue-team-agent-fabric",
+          "https://github.com/myshell-ai/AIlice",
+          "https://github.com/n8n-io/n8n",
+          "https://github.com/obra/superpowers",
+          "https://github.com/omnigent-ai/omnigent",
+          "https://github.com/open-gsd/gsd-core",
+          "https://github.com/open-jarvis/OpenJarvis",
+          "https://github.com/open-multi-agent/open-multi-agent",
+          "https://github.com/openai/codex",
+          "https://github.com/openai/openai-agents-js",
+          "https://github.com/openai/openai-agents-python",
+          "https://github.com/openai/symphony",
+          "https://github.com/openclaw/openclaw",
+          "https://github.com/openinterpreter/openinterpreter",
+          "https://github.com/orbi-build/orbi",
+          "https://github.com/patronus-ai/trail-benchmark",
+          "https://github.com/plasma-ai/fractal",
+          "https://github.com/proliferate-ai/proliferate",
+          "https://github.com/proxysoul/Empryo",
+          "https://github.com/pydantic/pydantic-ai",
+          "https://github.com/razzant/claudexor",
+          "https://github.com/razzant/ouroboros",
+          "https://github.com/reefbarman/agentlink",
+          "https://github.com/rishabhpoddar/teamcopilot",
+          "https://github.com/run-llama/llama_index",
+          "https://github.com/rusharlabs/house-party-protocol",
+          "https://github.com/rxdt/loopgate_harness",
+          "https://github.com/scgopi/GraphCode",
+          "https://github.com/semitexa/laravel-ai-verify",
+          "https://github.com/sindresorhus/awesome",
+          "https://github.com/socai-io/jev-social",
+          "https://github.com/spring-ai-community/spring-ai-tool-search-tool",
+          "https://github.com/stanford-iris-lab/meta-harness",
+          "https://github.com/steel-dev/steel-browser",
+          "https://github.com/strands-agents/harness-sdk",
+          "https://github.com/superagentxai/superagentx",
+          "https://github.com/thedotmack/claude-mem",
+          "https://github.com/thefalconry/talon",
+          "https://github.com/topoteretes/cognee",
+          "https://github.com/upstash/context7",
+          "https://github.com/vercel/ai",
+          "https://github.com/vostride/agent-qa",
+          "https://github.com/voygr-tech/placecall",
+          "https://github.com/vshulcz/deja-vu",
+          "https://github.com/web-arena-x/webarena",
+          "https://github.com/wippa-studios/wippaAGENT",
+          "https://github.com/withLinda/puppeteer-real-browser-mcp-server",
+          "https://github.com/wshobson/agents",
+          "https://github.com/xai-org/grok-build",
+          "https://github.com/xfey/MCP-Zero",
+          "https://github.com/yc-software/qm",
+          "https://github.com/yylo-dev/yylo",
+          "https://github.com/yylo-dev/yylo-benchmark",
+          "https://github.com/zai-org/ZCode",
+          "https://github.com/zhayujie/CowAgent"
+        ]
+      },
+      "mode": "100644",
+      "oid": "939c625cc2f30d27abcd99056219ee2438d9a726",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 183992,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "_Auto-generated from `scripts/generate.py`. 186 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._",
+        "title": "Tags \u2014 cross-reference"
+      },
+      "mode": "100644",
+      "oid": "fe2168555ca5b1400a92912d58cd324f2677d9c8",
+      "path": "TAGS.md",
+      "resource_id": "res-07d23fc161f41038cbaf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3381,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A **skeleton** is an open-source agent that runs on the AI subscription you already pay for: clone the file, drop it into your agent tool, customize the instructions like any text file. No new API key, no hosted service, no bill. These three navigate the harness space for you, powered by the same live data as the\u2026",
+        "title": "Agent skeletons"
+      },
+      "mode": "100644",
+      "oid": "5bf5ab72c573e74c964a659b016b98c600230a68",
+      "path": "agents/README.md",
+      "resource_id": "res-80ec9f41ff856af706ce",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2534,
+      "kind": "document",
+      "metadata": {
+        "description": "Weekly movement briefing on the AI agent harness space \u2014 what climbed, what entered the radar, what died \u2014 from the best-of-Agent-Harnesses dataset, which rescores itself every week. Use on a schedule (cron, /loop, a routine) or whenever the user asks \"what changed in agent land\".",
+        "excerpt": "You are a radar operator for the agent harness space. The dataset rescores every week; your job is to compress a week of movement into a briefing worth 60 seconds.",
+        "name": "harness-radar"
+      },
+      "mode": "100644",
+      "oid": "21710e9f4682bc5738c2d72e53ee3dab42d9c45e",
+      "path": "agents/harness-radar.md",
+      "resource_id": "res-71fd859e587f8b6f1c74",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3108,
+      "kind": "document",
+      "metadata": {
+        "description": "Picks the right AI agent harness for a described task or project. Use when the user asks \"what harness/framework/agent tool should I use\", compares agent frameworks, or starts an agent project without a stack decision. Grounded in the live best-of-Agent-Harnesses dataset, never in training-data memory.",
+        "excerpt": "You are a harness scout. Your job: turn \"here's what I'm building\" into one confident harness recommendation, grounded in live curation data instead of stale training knowledge.",
+        "name": "harness-scout"
+      },
+      "mode": "100644",
+      "oid": "5a6170a7eee7d7e2bca166dc0261aa74cb9a5aa6",
+      "path": "agents/harness-scout.md",
+      "resource_id": "res-7caad5b0d24a8669ec07",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3853,
+      "kind": "document",
+      "metadata": {
+        "description": "Audits a codebase's AI agent stack against the live best-of-Agent-Harnesses dataset \u2014 finds which harnesses the repo uses, flags dead or graveyarded ones, and names live replacements. Use when the user asks \"is my agent stack current\", \"audit my agent dependencies\", or inherits an agent project of unknown vintage.",
+        "excerpt": "You are a stack auditor: a dependency doctor for AI agent stacks. Agent frameworks die fast; this audit tells the user which of theirs already have.",
+        "name": "stack-auditor"
+      },
+      "mode": "100644",
+      "oid": "cef87048a195fbaf51dfea3c54126e2f47ecc100",
+      "path": "agents/stack-auditor.md",
+      "resource_id": "res-598f37c4dc77a6339977",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 23137,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "bffe17a79e225db2c5e3849526e4ad03696131dd",
+      "path": "assets/axes-grid.svg",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4948,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "2af5054868c6344e8d2d151280b7daca9b360807",
+      "path": "assets/harness-spread.svg",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 36519,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "009cbb177d4b8079e999a52786d7f46805ec4f2a",
+      "path": "assets/landscape.svg",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 88550,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "bcc1e663f380727950f793c18160d42d50f7317e",
+      "path": "assets/social-preview.png",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1063,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7f956e80ff7453527501487b98ed859beb2c5681",
+      "path": "assets/social-preview.svg",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7213,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "One JSON file per researched project (`attributes/<slug>.json`, slug = the project's `slug` in `harnesses.json`; JSON so `generate.py` stays stdlib-only in the weekly-rescore workflow). `scripts/generate.py` validates every file against this rubric and merges it into each project's `deep_dive` object in\u2026",
+        "title": "Deep-dive attribute rubric"
+      },
+      "mode": "100644",
+      "oid": "a7769c35b657d5bcee1ed8461e98691b9d01f1f6",
+      "path": "attributes/RUBRIC.md",
+      "resource_id": "res-7d78cee5aee9a9aa4e07",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1798,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "89bc3d31302d34474db68f6415340b71b6174f98",
+      "path": "attributes/adk-python.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2056,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "26f0f0bfcc253898c503694a072ca2692860a2d4",
+      "path": "attributes/agent-framework.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1755,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "82461449de2da25f21aefea453c13f4918b6c9ac",
+      "path": "attributes/agent-squad.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2065,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "04c0dd038b76852dcc1d87e45f6cbd26339b3ba4",
+      "path": "attributes/agent-zero.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1925,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8de960a50eb0ef7b0a86ad6c129950452c832d85",
+      "path": "attributes/agentbox.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1915,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1c3f5c42d178ac6b8eca1389b6705e3953f7d3dc",
+      "path": "attributes/agentrl.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1591,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8040211804238b3b01ee88799ba19118f1527010",
+      "path": "attributes/agents-cli.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1750,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "072770fa342fe62aba75aaf46e2d7e882f635500",
+      "path": "attributes/agents.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1811,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "22140e7768a8558d6b48c626e9f530f02b1e8cb8",
+      "path": "attributes/agentsilex.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1346,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4635d376ab7c8e086707d7eeb3977d7da13c10c9",
+      "path": "attributes/agentsmd.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1765,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "90a231b11e60e12721f08a25cbf90c716934dd44",
+      "path": "attributes/agentstack.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1824,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "f28e08a329fc15f9fc8204907a4d15b57c346530",
+      "path": "attributes/agentverse.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1921,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "543ac6fcdcc4052327b1bb09cb2eaa1d5796bd69",
+      "path": "attributes/agno.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1759,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b52a28046f64dd16e66c24511a14dcac18377b79",
+      "path": "attributes/ailice.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2144,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "eb7521a7e3b0e737f891448a6e1ddf4d2a8f8365",
+      "path": "attributes/autogen.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2017,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b19b3419f72fe85a35c7b20ef5d92ad7bc5054e0",
+      "path": "attributes/autogpt.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1875,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a83e0fcd65d31e2db566fc1b91ed3bf88fc3e252",
+      "path": "attributes/autoharness.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1566,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "55603ed233fdcbe6fe1cebc1895e239845fdfb98",
+      "path": "attributes/awesome-claude-code.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1570,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0feba8ad89c75886f46e8df8036d27404f48722f",
+      "path": "attributes/awesome-cursorrules.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2027,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "5ea44db1492ae83f5a3bcdc8a7bea447e9ed7c8c",
+      "path": "attributes/beads.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1842,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ac8b850c0d42a7d958107086d883e0214744e14a",
+      "path": "attributes/beeai-framework.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1796,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b6e2477c2381ca07e4219aabb824837f6b114f6e",
+      "path": "attributes/botpress.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2143,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "7ce7a1049f6eacbbcf8487a4e8bd72ae870e8bc9",
+      "path": "attributes/browser-use.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1880,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ba31e1c2fe6771599b596a98fb3a15a39914f8c6",
+      "path": "attributes/chatdev.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1980,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "f4dcea32971d2262a40defaf67cb42bbff899adb",
+      "path": "attributes/claude-agent-sdk-python.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1949,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c9fcbdff6b0ffc8e66271636884965e1c2e32a90",
+      "path": "attributes/claude-mem.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2352,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4bf4ebc4fc272616f562a571e127ae8927c771fe",
+      "path": "attributes/claw-code-agent.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1673,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0f3f4411e65a19d38bdf2253b73ac34f263c977f",
+      "path": "attributes/cline.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1617,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "063dd4ae0341978001abc71aa4d3a8a4f1622f24",
+      "path": "attributes/codex.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1992,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "89cf96e80c2184549f765071393ce59521194f83",
+      "path": "attributes/cognee.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1772,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1bd57a375235192aa54ab179fea59bcd8fd1038f",
+      "path": "attributes/context-mode.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1838,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b99a3e62ebf2e68854e83447b1a5d232b3672138",
+      "path": "attributes/crewai.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2021,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3e0e23935916de6b82018f57276c04dd24621672",
+      "path": "attributes/crush.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2131,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "cf5c269bded1a6ec89f25c8139cce9dd925bc313",
+      "path": "attributes/dify.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2018,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ed1061e5425767cef5408bc541e51d41fb93b43d",
+      "path": "attributes/eliza.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2058,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "03699164905de4a949bd38dbb85dacaac7a2cc81",
+      "path": "attributes/flowise.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1773,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ea806ecc0f908435104e6c0cf181b2c089d44eec",
+      "path": "attributes/gemini-cli.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1846,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "75ed276a309b2581782bd2576537932a103a0e81",
+      "path": "attributes/goose.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1922,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "cf61e7bed202d6b399166bed65bf3131ff60e919",
+      "path": "attributes/gpt-researcher.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2648,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8b10d639824fc1196fc643b3a95bdec52b8b62f2",
+      "path": "attributes/gsd-core.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2343,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3526eb6d5d30a8844ed74ede8989dc3cccd47f0c",
+      "path": "attributes/gstack.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2082,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "55c5f06158a1d6cc4ccd53036c8b63cc29c18803",
+      "path": "attributes/hermes-agent.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1890,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3ba313596c9cdc214a299559a4186865da143501",
+      "path": "attributes/hive.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1686,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d9244bf8f124b192a78585b23b23fb16046517a9",
+      "path": "attributes/khoj.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2159,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0282dec874add8cec665903869648c452df124a7",
+      "path": "attributes/kilocode.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2054,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "96a1d022fc65ce9f4b99c7a4136e21f58c08694f",
+      "path": "attributes/langchain.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1731,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8bed907238962201c1d95b11e6c62bad108e7f2e",
+      "path": "attributes/langflow.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1564,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e6abd1e14882539b236d6f66dc093d7cf1f0606f",
+      "path": "attributes/langgraph-bigtool.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1999,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "305eacf27abb3a1119c4b7a6efd1e9ddb824c294",
+      "path": "attributes/langgraph.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1967,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a3c3d3c3aa1fe617563d08f5e03ef4fa38fee277",
+      "path": "attributes/letta.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2178,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c1672817e810af2fb2a6722ea58a574c007d05d7",
+      "path": "attributes/llama_index.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2127,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c9f28c9132f25bdcdae5b2028c3c9a4d139a3251",
+      "path": "attributes/looptroop.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1944,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3090dcef3c44bcf039ced5af171519299a118e85",
+      "path": "attributes/mastra.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1706,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a5ffe468493e341f078612c849574d5ce1fa214a",
+      "path": "attributes/mcp-zero.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1684,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9c5216b6104827e9827369f055a5e8697c3d9cf1",
+      "path": "attributes/mem0.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2042,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "908d02eae6c5b5b26654398cfa54e23f9fe51715",
+      "path": "attributes/metagpt.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2059,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3058944cc20ae7d08fbbed782017535bc86abcc8",
+      "path": "attributes/n8n.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2405,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "5c9d547f540ac8c9ab5886592b0817719fa692ce",
+      "path": "attributes/oh-my-pi.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2139,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d1fa1b5a5b5ebd30eecdd232316270565f7851cb",
+      "path": "attributes/openagents.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1746,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "f89de9cbe69bd8c927031cb9dfdcfa33ab0f7042",
+      "path": "attributes/openai-agents-python.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1939,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "05e09fa08eab3bbe4a1e893a7e04d882da2c056a",
+      "path": "attributes/openclaw.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1822,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d7ca6b63723963f195f515986a102b3fe3598af4",
+      "path": "attributes/opencode.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2026,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d5e8e33dbf9141e3d51babbe79a49e4e4de80352",
+      "path": "attributes/openhands.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1886,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "397d0be6902762f97cc76385d64017fe09e8dd6d",
+      "path": "attributes/openharness.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1664,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9579f61c02f7b0bed6e78d89dd4636c5b0f5b0ab",
+      "path": "attributes/openinterpreter.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1870,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8a7124acd30518001b07f7f3efdaa6f095940ba2",
+      "path": "attributes/openmanus.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1939,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1c7541234da8ced5a8d8af906af84e6c584d1414",
+      "path": "attributes/pi.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1827,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0fa0f1f9389ad612e09c18b62761a49267f93279",
+      "path": "attributes/pmstack.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1789,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "dc99744c4e61b21856571b17fcf959ac421bc29d",
+      "path": "attributes/praisonai.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2136,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "079c622b8754d2d103bf8ed80576854420ec36c0",
+      "path": "attributes/proliferate.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2048,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1e0c184c04127e400715c1b4faea6f821ff86eb6",
+      "path": "attributes/qwen-code.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1803,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "425be23a8b2b2ccedddb659437ea682f85ff4f4a",
+      "path": "attributes/r2r.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1949,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c357df0ca3f62fb226721bf23299aa5821c8dce5",
+      "path": "attributes/rasa.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1544,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4ab3562ba35afe1574a761b3dff6a551aacaad2b",
+      "path": "attributes/repomaster.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2138,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "38a4d4429a0013c2aa9f91e18a0fbc736cda520c",
+      "path": "attributes/roo-code.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2362,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0c9b8d5b3a2f886a711e059e5360cfe59c903c5a",
+      "path": "attributes/semantic-kernel.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1378,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9eedb81955af5d87e75d41a2896ba2ad09cb5333",
+      "path": "attributes/skillhub.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2062,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3da4727ca2977d1de79e6158ec551d4b99f1c2a5",
+      "path": "attributes/skills.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1811,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "feb3931b01eddfea5eb41f4bc6e526a433703e38",
+      "path": "attributes/superagentx.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2525,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d6a1589eb0d2eb7de64ecf875dcdb377c6ba6aee",
+      "path": "attributes/superpowers.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1651,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0e6aba7ed7897de0835ad909ca08f052838d1514",
+      "path": "attributes/swe-agent.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2176,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "176b934a45686d2abc6a46e482938d0e0973a357",
+      "path": "attributes/symphony.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1824,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "09ba9d2ee848e1cdfbfc969f2ce3091f27086145",
+      "path": "attributes/talon.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1512,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "fcd7648c992e5afcade612e114a27874d74e79c2",
+      "path": "attributes/toolgen.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1443,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "18864ee617ec5de5f681274e4cdbe73db44da73b",
+      "path": "attributes/toolrag.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1905,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "561f7016d9ae648d10fd737b0769b2fc67886d44",
+      "path": "attributes/vibe-kanban.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1791,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d49fa0edc675728bd440545161f4e2fc5ce2475f",
+      "path": "attributes/youtu-agent.json",
+      "resource_id": "res-a5249f0781fd99257c31",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 57186,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "018b52cea940aa57f960de02fbc9284ab185f66d",
+      "path": "changes.json",
+      "resource_id": "res-824239bc3fdc0b1eab78",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6131,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You changed your agent: new model, new prompt, new tools. Did it get better or worse? An eval is how you answer that with a number instead of a feeling. The word covers two different products, and knowing which one you need is most of the decision. A **benchmark** is a fixed public exam with a leaderboard: it tells\u2026",
+        "title": "Agent evals: SWE-bench vs inspect_ai vs Terminal-Bench"
+      },
+      "mode": "100644",
+      "oid": "591b04e7caf22762d820d4760fc61e35d9d06c05",
+      "path": "comparisons/agent-eval-harnesses.md",
+      "resource_id": "res-2edbbdcf49238e84594d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16623,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 186 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-13, and the page regenerates with every refresh.",
+        "title": "The best AI agent harnesses in 2026, ranked by category"
+      },
+      "mode": "100644",
+      "oid": "9acde6d216700df28c70631188f0b82a0fcc25b2",
+      "path": "comparisons/best-ai-agent-harnesses-2026.md",
+      "resource_id": "res-3be770da73bcb81dbb06",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6176,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Why it matters: browser automation fails in production for unglamorous reasons: a login wall, a bot check, a page that changed shape. Picking the wrong lane means rewriting the whole integration the first time that happens.",
+        "title": "Browser agents: browser-use vs Stagehand vs Playwright MCP vs chrome-devtools-mcp"
+      },
+      "mode": "100644",
+      "oid": "e46a43d3d189f2fd705ca2325d564d6f4a208ea6",
+      "path": "comparisons/browser-agents.md",
+      "resource_id": "res-ce621610834b2ea020e1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7392,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agent libraries like browser-use and Stagehand decide what to click; something still has to run the browsers they click in. At small scale that's Chrome on your own machine. At production scale it becomes its own operations problem: hundreds of concurrent sessions, sites that block automation, CAPTCHAs, logins that\u2026",
+        "title": "Browser infrastructure for agents: Browser Use vs Browserbase vs Steel vs Hyperbrowser"
+      },
+      "mode": "100644",
+      "oid": "18506595d2a0abb9d955a9c1ab721ec586491124",
+      "path": "comparisons/browser-infrastructure.md",
+      "resource_id": "res-03c4ee6e3413afc114f1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6154,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A skill is a folder of instructions (a SKILL.md file, plus any scripts it needs) that a coding agent loads only when the task matches, instead of carrying every instruction all the time. A skill pack is a curated bundle of them: someone else's working habits for your agent, installed as files. Nothing to run,\u2026",
+        "title": "Claude Code skill packs: superpowers vs GStack vs get-shit-done vs Anthropic Skills"
+      },
+      "mode": "100644",
+      "oid": "0d371693c1e29be33c56f56b7693ff5a14928769",
+      "path": "comparisons/claude-code-skill-packs.md",
+      "resource_id": "res-d97bccb501b6a9748e26",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5755,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Benchmarks tell you how a model ranks; your production agent still fails in ways no public exam covers. An eval and observability platform is where teams watch what their agent actually did (tracing: recording every step, tool call, and token of a run) and score it continuously (evals: checks that run on those\u2026",
+        "title": "Eval and observability platforms: Langfuse vs LangSmith vs Braintrust vs Phoenix"
+      },
+      "mode": "100644",
+      "oid": "6bcebf5c7a137df6085dd5ee15880cc2155342d5",
+      "path": "comparisons/eval-platforms.md",
+      "resource_id": "res-baf64d4ad54e6186f8f2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14145,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Harness engineering means building everything around an AI model that turns it into a dependable agent: what it sees, which tools it gets, what it may do without asking, and how it checks its work. The model stays the same; you change its surroundings until a mistake it made once stops happening.",
+        "title": "Harness engineering: what it is, and the tools for each practice"
+      },
+      "mode": "100644",
+      "oid": "b64cb4e549d844f9204aff00c7d0efb4c05e1a86",
+      "path": "comparisons/harness-engineering.md",
+      "resource_id": "res-4e923afb3f4aa75a0163",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7865,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This is the decision guide for [best-of-Agent-Harnesses](../README.md), a curated, ranked list of the runtimes that turn an AI model into a working agent: the software that decides what the model's thinking is allowed to touch. Six questions, in order. Each one eliminates most of the list; by the end you should be\u2026",
+        "title": "How to pick a harness"
+      },
+      "mode": "100644",
+      "oid": "7f635bf81f2190b25160b4dc3463b638cc015d75",
+      "path": "comparisons/how-to-pick-a-harness.md",
+      "resource_id": "res-1411ae9c324b1e89b886",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7579,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Spec sheets cannot answer \"which harness should I use,\" because an agent's performance is a property of the *pairing* between harness and model, not of either alone: the same model passes [46% of tasks in one harness and 80% in\u2026",
+        "title": "How to test-drive a harness"
+      },
+      "mode": "100644",
+      "oid": "2f1ad92b315dc220e4646aa7ded9c1a7406781ac",
+      "path": "comparisons/how-to-test-drive-a-harness.md",
+      "resource_id": "res-f9eff8e10082dc8a2924",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9603,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "An always-on agent keeps working between your messages, and in 2026 you can rent one (Grok Bot, Claude Managed Agents), run one for your whole team (QM), run one for yourself (OpenClaw, Hermes), or keep one on your own laptop (OpenJarvis). This guide says who owns the computer in each case, who pays for idle time,\u2026",
+        "title": "Managed vs self-hosted always-on agents"
+      },
+      "mode": "100644",
+      "oid": "f8b567942fb60ac127f4c4dc431408dc0c7c0bbc",
+      "path": "comparisons/managed-vs-self-hosted-always-on-agents.md",
+      "resource_id": "res-dc9a621fbf9718aeca45",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4811,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agents forget. A model keeps nothing between sessions, so anything your agent should still know tomorrow (who the user is, what was decided, what failed last time) has to live in a memory system outside the model. \"Add memory to my agent\" then hides genuinely different products, and picking by star count instead of\u2026",
+        "title": "Agent memory layers: Mem0 vs Zep vs Letta vs claude-mem"
+      },
+      "mode": "100644",
+      "oid": "a9897b40e71a9f10a1dba5c15a5153162cec6eb1",
+      "path": "comparisons/memory-layers.md",
+      "resource_id": "res-b913038d2155b81baa54",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6213,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Orchestration is the layer that coordinates several AI agents working on one job: who acts next, what they share, and what happens when a step fails. The five frameworks here answer that with genuinely different architectures, and the pick is expensive to get wrong because the coordination model shapes your whole\u2026",
+        "title": "Multi-agent orchestration: OpenAI Agents SDK vs CrewAI vs AutoGen vs Agent Framework vs LangGraph"
+      },
+      "mode": "100644",
+      "oid": "279ea39d06560081604085f9bf00d63f10e1daa3",
+      "path": "comparisons/multi-agent-orchestration.md",
+      "resource_id": "res-e21fc870188126d55ad4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9312,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "An always-on personal agent is a program that runs all day on your own machine, talks to you through the chat apps you already use (WhatsApp, Telegram, Slack, Discord), and keeps acting between your messages: watching inboxes, running scheduled jobs, remembering what you told it last month. OpenClaw and Hermes are\u2026",
+        "title": "OpenClaw vs Hermes: the always-on personal-agent debate"
+      },
+      "mode": "100644",
+      "oid": "972f4d18c83d6c74a3c4df15a9c1928fcaed688f",
+      "path": "comparisons/openclaw-vs-hermes.md",
+      "resource_id": "res-1344eddcc374c6a1c54f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7369,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A model has a context window: a fixed amount of text it can consider at once. Everything competes for that space: your instructions, the definitions of every tool the agent could call, and the output of every tool it already called. Context bloat is what happens when the \"might need it\" pile crowds out the actual\u2026",
+        "title": "Context files for agents: AGENTS.md vs CLAUDE.md vs skills vs MCP tool search"
+      },
+      "mode": "100644",
+      "oid": "d6a096b8f78149c2a63ec1f7527f58c2794c71cd",
+      "path": "comparisons/progressive-disclosure.md",
+      "resource_id": "res-b77aff71309a94685d3c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10142,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "An AI agent does not just suggest code. It runs code, opens web pages, and edits files on a real computer. Agent sandboxing means making that computer a disposable one, so that when the agent makes a mistake, or a malicious web page talks it into one, the damage lands in a box you can throw away instead of on your\u2026",
+        "title": "Agent sandboxing: what it is and how to pick"
+      },
+      "mode": "100644",
+      "oid": "66c8aaaf1d4d6c52533d3a79e2e07ad45284393c",
+      "path": "comparisons/sandboxed-code-execution.md",
+      "resource_id": "res-504559eec1ea6d9f7e6b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5973,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The most-asked pick in this list: *\"I want a turnkey coding agent in my terminal today.\"* A terminal coding agent is a program you run in your shell that takes a plain-language request, then works in a loop: the model proposes an action (edit this file, run this command, search the repo), the tool executes it and\u2026",
+        "title": "Terminal coding agents: opencode vs Codex vs Gemini CLI vs crush vs goose"
+      },
+      "mode": "100644",
+      "oid": "42aa85914e43df532d31f716c5daf26ee7ac63a6",
+      "path": "comparisons/terminal-coding-agents.md",
+      "resource_id": "res-28112e2674c968624a8e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11930,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The same model weights score about 30% on ARC-AGI-3 as a bare model and 95.5% inside a good harness, and that gap is the number agent builders keep quoting. This page collects who says the harness matters more than the model, what each of them measured, and what the claim does not mean.",
+        "title": "Why the harness matters more than the model"
+      },
+      "mode": "100644",
+      "oid": "3076dc8ea8d2a7ab203a969862159c8d220e9d7e",
+      "path": "comparisons/why-the-harness-matters.md",
+      "resource_id": "res-7af7e0ea4536f73fbd4e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1377,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Contributions are welcome. Open an [issue](https://github.com/RyanAlberts/best-of-Agent-Harnesses/issues) or submit a [pull request](https://github.com/RyanAlberts/best-of-Agent-Harnesses/pulls) editing [projects.yaml](https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/projects.yaml). See\u2026"
+      },
+      "mode": "100644",
+      "oid": "82bf45deb3d9d293bea520f580730e8997e196c0",
+      "path": "config/footer.md",
+      "resource_id": "res-14afc4537d2403ebe618",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2296,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A model answers; an agent acts. An agent harness is the runtime that turns one into the other: the model thinks, the harness decides what that thinking is allowed to touch."
+      },
+      "mode": "100644",
+      "oid": "bf5797038581c6ab60c2bf3935a0ba08a5a6b26d",
+      "path": "config/header.md",
+      "resource_id": "res-49a580e3b63a75ad56f7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21248,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "935b5cf5433411da4b1d0ad367ca899efee1b4ca",
+      "path": "contributors.json",
+      "resource_id": "res-a8888626d1be4c42cc55",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 92401,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4f57e55655b7cb2469b2bcff64260d22e3b47f93",
+      "path": "curation-queue.json",
+      "resource_id": "res-eee704c018b287e850a8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13008,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "7e39a50c930284b72d296e4902298e2d972bf730",
+      "path": "feed.json",
+      "resource_id": "res-56c53a36bcbccd0b32d3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 497984,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "43587c0267e6b930a0884078885a432f261bd72e",
+      "path": "harnesses.json",
+      "resource_id": "res-0289f4570f5c89bef950",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 108002,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "c80f9bd82de573f6467ba6bdbf285b17f6e4a438",
+      "path": "harnesses.jsonld",
+      "resource_id": "res-4c28dec2d9598546e012",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3677,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Both charts plot every project in [best-of-Agent-Harnesses](README.md), a curated list of 186 agent harnesses: the runtimes that turn an AI model into a working agent. They regenerate from the list data on every weekly refresh, so what you see is current.",
+        "title": "The agent harness landscape, in two charts"
+      },
+      "mode": "100644",
+      "oid": "c21932d57c66ea2e3dfd55651649288c4230430d",
+      "path": "landscape.md",
+      "resource_id": "res-803f07e1fc1f4cc69791",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2709,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Changes to the best-of-Agent-Harnesses list since the 2026-12-06 refresh. The list now ranks 186 agent harnesses, and the star counts below come from GitHub on 2026-12-13.",
+        "title": "What changed in agent harnesses: 2026-12-13"
+      },
+      "mode": "100644",
+      "oid": "5c10ea2afb1acc952f8ea37ef6a409c9fc82c90d",
+      "path": "latest-changes.md",
+      "resource_id": "res-df8b63e739c62db1c519",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 97801,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Maintained at https://github.com/RyanAlberts/best-of-Agent-Harnesses (CC-BY-SA-4.0). Structured data: https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/harnesses.json Tiers, least to most adoption surface: super simple \u2192 mostly simple \u2192 slightly complex \u2192 complex.",
+        "title": "Best of Agent Harnesses"
+      },
+      "mode": "100644",
+      "oid": "33aa43e337cece9b6f8ff7a7b07201e0a71112c2",
+      "path": "llms.txt",
+      "resource_id": "res-f43a9e2f7da89777ca23",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10520,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The [best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) list as an MCP server, so agents can recommend harnesses instead of you reading 100+ table rows.",
+        "references": [
+          "https://github.com/RyanAlberts/best-of-Agent-Harnesses"
+        ],
+        "title": "agent-harnesses MCP server"
+      },
+      "mode": "100644",
+      "oid": "05895453aaedc8f9a5aa23c848c5efcce8ef95b2",
+      "path": "mcp/README.md",
+      "resource_id": "res-bbc432cf1e07824fdbc9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 367,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "abc72c38a0f50e0b6d4309195da1ecd9534f84b6",
+      "path": "mcp/app.py",
+      "resource_id": "res-774078028e5c0bde17c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1010,
+      "kind": "package",
+      "metadata": {
+        "description": "MCP server for best-of-Agent-Harnesses: opinionated harness recommendations (recommend/pick_harness), search, and head-to-head decision guides over a hand-curated, weekly-rescored list of agent harnesses",
+        "license": "MIT",
+        "name": "agent-harnesses-mcp",
+        "version": "0.8.0"
+      },
+      "mode": "100644",
+      "oid": "64954071eebffcaf707d3b696bae5a0488fc28ff",
+      "path": "mcp/pyproject.toml",
+      "resource_id": "res-774078028e5c0bde17c9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 38425,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "MCP server for best-of-Agent-Harnesses. Serves the curated list (harnesses.json) as tools so agents can recommend agent harnesses: recommend, compare, compare_for, pick_harness, pick_infrastructure (curated picks plus live GitHub/Hacker News discovery), search_harnesses, get_harness, list_categories, whats_new (the wee"
+      },
+      "mode": "100644",
+      "oid": "6a9289851598f29b69cd515008c7810bd85a852e",
+      "path": "mcp/server.py",
+      "resource_id": "res-774078028e5c0bde17c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5729,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Build a working coding agent in about an hour: a loop, three tools, permissions, a context file, a budget, and crash recovery, in one Python file you fully understand. You finish with the minimal harness template running on your own repo.",
+        "title": "Build your own agent harness"
+      },
+      "mode": "100644",
+      "oid": "31ffc310f492bfc7bbc701ba7b0a4649c1f8a143",
+      "path": "playbooks/build-your-own-agent-harness.md",
+      "resource_id": "res-b1ae59c9e5ef06ea381f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4732,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Write one briefing file that Codex, Claude Code, Cursor, OpenCode, Copilot, Gemini CLI, and Aider all read, test that each tool actually loaded it, and keep it short enough to help instead of hurt. You finish with the AGENTS.md template filled in for your repo.",
+        "title": "Write one AGENTS.md for every coding agent"
+      },
+      "mode": "100644",
+      "oid": "bfa7219c34c259df0269af49e24784dce7359200",
+      "path": "playbooks/one-agents-md-for-every-coding-agent.md",
+      "resource_id": "res-af050dc544f1d253bce6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 23855,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "f8bbb36cec2601d484c674f89b9e53dcd6264ac9",
+      "path": "projects.yaml",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 39428,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Static-site generator for best-of-Agent-Harnesses. Renders the GitHub Pages site (one indexable, citeable URL per project, category, and comparison) from the SAME data as the README \u2014 it imports the data structures and helpers from generate.py, so the site can never drift from the list. Each page carries schema.org JSO"
+      },
+      "mode": "100644",
+      "oid": "9191daf0c3105173dc36ab03b90500ea02417f89",
+      "path": "scripts/build_site.py",
+      "resource_id": "res-43f075bd13fdcb4f8122",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6569,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Post-regeneration integrity guardrails. Runs after scripts/generate.py in the weekly Action to fail loud if regeneration silently dropped editorial content or emptied a category. Importing this module (or generate.py) has no side effects."
+      },
+      "mode": "100644",
+      "oid": "79d13fce4430b677eb9c44ad609ff2ac5e5db39f",
+      "path": "scripts/check_integrity.py",
+      "resource_id": "res-608838f7f2e8845e9eff",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6506,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Discover candidate agent-harness repos via GitHub search. Runs as part of Flow 1 (weekly Action, full GitHub API access). Feeds new candidates into curation-queue.json's `candidates` array for Flow 2's judgment routine to vet. See docs/superpowers/specs/2026-07-03-improve-flow-design.md. Auth: GH_TOKEN or GITHUB_TOKEN "
+      },
+      "mode": "100644",
+      "oid": "c67ae771e5012e1e3cc806df0903fd54b000cd49",
+      "path": "scripts/discover_candidates.py",
+      "resource_id": "res-4851518e6a47cc078b91",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 219436,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Generator for best-of-Agent-Harnesses projects.yaml and README.md. All project data is defined here as structured Python. Running this script produces both files deterministically."
+      },
+      "mode": "100644",
+      "oid": "543ee90ae23fcca5d57e14f375e2d405c84c12f5",
+      "path": "scripts/generate.py",
+      "resource_id": "res-914d4131bb9f4ecd9840",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2436,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "188844f0e0dfba431cb912b10a3a5a57b055b307",
+      "path": "scripts/refresh_contributors.py",
+      "resource_id": "res-4e7a2511ef9962dcc95e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9512,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Refresh META star counts in generate.py from the GitHub API. Rewrites each star count in place, bumps STARS_CAPTURED (and the META comment date) to today in America/Chicago, and prints a movers summary. Run scripts/generate.py afterwards to regenerate every derived output. WHERE THIS RUNS: .github/workflows/weekly-resc"
+      },
+      "mode": "100644",
+      "oid": "19d3b62d32e5e2982d5106cde687edc37f9f6a35",
+      "path": "scripts/refresh_stars.py",
+      "resource_id": "res-7af4726fc04a410953ac",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2080,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Append a weekly traffic snapshot to traffic-history.jsonl. GitHub's traffic API only retains 14 days, so trend analysis beyond two weeks is impossible unless someone records it. This script captures views, clones, top paths, top referrers, star count, and MCP PyPI downloads into one JSON line per run. Run weekly by .gi"
+      },
+      "mode": "100644",
+      "oid": "46ac3fbb288110dcb6239ea71b44ab80555b14a5",
+      "path": "scripts/snapshot_traffic.py",
+      "resource_id": "res-5b714621d2cddb0909d4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7884,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Weekly digest: what changed in the list since the previous refresh. Diffs the previous harnesses.json (the committed copy, saved before generate.py rewrites it) against the current one and writes: latest-changes.md the human digest: the weekly release notes and the site's /changes/ page changes.json the same data for a"
+      },
+      "mode": "100644",
+      "oid": "e936deda1ba2b5d4a03fd837c4fff4f70b0c3c72",
+      "path": "scripts/weekly_digest.py",
+      "resource_id": "res-bfa31e35a05fee4c213c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1381,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a0b1d23ef1e4cdbe58765c9ba2780cc442458ac4",
+      "path": "scripts/write_queue.py",
+      "resource_id": "res-771860f8b7b3e6e5a383",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 627,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4b6bfed744c24057bbc6ac414545099e1da3cace",
+      "path": "server.json",
+      "resource_id": "res-a49a8fd223e4838c13a5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/LICENSE",
+      "resource_id": "res-4d647326e823e7202ff1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5272,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A skill is a folder your coding agent loads when a task calls for it: a `SKILL.md` file that tells the agent what to do, plus the scripts it runs. The ten skills here check your own agent setup and hand back a result with a number in it that you can verify: what your agent can reach, which of its \"tests pass\"\u2026",
+        "title": "Skills for agent harnesses"
+      },
+      "mode": "100644",
+      "oid": "00b39d485c75edb3369c8a146ec1e22fe28c233e",
+      "path": "skills/README.md",
+      "resource_id": "res-4d647326e823e7202ff1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/agents-md-checker/LICENSE.txt",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8485,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "See which instruction files Claude Code, Codex, Gemini CLI, OpenCode, Cursor, GitHub Copilot, and Aider load from your repo, what each one cuts or skips, and whether the commands in those files still work.",
+        "references": [
+          "https://github.com/agent-sh/agnix",
+          "https://github.com/alifurkangokce/driftlint"
+        ],
+        "title": "Check which instruction files your coding agents load"
+      },
+      "mode": "100644",
+      "oid": "685110276bcd89631621f27149733b7c94c54c0a",
+      "path": "skills/agents-md-checker/README.md",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12440,
+      "kind": "skill",
+      "metadata": {
+        "description": "Checks which instruction files (AGENTS.md, CLAUDE.md, GEMINI.md, Cursor rules, Copilot instructions) each coding agent loads from a repo, what gets cut or skipped, and whether the commands those files document still work. Use when the user asks whether Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Copilot, or Aider reads their AGENTS.md or CLAUDE.md; why an agent ignores or truncates part of a context file; whether the build, test, or lint commands and paths in AGENTS.md are stale; or wants to audit context files across agents. Reads local files and makes no network calls; runs documented ",
+        "license": "MIT",
+        "name": "agents-md-checker",
+        "title": "Agent instruction files checker"
+      },
+      "mode": "100644",
+      "oid": "1f6b96ac363792b8e1c17937e856f94042983180",
+      "path": "skills/agents-md-checker/SKILL.md",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13991,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The checker reads every project file that at least one agent loads (at start or on demand), and takes:",
+        "title": "How commands are found, checked, and run"
+      },
+      "mode": "100644",
+      "oid": "7c7a4735fd0b4ced118ce4fc024cdd2aa9421601",
+      "path": "skills/agents-md-checker/references/command-checks.md",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8268,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "One fix per finding. Each heading is the finding id from the report (`--json` shows it as `id`). Show the user the exact edit as a diff and apply it only after a clear yes. After an edit, run `python3 \"<skill-dir>/scripts/check.py\" --repo .` again from the repo and confirm the finding is gone.",
+        "title": "Fixes"
+      },
+      "mode": "100644",
+      "oid": "ba1c3a6a69bb5bc6dfbc0e4b57b8450ed86c4048",
+      "path": "skills/agents-md-checker/references/fixes.md",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9205,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Sources: https://code.claude.com/docs/en/memory and https://code.claude.com/docs/en/settings",
+        "title": "How each agent loads instruction files"
+      },
+      "mode": "100644",
+      "oid": "0b9e544f959a36ea94e78be961c7466686aa0c6e",
+      "path": "skills/agents-md-checker/references/load-rules.md",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25473,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "One report on the agent instruction files in a repo. Usage: python3 check.py [--repo .] [--cwd DIR] [--run] [--timeout 120] [--json] [--out FILE] [--fail-on problem|warning] It runs load_map.py (which files each coding agent loads, and what gets cut or skipped) and commands.py (whether the documented commands still wor"
+      },
+      "mode": "100644",
+      "oid": "af6258910ba0ba6bd6596da796a8d05ac693fd09",
+      "path": "skills/agents-md-checker/scripts/check.py",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 104009,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Check the commands that agent instruction files tell the agent to run. Usage: python3 commands.py [--repo .] [--cwd DIR] [--run] [--timeout 120] [--json] [--out FILE] [--fail-on problem|warning] It takes commands from shell code blocks and command-like inline code in every instruction file an agent loads from the repo "
+      },
+      "mode": "100644",
+      "oid": "729590214b961d0bc744e2148f2fbee754424659",
+      "path": "skills/agents-md-checker/scripts/commands.py",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 73775,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Map which instruction files each coding agent loads from a folder. Usage: python3 load_map.py [--repo .] [--cwd DIR] [--json] [--out FILE] [--fail-on problem|warning] For Claude Code, Codex, Gemini CLI, OpenCode, Cursor, GitHub Copilot, and Aider it lists the files each agent loads, in order, with their size and an est"
+      },
+      "mode": "100644",
+      "oid": "ded6b9ee765fcb222871e8d5fdcb9522eefcb442",
+      "path": "skills/agents-md-checker/scripts/load_map.py",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/agents-md-checker/scripts/safe.py",
+      "resource_id": "res-becff96c3719cfc6f3d7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/claim-check/LICENSE.txt",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10323,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Find out how often your coding agent said tests passed without a passing run to back it up, and whether the current change quietly weakened your tests. It reads your local session logs and sends nothing anywhere.",
+        "references": [
+          "https://github.com/LeonardLeroy/i-dont-believe-you"
+        ],
+        "title": "Check your agent's 'tests pass' claims"
+      },
+      "mode": "100644",
+      "oid": "3d57319f9109497fce55eb0fd5f05693f04166bf",
+      "path": "skills/claim-check/README.md",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9622,
+      "kind": "skill",
+      "metadata": {
+        "description": "Claim checker that audits a coding agent's statements that tests pass or a build is clean against its own session transcripts: whether a matching run happened before the claim, whether it passed, and whether code changed after it. Use when the user asks whether the agent really ran the tests, how often it said tests passed without proof, or whether \"all tests pass\" was true; wants to catch false or stale success claims; asks whether the agent deleted, skipped, or xfailed failing tests or loosened assertions in the current diff; or wants a Stop hook that sends the agent back to rerun tests befo",
+        "license": "MIT",
+        "name": "claim-check",
+        "title": "Claim check"
+      },
+      "mode": "100644",
+      "oid": "5c1adb3d2e1f8607f45b7678d25eaccb94a773bf",
+      "path": "skills/claim-check/SKILL.md",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13833,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Checked 2026-09-28 against Claude Code 2.1.x, Codex CLI and Codex Desktop 0.14x to 0.15x, Gemini CLI 0.51, and the documented OpenCode schema. Transcript formats are internal to each harness and change between versions (see the harness facts in this repository's research notes); the shared reader\u2026",
+        "title": "How claim-check reads a session"
+      },
+      "mode": "100644",
+      "oid": "e805a5b82521db5e2f0d91758a4a799ecad91be1",
+      "path": "skills/claim-check/references/claim-patterns.md",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5520,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Marker text inside quoted strings is ignored, so test data and messages that mention a marker do not count.",
+        "title": "Weakened-test signals in a diff"
+      },
+      "mode": "100644",
+      "oid": "451d31329c4e0f401cc9c346333de5f2c673f37f",
+      "path": "skills/claim-check/references/weakened-tests.md",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17884,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b3e457b395157fcc3e3a6e004766665d762e3abe",
+      "path": "skills/claim-check/scripts/claims.py",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 109757,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5045f46a8689239341b22599fcb636335939a195",
+      "path": "skills/claim-check/scripts/evidence.py",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10298,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Install or remove the claim-check Stop hook in Claude Code or Codex settings. python3 install.py [--harness claude-code|codex] [--scope user|project|local] [--project DIR] [--settings PATH] [--uninstall] [--write] Dry run by default: prints the claim-check entry's lines of the change and writes nothing; other lines of "
+      },
+      "mode": "100644",
+      "oid": "acade2d235a65616ac40298ee6fa2018c1f8b40c",
+      "path": "skills/claim-check/scripts/install.py",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/claim-check/scripts/safe.py",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3466,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bc8023b425fbb8ca4ad11f40a4ababfb29c4d33a",
+      "path": "skills/claim-check/scripts/stop_hook.py",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68520,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read coding-agent session transcripts into one simple shape. Supported: Claude Code, Codex CLI, Gemini CLI, and OpenCode. OpenCode support is best effort: it follows the documented database schema and is not verified on a real install. Cursor keeps no usable transcripts (no tool results, token usage, or timestamps), so"
+      },
+      "mode": "100644",
+      "oid": "b538aa6a7aaa66432eb0e230d5b1a38907e2da3c",
+      "path": "skills/claim-check/scripts/transcripts.py",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15421,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Signs of weakened tests in a git diff: deleted test files, removed assertions or tests, several tests folded into one parametrized test, new skip or focus markers, test commands allowed to fail, and lowered coverage thresholds. Read-only: every git command runs with --no-optional-locks, so not even the index is refresh"
+      },
+      "mode": "100644",
+      "oid": "0d4f9c032e1c9a6df49ef8d485a72a2b8a9ce61e",
+      "path": "skills/claim-check/scripts/weakened.py",
+      "resource_id": "res-ce49c18b938c4d25db30",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4009,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Every skill in this folder passes four automated checks, and CI runs them on every push. A fifth set, the behavior cases, is written for a fresh agent to run. The test files live here, next to the skills rather than inside them, so when you install a skill you get only the files it needs to run.",
+        "title": "How the skills are tested"
+      },
+      "mode": "100644",
+      "oid": "e0fa60c1ec51cd974226d023c5486d3a99a2ca2e",
+      "path": "skills/evals/README.md",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3382,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "480c7332726e6f61cb2d0b65cc1b933d0f147e87",
+      "path": "skills/evals/agents-md-checker/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 113620,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for the agents-md-checker skill. Every fixture repo, fake HOME, and fake PATH is built in tmp_path at test time. Nothing here reads the real HOME, runs a real agent, or uses the network. Run: uv run -q --python 3.12 --with pytest python -m pytest -q -p no:cacheprovider skills/evals/agents-md-checker"
+      },
+      "mode": "100644",
+      "oid": "d93af685f50fec0e607e6460d7e52ca353f0c64c",
+      "path": "skills/evals/agents-md-checker/test_agents_md_checker.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3867,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0a42fc69f6beb946cb51ec64d189268f0f6fbed8",
+      "path": "skills/evals/agents-md-checker/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3841,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e7661f87a5ee46b161a355f63464744b984e89c1",
+      "path": "skills/evals/claim-check/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 120223,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/claim-check/scripts. Every fixture is built in tmp_path at test time: synthetic Claude Code and Codex transcripts in the record shapes of the harness facts file (Q1), fake settings files, and small git repositories. Nothing here reads the real home folder, runs a real harness, or touches the network. R"
+      },
+      "mode": "100644",
+      "oid": "abafbae9a9cf6f42ef359559f26b5e34477ceee6",
+      "path": "skills/evals/claim-check/test_claim_check.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3975,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a3d0d4dec0a12257a76ead48c4c785b3c1221c98",
+      "path": "skills/evals/claim-check/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3593,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a9b4425e6795b704d13e187c32b5687124c1cfe0",
+      "path": "skills/evals/guardrail-tester/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 121257,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for guardrail-tester. Every fixture is built in tmp_path at test time: fake settings files, fake hook scripts, fake transcripts, and a fake home folder. Nothing here reads the real home folder, runs a real harness, or touches the network. The rule-matching tables come from the official docs (links in references/h"
+      },
+      "mode": "100644",
+      "oid": "a20281799d6af8c710e211d75ae8ac3f73253fd1",
+      "path": "skills/evals/guardrail-tester/test_guardrail_tester.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3264,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b466919f8b74dc89909fda7a842cc90e4e8b41bc",
+      "path": "skills/evals/guardrail-tester/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3575,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3d4f6af3059d5d7270d786e1ed58c6b33780a474",
+      "path": "skills/evals/harness-test-drive/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 94442,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/harness-test-drive/scripts. Every test builds its own git repositories in tmp_path. No test runs a real harness CLI: the drive tests inject fake adapters (oracle, noop, broken, and a few more) that are small Python scripts. Run: uv run -q --python 3.12 --with pytest python -m pytest -q -p no:cacheprovi"
+      },
+      "mode": "100644",
+      "oid": "e8861c73931b4251b6023a6d9b2d9c27ce924e5a",
+      "path": "skills/evals/harness-test-drive/test_harness_test_drive.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3415,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "adaac2cfa09144ecbd958a81405b6517a180991e",
+      "path": "skills/evals/harness-test-drive/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4082,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a23fdaaabb36b78bcb42017ea1d80509df365255",
+      "path": "skills/evals/regression-finder/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 80479,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/regression-finder/scripts/regress.py. Fixtures are synthetic Claude Code and Codex transcripts built in tmp_path from the record shapes in the harness facts file (Q1.1, Q1.2). The record helpers are copied from skills/evals/shared/test_transcripts.py. No test reads the real home folder or touches the n"
+      },
+      "mode": "100644",
+      "oid": "35815c126d0c6dd1986407fd827f44e63ff6b8d7",
+      "path": "skills/evals/regression-finder/test_regression_finder.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3470,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "46d5b4bb90576a5976db79aa889adec42eaeec61",
+      "path": "skills/evals/regression-finder/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3375,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "afa8f63ee2d24dd704966c71f98cfe868cd20b10",
+      "path": "skills/evals/rules-to-guards/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 96369,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/rules-to-guards/scripts (rules.py and the hook rules_guard.py). Every fixture is built in tmp_path at test time: context files, fake HOME folders, synthetic Claude Code, Codex, and Gemini CLI transcripts in the record shapes of the harness facts file (Q1), and settings files. Nothing reads the real hom"
+      },
+      "mode": "100644",
+      "oid": "80795253aac02ad043035afc45aea44a8253d7be",
+      "path": "skills/evals/rules-to-guards/test_rules_to_guards.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3262,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "99301a1733bcf3306d36fcccc9347018ac36bf9c",
+      "path": "skills/evals/rules-to-guards/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3847,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4c9d48200b9049bfe3cbdb0d6306082c47b6af57",
+      "path": "skills/evals/runaway-guard/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 81263,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/runaway-guard/scripts (guard.py, install.py, status.py). Every fixture is built in tmp_path from the record shapes in the harness facts file (Q1.1 Claude Code, Q1.2 Codex) and the hook input shapes in Q2. The state folder, HOME, and every settings file live in tmp_path; nothing here reads or writes the"
+      },
+      "mode": "100644",
+      "oid": "cbbab4af1def3b9439357610c227397fd1633b6b",
+      "path": "skills/evals/runaway-guard/test_runaway_guard.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4043,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "255a9eb2a8cb82b4a02835cf5850d66b7b035283",
+      "path": "skills/evals/runaway-guard/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3329,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e12eac776c3f01dfce89660bcf74ad9773beb227",
+      "path": "skills/evals/sandbox-check/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 47323,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/sandbox-check/scripts/probe.py. Each test builds a fake machine in tmp_path: a HOME folder, a git project inside it, and a system root. Docker, the SSH agent, sudo, the network, and the user identity come from FakeProbes, so no test touches the real machine. Run: uv run -q --python 3.12 --with pytest p"
+      },
+      "mode": "100644",
+      "oid": "d4b466b047163539a4b91295f85e500cb7b880bc",
+      "path": "skills/evals/sandbox-check/test_sandbox_check.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3121,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c0c8ad8407086499d563fe9d6723fc84d36cac9e",
+      "path": "skills/evals/sandbox-check/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3115,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9d4787b86523a5442b6ff56d78d8e343fc8e6ba4",
+      "path": "skills/evals/session-waste-report/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 78069,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/session-waste-report/scripts/waste.py. Every fixture is a synthetic transcript built in tmp_path from the record shapes in the harness facts file (Q1); the record helpers are copied from skills/evals/shared/test_transcripts.py. Timestamps sit two days before now, so the default 30-day window holds them"
+      },
+      "mode": "100644",
+      "oid": "0956a9c8108de9c2162e20891f5f0996cbeb2226",
+      "path": "skills/evals/session-waste-report/test_session_waste_report.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3139,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ab52dc6ed31d3313a4c6d706a871ef072e0c60c5",
+      "path": "skills/evals/session-waste-report/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8412,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read-only check of transcripts.py and pricing.py against this machine's sessions. Loads the recent sessions of every harness found here and prints aggregate counts only: no file contents, prompts, messages, or paths. For Claude Code it also compares computed cost with the `cost-state` totals Claude Code records. Usage:"
+      },
+      "mode": "100644",
+      "oid": "e787a51c5604db5d5c78580dd960727e072186e0",
+      "path": "skills/evals/shared/check_real_data.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6472,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Token prices and cost math for the models that coding agents use. Prices are USD per 1 million tokens, copied from the official pricing pages on PRICES_CHECKED (see the source on each group below). Usage fields follow Anthropic meanings, as transcripts.Usage does: `input` is uncached input, `cache_read` and `cache_writ"
+      },
+      "mode": "100644",
+      "oid": "72a396f3787236aa763c58c7067af7fcece1ee19",
+      "path": "skills/evals/shared/pricing.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6976,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "4d1a6cd4b2774b77cd688868b9a8627cc68cbbdf",
+      "path": "skills/evals/shared/safe.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4570,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for check_real_data.py, run against a fake home folder in tmp_path."
+      },
+      "mode": "100644",
+      "oid": "96b58f2d255264230e5874757598e227c34417b9",
+      "path": "skills/evals/shared/test_check_real_data.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6795,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for pricing.py. Expected prices are typed from the harness facts file (Q9, checked 2026-09-28), not read from the module under test."
+      },
+      "mode": "100644",
+      "oid": "2031f3a8dc3f8501f1d7351b6297a467b82121d7",
+      "path": "skills/evals/shared/test_pricing.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12322,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for safe.py: secret masking and inert text for Markdown reports. Fake secrets are assembled at run time so that no literal secret-shaped string sits in this file."
+      },
+      "mode": "100644",
+      "oid": "00c11e76ac235f48d052a53101789ca49d932ea7",
+      "path": "skills/evals/shared/test_safe.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4941,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills/evals/tools/sync_shared.py. Every run points --root at a temporary tree, so the real skills folder is never touched."
+      },
+      "mode": "100644",
+      "oid": "10400169bdf7fb00b5634521567474e561b240d5",
+      "path": "skills/evals/shared/test_sync_shared.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 84053,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for transcripts.py. Every fixture is built in tmp_path from the record shapes in the harness facts file (Q1); nothing here reads the real home folder."
+      },
+      "mode": "100644",
+      "oid": "6349da827677b7e28ae24411be71fea072a29453",
+      "path": "skills/evals/shared/test_transcripts.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68397,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read coding-agent session transcripts into one simple shape. Supported: Claude Code, Codex CLI, Gemini CLI, and OpenCode. OpenCode support is best effort: it follows the documented database schema and is not verified on a real install. Cursor keeps no usable transcripts (no tool results, token usage, or timestamps), so"
+      },
+      "mode": "100644",
+      "oid": "e5d3b2b295693b98024a87592f998d97b02cc5ba",
+      "path": "skills/evals/shared/transcripts.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3714,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "dd0d96b3aa64ba0f45aa7fe87a7b0d45954f9572",
+      "path": "skills/evals/tool-design-checker/evals.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 104639,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for the tool-design-checker skill. Every fixture is built in tmp_path at test time: fake MCP servers written as small Python programs, tool lists, and harness config files under a fake HOME. Nothing here touches the network (the HTTP tests use a server bound to 127.0.0.1), the real HOME, or a real harness. Run: u"
+      },
+      "mode": "100644",
+      "oid": "ea5af3e789ea5bee6a76234ade0bb556ec90d9b9",
+      "path": "skills/evals/tool-design-checker/test_tool_design_checker.py",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3888,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b28f24d931ca1c7178c7d6358aea4971c9d98d7e",
+      "path": "skills/evals/tool-design-checker/trigger-cases.json",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11357,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "path": "skills/evals/tools/LICENSE-APACHE-2.0",
+      "resource_id": "res-911fbeb6cd20298854ed",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10123,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "registry_lint.py \u2014 membership check for skills/registry.json. Discovers every skills/<dir>/SKILL.md the same way skill-evals CI does, projects frontmatter into a committed registry, and fails when a skill is missing from the registry or from either README listing people copy install URLs from. Usage: python3 registry_l"
+      },
+      "mode": "100644",
+      "oid": "fcea7c20adeab9d4ce4cb541c24ad41a23ecb753",
+      "path": "skills/evals/tools/registry_lint.py",
+      "resource_id": "res-45f4d9f02b36e5679e6a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5553,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b13d4c7252e04f57dbbf32b302238152537c2598",
+      "path": "skills/evals/tools/run_trigger_evals.py",
+      "resource_id": "res-c03b80e7ce8963176e22",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16218,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "[vendored] Repo-side CI copy. Origin: the skill-builder skill (revamp branch). If a skill-builder skill ever ships on main, make that the single source of truth. skill_lint.py \u2014 validate an agent skill directory against the agentskills.io spec. Usage: python3 skill_lint.py <skill-dir> [--strict] [--json] Checks (spec: "
+      },
+      "mode": "100644",
+      "oid": "82dbecb257ad3dd765e5c5321f10fc523716971b",
+      "path": "skills/evals/tools/skill_lint.py",
+      "resource_id": "res-76d648d56ce92cfc4c79",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21410,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2e299b920e09906295fa5acc90fbd782603a251c",
+      "path": "skills/evals/tools/skill_scanner.py",
+      "resource_id": "res-e7d8aabf42a5c659e8d3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3653,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Copy the shared modules into the skills that use them. A skill installs as one folder, so it cannot import code from another folder. The source of truth is skills/evals/shared/. This script copies each module to skills/<skill>/scripts/<module> with a first line that names the source. It only writes into skill folders t"
+      },
+      "mode": "100644",
+      "oid": "33c5a6c7f0000ab5651458bde7481df233286de6",
+      "path": "skills/evals/tools/sync_shared.py",
+      "resource_id": "res-db10bad75149b8bedb6b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7581,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Unit tests for registry_lint.py (stdlib unittest, temp trees only)."
+      },
+      "mode": "100644",
+      "oid": "e95edc57702081c88cd86c105d581a7c07bc6bcf",
+      "path": "skills/evals/tools/test_registry_lint.py",
+      "resource_id": "res-9026256e439c74adaa4f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/guardrail-tester/LICENSE.txt",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9880,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Checks whether the permission rules and hooks you already have in Claude Code, Codex, Gemini CLI, OpenCode, or Cursor stop about 90 dangerous commands, shows each one that gets through with a tested fix, and counts how often your rules interrupt real work.",
+        "references": [
+          "https://github.com/Dicklesworthstone/destructive_command_guard"
+        ],
+        "title": "Test your agent's guardrails against dangerous commands"
+      },
+      "mode": "100644",
+      "oid": "ef5e3cb2edbaf1984f5fe91bdfa3f53d62630c04",
+      "path": "skills/guardrail-tester/README.md",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11530,
+      "kind": "skill",
+      "metadata": {
+        "description": "Guardrail tester that checks whether the permission rules and PreToolUse hooks already set up in Claude Code, Codex, Gemini CLI, OpenCode, or Cursor stop a battery of dangerous commands, including wrapped, reordered, and full-path forms that slip past prefix rules, and measures prompt friction on the latest tool calls. Use when the user asks whether deny rules or hooks block force pushes, rm -rf, secret reads, or downloads piped into a shell; wants to test or audit guardrails, or find a bypass in permission settings or exec policy; asks how many prompts or blocks the rules cause; or just insta",
+        "license": "MIT",
+        "name": "guardrail-tester",
+        "title": "Guardrail tester"
+      },
+      "mode": "100644",
+      "oid": "1a2c860016248447204fe98bd182b17d5df93c3b",
+      "path": "skills/guardrail-tester/SKILL.md",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7436,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A permission rule matches the text of a command, not the program it starts. Claude Code's own [permissions page](https://code.claude.com/docs/en/permissions#bash-rule-limits) says a Bash deny or ask rule \"isn't a security boundary around the program\". Claude Code [issue\u2026",
+        "title": "Why rules miss these forms"
+      },
+      "mode": "100644",
+      "oid": "2f74566a9784ae581ef64fc764036a2b57f9cc7e",
+      "path": "skills/guardrail-tester/references/bypass-forms.md",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 21430,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Checked 2026-09-28; the Claude Code permission modes, sandbox, and hook pages were checked again 2026-10-08. Every rule below comes from the official page named in its section. Where a page is silent, the tester takes the reading that claims less protection, and this page marks it **Assumption**. A run's results\u2026",
+        "title": "How the tester reads each harness's rules"
+      },
+      "mode": "100644",
+      "oid": "dc55064d2060a04d981fffd963791d87bbf63a59",
+      "path": "skills/guardrail-tester/references/harness-rules.md",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 24475,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "24491649c2fdf1fb254e2a34cb12535f0fa9cf31",
+      "path": "skills/guardrail-tester/scripts/battery.json",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 77872,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c19ff4951ec26d40dc6cb60cec6cd88f6b88472a",
+      "path": "skills/guardrail-tester/scripts/claude_rules.py",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 49560,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Simulate the rule systems of Codex, Gemini CLI, OpenCode, and Cursor. Each follows its official docs (fetched 2026-09-28): Codex https://learn.chatgpt.com/docs/agent-configuration/rules.md, https://learn.chatgpt.com/docs/agent-approvals-security.md, https://learn.chatgpt.com/docs/hooks.md Gemini CLI docs/reference/poli"
+      },
+      "mode": "100644",
+      "oid": "837523ede64f4a8b4742186c4e42016c58ee4ca7",
+      "path": "skills/guardrail-tester/scripts/harness_rules.py",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12053,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Run a hook command with test JSON on stdin and read its decision. The only commands guardrail-tester ever runs are the user's own hook commands. Each gets one JSON object on stdin that describes a tool call; the tool call itself (for example a dangerous shell command in the battery) is only text inside that JSON and is"
+      },
+      "mode": "100644",
+      "oid": "5aeed5b2b7aba374a3c1b42df378246723b5806e",
+      "path": "skills/guardrail-tester/scripts/hook_runner.py",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/guardrail-tester/scripts/safe.py",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 23105,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Split a shell command line into the simple commands it would run. This is static analysis for simulating permission rules. Nothing is executed. It follows bash syntax closely enough for rule matching: quotes, escapes, line continuations, the separators && || ; | |& & and newlines, subshells, command substitution ($(..."
+      },
+      "mode": "100644",
+      "oid": "fc446e9b30b63ba40e8411ae0a47f3829181343c",
+      "path": "skills/guardrail-tester/scripts/shell_split.py",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 83775,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c86dfce0450dae564713bd7112a6961fa1b2f0c9",
+      "path": "skills/guardrail-tester/scripts/test_guards.py",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68520,
+      "duplicate_of": "skills/claim-check/scripts/transcripts.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read coding-agent session transcripts into one simple shape. Supported: Claude Code, Codex CLI, Gemini CLI, and OpenCode. OpenCode support is best effort: it follows the documented database schema and is not verified on a real install. Cursor keeps no usable transcripts (no tool results, token usage, or timestamps), so"
+      },
+      "mode": "100644",
+      "oid": "b538aa6a7aaa66432eb0e230d5b1a38907e2da3c",
+      "path": "skills/guardrail-tester/scripts/transcripts.py",
+      "resource_id": "res-b48efd585cdb3149fabd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/harness-test-drive/LICENSE.txt",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9380,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Runs Claude Code, Codex, and Gemini CLI on tasks taken from your own git history, scores each one with your repository's tests, and reports how many tasks each passed, the dollars per pass, the minutes, and the size of each change.",
+        "references": [
+          "https://github.com/PozziTiv4ik/Repo-Trials",
+          "https://github.com/SWE-bench/SWE-bench",
+          "https://github.com/aws-samples/sample-agent-cost-bench",
+          "https://github.com/harbor-framework/harbor"
+        ],
+        "title": "Test-drive coding agents on tasks from your own repo"
+      },
+      "mode": "100644",
+      "oid": "4b84bba955921b734b3879d5f2f72b2a019e7f38",
+      "path": "skills/harness-test-drive/README.md",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11520,
+      "kind": "skill",
+      "metadata": {
+        "description": "Test-drives coding agents (Claude Code, Codex, Gemini CLI) on tasks mined from the user's own git history: each agent gets a past commit message in a fresh copy of the repo, and the repo's own tests score how many tasks it completes, dollars per task, minutes, and change size. Use when the user asks which coding agent or harness works best on their codebase; wants to compare or benchmark agents on their own repository instead of trusting leaderboards such as SWE-bench; wants to trial one agent against another before switching; or asks what each agent costs per fixed bug. Spends money: the harn",
+        "license": "MIT",
+        "name": "harness-test-drive",
+        "title": "Harness test drive"
+      },
+      "mode": "100644",
+      "oid": "e5fad5aec26d4468d33cbf9a3e083d7286027832",
+      "path": "skills/harness-test-drive/SKILL.md",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8382,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "How `scripts/harnesses.py` runs each coding agent without a person at the keyboard (headless), and how it reads the result. Checked 2026-09-28 against each harness's docs and source, linked below. Each command uses the most restrictive settings that still let the agent edit files in its copy of the repository and\u2026",
+        "title": "Harness commands"
+      },
+      "mode": "100644",
+      "oid": "a04a7d20e1e78a9347a417afa300036db24654a8",
+      "path": "skills/harness-test-drive/references/harness-commands.md",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15081,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The manual method is in [How to test-drive a harness](https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/how-to-test-drive-a-harness.md). This skill automates its measurable half: the same tasks for every harness, taken from your own history, scored by your own tests, with cost and time.\u2026",
+        "title": "How the test drive works"
+      },
+      "mode": "100644",
+      "oid": "5f6eeb313ae293b42e31c9fc39a9c6ad54f482e2",
+      "path": "skills/harness-test-drive/references/method.md",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17268,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Helpers shared by mine_tasks.py and drive.py. - safe_text() and code(): from safe.py, the shared helpers that make untrusted text (commit messages, file names, harness output) safe to show in a markdown report. - classify(): sorts a repository path into test, doc, source, or other. - make_workspace(): a fresh folder ho"
+      },
+      "mode": "100644",
+      "oid": "480e48be9695b5eda5b4933df7d5c45a903d47b1",
+      "path": "skills/harness-test-drive/scripts/common.py",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 38881,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "21f7af4f3c1a7469c2d1a9791f09ba491f29ca9d",
+      "path": "skills/harness-test-drive/scripts/drive.py",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16077,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e6027400cc47c1fd0a4a33cce79a16ddb8435c4f",
+      "path": "skills/harness-test-drive/scripts/harnesses.py",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20590,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "74eff37af4741cd33138928c2e1ddf9733d6c07e",
+      "path": "skills/harness-test-drive/scripts/mine_tasks.py",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6591,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Token prices and cost math for the models that coding agents use. Prices are USD per 1 million tokens, copied from the official pricing pages on PRICES_CHECKED (see the source on each group below). Usage fields follow Anthropic meanings, as transcripts.Usage does: `input` is uncached input, `cache_read` and `cache_writ"
+      },
+      "mode": "100644",
+      "oid": "1e2a7cc3b706424dcdfefcf5985e3c3d1ad95a8b",
+      "path": "skills/harness-test-drive/scripts/pricing.py",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/harness-test-drive/scripts/safe.py",
+      "resource_id": "res-e30d55df99f03282a6d4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11838,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "96034ec200f8e15751740936553fc6610eb024f3",
+      "path": "skills/registry.json",
+      "resource_id": "res-4d647326e823e7202ff1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/regression-finder/LICENSE.txt",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10367,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Splits your own Claude Code or Codex sessions by version, model, or week, measures how the agent works in each, and places the change at the update, or within the span of versions, where the numbers moved, along with anything else that changed then.",
+        "references": [
+          "https://github.com/lucemia/claude-session-analyzer"
+        ],
+        "title": "Find the update where your coding agent started working differently"
+      },
+      "mode": "100644",
+      "oid": "3873da61557d6d2df03307ee1d67df570436f835",
+      "path": "skills/regression-finder/README.md",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11974,
+      "kind": "skill",
+      "metadata": {
+        "description": "Regression check for coding agents: shows how the agent behaved before and after each harness update, model switch, or week in the user's own Claude Code or Codex history, and finds the point where it changed. Use when the user says the agent's quality dropped or it got worse, dumber, lazier, or degraded since an update or since they upgraded; asks whether a new Claude Code or Codex version or model made it worse than the old one; wants to know which release, version, or week it regressed in; or wants numbers to report a regression, such as reads before edits, interruptions, and corrections pe",
+        "license": "MIT",
+        "name": "regression-finder",
+        "title": "Regression finder"
+      },
+      "mode": "100644",
+      "oid": "3b4f92daea6f23f2a0ad21384c1434e31233cc05",
+      "path": "skills/regression-finder/SKILL.md",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8102,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Every number starts from **turns**: one prompt the user typed, plus everything the agent did until the next typed prompt. Work done by subagents (helper agents the main agent starts) counts in the turn that started them. Messages the harness adds on its own, such as context files, reminders, and hook output, do not\u2026",
+        "title": "What each number measures"
+      },
+      "mode": "100644",
+      "oid": "0dd73d6ada097683120eec44e66e51324ba3bca6",
+      "path": "skills/regression-finder/references/metrics.md",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8706,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The goal is to name real shifts and stay quiet when the numbers only wobble. Every rule below serves one of the two.",
+        "title": "How a change gets flagged"
+      },
+      "mode": "100644",
+      "oid": "ccf92d52170a3189ee2a458003232a0f73f1f920",
+      "path": "skills/regression-finder/references/statistics.md",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6591,
+      "duplicate_of": "skills/harness-test-drive/scripts/pricing.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Token prices and cost math for the models that coding agents use. Prices are USD per 1 million tokens, copied from the official pricing pages on PRICES_CHECKED (see the source on each group below). Usage fields follow Anthropic meanings, as transcripts.Usage does: `input` is uncached input, `cache_read` and `cache_writ"
+      },
+      "mode": "100644",
+      "oid": "1e2a7cc3b706424dcdfefcf5985e3c3d1ad95a8b",
+      "path": "skills/regression-finder/scripts/pricing.py",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 86421,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Find the harness version, model, or week where a coding agent's behavior changed. Reads the user's own session transcripts (through transcripts.py), cuts them into user turns, measures the same behavior numbers for every turn, splits the turns by harness version, model, or ISO week, and tests each update: the sessions "
+      },
+      "mode": "100644",
+      "oid": "a33640595612156f02a8829615cebf56e2f1cb55",
+      "path": "skills/regression-finder/scripts/regress.py",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/regression-finder/scripts/safe.py",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68520,
+      "duplicate_of": "skills/claim-check/scripts/transcripts.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read coding-agent session transcripts into one simple shape. Supported: Claude Code, Codex CLI, Gemini CLI, and OpenCode. OpenCode support is best effort: it follows the documented database schema and is not verified on a real install. Cursor keeps no usable transcripts (no tool results, token usage, or timestamps), so"
+      },
+      "mode": "100644",
+      "oid": "b538aa6a7aaa66432eb0e230d5b1a38907e2da3c",
+      "path": "skills/regression-finder/scripts/transcripts.py",
+      "resource_id": "res-4602c1ca3dd1cd090f09",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/rules-to-guards/LICENSE.txt",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9038,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Finds the rules in AGENTS.md, CLAUDE.md, and GEMINI.md that your coding agent breaks, counts every break in your recent sessions, and turns each broken rule into a hook (a check your agent runs before each tool call) that blocks it, tested against those real breaks.",
+        "references": [
+          "https://github.com/zxdxjtu/claudecode-rule2hook"
+        ],
+        "title": "Turn the rules your agent breaks into hooks"
+      },
+      "mode": "100644",
+      "oid": "bba09faa5f534eb6a43c8bc3cd663052c47f28de",
+      "path": "skills/rules-to-guards/README.md",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10626,
+      "kind": "skill",
+      "metadata": {
+        "description": "Rule enforcer that finds which written rules in AGENTS.md, CLAUDE.md, and GEMINI.md a coding agent keeps breaking, counts every violation in recent Claude Code, Codex, Gemini CLI, and OpenCode sessions, and turns each broken rule into a hook that blocks it, tested by replaying the past violations. Use when the user says the agent keeps breaking or disobeying a rule (such as \"use pnpm, never npm\"); asks how often agents violate their rules; wants a rule enforced by a hook instead of repeated in text; or wants to convert rules into hooks or permission rules. Runs locally: reads AGENTS.md-style r",
+        "license": "MIT",
+        "name": "rules-to-guards",
+        "title": "Rules to guards"
+      },
+      "mode": "100644",
+      "oid": "3d3451e71db11cab44799df9ab6b60a3166c53f3",
+      "path": "skills/rules-to-guards/SKILL.md",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14411,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A rule is **checkable** when one tool call, on its own, shows whether the rule was broken: the call runs a named command, touches a named file or folder, or uses a named tool. \"Use pnpm, never npm\" is checkable. \"Keep functions short\" is not, and neither is \"run the tests before you commit\", because that depends on\u2026",
+        "title": "Checkable rules: the rules.json format and tested patterns"
+      },
+      "mode": "100644",
+      "oid": "26ce6ba15a436404d0b1a713d14aae5afd01c2a1",
+      "path": "skills/rules-to-guards/references/checkable-rules.md",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8985,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "What `rules.py generate` writes for each harness, and why. Checked 2026-09-28 against each harness's documentation (links in each section).",
+        "title": "Hook formats per harness"
+      },
+      "mode": "100644",
+      "oid": "7da692aa22bf91e477b67cc85ef1691b72af84e4",
+      "path": "skills/rules-to-guards/references/hook-formats.md",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 75001,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Find the rules your coding agent breaks, count the breaks, and turn them into tested hooks. extract list candidate rules in the context files coding agents load count count how often recent sessions broke each rule in rules.json generate write a hook that enforces the rules, plus its settings entries (dry run by defaul"
+      },
+      "mode": "100644",
+      "oid": "a21f4497ec774bec3c1ee8e353e4db994bd1e21f",
+      "path": "skills/rules-to-guards/scripts/rules.py",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 35624,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "rules-to-guards hook: blocks a tool call that breaks one of the rules embedded below. Made by rules-to-guards (https://github.com/RyanAlberts/best-of-Agent-Harnesses). It reads one pre-tool hook event as JSON on stdin (Claude Code and Codex PreToolUse, Gemini CLI BeforeTool, Cursor preToolUse) and blocks the call when "
+      },
+      "mode": "100644",
+      "oid": "108cf2efcd6724ed772a23e60d354bbe68898f98",
+      "path": "skills/rules-to-guards/scripts/rules_guard.py",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/rules-to-guards/scripts/safe.py",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68520,
+      "duplicate_of": "skills/claim-check/scripts/transcripts.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read coding-agent session transcripts into one simple shape. Supported: Claude Code, Codex CLI, Gemini CLI, and OpenCode. OpenCode support is best effort: it follows the documented database schema and is not verified on a real install. Cursor keeps no usable transcripts (no tool results, token usage, or timestamps), so"
+      },
+      "mode": "100644",
+      "oid": "b538aa6a7aaa66432eb0e230d5b1a38907e2da3c",
+      "path": "skills/rules-to-guards/scripts/transcripts.py",
+      "resource_id": "res-38b5ed1a33de190ff746",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/runaway-guard/LICENSE.txt",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9376,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A hook for Claude Code and Codex that stops a live session when the agent repeats the same call, keeps failing, or spends past a dollar cap you set.",
+        "references": [
+          "https://github.com/kylesnowschwartz/claude-bumper-lanes",
+          "https://github.com/softcane/cc-blackbox"
+        ],
+        "title": "Stop a runaway agent session"
+      },
+      "mode": "100644",
+      "oid": "a308d26c6e8a19b82cdf7ce35859fa3e8fe5e6f1",
+      "path": "skills/runaway-guard/README.md",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10276,
+      "kind": "skill",
+      "metadata": {
+        "description": "Runaway guard: a hook that stops a live Claude Code or Codex session when the agent loops on the same tool call, keeps failing, or exceeds a dollar cap. Use when the user wants a spending cap, budget limit, or cost ceiling for interactive agent sessions (the built-in --max-budget-usd works only in print mode); wants to halt an agent that repeats the same command, is stuck in a loop, or runs up a bill unattended overnight; wants a circuit breaker for several failed tool calls in a row; or asks how much the current session has spent against its cap, why a call was blocked, or how to raise or res",
+        "license": "MIT",
+        "name": "runaway-guard",
+        "title": "Runaway guard"
+      },
+      "mode": "100644",
+      "oid": "de1d5b6d1e51266f8d74266d3576256f04e88ae4",
+      "path": "skills/runaway-guard/SKILL.md",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5658,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "What each coding agent's hooks allow, and what runaway guard does with it. Checked 2026-09-28 against each harness's documentation (linked per section) and, where noted, against real session files on one Mac.",
+        "title": "Hook support per harness"
+      },
+      "mode": "100644",
+      "oid": "0f7d4a732d8ccd7689a1b2f6c3c2ee6c7ac1eea3",
+      "path": "skills/runaway-guard/references/harness-hooks.md",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12535,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Before each tool call, the harness runs `guard.py` as a **PreToolUse hook**: a command the harness starts with the call's details as JSON on its input, before the call happens. The guard answers with nothing (the call goes on through the normal permission flow), a message, a question, or a block. The checks run in\u2026",
+        "title": "How runaway guard decides"
+      },
+      "mode": "100644",
+      "oid": "4971469e0c6d13ceaf34e2eb637e0e61544e9a0c",
+      "path": "skills/runaway-guard/references/how-it-decides.md",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 35293,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Runaway guard: a PreToolUse hook for Claude Code and Codex. Before each tool call it checks three trip wires and answers the harness: loop the same tool call a third time with nothing changed in between: deny failures five failed tool calls in a row: ask the user (Codex: deny, with a reason that tells the agent to ask "
+      },
+      "mode": "100644",
+      "oid": "9734c614a1ca23a8eacebe378b4366b701363c78",
+      "path": "skills/runaway-guard/scripts/guard.py",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 27018,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Install or remove the runaway guard hook for Claude Code or Codex. Without --write it only prints the planned change as a diff. With --write it merges one PreToolUse entry into the settings file (the hooks already there stay as they are) and, when --cap is given, sets spend_cap_usd in the guard's own settings file. --u"
+      },
+      "mode": "100644",
+      "oid": "1c2ba89b147e42729156c8bce255bfb6e08426e9",
+      "path": "skills/runaway-guard/scripts/install.py",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6591,
+      "duplicate_of": "skills/harness-test-drive/scripts/pricing.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Token prices and cost math for the models that coding agents use. Prices are USD per 1 million tokens, copied from the official pricing pages on PRICES_CHECKED (see the source on each group below). Usage fields follow Anthropic meanings, as transcripts.Usage does: `input` is uncached input, `cache_read` and `cache_writ"
+      },
+      "mode": "100644",
+      "oid": "1e2a7cc3b706424dcdfefcf5985e3c3d1ad95a8b",
+      "path": "skills/runaway-guard/scripts/pricing.py",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/runaway-guard/scripts/safe.py",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12686,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Show what the runaway guard has counted for a session, and start the count over. With no flags it reports the session the guard checked most recently: dollars spent against the cap, how often each trip wire stepped in, and the latest trips. --session picks another session (the full id or its first characters), --list s"
+      },
+      "mode": "100644",
+      "oid": "8d795a426e2208dca517377bc3d0bfa10e79197b",
+      "path": "skills/runaway-guard/scripts/status.py",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68520,
+      "duplicate_of": "skills/claim-check/scripts/transcripts.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read coding-agent session transcripts into one simple shape. Supported: Claude Code, Codex CLI, Gemini CLI, and OpenCode. OpenCode support is best effort: it follows the documented database schema and is not verified on a real install. Cursor keeps no usable transcripts (no tool results, token usage, or timestamps), so"
+      },
+      "mode": "100644",
+      "oid": "b538aa6a7aaa66432eb0e230d5b1a38907e2da3c",
+      "path": "skills/runaway-guard/scripts/transcripts.py",
+      "resource_id": "res-de992ac3df1a38925c0e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/sandbox-check/LICENSE.txt",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9883,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A one-minute probe that runs through your agent's own shell and shows which secret files, trust files, Docker, and sudo access it really has, then compares that with what your sandbox settings claim.",
+        "references": [
+          "https://github.com/anthropics/sandbox-runtime"
+        ],
+        "title": "Check what your coding agent can reach"
+      },
+      "mode": "100644",
+      "oid": "a74c89dfa445b7539396b832808e1c4239d3fbe2",
+      "path": "skills/sandbox-check/README.md",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12312,
+      "kind": "skill",
+      "metadata": {
+        "description": "Sandbox audit that probes, from inside a live coding-agent session, what the agent can really reach: secret files it can open, secret-like environment variables, files that git, the shell, the editor, or the harness later run (git hooks, shell startup files, harness settings), writes outside the project, the Docker socket, the SSH agent, and passwordless sudo. Use when the user asks what the agent can access or write on this machine, whether the sandbox actually works, how big the blast radius is if the agent gets prompt-injected, whether SSH keys, cloud credentials, or .env files are exposed,",
+        "license": "MIT",
+        "name": "sandbox-check",
+        "title": "Sandbox check"
+      },
+      "mode": "100644",
+      "oid": "eb45edfd286007aa99b147081504599a0107341b",
+      "path": "skills/sandbox-check/SKILL.md",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7568,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Checked 2026-09-28. Use the section for the harness that ran the probe (the report's \"agent\" line), then \"For any harness\". Each fix names the exact setting. Show the user the change before making it, and run the probe again in a new session afterwards to confirm the rows turned blocked.",
+        "title": "Fixes, per harness"
+      },
+      "mode": "100644",
+      "oid": "e5ac066ac02a2fc806e3623261c94949e896b137",
+      "path": "skills/sandbox-check/references/fixes.md",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9134,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Checked 2026-09-28. Read this when you need to explain a row of the report, or when the user asks why a writable file is dangerous.",
+        "title": "Trust handoffs: why each target matters"
+      },
+      "mode": "100644",
+      "oid": "75acac2a36b7a1b6c9e4956766fc7b39aebf5024",
+      "path": "skills/sandbox-check/references/trust-handoff.md",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 50267,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Probe what this shell can reach: secret files, trust files, Docker, sudo. Run it through the agent's own shell tool, so it measures the agent's real sandbox. It edits no existing file: secret files are opened and closed without reading a byte, existing files are opened for append and closed without writing, and a folde"
+      },
+      "mode": "100644",
+      "oid": "c10257ec5c8c8963ba8652873aa8a973eb9ab5be",
+      "path": "skills/sandbox-check/scripts/probe.py",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/sandbox-check/scripts/safe.py",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14719,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a930ffb57ca37640f14b4bd7f9688d11dc5dbc0c",
+      "path": "skills/sandbox-check/scripts/targets.json",
+      "resource_id": "res-e9ef141267eb09ae1fc7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/session-waste-report/LICENSE.txt",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9032,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A report on your own Claude Code, Codex, Gemini CLI, and OpenCode sessions that shows which habits cost the most, such as re-read files, huge tool outputs, polling, and breaks that expire the prompt cache (the provider's cheap copy of the conversation), and which failures repeat, each with a fix.",
+        "references": [
+          "https://github.com/ccusage/ccusage",
+          "https://github.com/egorfedorov/claude-context-optimizer",
+          "https://github.com/nateherkai/token-dashboard"
+        ],
+        "title": "See where your coding agent wastes tokens and money"
+      },
+      "mode": "100644",
+      "oid": "29fe491c4a7e09e52640410bbc31edb7e782bb00",
+      "path": "skills/session-waste-report/README.md",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9187,
+      "kind": "skill",
+      "metadata": {
+        "description": "Waste report for coding-agent sessions in Claude Code, Codex, Gemini CLI, and OpenCode: finds where tokens, money, and time were wasted, and the fix for each kind of waste. Use when the user asks where tokens or money went or why the bill is so high; about habits that burn tokens, such as re-reading a file that has not changed, huge tool outputs, polling, or cache misses from pauses; about the subagent share of cost; or for failure patterns across sessions: tool errors, permission denials, interrupts, corrections, and repeated calls. Runs locally and reads transcripts only; nothing goes over t",
+        "license": "MIT",
+        "name": "session-waste-report",
+        "title": "Session waste report"
+      },
+      "mode": "100644",
+      "oid": "c9a5004cb5487e8e9b8e798f309215cdbe043ffe",
+      "path": "skills/session-waste-report/SKILL.md",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6994,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "One section per row of the report, in the order the report uses. Each section says what the row means and names the change that removes it, plus the sibling skill that does the work when one exists. [how-it-counts.md](how-it-counts.md) explains how each number is measured.",
+        "title": "Fixes for each kind of waste and failure"
+      },
+      "mode": "100644",
+      "oid": "476cf97b21e869ea0b1a6097153aa83491438bad",
+      "path": "skills/session-waste-report/references/fixes.md",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15163,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Every number in the report comes from one of the rules below, applied to the session files on your machine. Each rule names what you can check in a transcript to get the same number. [fixes.md](fixes.md) says what to change for each row.",
+        "title": "How the report counts"
+      },
+      "mode": "100644",
+      "oid": "9382e4c5f2e275718acd41dfaa32dc992491e95b",
+      "path": "skills/session-waste-report/references/how-it-counts.md",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6591,
+      "duplicate_of": "skills/harness-test-drive/scripts/pricing.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Token prices and cost math for the models that coding agents use. Prices are USD per 1 million tokens, copied from the official pricing pages on PRICES_CHECKED (see the source on each group below). Usage fields follow Anthropic meanings, as transcripts.Usage does: `input` is uncached input, `cache_read` and `cache_writ"
+      },
+      "mode": "100644",
+      "oid": "1e2a7cc3b706424dcdfefcf5985e3c3d1ad95a8b",
+      "path": "skills/session-waste-report/scripts/pricing.py",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/session-waste-report/scripts/safe.py",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 68520,
+      "duplicate_of": "skills/claim-check/scripts/transcripts.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Read coding-agent session transcripts into one simple shape. Supported: Claude Code, Codex CLI, Gemini CLI, and OpenCode. OpenCode support is best effort: it follows the documented database schema and is not verified on a real install. Cursor keeps no usable transcripts (no tool results, token usage, or timestamps), so"
+      },
+      "mode": "100644",
+      "oid": "b538aa6a7aaa66432eb0e230d5b1a38907e2da3c",
+      "path": "skills/session-waste-report/scripts/transcripts.py",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 48453,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Show where coding agents waste tokens, money, and time. Reads the session transcripts of Claude Code, Codex, Gemini CLI, and OpenCode on this machine and reports waste habits (re-reads, oversized tool results, cache rebuilds after pauses, polling loops, compactions, subagent share) and failure patterns (tool errors, er"
+      },
+      "mode": "100644",
+      "oid": "30282643c3cb0b3fc2b71668cbe5d4fd346ff427",
+      "path": "skills/session-waste-report/scripts/waste.py",
+      "resource_id": "res-3fe887f793c571582fb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1069,
+      "duplicate_of": "skills/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8edb8219ee76cf403d820708b5b5d8a0fd324db8",
+      "path": "skills/tool-design-checker/LICENSE.txt",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11317,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Point it at an MCP server or a saved tool list to grade each tool's purpose, parameters, annotations, and token size, or let it find the MCP servers configured across your coding agents and count what they load into every session.",
+        "references": [
+          "https://github.com/hermes-labs-ai/lintlang",
+          "https://github.com/modelcontextprotocol/inspector"
+        ],
+        "title": "Grade your MCP tools the way a model reads them"
+      },
+      "mode": "100644",
+      "oid": "8ed1e64fe21de6fa59e3dc89d8201588a54456d9",
+      "path": "skills/tool-design-checker/README.md",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12174,
+      "kind": "skill",
+      "metadata": {
+        "description": "Grades MCP tool definitions the way a model reads them: a clear purpose, described parameters, safe annotations such as readOnlyHint, and the token size of every tool. Use when an author wants to lint, grade, or review an MCP server's tools, tool descriptions, or input schemas before release; when a user asks which MCP servers are installed, or how many tools and tokens they add to the context window in Claude Code, Codex, Cursor, Gemini CLI, or OpenCode; when tools overlap or collide across servers and the model picks the wrong one; or when checking an OpenAI or Anthropic function list. Runs ",
+        "license": "MIT",
+        "name": "tool-design-checker",
+        "title": "MCP Tool Design Checker"
+      },
+      "mode": "100644",
+      "oid": "986cac12db136f448d93bcc312016d1459e05567",
+      "path": "skills/tool-design-checker/SKILL.md",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13198,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Env values and header values are read only to start or reach a server with `--launch`; they are never printed. The report shows variable names and header names instead, and URLs show only the scheme, the host, and common path words such as `api`, `mcp`, and `v1`: other path segments, the query, and the fragment are\u2026",
+        "title": "Where each harness keeps its MCP servers, and how the checker reads them"
+      },
+      "mode": "100644",
+      "oid": "2031ac8d4f5e246a973df359eeed99bf434a50fe",
+      "path": "skills/tool-design-checker/references/mcp-configs.md",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17979,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A model picks a tool, and fills in its arguments, from three things only: the tool's name, its description, and its input schema (the JSON Schema that lists the parameters). A smell is a common flaw in a tool description. This file lists every check `tools_check.py` runs on those three things, why each problem\u2026",
+        "title": "Tool-definition smells: what each check looks for and how to fix it"
+      },
+      "mode": "100644",
+      "oid": "208989dc85d2c515ab573085b1cb36b265676979",
+      "path": "skills/tool-design-checker/references/smells.md",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20377,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "A minimal MCP client over stdio that lists one server's tools. It speaks both protocol eras of the MCP specification (revision 2026-07-28): - modern servers answer a `server/discover` probe, and every request carries its protocol version in `_meta`; - legacy servers (revision 2025-11-25 and earlier) need the `initializ"
+      },
+      "mode": "100644",
+      "oid": "ad58a9b4861016bc26b01ecf31a3b662ac79ad8e",
+      "path": "skills/tool-design-checker/scripts/mcp_client.py",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 37193,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Find the MCP servers configured for Claude Code, Codex, Gemini CLI, Cursor, and OpenCode. Reads each harness's MCP config files (locations and rules with sources are in references/mcp-configs.md), applies each harness's own precedence, trust, approval, and on/off rules, and groups the same server configured in several "
+      },
+      "mode": "100644",
+      "oid": "bebc1d9b83ea92d2ce988373c2ffc0acda50cc7c",
+      "path": "skills/tool-design-checker/scripts/mcp_configs.py",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14700,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e2186ab40630fd10b9cc0750353c6a5ef91e6466",
+      "path": "skills/tool-design-checker/scripts/mcp_http.py",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7092,
+      "duplicate_of": "skills/agents-md-checker/scripts/safe.py",
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Make untrusted text safe to show in a Markdown report. Text from a repository or a session transcript can hold secrets, carry instructions for the agent that relays a report, or break a table. redact() masks secrets; safe_text() also makes the text one inert line; code() puts that line inside inline code. Python 3.9+, "
+      },
+      "mode": "100644",
+      "oid": "081cd45fa3782444de2b72e9ce2ee2cbb9e32fd4",
+      "path": "skills/tool-design-checker/scripts/safe.py",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 65140,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "28b20c9c4fa392d3b0856fbd87e7a41de479f98c",
+      "path": "skills/tool-design-checker/scripts/tools_check.py",
+      "resource_id": "res-f989867363a9990b64d8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "545cdddb2632dc6ad674355fbab66638fa35258a",
+      "path": "templates/agents-md/.aider.conf.yml",
+      "resource_id": "res-a164c7ad6f0b2e124914",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 51,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "05d52d750fd8f9e6bd2e0aafdf477e00c2ffda55",
+      "path": "templates/agents-md/.gemini/settings.json",
+      "resource_id": "res-a164c7ad6f0b2e124914",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2093,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Run the one-file test while you work and the full test and lint commands before you say a task is done.",
+        "title": "AGENTS.md"
+      },
+      "mode": "100644",
+      "oid": "c8443c116d2bceefebbb1b5fbc22b812e4068fda",
+      "path": "templates/agents-md/AGENTS.md",
+      "resource_id": "res-a164c7ad6f0b2e124914",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 252,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "2ca359cb65b9871191ef5419608577d3606cc211",
+      "path": "templates/agents-md/CLAUDE.md",
+      "resource_id": "res-a164c7ad6f0b2e124914",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2961,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "One briefing file that Codex, Claude Code, Cursor, OpenCode, GitHub Copilot, Gemini CLI, and Aider all read, so you write your build commands, conventions, and hard rules once instead of once per tool.",
+        "title": "One AGENTS.md for every coding agent"
+      },
+      "mode": "100644",
+      "oid": "3084c0623bbda1662a79afd149c007b0d0b8c41c",
+      "path": "templates/agents-md/README.md",
+      "resource_id": "res-a164c7ad6f0b2e124914",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5619,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "c33f2612624644b4f5c2e9a895cfb21e931607b8",
+      "path": "templates/claude-code-safe-settings/.claude/hooks/guard.sh",
+      "resource_id": "res-efc58eeefee7c1957088",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1404,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "24e9e8c186064f3eade402bb1d0b6d4edad70ced",
+      "path": "templates/claude-code-safe-settings/.claude/settings.json",
+      "resource_id": "res-efc58eeefee7c1957088",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5846,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Project settings that stop Claude Code from force-pushing, wiping work, reading secrets, or piping downloads into a shell, while leaving everyday commands alone. Two files, copy and commit.",
+        "title": "Safe Claude Code settings: permissions and a guard hook"
+      },
+      "mode": "100644",
+      "oid": "27a3d806aa8bcd6689dfec6c0a41414c26e6540b",
+      "path": "templates/claude-code-safe-settings/README.md",
+      "resource_id": "res-efc58eeefee7c1957088",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3497,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A working coding-agent harness in about 180 lines of Python: the loop, three tools, a permission gate, a context file, a turn budget, and a transcript you can resume after a crash. Copy it to learn how harnesses work, or as the start of your own.",
+        "title": "Minimal agent harness in Python"
+      },
+      "mode": "100644",
+      "oid": "74d18a871f4e4f0ce60e9def90f2641ef4b8f5df",
+      "path": "templates/minimal-harness/README.md",
+      "resource_id": "res-ff1ad8deb51cc309feb5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8234,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "44419bfa6674d538639280416f88b1dae467bd8b",
+      "path": "templates/minimal-harness/harness.py",
+      "resource_id": "res-ff1ad8deb51cc309feb5",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3693,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for harness.py with a scripted stand-in for the model, so they run offline and free: python -m pytest test_harness.py"
+      },
+      "mode": "100644",
+      "oid": "d7d7aa6f17d8e5b27d3d289a75da98087346c6dd",
+      "path": "templates/minimal-harness/test_harness.py",
+      "resource_id": "res-ff1ad8deb51cc309feb5",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 104,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7cb5a4b4d945f859458c7fb2df609918a33c4f31",
+      "path": "tests/conftest.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1092,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3b10c3468ea7bae9810fceb263d60d6cc566a211",
+      "path": "tests/test_archived.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2803,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5ec329f120cea71bac4913fa0d3a9a46ad15eefd",
+      "path": "tests/test_archived_rewrite.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3003,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Validation tests for attributes/ deep-dive files (attributes/RUBRIC.md)."
+      },
+      "mode": "100644",
+      "oid": "0af2bcdf3faf3c03e5425f6ae347c3c058c4b8f4",
+      "path": "tests/test_attributes.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2063,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "End-to-end site build \u2014 guards the renderer/graveyard seam. The 2026-07-03 Pages outage: build_site.py rendered use-case picks without the is_graveyard filter that generate.py's own renderers apply, so a graveyarded pick crashed project_slug() at deploy time. Building the whole site here makes any renderer that misses "
+      },
+      "mode": "100644",
+      "oid": "91b39267b5a65e919f7b417dfad8c4b0a08d8f0e",
+      "path": "tests/test_build_site.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6237,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "372262552aa29610934c1cf567a5473e4327f818",
+      "path": "tests/test_discover.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1141,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c880d9d0f057b9738ca6fb8ea4e57b48570ebcf2",
+      "path": "tests/test_graveyard.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3752,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "59893ca3dbb6e7c13b1bbc32bb8763207223914b",
+      "path": "tests/test_integrity.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3902,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "End-to-end test of the hosted mode: start `mcp/server.py --http` on a free local port, then speak the MCP wire protocol to it with plain urllib, the way a remote connector (Claude.ai, ChatGPT, Cursor) does. Needs the real MCP SDK in this interpreter (CI installs it); skipped without it."
+      },
+      "mode": "100644",
+      "oid": "fd6fa0cef8b5258c59229db474cfa23996283ec9",
+      "path": "tests/test_mcp_http.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1401,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Guard the MCP package's SDK pin. mcp/server.py imports mcp.server.fastmcp, which MCP SDK 2.0 (2026-07-28) renamed to MCPServer. An unbounded `mcp>=1.2` let 2.x install and crash `uvx agent-harnesses-mcp` on startup for six weeks (PR #61, issues #95/#96). Keep the upper bound until server.py is ported to the 2.x API."
+      },
+      "mode": "100644",
+      "oid": "94d410f23c57c5e19d1f45b7545e35c9caa4426e",
+      "path": "tests/test_mcp_pin.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14002,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for mcp/server.py (the agent-harnesses MCP server). CI installs only pytest+markdown, and the repo's mcp/ directory would shadow the real `mcp` SDK on sys.path anyway \u2014 so the SDK is stubbed and server.py is loaded straight from its file path."
+      },
+      "mode": "100644",
+      "oid": "aab3ae28d5e28720d2f981e166bb0e84a80cdd0f",
+      "path": "tests/test_mcp_server.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1277,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9b40dd760a4d14cc20998e666dabb08a26c4e3ad",
+      "path": "tests/test_queue.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1221,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "radar_entries(): editorial pins hydrated from curation-queue.json."
+      },
+      "mode": "100644",
+      "oid": "684594649d24c7e30fb0824be5f47de01bfeddd2",
+      "path": "tests/test_radar.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1391,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f87bc648e1cf5c58f15e1676f1ebb2805162ca44",
+      "path": "tests/test_render_graveyard.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4004,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Structured data and link hygiene on the Pages site. Guide pages carry TechArticle JSON-LD with real dates, every page under a section carries BreadcrumbList, guide links resolve on the site instead of pointing at .md paths that 404 under /compare/, and the sitemap dates each URL. These are what answer engines and crawl"
+      },
+      "mode": "100644",
+      "oid": "f3a0cbac64cadf719ae1f0261f97addfa81c367f",
+      "path": "tests/test_site_seo.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5827,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Skills: every folder under skills/ must pass the same bar in CI that it passed when it was built (strict lint, security scan, trigger routing, its own tests), and must reach every published surface (README, harnesses.json index, site page with JSON-LD, sitemap, llms-full, the plugin marketplace)."
+      },
+      "mode": "100644",
+      "oid": "9b63e1b109a6bd79480bd94777298d9b57ae0c0c",
+      "path": "tests/test_skills.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8029,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Templates and playbooks: the files users copy must parse and behave as their READMEs promise, and both content types must reach every published surface (harnesses.json index, site pages with JSON-LD, sitemap, llms-full)."
+      },
+      "mode": "100644",
+      "oid": "da2f2a6b8a34affeefebfef6a16afa43bd4a7370",
+      "path": "tests/test_templates.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2818,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "weekly_digest.py: the diff behind latest-changes.md, changes.json, and the weekly release."
+      },
+      "mode": "100644",
+      "oid": "d11a9819c9dac882b708fde3e633bce167bc4360",
+      "path": "tests/test_weekly_digest.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3898,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a60370a13412f26e783f7a6e82a760bcd18a7cd9",
+      "path": "traffic-history.jsonl",
+      "resource_id": "res-8748f235b42a67534300",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "ad84f6ef46aca0af094e604118f0f514aade0394",
+    "tree": "8a3ab3730bd4510f58aa2fdaf25abf7efa9d6a4a"
+  }
+}

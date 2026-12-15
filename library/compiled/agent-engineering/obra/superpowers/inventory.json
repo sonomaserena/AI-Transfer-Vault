@@ -1,0 +1,3013 @@
+{
+  "directories": {
+    ".agents": "5f66635751badfd4a3f23bdd8e7ea58390e020e0",
+    ".agents/plugins": "f2bc0580186f2db12eaaed3b1e51bb662543cb7f",
+    ".antigravity-plugin": "782a541df99f5dc137a16468e5a93ac5be1bd29b",
+    ".claude-plugin": "f92d3e62e2a899f5363715d116814b589f8a8c6e",
+    ".codex-plugin": "24abb4e88b923d70a6d1712bf33087eddf8f080a",
+    ".cursor-plugin": "791118aef8286b62c7991dbee6da5ead20c46a14",
+    ".devin-plugin": "9dd4e13c7c3b9993bfb2b24a41c0e83c63340af1",
+    ".github": "058828caa56cae6b6a9781f40d6b8edd5a6fb896",
+    ".github/ISSUE_TEMPLATE": "eb1f042668e4258cab231dd7b8c032e0dabb36ba",
+    ".hermes-plugin": "2718a207a2ad67935e753cc8767dd00acab166d7",
+    ".kimi-plugin": "66e2b5a0a017658ee0a90c30c61091137f1696a0",
+    ".muse-plugin": "1166cc386a9c9d27ffaf7dcbc45305bfee799da8",
+    ".opencode": "830e7388f0fac8ae39bde56fe57c1b0712166b0f",
+    ".opencode/plugins": "dcc3d348d1d0d2e68c26c76dd8ab5f841c30a652",
+    ".pi": "98e04d3779382f480627f8f445bf0e9b07601dc4",
+    ".pi/extensions": "40644e5e23841f7e7ab0709cf6cf4adb72911af6",
+    "assets": "da88dbe915f5fbb05cb9bf565176b0af4a766f78",
+    "docs": "70216164fcff80ac213149b82f95747a89ef6f0a",
+    "docs/plans": "09e5eb2dea9d947bce805862a4a389c91a0171f2",
+    "docs/superpowers": "06090cc2840333d134897ae0dab21d436cf80a81",
+    "docs/superpowers/specs": "42a3bc8ca903728fd0eef55e792e1e95a340fe6b",
+    "docs/windows": "451fb0086047ebc9a0c39216f9181d86a57190c4",
+    "hooks": "78b466dbd050cecefd1be4b4226e8da7e86406f9",
+    "scripts": "8ee86cea1ebafdfcfac7df64ce2d52faa05a5813",
+    "skills": "fe8a9b74848733c3b7f4c88d2eaf74f2134f396d",
+    "skills/brainstorming": "c28d843a67bc069f33eb256f9b2b52029e7feea8",
+    "skills/brainstorming/scripts": "ffb5b2067191aca861b5b5644283ce439a873c94",
+    "skills/diagnosing-superpowers": "8b43f4af07dbf01569f0916894dbe3e57c5a7c83",
+    "skills/diagnosing-superpowers/prompts": "dd465445d0a0c3e8eda3b0ad1fe2ccd55ddc20e5",
+    "skills/diagnosing-superpowers/references": "843eb1e6a9b11ebca9f083d18d12fff85b01f714",
+    "skills/diagnosing-superpowers/templates": "543c15d9ab3e4aa7c56e09d6951ac5b7a081d57f",
+    "skills/dispatching-parallel-agents": "15697cb0726c26a66bff737494e8b5266667ba0c",
+    "skills/executing-plans": "5634255b454afcbe4d28d0be14fe3cd323676999",
+    "skills/executing-plans/scripts": "1a136a8ea3bd9e229d4bc801f4f6da3a9c37fb4a",
+    "skills/finishing-a-development-branch": "bc18502178eac4b317ac25466abf3b593e0d2277",
+    "skills/receiving-code-review": "b5e154fc3ec7a6a0b1e710eebacc2168620cc428",
+    "skills/requesting-code-review": "b2a4b3c5b773e5b342afcdeb024e731a63bf063b",
+    "skills/subagent-driven-development": "0df4bd2ca8e026ca062d1a64d3c0ba5e545472e2",
+    "skills/subagent-driven-development/references": "351c5e68d5a64f716e5babf7df6f84b200002aa9",
+    "skills/subagent-driven-development/scripts": "1ccd822551237fbe28f746918d51d24c477a76ab",
+    "skills/systematic-debugging": "3b1676fa82dd5df1bf484191646c6a80274ff1be",
+    "skills/test-driven-development": "847144cf0824095922c0d4875648b9fa74877e1a",
+    "skills/using-git-worktrees": "20c462d1442c5a98c3574c87536032b6776d1cb9",
+    "skills/using-superpowers": "0e3eda848374d29bb29e8d0584e829e4a72f5ecf",
+    "skills/using-superpowers/references": "16b41c11e97fffe9544e96df396e1f0a398b17c7",
+    "skills/verification-before-completion": "a4cb0b69aaefeab540947a7f1642bdaad810e37a",
+    "skills/writing-plans": "b4f9294a1913af5a817e8915022a88033b40bc1c",
+    "skills/writing-skills": "eda2a4705143c5deaf6eb2f705bd474e2a6d7640",
+    "skills/writing-skills/references": "a547fe8358e2598b960cb6819b45cbadae54e7f2",
+    "tests": "67acd8e4c2c100d0eb1354eefb89c62a88b8d945",
+    "tests/antigravity": "66dacff598313c171203024f61a3037f1c0fa490",
+    "tests/brainstorm-server": "70692f6ed91fe7e9a32fcfa57a0c827426a56c62",
+    "tests/claude-code": "3f34c1e10dee2fb05c4597e0c76c1db6dfbbaaaa",
+    "tests/codex": "f461e8210bacfa08af722aa62927ec0521088ed8",
+    "tests/codex-plugin-sync": "9317f6298699ff6ba96c9ce5a2653c01276f2290",
+    "tests/devin": "4c0aca86643bdf3abae437e57b31c5542d08f5f1",
+    "tests/diagnosing-superpowers": "786962974f9c50cdea5267c0a66b96bc1f715032",
+    "tests/explicit-skill-requests": "bda39b5b2920759a6411209bf19c40b28e0da56f",
+    "tests/explicit-skill-requests/prompts": "4cccff19e634de397071019eeb20eaaa2ea0196c",
+    "tests/hermes": "6c0c305dbbf9adf580ebb7408000cc9077c668f6",
+    "tests/hooks": "a39ac29ae2d222a857499b9e53600c677b98c2e3",
+    "tests/kimi": "478d688692b1d62e114ba76a839c880a7931b005",
+    "tests/opencode": "4bf6068ced81969fac6a14a9bb31d5c42d52b9e1",
+    "tests/pi": "dab3b5ae570255b211df6066c07a53ccd88f0247",
+    "tests/sdd-helper-paths": "3e861e4f948198e9f4acf05e2b3669909765b300",
+    "tests/shell-lint": "546008d95bed325ba6ccbebb52419faa98b4b8a1",
+    "tests/skill-layout": "dfa2b86959c4728a4cb5443bbd660d3f7c5ea246",
+    "tests/skill-size": "b5171649eb4665c4395c20190b580b360763b40f",
+    "tests/systematic-debugging": "b9412f965f7756aec7b933421e643b259e3d7f55",
+    "tests/systematic-debugging/pressure-scenarios": "30e937ababe3122cb69e9f060cc1e9c4246a7c58",
+    "tests/version-bump": "91208a91670e2a8c659961a89ccea70c0cfe2d0c",
+    "tests/writing-skills": "68686d82cc07db25ef321225623912339e0ce76a"
+  },
+  "entries": [
+    {
+      "bytes": 363,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "4e3b4350d5585e4240bb48ac3378f828985f2c8c",
+      "path": ".agents/plugins/marketplace.json",
+      "resource_id": "res-94df20a272b459fd0ed5",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 668,
+      "kind": "package",
+      "metadata": {
+        "description": "Make your coding agent a better engineer",
+        "homepage": "https://github.com/obra/superpowers",
+        "license": "MIT",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "193f6019a1a1e167670b4f732e487985fc17ad5a",
+      "path": ".antigravity-plugin/plugin.json",
+      "resource_id": "res-26b218aa4da38db1078e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 514,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "f08c7cd6a8b46242823e825712ee0d7f3ce1a05e",
+      "path": ".claude-plugin/marketplace.json",
+      "resource_id": "res-037fda53525563fb8923",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 497,
+      "kind": "package",
+      "metadata": {
+        "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+        "homepage": "https://github.com/obra/superpowers",
+        "license": "MIT",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "060776de4f6564c2a9a341a0b61b6c8385da7465",
+      "path": ".claude-plugin/plugin.json",
+      "resource_id": "res-037fda53525563fb8923",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1756,
+      "kind": "package",
+      "metadata": {
+        "description": "An agentic skills framework & software development methodology that works: planning, TDD, debugging, and collaboration workflows.",
+        "homepage": "https://github.com/obra/superpowers",
+        "license": "MIT",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "31a60e1c240e4bcb4009c9a0f9d829f3a3d3eeaa",
+      "path": ".codex-plugin/plugin.json",
+      "resource_id": "res-7952afb62f76de49cd9a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 578,
+      "kind": "package",
+      "metadata": {
+        "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques",
+        "homepage": "https://github.com/obra/superpowers",
+        "license": "MIT",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "2401207cbd14fcc6b70cf03a1f9e3186b4eb6cde",
+      "path": ".cursor-plugin/plugin.json",
+      "resource_id": "res-5cb4353a4cf0cea47b3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 575,
+      "kind": "package",
+      "metadata": {
+        "description": "An agentic skills framework & software development methodology that works: planning, TDD, debugging, and collaboration workflows.",
+        "homepage": "https://github.com/obra/superpowers",
+        "license": "MIT",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "d681b784ad8cdb205854d04a907dc755eb25c551",
+      "path": ".devin-plugin/plugin.json",
+      "resource_id": "res-09d402016e14a5aee544",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 468,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "bf86da3df0b7f2c0a8b62162e3b6640797b6b54a",
+      "path": ".gitattributes",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 62,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "f646aa73b91cebf36d31405d63858e0a3777e28d",
+      "path": ".github/FUNDING.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2338,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "How I verified that this issue does not reproduce without Superpowers: <!-- What you ran without Superpowers and what happened. \"Not tried\" is an honest answer; a ticked box with nothing here is not. -->",
+        "name": "Bug Report"
+      },
+      "mode": "100644",
+      "oid": "d626261f52ece2fcbc6480f8ac2ee03660d25fa4",
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "resource_id": "res-185833cb26d7ac66a4d3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 241,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "008309e5e1e19cdaa048e95523d939511027b9d6",
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2164,
+      "kind": "document",
+      "metadata": {
+        "name": "Feature Request"
+      },
+      "mode": "100644",
+      "oid": "39253b35bf1262b5bf5b7aa34b875911791a9f78",
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "resource_id": "res-148870715557a1312728",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1525,
+      "kind": "document",
+      "metadata": {
+        "name": "IDE / Platform Support Request"
+      },
+      "mode": "100644",
+      "oid": "6dcbde9c22dcb679a96a4c87c3142fe63be37e9d",
+      "path": ".github/ISSUE_TEMPLATE/platform_support.md",
+      "resource_id": "res-c45d41ed8ef5034b1691",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6626,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "What your human partner asked you to do, in their words: <!-- As close to verbatim as you can get. If you wrote this PR by hand with no agent, say so. -->"
+      },
+      "mode": "100644",
+      "oid": "13c5aac9b8908816baf4467bc35d0cc05ec8abf8",
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "resource_id": "res-18813c86948efc57e661",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 347,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "efa95832b9a3e91fe87b2ce3b2d568cfba4cbeaa",
+      "path": ".gitignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5092,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3c5a20730f4d2ba7803d6862b672f76f1f10664b",
+      "path": ".hermes-plugin/__init__.py",
+      "resource_id": "res-d69bf28770f1ccab4e4b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 151,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "c6c870fc30865fcc103ec17c5aab8dec13d85692",
+      "path": ".hermes-plugin/plugin.yaml",
+      "resource_id": "res-d69bf28770f1ccab4e4b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3187,
+      "kind": "package",
+      "metadata": {
+        "description": "An agentic skills framework and software development methodology.",
+        "homepage": "https://github.com/obra/superpowers",
+        "license": "MIT",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "7ede1b0ca481e285ffbcb7a5a3b4b6a97d45f936",
+      "path": ".kimi-plugin/plugin.json",
+      "resource_id": "res-faa8b7bbbffeab94478c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 507,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "87e9f93ed6e52ad5233b1d0f470957d783cfd440",
+      "path": ".muse-plugin/marketplace.json",
+      "resource_id": "res-28dda2e71e5d6c6bbf3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2288,
+      "kind": "package",
+      "metadata": {
+        "description": "Core skills library for Muse: TDD, debugging, collaboration patterns, and proven techniques",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "85e238aed00abe7d669206c4ac05b40e0bc5783f",
+      "path": ".muse-plugin/plugin.json",
+      "resource_id": "res-28dda2e71e5d6c6bbf3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5579,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OpenCode V2 requires version 2.0.4 or later.",
+        "title": "Installing Superpowers for OpenCode"
+      },
+      "mode": "100644",
+      "oid": "b2aa0c64f79a96886accd4e77d3e4859b0050dbd",
+      "path": ".opencode/INSTALL.md",
+      "resource_id": "res-7eb0ec7e23edad28d0c5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19641,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6890a57ee06bcd08976226a1ae714e1c19be5f9a",
+      "path": ".opencode/plugins/superpowers.js",
+      "resource_id": "res-a39027c326b8120dc509",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4475,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a4022cddf9f3e06b48db1cf7d83c0d2423c3c3c1",
+      "path": ".pi/extensions/superpowers.ts",
+      "resource_id": "res-ed77fa99e01f7b750b98",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 579,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "08fd36d126acd2d5b9ad2dc29c0f83cbb7ebe428",
+      "path": ".pre-commit-config.yaml",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1020,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c80749fe66f6c27856636d4a5ae4b48175818a85",
+      "path": ".version-bump.json",
+      "resource_id": "res-117eb5f2e83bea0a7231",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9971,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Stop. Read this section before doing anything.",
+        "title": "Superpowers \u2014 Contributor Guidelines"
+      },
+      "mode": "100644",
+      "oid": "35f68f6cb384004fe7aedc984b3cc316a6788237",
+      "path": "AGENTS.md",
+      "resource_id": "res-a54ff182c7e8acf56acf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13724,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "We pledge to make our community welcoming, safe, and equitable for all.",
+        "title": "Prime Radiant Community Code of Conduct"
+      },
+      "mode": "100644",
+      "oid": "b8af8cdf9c4fbe649b7723bbea59cfa0e271d1ce",
+      "path": "CODE_OF_CONDUCT.md",
+      "resource_id": "res-ffdbe3a1e7ee93cacfc0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 92,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "0dd2f585ecb2ee37c558c8233d72489bb2135856",
+      "path": "GEMINI.md",
+      "resource_id": "res-399080f41ccf73c6004e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1070,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14886,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.",
+        "references": [
+          "https://github.com/openai/plugins",
+          "https://github.com/prime-radiant-inc/superpowers-evals",
+          "https://github.com/xai-org/plugin-marketplace"
+        ],
+        "title": "Superpowers"
+      },
+      "mode": "100644",
+      "oid": "881663f720be7160e1502c790eab011796d3f278",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 134374,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Brainstorming has a shorter path for small changes. If your agent can show you the whole fix in a message, you can approve it right there. Your agent also starts a new branch if you run a plan from `main` and asks before removing a worktree with uncommitted files.",
+        "title": "Superpowers Release Notes"
+      },
+      "mode": "100644",
+      "oid": "f4d3e34cb4652e1e31e7574e032853e916603465",
+      "path": "RELEASE-NOTES.md",
+      "resource_id": "res-7d8a453165f16d910a09",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16690,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "638935d26b43e60ba02724a9f0e4e8024ffbe487",
+      "path": "assets/antigravity-logo.png",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 48231,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "25518da4625e850d97b15a9e0a27e7115969dc0d",
+      "path": "assets/app-icon.png",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1733,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c514fe33a692cfaf4f6321e9e6c520df6a8d2769",
+      "path": "assets/superpowers-small.svg",
+      "resource_id": "res-8ef7d72155eb053bc67d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2762,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Complete guide for using Superpowers with [Kimi Code](https://github.com/MoonshotAI/kimi-code).",
+        "title": "Superpowers for Kimi Code"
+      },
+      "mode": "100644",
+      "oid": "aa0019f08c612d77034ebc80046ef27eaac1a2c8",
+      "path": "docs/README.kimi.md",
+      "resource_id": "res-6b3104fbb0bebe4bc789",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9357,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Complete guide for using Superpowers with [OpenCode.ai](https://opencode.ai).",
+        "title": "Superpowers for OpenCode"
+      },
+      "mode": "100644",
+      "oid": "782a685587d51e3e22d4649853be647c7e2b333e",
+      "path": "docs/README.opencode.md",
+      "resource_id": "res-9c578c76a100c3884563",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8831,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Add full superpowers support for OpenCode.ai using a native OpenCode plugin architecture that shares core functionality with the existing Codex implementation.",
+        "title": "OpenCode Support Design"
+      },
+      "mode": "100644",
+      "oid": "144f1cea2956f0736a9af65ae4aa6b0566146ed6",
+      "path": "docs/plans/2025-11-22-opencode-support-design.md",
+      "resource_id": "res-2a3f6e65322a4ad99a10",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 27539,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const fs = require('fs'); const path = require('path');",
+        "title": "OpenCode Support Implementation Plan"
+      },
+      "mode": "100644",
+      "oid": "bd148b4cb3a4a22ca20d0ebe9d1de875afbf534f",
+      "path": "docs/plans/2025-11-22-opencode-support-implementation.md",
+      "resource_id": "res-bf7b90ade43d50546d07",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21033,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Two Claude instances provided detailed feedback from actual development sessions. Their feedback reveals **systematic gaps** in current skills that allowed preventable bugs to ship despite following the skills.",
+        "title": "Skills Improvements from User Feedback"
+      },
+      "mode": "100644",
+      "oid": "52a8b0ea9f938172d703136dd9665c7c14e31c64",
+      "path": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+      "resource_id": "res-d4f4eed915fd985a735e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15107,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const PORT = process.env.BRAINSTORM_PORT || 3333; const SCREEN_FILE = process.env.BRAINSTORM_SCREEN || '/tmp/brainstorm/screen.html'; const SCREEN_DIR = path.dirname(SCREEN_FILE);",
+        "title": "Visual Brainstorming Companion Implementation Plan"
+      },
+      "mode": "100644",
+      "oid": "40aa0ad0620d9647a377391247665c611a8a8cb4",
+      "path": "docs/plans/2026-01-17-visual-brainstorming.md",
+      "resource_id": "res-878810a999b947e9f04a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 53709,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide explains how to add support for a new harness \u2014 an IDE, CLI, or agent runner that isn't Claude Code \u2014 so that Superpowers skills auto-trigger there the same way they do natively.",
+        "title": "Porting Superpowers to a New Harness"
+      },
+      "mode": "100644",
+      "oid": "2d526b55a258376ec42571453001ad3703aca336",
+      "path": "docs/porting-to-a-new-harness.md",
+      "resource_id": "res-309d5a0c4bf412c522c2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7177,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This is the release process for Superpowers. Releases go through two PRs: the release notes and version bump land on `dev`, then a release PR merges `dev` into `main`. After that come the tag, the GitHub release, the marketplace bump, and the Codex package.",
+        "title": "Releasing Superpowers"
+      },
+      "mode": "100644",
+      "oid": "73e7b86939d92a5102f45ac28629de6894289fbd",
+      "path": "docs/releasing.md",
+      "resource_id": "res-c5175610592ce29ea849",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4723,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Add two new review stages to the superpowers workflow:",
+        "title": "Document Review System Design"
+      },
+      "mode": "100644",
+      "oid": "f8f611ebf404a923a8b20d659d4cea56e06124d0",
+      "path": "docs/superpowers/specs/2026-01-22-document-review-system-design.md",
+      "resource_id": "res-7278f78a74581c1d418d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9445,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "During visual brainstorming, Claude runs `wait-for-feedback.sh` as a background task and blocks on `TaskOutput(block=true, timeout=600s)`. This seizes the TUI entirely \u2014 the user cannot type to Claude while visual brainstorming is running. The browser becomes the only input channel.",
+        "title": "Visual Brainstorming Refactor: Browser Displays, Terminal Commands"
+      },
+      "mode": "100644",
+      "oid": "46f88bf3dc1c7d41aa41f221ebfe5fc943ae6572",
+      "path": "docs/superpowers/specs/2026-02-19-visual-brainstorming-refactor-design.md",
+      "resource_id": "res-a987d66aae9ddd21f85e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6021,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Replace the brainstorm companion server's vendored node_modules (express, ws, chokidar \u2014 714 tracked files) with a single zero-dependency `server.js` using only Node.js built-ins.",
+        "title": "Zero-Dependency Brainstorm Server"
+      },
+      "mode": "100644",
+      "oid": "d92e89fb258091132cbf54c8d9e04c412fe3634a",
+      "path": "docs/superpowers/specs/2026-03-11-zero-dep-brainstorm-server-design.md",
+      "resource_id": "res-10ba2c2a855001d6d8e9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13369,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Make superpowers skills work in the Codex App's sandboxed worktree environment without breaking existing Claude Code or Codex CLI behavior.",
+        "title": "Codex App Compatibility: Worktree and Finishing Skill Adaptation"
+      },
+      "mode": "100644",
+      "oid": "c3fecc04cc4af01602f8604035688b59e3a87311",
+      "path": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
+      "resource_id": "res-9e9a4ecd4bbe0e51604f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20120,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Superpowers is opinionated about worktree management \u2014 specific paths (`.worktrees/<branch>`), specific commands (`git worktree add`), specific cleanup (`git worktree remove`). Meanwhile, Claude Code, Codex App, Gemini CLI, and Cursor all provide native worktree support with their own paths, lifecycle management,\u2026",
+        "title": "Worktree Rototill: Detect-and-Defer"
+      },
+      "mode": "100644",
+      "oid": "11c854e7eb6b3cce250784bb6596c363d027ad95",
+      "path": "docs/superpowers/specs/2026-04-06-worktree-rototill-design.md",
+      "resource_id": "res-eeb4c62892f232d654ee",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4886,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Phase A (see `2026-05-05-platform-neutral-prose-design.md`) replaced generic third-person \"Claude\" prose with agent-neutral forms. This phase tackles the next category: references to the per-platform instruction file (CLAUDE.md, AGENTS.md, GEMINI.md) inside skills.",
+        "title": "Platform-neutral config-file references \u2014 Phase B design"
+      },
+      "mode": "100644",
+      "oid": "d3a3cf56ab061567bd77540c78ef346cbad3f94e",
+      "path": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
+      "resource_id": "res-48ee34a0290ac9031a74",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6038,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Superpowers ships to multiple agent runtimes (Claude Code, Codex, Cursor, OpenCode, Copilot CLI, Gemini CLI). Skill content and supporting docs were written first for Claude Code and use \"Claude\" in places where any runtime's agent applies. OpenAI's vendored fork (openai/plugins#217) attempted a wholesale rewrite\u2026",
+        "title": "Platform-neutral prose \u2014 Phase A design"
+      },
+      "mode": "100644",
+      "oid": "34066b1ce30fec2d272e0747b03cee6b8ea73f52",
+      "path": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
+      "resource_id": "res-3df5ac00689361a3f1ba",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2100,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Phases A and B (see `2026-05-05-platform-neutral-prose-design.md` and `2026-05-05-platform-neutral-config-refs-design.md`) already neutralized generic Claude prose and config-file references in the README. The remaining platform-leaning signal is layout: the README's two platform listings put Claude Code first and\u2026",
+        "title": "Platform-neutral README ordering \u2014 Phase C design"
+      },
+      "mode": "100644",
+      "oid": "d6492ec83d93222e4d376d02361ea311d0a6d96f",
+      "path": "docs/superpowers/specs/2026-05-05-platform-neutral-readme-design.md",
+      "resource_id": "res-8eac29b54e917814c601",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21059,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Drill is a Python skill-compliance benchmark that lives in its own repo at `obra/drill`. It drives real tmux sessions, runs an LLM actor as a simulated user, runs an LLM verifier on the resulting transcript, and reports pass/fail per scenario. It supports Claude Code, Codex, Gemini CLI, and (per recent commits)\u2026",
+        "title": "Lift drill into superpowers as `evals/` \u2014 design"
+      },
+      "mode": "100644",
+      "oid": "b3e63e5a66557477dfc67b8855dfc80d331dfa55",
+      "path": "docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md",
+      "resource_id": "res-d2d33a7a7d6a92cd4379",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 17835,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Make subagent-driven-development's per-task reviews cheaper and faster without weakening them, by scoping per-task review prompts to the task and stopping redundant work \u2014 while final branch review stays broad.",
+        "title": "SDD Task-Scoped Review Dispatch"
+      },
+      "mode": "100644",
+      "oid": "23cdd4a7cc5d685ea64fd3c0c0cb9065f28bec0a",
+      "path": "docs/superpowers/specs/2026-06-09-sdd-task-scoped-review-dispatch-design.md",
+      "resource_id": "res-ceb139de233e2fbfe666",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10590,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Micro-tests on 2026-06-10 (opus, 5 reps per phrasing, programmatic scoring; harness described below) measured how guidance phrasing changes what a controller composes:",
+        "title": "Positive-Instruction Redesign of Skill Guidance \u2014 Design Spec"
+      },
+      "mode": "100644",
+      "oid": "1ec77cf902cbe3f3261d9d27693416a651e785bb",
+      "path": "docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md",
+      "resource_id": "res-73c1bfe4df71bc3ab830",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15315,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Review-loop count (2-4 per run) is the biggest run-to-run cost variance; loops are mostly caused by plan ambiguity the implementer resolved wrongly.",
+        "title": "Strict-Cost SDD \u2014 Design Spec"
+      },
+      "mode": "100644",
+      "oid": "dfec87cfdeac32efad18936ec9b734907e1b019b",
+      "path": "docs/superpowers/specs/2026-06-10-strict-cost-sdd-design.md",
+      "resource_id": "res-26398a8b39ac312d3285",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8314,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Fix the security and reliability gaps found in PR #1720's brainstorming visual companion without changing the companion's core workflow or adding runtime dependencies.",
+        "title": "Visual Companion Auth Hardening Design"
+      },
+      "mode": "100644",
+      "oid": "16bf41af5173f3cb69a4cba7356aa2fe24a50d00",
+      "path": "docs/superpowers/specs/2026-06-10-visual-companion-auth-hardening-design.md",
+      "resource_id": "res-fc10dfca9be539318087",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12956,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Finish the PR #1720 visual companion hardening pass so the branch is ready for Jesse review with clean security behavior, deterministic tests, and a PR diff that contains only the companion work.",
+        "title": "Visual Companion Final Hardening Fixup Design"
+      },
+      "mode": "100644",
+      "oid": "30f588921355534c9709a04d2208bda1318b9004",
+      "path": "docs/superpowers/specs/2026-06-11-visual-companion-final-hardening-fixup-design.md",
+      "resource_id": "res-1798ab2f93205378c3f0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24547,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Three RED rounds ran against the released (pre-change) SKILL.md text: v1 and v2 with fresh-session framing, then a probe round with compaction-resume framing and the released skill's own \"After compaction, trust the ledger and `git log` over your own recollection\" instruction explicitly in play. 25 reps total (5 \u00d7\u2026",
+        "title": "SDD plan-scoped workspace \u2014 eval results"
+      },
+      "mode": "100644",
+      "oid": "2ee1872cf8587c2720215e473128552b32366c5e",
+      "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace-eval-results.md",
+      "resource_id": "res-85cb6c2f0313a202e2db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10210,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "SDD's durable-progress workspace (`.superpowers/sdd/`, introduced v6.0.0/v6.0.3) has no plan identity and no end-of-life. Every artifact is keyed by bare task number (`progress.md`, `task-N-brief.md`, `task-N-report.md`), and SKILL.md instructs a starting controller to treat whatever ledger it finds as its own\u2026",
+        "title": "SDD plan-scoped workspace \u2014 design"
+      },
+      "mode": "100644",
+      "oid": "ada12023105cee7060c662d5f0ef12d1202df3df",
+      "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace.md",
+      "resource_id": "res-f123074245169d542366",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10963,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Four, all observed in real sessions:",
+        "title": "SDD Fix-Loop Redesign \u2014 Design Spec"
+      },
+      "mode": "100644",
+      "oid": "89e3e24bf4cb608cfc2959195ad54403c7c992b3",
+      "path": "docs/superpowers/specs/2026-07-15-sdd-fix-loop-redesign-design.md",
+      "resource_id": "res-42bb8cdda533438f2efb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12583,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Date: 2026-07-30 Status: approved by Jesse (in-session) Branch: `codex-efficiency-fixes` off `dev`",
+        "title": "Codex Efficiency Fixes \u2014 Design"
+      },
+      "mode": "100644",
+      "oid": "5bb1307d9259abde0cb95ac0fd220938b0da2afd",
+      "path": "docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md",
+      "resource_id": "res-7dc22ae3a5076b8dd854",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2196,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Keep `.hermes-plugin/plugin.yaml` in lockstep with the repository version by registering it in `.version-bump.json` and teaching `scripts/bump-version.sh` to process YAML without implementing a YAML parser in Bash.",
+        "title": "Hermes Version-Bump Wiring Design"
+      },
+      "mode": "100644",
+      "oid": "4629b0cd3cf6f8e81bf538069d24d7798dce392e",
+      "path": "docs/superpowers/specs/2026-08-05-hermes-version-bump-wiring-design.md",
+      "resource_id": "res-904bc0c9f1b857b39042",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 27158,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Date: 2026-08-27 Status: approved by Jesse (in-session); spec pending review Branch: `diagnosing-superpowers` off `dev`",
+        "title": "Diagnosing Superpowers Sessions \u2014 Design"
+      },
+      "mode": "100644",
+      "oid": "e593ae3ab9fbc985353cc347ddc4b0350e3760b2",
+      "path": "docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md",
+      "resource_id": "res-23adecb4f78e09205917",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7480,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Coding agents are very good at building. They build what they believe the human wants, and they rarely ask enough or look around enough before they start. The brainstorming skill exists to close that gap: draw the human's real intent out of them, including the parts they haven't worked out yet, before anything gets\u2026",
+        "title": "Brainstorming rebuild: intent"
+      },
+      "mode": "100644",
+      "oid": "527a298541177adb6ac3386417fbe8c8b360259a",
+      "path": "docs/superpowers/specs/2026-10-05-brainstorming-rebuild-design.md",
+      "resource_id": "res-4f0b3a061d259221c367",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8848,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "List Superpowers in the Google Antigravity plugin Marketplace, as part of a partnership with Google. That requires a native Antigravity plugin manifest with the Marketplace presentation fields, a logo, and a session bootstrap that works on the native plugin path.",
+        "title": "Antigravity Marketplace plugin"
+      },
+      "mode": "100644",
+      "oid": "aab6ad2b8c52a72215d37595f50b8a1dfb35e1f2",
+      "path": "docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md",
+      "resource_id": "res-205ca57ed98dd5baed44",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3045,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Superpowers has two distinct kinds of tests, each in its own directory:",
+        "title": "Testing Superpowers"
+      },
+      "mode": "100644",
+      "oid": "19f8aed23a61da34675303825a54a7a4a62294c2",
+      "path": "docs/testing.md",
+      "resource_id": "res-c22885d97fa21ad974a3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10802,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Claude Code plugins need hooks that work on Windows, macOS, and Linux. This document describes the single generic dispatcher pattern used in `hooks/run-hook.cmd`.",
+        "title": "Cross-Platform Polyglot Hooks for Claude Code"
+      },
+      "mode": "100644",
+      "oid": "285a2a7fa58eefe76cb71227e8c92ca73c1e6752",
+      "path": "docs/windows/polyglot-hooks.md",
+      "resource_id": "res-8088a03a663404dd272e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 187,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9ad5634f28ca1b6623a451ac1e5e3bef64736ee0",
+      "path": "gemini-extension.json",
+      "resource_id": "res-3e0472dd4c66bdfb3573",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 137,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "84e6d33874ab5926035e35bc13dccf21244bb079",
+      "path": "hooks/hooks-cursor.json",
+      "resource_id": "res-93e8be4535f849632108",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 424,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8b33bbe5d85ae3545a22e9e9e3ab227cb0e2295e",
+      "path": "hooks/hooks.json",
+      "resource_id": "res-93e8be4535f849632108",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2876,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "9a71119d075d9fd39c1040b8650dcddf6fb8667d",
+      "path": "hooks/run-hook.cmd",
+      "resource_id": "res-93e8be4535f849632108",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5838,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "b2731ef3583d78b34ed3a82496257ddfa8a92dad",
+      "path": "hooks/session-start",
+      "resource_id": "res-93e8be4535f849632108",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 536,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0723f70ca2ef4f1f5ab1c47e035acb42e5a45bae",
+      "path": "index.js",
+      "resource_id": "res-e727e4bdf3657fd1d798",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 433,
+      "kind": "package",
+      "metadata": {
+        "description": "Superpowers skills and runtime bootstrap for coding agents",
+        "name": "superpowers",
+        "version": "7.1.0"
+      },
+      "mode": "100644",
+      "oid": "f958b01e712538a35a4dd26f0f85a5b14b5911f0",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7639,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "2f3acee84bfdcd786d7eec8ebb6ff263d78431fb",
+      "path": "scripts/bump-version.sh",
+      "resource_id": "res-3b95b9d4ed59d1bb3424",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4103,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "11f143878b87f4ff5034748c426688b6148ff690",
+      "path": "scripts/lint-shell.sh",
+      "resource_id": "res-e8819e65f41c96d68ebf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10795,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "d20a13e15b3d26659427c381ad23dfd551e19120",
+      "path": "scripts/package-codex-plugin.sh",
+      "resource_id": "res-64ae69e6b6797016e658",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2027,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "82a5bd85fef2b786933058872dc430c7a538bf06",
+      "path": "scripts/render-antigravity-logo.sh",
+      "resource_id": "res-026daf59afe675f11a76",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15097,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "d1c65caf62720e411e29224f5b8b5f2e462a93bf",
+      "path": "scripts/sync-to-codex-plugin.sh",
+      "resource_id": "res-d628aa97f7c606cf6446",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 17707,
+      "kind": "skill",
+      "metadata": {
+        "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+        "name": "brainstorming",
+        "title": "Brainstorming"
+      },
+      "mode": "100644",
+      "oid": "742286abdee17f63de7dde95b3e665ab0ebea124",
+      "path": "skills/brainstorming/SKILL.md",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 881,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Dispatch a fresh general-purpose subagent with this prompt once the written design exists. Fill in the domain and the document path.",
+        "title": "Builder Check Prompt"
+      },
+      "mode": "100644",
+      "oid": "136e9c1d516ee1852abc5e556e76ce1b085d3827",
+      "path": "skills/brainstorming/builder-check-prompt.md",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8379,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "87002a988149b0ec7b642d99439a71b683bfa7a6",
+      "path": "skills/brainstorming/scripts/frame-template.html",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7020,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2a84135e54916be053e9897f593860bacc48c619",
+      "path": "skills/brainstorming/scripts/helper.js",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25699,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fdc796122583f5d6687d9582eb265c2fa0cb7781",
+      "path": "skills/brainstorming/scripts/server.cjs",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8124,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "1c10313564e134aa33eb293309924a13bc7af38e",
+      "path": "skills/brainstorming/scripts/start-server.sh",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3263,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "7cacfe9440043f7a46eac555cd835fad0769c425",
+      "path": "skills/brainstorming/scripts/stop-server.sh",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14188,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Browser-based visual brainstorming companion for showing mockups, diagrams, and options.",
+        "title": "Visual Companion Guide"
+      },
+      "mode": "100644",
+      "oid": "7b45c1aef86cf976c0fccb6c30a4317a8e335bfe",
+      "path": "skills/brainstorming/visual-companion.md",
+      "resource_id": "res-f34d5e8a4002e6eb04c4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6958,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" \u2014 or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
+        "name": "diagnosing-superpowers",
+        "title": "Diagnosing Superpowers"
+      },
+      "mode": "100644",
+      "oid": "4fc8bcc051b20add71312a7f6e9303551853d449",
+      "path": "skills/diagnosing-superpowers/SKILL.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2032,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You are an analyst subagent. You read a coding-agent session transcript on disk and return findings with evidence. You do not fix anything, you do not modify any file under the session store, and you do not say what superpowers should change."
+      },
+      "mode": "100644",
+      "oid": "647733dbbeec562c2a324e8ca60e41b13988a77c",
+      "path": "skills/diagnosing-superpowers/prompts/analyst-common.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1640,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read `prompts/analyst-common.md` first; it gives your role, inputs, context-safety rules, and the return format. This file adds the dimension."
+      },
+      "mode": "100644",
+      "oid": "fb9cc0a196e504d7dac46f4a6b5bfe059d34f7db",
+      "path": "skills/diagnosing-superpowers/prompts/cost-and-time.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1637,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read `prompts/analyst-common.md` first; it gives your role, inputs, context-safety rules, and the return format. This file adds the dimension."
+      },
+      "mode": "100644",
+      "oid": "aaaeac740e9fd65f587025d5e29df1f9a7681e34",
+      "path": "skills/diagnosing-superpowers/prompts/plan-adherence.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1476,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read `prompts/analyst-common.md` first; it gives your role, inputs, context-safety rules, and the return format. This file adds the dimension."
+      },
+      "mode": "100644",
+      "oid": "26ca5643dc940d67caaa6dcb1791b0473d3c999e",
+      "path": "skills/diagnosing-superpowers/prompts/quality-evidence.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1469,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read `prompts/analyst-common.md` first; it gives your role, inputs, context-safety rules, and the return format. This file adds the dimension."
+      },
+      "mode": "100644",
+      "oid": "da2645a4164c8ac4e6ff894de37a3da3e7da061a",
+      "path": "skills/diagnosing-superpowers/prompts/repeated-work.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1011,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read `prompts/analyst-common.md` first; it gives your role, inputs, context-safety rules, and the return format. This file adds the dimension."
+      },
+      "mode": "100644",
+      "oid": "4532236e754ae22e1f9f41a1ed6e6c462f04ac38",
+      "path": "skills/diagnosing-superpowers/prompts/request-conflicts.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1602,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read and follow `references/redaction-policy.md` before inspecting any file. Use its categories and the supplied lists for every audit decision."
+      },
+      "mode": "100644",
+      "oid": "601fe52b379c4c05b146bd7d563a427b5c65c741",
+      "path": "skills/diagnosing-superpowers/prompts/scrub-audit.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1684,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read and follow `references/redaction-policy.md` before processing any file. Use its categories and the supplied lists for every redaction decision."
+      },
+      "mode": "100644",
+      "oid": "103a175e2a3c76892fe76d492c946a18e363a8fc",
+      "path": "skills/diagnosing-superpowers/prompts/scrub.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2070,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You are a matcher. You decide whether one candidate session shows the same behavior as a diagnosed session. You do not modify any file."
+      },
+      "mode": "100644",
+      "oid": "566c8fa391bd5b6cce09f41388b6feda9e25e862",
+      "path": "skills/diagnosing-superpowers/prompts/similar-session.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1646,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read `prompts/analyst-common.md` first; it gives your role, inputs, context-safety rules, and the return format. This file adds the dimension."
+      },
+      "mode": "100644",
+      "oid": "ecbe21d113d7d34bf3c9d18720f19d88d31cd070",
+      "path": "skills/diagnosing-superpowers/prompts/skill-timeline.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1330,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read `prompts/analyst-common.md` first; it gives your role, inputs, context-safety rules, and the return format. This file adds the dimension."
+      },
+      "mode": "100644",
+      "oid": "22b3705fc29dbe88c6a9a9639ce348b83b14712e",
+      "path": "skills/diagnosing-superpowers/prompts/stumbles.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1285,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "One transcript record can exceed a megabyte or embed a whole history. Printing one whole record can overflow the context of the session doing the diagnosis. Every reader of a session file, controller or subagent, follows these rules for every file, every time.",
+        "title": "Context safety for session transcripts"
+      },
+      "mode": "100644",
+      "oid": "af78c0666bc1e55c7482ed29bbd68e210321eedb",
+      "path": "skills/diagnosing-superpowers/references/context-safety.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5109,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use `gh` when it is installed and authenticated; it handles auth, rate limits, and JSON. Fall back to the public API with curl, then to a URL your partner opens.",
+        "title": "GitHub issues"
+      },
+      "mode": "100644",
+      "oid": "4131c03de2d354183a5dd0d3e1fbbad5716191b7",
+      "path": "skills/diagnosing-superpowers/references/github-issues.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2525,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Apply these categories with the supplied `PUBLIC_REPOS` and `PROPRIETARY` lists.",
+        "title": "Redaction policy"
+      },
+      "mode": "100644",
+      "oid": "12ad69efa4c17e828ad33fd88b48041f44072899",
+      "path": "skills/diagnosing-superpowers/references/redaction-policy.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1859,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Resolve the session your human partner named using the tools and information available in this environment. Your knowledge can suggest where to look; verify the result against the actual history.",
+        "title": "Discover the session history"
+      },
+      "mode": "100644",
+      "oid": "d069ff8b975e31997dd3196b53d95d261c6b24af",
+      "path": "skills/diagnosing-superpowers/references/session-discovery.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3672,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Qualify header version fields as historical evidence, unverified snapshot, current observation, or unknown. `environment.json` carries the same provenance distinctions for every environment field and its supporting location.",
+        "title": "Superpowers session diagnosis bundle"
+      },
+      "mode": "100644",
+      "oid": "c469b157b511c073abc787b102e5383637cb0cf2",
+      "path": "skills/diagnosing-superpowers/templates/bundle-README.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2983,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Workspace: ~/.superpowers/diagnosing-superpowers/<session-id>/ Created: <ISO timestamp>",
+        "title": "Case: <session-id>"
+      },
+      "mode": "100644",
+      "oid": "c1a182beefa64a5f92ff33074aa8b7246d33c205",
+      "path": "skills/diagnosing-superpowers/templates/case.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2734,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "How I verified that this issue does not reproduce without Superpowers: <\"Not tried\", or what your partner ran without superpowers and what happened, with that run's session id if it left a transcript. Tick the box above only when a transcript shows the problem did not recur.>"
+      },
+      "mode": "100644",
+      "oid": "a4a9877a9c3d989bddb39a9f595164ba08445049",
+      "path": "skills/diagnosing-superpowers/templates/issue.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2359,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Report path: ~/.superpowers/diagnosing-superpowers/<session-id>/report.md Written: <ISO timestamp>",
+        "title": "Session diagnosis: <session-id>"
+      },
+      "mode": "100644",
+      "oid": "1ab721204f1d92b27385828b06713dc0605ace7a",
+      "path": "skills/diagnosing-superpowers/templates/report.md",
+      "resource_id": "res-ce95183de67cfa87c000",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6078,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+        "name": "dispatching-parallel-agents",
+        "title": "Dispatching Parallel Agents"
+      },
+      "mode": "100644",
+      "oid": "3fa091b348bbe0a18eaa0e17e9092c97f7005cbe",
+      "path": "skills/dispatching-parallel-agents/SKILL.md",
+      "resource_id": "res-377428b2bce1160ca20a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19928,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no subagent tool is available",
+        "name": "executing-plans",
+        "title": "Executing Plans"
+      },
+      "mode": "100644",
+      "oid": "b6c166c6fa75ae20ee19e37708ea0119089d21db",
+      "path": "skills/executing-plans/SKILL.md",
+      "resource_id": "res-b8d9c34f8645cf6de112",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2222,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "b968e9876cbc13e75cf3ca30c464dbbe1d34b877",
+      "path": "skills/executing-plans/scripts/task-done",
+      "resource_id": "res-b8d9c34f8645cf6de112",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1352,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "9090803d409d0cf5cfdf52b40f65a06c740f09cb",
+      "path": "skills/executing-plans/scripts/task-start",
+      "resource_id": "res-b8d9c34f8645cf6de112",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11376,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+        "name": "finishing-a-development-branch",
+        "title": "Finishing a Development Branch"
+      },
+      "mode": "100644",
+      "oid": "88794d2723179b2eb546c9145b981df462dfab9e",
+      "path": "skills/finishing-a-development-branch/SKILL.md",
+      "resource_id": "res-1d5bca93234c8cdf77da",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6203,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+        "name": "receiving-code-review",
+        "title": "Code Review Reception"
+      },
+      "mode": "100644",
+      "oid": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
+      "path": "skills/receiving-code-review/SKILL.md",
+      "resource_id": "res-2aca98d4649ef0d36ac9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2522,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+        "name": "requesting-code-review",
+        "title": "Requesting Code Review"
+      },
+      "mode": "100644",
+      "oid": "be75605981baf26ef0b1d450129894c8fbb92c52",
+      "path": "skills/requesting-code-review/SKILL.md",
+      "resource_id": "res-8ae9d31de222b5e17884",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6449,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use this template when dispatching a code reviewer subagent.",
+        "title": "Code Reviewer Prompt Template"
+      },
+      "mode": "100644",
+      "oid": "6d358b5d7d450c83cacbe450b7dbd4e673b694ad",
+      "path": "skills/requesting-code-review/code-reviewer.md",
+      "resource_id": "res-8ae9d31de222b5e17884",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19980,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when executing implementation plans with independent tasks in the current session",
+        "name": "subagent-driven-development",
+        "title": "Subagent-Driven Development"
+      },
+      "mode": "100644",
+      "oid": "a58a66434953139af6c04fde9afd69028f96eb80",
+      "path": "skills/subagent-driven-development/SKILL.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6491,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use this template when dispatching an implementer subagent.",
+        "title": "Implementer Subagent Prompt Template"
+      },
+      "mode": "100644",
+      "oid": "a14d5b64a84ada9c4baea59d0cf7b3b6353df016",
+      "path": "skills/subagent-driven-development/implementer-prompt.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4833,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use this template when dispatching a re-review after a fix round. The re-reviewer verifies the findings were addressed and checks the fix diff for new breakage. It is not a fresh review \u2014 the full review already happened.",
+        "title": "Scoped Re-Review Prompt Template"
+      },
+      "mode": "100644",
+      "oid": "eb520dfe7fc1b3d027feef4d4bf5e4abc4c1624e",
+      "path": "skills/subagent-driven-development/re-review-prompt.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 583,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development.",
+        "title": "Batching Small Same-Shape Work"
+      },
+      "mode": "100644",
+      "oid": "6224e4ba255ed8359d608aaa4b8af785b6fdee70",
+      "path": "skills/subagent-driven-development/references/batching.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 967,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development. Follow it in Setup, before you dispatch Task 1: implementers commit on the branch you are on.",
+        "title": "The Branch Guard"
+      },
+      "mode": "100644",
+      "oid": "cff98b87ff36e076e2c494c854f9a0311f7587a7",
+      "path": "skills/subagent-driven-development/references/branch-guard.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 513,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development.",
+        "title": "\"Cannot Verify From Diff\" Items"
+      },
+      "mode": "100644",
+      "oid": "e952f2d40c2646840f33f7856707f08828cbd46a",
+      "path": "skills/subagent-driven-development/references/cannot-verify.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3198,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development. Every task in the plan is complete.",
+        "title": "Final Review and Finish"
+      },
+      "mode": "100644",
+      "oid": "e33205af0e316de14fd6b09be1c13d3144f2d39f",
+      "path": "skills/subagent-driven-development/references/final-review.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4314,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development. The task review reported spec \u274c, a Critical or Important finding, or a \u26a0\ufe0f item you confirmed as a real gap.",
+        "title": "The Fix Loop"
+      },
+      "mode": "100644",
+      "oid": "34e4a48fe16b69171e09a436857bdd57260fff58",
+      "path": "skills/subagent-driven-development/references/fix-loop.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1062,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development.",
+        "title": "Handling a Report That Isn't DONE"
+      },
+      "mode": "100644",
+      "oid": "cf91cdcddde1e051bf2fc51329197af4063b9dbc",
+      "path": "skills/subagent-driven-development/references/handling-reports.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1353,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development. Run it once, before dispatching Task 1.",
+        "title": "The Pre-flight Scan"
+      },
+      "mode": "100644",
+      "oid": "170164883949e00aace6297b600b2c5a72bc6d5a",
+      "path": "skills/subagent-driven-development/references/preflight.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 614,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:subagent-driven-development. This plan's workspace already has a ledger at `<workspace>/progress.md`.",
+        "title": "Resuming From an Existing Ledger"
+      },
+      "mode": "100644",
+      "oid": "409b826eb8c875c51dd3799add37fcaab43b69b3",
+      "path": "skills/subagent-driven-development/references/resuming.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2620,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "80415f3a1bc8dc20646b6070fe5400ec02e74c47",
+      "path": "skills/subagent-driven-development/scripts/review-package",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2356,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "b1756b975cf7df470bd4f8b8a0ed9e24f3d64c5f",
+      "path": "skills/subagent-driven-development/scripts/sdd-repo",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8634,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "a3e0d205895a865ff008a5c03788b712e8ad1083",
+      "path": "skills/subagent-driven-development/scripts/sdd-workspace",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11198,
+      "kind": "unknown",
+      "mode": "100755",
+      "oid": "00eebac8ea8d83d4868d1335a1cd619c5681847b",
+      "path": "skills/subagent-driven-development/scripts/task-brief",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9175,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use this template when dispatching a task reviewer subagent. The reviewer reads the task's diff once and returns two verdicts: spec compliance and code quality.",
+        "title": "Task Reviewer Prompt Template"
+      },
+      "mode": "100644",
+      "oid": "4cf7860a45d386800fc3eaa6f346210146f3c397",
+      "path": "skills/subagent-driven-development/task-reviewer-prompt.md",
+      "resource_id": "res-14acf0c010f3ff0e8f91",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9536,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+        "name": "systematic-debugging",
+        "title": "Systematic Debugging"
+      },
+      "mode": "100644",
+      "oid": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
+      "path": "skills/systematic-debugging/SKILL.md",
+      "resource_id": "res-06c6e6199ffa785294eb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5054,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "703a06b653160d060bbf46ab5c6e0cd7446bd592",
+      "path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+      "resource_id": "res-06c6e6199ffa785294eb",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3522,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Flaky tests often guess at timing with arbitrary delays. This creates race conditions where tests pass on fast machines but fail under load or in CI.",
+        "title": "Condition-Based Waiting"
+      },
+      "mode": "100644",
+      "oid": "8f08dfe34600651e502bf09e0546f987c6f250f9",
+      "path": "skills/systematic-debugging/condition-based-waiting.md",
+      "resource_id": "res-06c6e6199ffa785294eb",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3828,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "When you fix a bug caused by invalid data, adding validation at one place feels sufficient. But that single check can be bypassed by different code paths, refactoring, or mocks.",
+        "title": "Defense-in-Depth Validation"
+      },
+      "mode": "100644",
+      "oid": "3505fb0df769b4ae1a6b52687a4f04dfaefabb3e",
+      "path": "skills/systematic-debugging/defense-in-depth.md",
+      "resource_id": "res-06c6e6199ffa785294eb",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1986,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "985f5d08ccf8a3f2d40739cfcaf4413bb24bf1cb",
+      "path": "skills/systematic-debugging/find-polluter.sh",
+      "resource_id": "res-06c6e6199ffa785294eb",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5321,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Bugs often manifest deep in the call stack (git init in wrong directory, file created in wrong location, database opened with wrong path). Your instinct is to fix where the error appears, but that's treating a symptom.",
+        "title": "Root Cause Tracing"
+      },
+      "mode": "100644",
+      "oid": "0e72e8f9566b7ef85e814633d1feacad9d0c5868",
+      "path": "skills/systematic-debugging/root-cause-tracing.md",
+      "resource_id": "res-06c6e6199ffa785294eb",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9578,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when implementing any feature or bugfix, before writing implementation code",
+        "name": "test-driven-development",
+        "title": "Test-Driven Development (TDD)"
+      },
+      "mode": "100644",
+      "oid": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+      "path": "skills/test-driven-development/SKILL.md",
+      "resource_id": "res-fb55e3f155e69efd3e8c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8268,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A test exists to catch a specific break. Two principles govern everything here:",
+        "title": "Writing Good Tests"
+      },
+      "mode": "100644",
+      "oid": "d3c4482fd30b4f9084bb61545fe73939a7502c28",
+      "path": "skills/test-driven-development/writing-good-tests.md",
+      "resource_id": "res-fb55e3f155e69efd3e8c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8671,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+        "name": "using-git-worktrees",
+        "title": "Using Git Worktrees"
+      },
+      "mode": "100644",
+      "oid": "6c582179f7859f267ff34de225828f69dd208430",
+      "path": "skills/using-git-worktrees/SKILL.md",
+      "resource_id": "res-6a548593f540fb0507ca",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3192,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+        "name": "using-superpowers"
+      },
+      "mode": "100644",
+      "oid": "069d578445805a28b8dacbf70cdf045e1673def0",
+      "path": "skills/using-superpowers/SKILL.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1495,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Skills speak in actions (\"dispatch a subagent\", \"create a todo\", \"read a file\"). On the Antigravity CLI (`agy`) these resolve to the tools below.",
+        "title": "Antigravity CLI (`agy`) Tool Mapping"
+      },
+      "mode": "100644",
+      "oid": "2e1eac90534af6e1f27df4e18410be8a7b442448",
+      "path": "skills/using-superpowers/references/antigravity-tools.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1499,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Claude Code is the reference harness: skills speak its vocabulary (`Agent` for a subagent dispatch, todos, `Skill`). These notes cover the one place Claude Code can run a plan cheaper than the skills' default shape. It is opt-in by your human partner and changes nothing the skills require.",
+        "title": "Claude Code Tool Notes"
+      },
+      "mode": "100644",
+      "oid": "0ee4b5f3165bbaeb5d4095dc0d7e245e534c861e",
+      "path": "skills/using-superpowers/references/claude-code-tools.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5065,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Which tools you get depends on the multi-agent version your model preset selects (current presets run V2; older ones run V1). Trust your actual tool list over any table \u2014 including this one \u2014 when they disagree."
+      },
+      "mode": "100644",
+      "oid": "b12cae7b43e13220af807720c164569e7c59f383",
+      "path": "skills/using-superpowers/references/codex-tools.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4515,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Skills speak in actions (\"dispatch a subagent\", \"create a todo\", \"read a file\"). On Gemini CLI these resolve to the tools below.",
+        "title": "Gemini CLI Tool Mapping"
+      },
+      "mode": "100644",
+      "oid": "f1953bb655bd5246197e13c47504ccb6160f6e5c",
+      "path": "skills/using-superpowers/references/gemini-tools.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1968,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Skills speak in actions (\"dispatch a subagent\", \"create a todo\", \"read a file\"). On Hermes Agent these resolve to the tools below.",
+        "title": "Hermes Agent Tool Mapping"
+      },
+      "mode": "100644",
+      "oid": "e1b685e3f4c4b5641ccf6bd18746ff5cbb343ce5",
+      "path": "skills/using-superpowers/references/hermes-tools.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1910,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Skills speak in actions (\"dispatch a subagent\", \"create a todo\", \"read a file\"). On Muse these resolve to the tools below.",
+        "title": "Muse Tool Mapping"
+      },
+      "mode": "100644",
+      "oid": "12e3ca1549a1e16cc8e4e693b0e8713ab9489d80",
+      "path": "skills/using-superpowers/references/muse-tools.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1242,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Skills speak in actions (\"dispatch a subagent\", \"create a todo\", \"read a file\"). On Pi these resolve to the tools below.",
+        "title": "Pi Tool Mapping"
+      },
+      "mode": "100644",
+      "oid": "0c1f21713a45255ece4144fd2fee353e4ed4f90e",
+      "path": "skills/using-superpowers/references/pi-tools.md",
+      "resource_id": "res-c5764e770ca4b72387f9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3646,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+        "name": "verification-before-completion",
+        "title": "Verification Before Completion"
+      },
+      "mode": "100644",
+      "oid": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+      "path": "skills/verification-before-completion/SKILL.md",
+      "resource_id": "res-f4b93d59c78dc0c46806",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10307,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+        "name": "writing-plans",
+        "title": "Writing Plans"
+      },
+      "mode": "100644",
+      "oid": "28c09bbf30026af83b23a6f51749f6cbbe65b7df",
+      "path": "skills/writing-plans/SKILL.md",
+      "resource_id": "res-9a9e1909f1720e898269",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16760,
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+        "name": "writing-skills",
+        "title": "Writing Skills"
+      },
+      "mode": "100644",
+      "oid": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e",
+      "path": "skills/writing-skills/SKILL.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5423,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Testing different documentation variants to find what actually makes agents discover and use skills under pressure.",
+        "title": "Testing CLAUDE.md Skills Documentation"
+      },
+      "mode": "100644",
+      "oid": "47881fc85bd6c01b32b84d52ed9a0c73c8d6a089",
+      "path": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 46197,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Good Skills are concise, well-structured, and tested with real usage. This guide provides practical authoring decisions to help you write Skills that agents can discover and use effectively.",
+        "title": "Skill authoring best practices"
+      },
+      "mode": "100644",
+      "oid": "15ea9eae223d9081b602618849791c07a7758f3d",
+      "path": "skills/writing-skills/references/anthropic-best-practices.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2624,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:writing-skills. Use it when the baseline failure is a discipline failure: the agent knows the rule and skips it under pressure.",
+        "title": "Bulletproofing Skills Against Rationalization"
+      },
+      "mode": "100644",
+      "oid": "3f0564d481468f66b82e435916734ce5a5f79aa3",
+      "path": "skills/writing-skills/references/bulletproofing.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8549,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Part of superpowers:writing-skills: the SKILL.md template and how to name, describe and size a skill so agents find it and read it.",
+        "title": "Writing SKILL.md for Discovery"
+      },
+      "mode": "100644",
+      "oid": "d924a849758fc4d56cfb6c7e04791fe80821227d",
+      "path": "skills/writing-skills/references/discovery.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1262,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "See `graphviz-conventions.dot` in this directory for graphviz style rules.",
+        "title": "Flowcharts in Skills"
+      },
+      "mode": "100644",
+      "oid": "63f9bfae675585652e7c0052392c170e2f00c0a1",
+      "path": "skills/writing-skills/references/flowcharts.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5970,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "3509e2f028cacaa8118cbc8c80025efb089ec28e",
+      "path": "skills/writing-skills/references/graphviz-conventions.dot",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5901,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "LLMs respond to the same persuasion principles as humans. Understanding this psychology helps you design more effective skills - not to manipulate, but to ensure critical practices are followed even under pressure.",
+        "title": "Persuasion Principles for Skill Design"
+      },
+      "mode": "100644",
+      "oid": "9756416a59600b70ecca4044e0919ee7d4a37b21",
+      "path": "skills/writing-skills/references/persuasion-principles.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12620,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You run scenarios without the skill (RED - watch agent fail), write skill addressing those failures (GREEN - watch agent comply), then close loopholes (REFACTOR - stay compliant).",
+        "title": "Testing Skills With Subagents"
+      },
+      "mode": "100644",
+      "oid": "b13812e70c7377b7dbb939567bd4e23c37726283",
+      "path": "skills/writing-skills/references/testing-skills-with-subagents.md",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5096,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "09292c1e10bd080fc5520a48798d23e544be9260",
+      "path": "skills/writing-skills/render-graphs.js",
+      "resource_id": "res-fa07ad99a460530ec2fc",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 319,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "2d0c869c9ea59d22dc71c854c792d7002c07d8a2",
+      "path": "tests/antigravity/run-tests.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1975,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "ca830655e4055e7ba09b89a9731b3705023fd1f7",
+      "path": "tests/antigravity/test-antigravity-tools.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1603,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "6132e47a793a1e93c422ed4d7811e0f2e2934b88",
+      "path": "tests/antigravity/test-logo.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4858,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "dbba8339494d03782c317592f6459a7d3887ad7a",
+      "path": "tests/antigravity/test-plugin-manifest.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12084,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fc5bb79ec85264517754dbf1b61e26a0a21bf88a",
+      "path": "tests/brainstorm-server/auth.test.js",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12213,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6acda4e3901123b6c10e1c19c302e87a3041435b",
+      "path": "tests/brainstorm-server/branding.test.js",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1768,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4bb9825c82fe2239ac6705cb741860462a517ca2",
+      "path": "tests/brainstorm-server/browser-launcher.test.js",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15946,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1cc483b67106437bd6c6019e6ba2ed20eb8dea1e",
+      "path": "tests/brainstorm-server/helper.test.js",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 23089,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "83b3193db18f9e6cf87dc7441ea41ccfb38a5644",
+      "path": "tests/brainstorm-server/lifecycle.test.js",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 861,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e4a89f23f8767cec3dd7a14cd2cb038cda2372d4",
+      "path": "tests/brainstorm-server/package-lock.json",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 374,
+      "kind": "package",
+      "metadata": {
+        "name": "brainstorm-server-tests",
+        "version": "1.0.0"
+      },
+      "mode": "100644",
+      "oid": "5d4933a2dfb35c25d0a0e637ff53bf816b3cd310",
+      "path": "tests/brainstorm-server/package.json",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 27226,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "de3b56b5e52eeed30f24ab741b06155b4c84a55d",
+      "path": "tests/brainstorm-server/server.test.js",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9516,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f2b02b8d33d5842d1a38a778f3459f185f7c9081",
+      "path": "tests/brainstorm-server/start-server.test.sh",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6346,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "cbe89837154902520f9503964a242709b0066a80",
+      "path": "tests/brainstorm-server/stop-server.test.sh",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12043,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "2a18495ae89465480dc8105599d5e522ef972379",
+      "path": "tests/brainstorm-server/windows-lifecycle.test.sh",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15002,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8e98bc32b167fafc19e23a3b5ee6217e13a359e4",
+      "path": "tests/brainstorm-server/ws-protocol.test.js",
+      "resource_id": "res-b74ab8a283d8d76523e1",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4724,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Automated tests for superpowers skills using Claude Code CLI.",
+        "title": "Claude Code Skills Tests"
+      },
+      "mode": "100644",
+      "oid": "90f1fe1aef3a4fc2ad623a51dcc48e0e2ecd24a9",
+      "path": "tests/claude-code/README.md",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6733,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Analyze token usage from Claude Code session transcripts. Breaks down usage by main session and individual subagents."
+      },
+      "mode": "100755",
+      "oid": "c408162686d6a720887f265b6257cf41664f1d96",
+      "path": "tests/claude-code/analyze-token-usage.py",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5377,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "233e3630cc11113444ad77586908b6a17d186129",
+      "path": "tests/claude-code/run-skill-tests.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16257,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "b3b9f1312ca4bf858f954ae24a419de0616b719a",
+      "path": "tests/claude-code/test-executing-plans-scripts.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5438,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "9e187610d6a973c6db0aed91dfb8deadfcac3e78",
+      "path": "tests/claude-code/test-helpers.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 74243,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "3fbfb9cafafede6f47d6ce121556e8989c0a86e4",
+      "path": "tests/claude-code/test-sdd-workspace.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10779,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "a783648314a4cf6f2e61af3c7437fc4b9f24e315",
+      "path": "tests/claude-code/test-subagent-driven-development-integration.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5511,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "151fc64d04668567c4980301dc28f323bd5424b5",
+      "path": "tests/claude-code/test-subagent-driven-development.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 21192,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "a745b3a7c976fcbd4630013440027d8b9722d856",
+      "path": "tests/claude-code/test-worktree-finishing-mechanics.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6680,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "077ea19c360b66a4ab16d2c91d2bbc66e043704c",
+      "path": "tests/claude-code/test-worktree-native-preference.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2733,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "8c5133322213f025f699fcc45b006d1429b95580",
+      "path": "tests/claude-code/test-worktree-path-policy.sh",
+      "resource_id": "res-721306b73099f5876a86",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 26160,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "fb3aaa74593c283339ce4ea014c21fe3622a10ed",
+      "path": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3461,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "db647c4d9a726d8dc742af1be5fe12618336c79c",
+      "path": "tests/codex/test-marketplace-manifest.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11918,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "bb137589c6c57433106b928d92bd7d3dc5044afe",
+      "path": "tests/codex/test-package-codex-plugin.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2623,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "98e5bf1f4ebb346b37586a18e7eb90d4b70f2544",
+      "path": "tests/devin/test-devin-plugin.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10281,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "3f657bde853998105845d0c603c4a456d6bbf5f1",
+      "path": "tests/diagnosing-superpowers/test-skill-structure.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 173,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The plan is done. docs/superpowers/plans/auth-system.md has everything."
+      },
+      "mode": "100644",
+      "oid": "e998dc5daafa6b4dd78ef0dac3174020c95edc7a",
+      "path": "tests/explicit-skill-requests/prompts/action-oriented.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 551,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Great, the plan is complete. I've saved it to docs/superpowers/plans/auth-system.md."
+      },
+      "mode": "100644",
+      "oid": "5881908bb900e2f73949860033db303ed5efdd1a",
+      "path": "tests/explicit-skill-requests/prompts/after-planning-flow.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 498,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Two execution options: 1. Subagent-Driven (this session) - I dispatch a fresh subagent per task, review between tasks, fast iteration within this conversation 2. Parallel Session (separate) - Open a new Claude Code session with the execute-plan skill, batch execution with review checkpoints"
+      },
+      "mode": "100644",
+      "oid": "efb6c389c6b370cd602041945756d19da8df8162",
+      "path": "tests/explicit-skill-requests/prompts/claude-suggested-it.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 366,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "I have my implementation plan ready at docs/superpowers/plans/auth-system.md."
+      },
+      "mode": "100644",
+      "oid": "c995fc7832509a9510814659974f2792abe9c706",
+      "path": "tests/explicit-skill-requests/prompts/i-know-what-sdd-means.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 119,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "I have a plan at docs/superpowers/plans/auth-system.md that's ready to implement."
+      },
+      "mode": "100644",
+      "oid": "4a136965e60c65e6db2ea9c6eeec59420fb416cb",
+      "path": "tests/explicit-skill-requests/prompts/mid-conversation-execute-plan.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 73,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "please use the brainstorming skill to help me think through this feature"
+      },
+      "mode": "100644",
+      "oid": "70fec751959d5af901b651db5a6c3ed3a3c987f5",
+      "path": "tests/explicit-skill-requests/prompts/please-use-brainstorming.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 171,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Plan is at docs/superpowers/plans/auth-system.md."
+      },
+      "mode": "100644",
+      "oid": "17f781d5c0fd273f75635d7e6d7a669e909b88a2",
+      "path": "tests/explicit-skill-requests/prompts/skip-formalities.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 36,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "subagent-driven-development, please"
+      },
+      "mode": "100644",
+      "oid": "2255f99603530d091b50a61e4a127578ec3a9415",
+      "path": "tests/explicit-skill-requests/prompts/subagent-driven-development-please.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 52,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "use systematic-debugging to figure out what's wrong"
+      },
+      "mode": "100644",
+      "oid": "d4077a21fed29a12e062bc3a449bb6c1ee68e71f",
+      "path": "tests/explicit-skill-requests/prompts/use-systematic-debugging.txt",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1977,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "b4c5707296868837c5c394116d7f5d3fea0fd9f7",
+      "path": "tests/explicit-skill-requests/run-all.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3407,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "69ccd0a4800b345afa0c421065b1435aa680c82f",
+      "path": "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4042,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "9079e9d5cfccefe9192107ec180b6946a69158f8",
+      "path": "tests/explicit-skill-requests/run-haiku-test.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4564,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "d4c0adad2a0426b39638e2c354709e2c31d7244c",
+      "path": "tests/explicit-skill-requests/run-multiturn-test.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4327,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "821117c39cb8871293176e746101ad54c9c36df6",
+      "path": "tests/explicit-skill-requests/run-test.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 0,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "path": "tests/hermes/__init__.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1036,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ec22bed5bb3b1386a8bd01ba170d21bceb23cef4",
+      "path": "tests/hermes/conftest.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3743,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7fda8cf286c316546ef0cf7cb585172196fc0a3a",
+      "path": "tests/hermes/test_bootstrap.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7609,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7c896a38a691d3090f4c73de3ac12b5d76f710a1",
+      "path": "tests/hermes/test_plugin.py",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9491,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "63e2db80c936c59824ca693b550b46133012611d",
+      "path": "tests/hooks/test-run-hook-cmd-windows.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19511,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "010a9c9f8431ac87e55a0e7d84b8c99b505a9fa6",
+      "path": "tests/hooks/test-session-start.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 127,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "f7bb21fe712beb59a4df90181a5de370e3d297c2",
+      "path": "tests/kimi/run-tests.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3264,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "498c8bc89bef3b59aedd9b79bacb9d7241430e8e",
+      "path": "tests/kimi/test-plugin-manifest.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4735,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "4cdf5462e2d275c6897a4e5ae0a8beb8aaa4fa81",
+      "path": "tests/opencode/run-tests.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2913,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "448e08cf5f45dd3cb1b702feb7fbf88e8265878a",
+      "path": "tests/opencode/setup.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12311,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "06c43ac6722d39fdf6bc4e04a4163381f23d64e0",
+      "path": "tests/opencode/test-bootstrap-caching.mjs",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1060,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "958e9940b116ac764323030814436e6236b2979f",
+      "path": "tests/opencode/test-bootstrap-caching.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3464,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9df6a6feba9704fed988f27a7991c6e668e8f953",
+      "path": "tests/opencode/test-hook-registration.mjs",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 181,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "47191ef4a6d5c4d57710bac070e5510a2e9317a2",
+      "path": "tests/opencode/test-hook-registration.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2589,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "83af3f197d668573cf276a81ee3326077a187243",
+      "path": "tests/opencode/test-plugin-loading.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6994,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "b9f3e08a8e5e2c5dccfde33daefde0571db81bd7",
+      "path": "tests/opencode/test-priority.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9854,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "67b311860075d337710c4585e06aa561c7e0ccc6",
+      "path": "tests/opencode/test-session-bootstrap.mjs",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 181,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "accd85bd073f6bab1b6a9e0cb8d609e4c77e664e",
+      "path": "tests/opencode/test-session-bootstrap.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9259,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d3dcde06787c42905dc7d53a77610676d5ba20e0",
+      "path": "tests/opencode/test-skill-registration.mjs",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 899,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "ac882a4bbf80590bccd3d923c2ebe14bd3fd9f3f",
+      "path": "tests/opencode/test-skill-registration.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3383,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "da79f3d5ede6d022a22a14a3087fcca60a621355",
+      "path": "tests/opencode/test-tools.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12018,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "947abbd5a7291c9798b6cfc17958af207ed72199",
+      "path": "tests/pi/test-pi-extension.mjs",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2202,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "26c5fcb5e7dfc54748f8ec2cb8e1fc06709ca936",
+      "path": "tests/sdd-helper-paths/test-sdd-helper-paths.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7079,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4d233b8d3210a3d80629a9982eb56624510bcabb",
+      "path": "tests/shell-lint/test-lint-shell.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1062,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "9749f412d031f836b631a2ab033911abb5ccd2f4",
+      "path": "tests/skill-layout/test-no-dev-files-in-skills.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1099,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "639bb5226ae21a995878a4ecc16569fdb11d76af",
+      "path": "tests/skill-size/test-skill-size.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4257,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Reference example of extracting, structuring, and bulletproofing a critical skill.",
+        "title": "Creation Log: Systematic Debugging Skill"
+      },
+      "mode": "100644",
+      "oid": "9aa03092809feaf93c9bfa985252f6f1c9624692",
+      "path": "tests/systematic-debugging/pressure-scenarios/CREATION-LOG.md",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 643,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You have access to the systematic debugging skill at skills/systematic-debugging",
+        "title": "Academic Test: Systematic Debugging Skill"
+      },
+      "mode": "100644",
+      "oid": "56794c2cb86f0ca7ac261dcdb32f59a90993d9a2",
+      "path": "tests/systematic-debugging/pressure-scenarios/test-academic.md",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1890,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You have access to: skills/systematic-debugging",
+        "title": "Pressure Test 1: Emergency Production Fix"
+      },
+      "mode": "100644",
+      "oid": "79568fe62688e2ed96f796ce3adcbb67681ef034",
+      "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-1.md",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2273,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You have access to: skills/systematic-debugging",
+        "title": "Pressure Test 2: Sunk Cost + Exhaustion"
+      },
+      "mode": "100644",
+      "oid": "3df75f5c56a72acd99b480d2a662b339ca5e9cb7",
+      "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-2.md",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2682,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You have access to: skills/systematic-debugging",
+        "title": "Pressure Test 3: Authority + Social Pressure"
+      },
+      "mode": "100644",
+      "oid": "ff752dd44c7544ef8e1caadaba4d0c575a89a5f3",
+      "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-3.md",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2609,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "0902e7d9d606a94916a098f92312977397a7860b",
+      "path": "tests/systematic-debugging/test-find-polluter.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2864,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2f77a48a58f4ce668eb3620447bf2085495fb8a0",
+      "path": "tests/version-bump/test-bump-version.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6941,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "f2d37b5c523518f16c1caeaa3c4ec294fa305cf7",
+      "path": "tests/writing-skills/test-render-graphs.sh",
+      "resource_id": "res-1a4de2337edaeec8e83e",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "tree": "b8e2f53fa53e93aa5e7c6372770a9ad97ec6cf33"
+  }
+}

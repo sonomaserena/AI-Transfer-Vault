@@ -1,0 +1,226 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "Git-backed marketplace of community Codex plugins stewarded by OpenAI's CDE team, each packaged with a manifest, setup guide, tests and license notices, added to Codex by repository slug.",
+    "title": "Community Plugins"
+  },
+  {
+    "collection": null,
+    "id": "res-358d957b5e0f6e19461a",
+    "path": "docs/media/README.md",
+    "status": "extracted",
+    "summary": "The README uses the **8\u00d7, 22.6-second** clip; the **180.767-second** walkthrough is the readable version. Both are silent H.264/yuv420p videos at 1680 \u00d7 956, 30 fps, with fast-start enabled and source metadata removed. The matching poster is the redacted full-video frame at 2:07.5.",
+    "title": "Grafana demo media"
+  },
+  {
+    "collection": null,
+    "id": "res-7b255a6e3302930d2790",
+    "path": "docs/media/pcba-engineering/README.md",
+    "status": "review",
+    "summary": "The movie contains 84 seconds of actual Codex interaction at normal speed, intercut with separately labeled saved board visuals. Personal paths and unrelated app chrome are masked. It records plugin **0.1.2**; the current **0.1.3** package additionally rejects ambiguous input references early.",
+    "title": "Drone BMS: PCBA Engineering in Codex"
+  },
+  {
+    "collection": null,
+    "id": "res-e36bd5bee2174d298af1",
+    "path": "docs/media/physical-engineering/README.md",
+    "status": "review",
+    "summary": "Use Codex to design parts and assemblies, check fit and compare simulation results across revisions. The [plugin guide](../../../plugins/physical-engineering/README.md) covers setup. The [exchange guide](../../../plugins/physical-engineering/references/tool-exchange.md) explains what to bring from another editor.",
+    "title": "Physical Engineering examples and recordings"
+  },
+  {
+    "collection": null,
+    "id": "res-70fa066627902a0e9cb1",
+    "path": "docs/media/physical-engineering/assembly-rebuilds/authored/README.md",
+    "status": "review",
+    "summary": "The film starts with two supplied references. It then changes the quad\u2019s four guard walls and adds a bench-mounting interface to the enclosure. The [Whoop patch](whoop-65.patch) and [enclosure patch](sensor-enclosure.patch) contain the exact editable recipes used for the reviewed builds. Neither patch changes the\u2026",
+    "title": "Replay the two authored design revisions"
+  },
+  {
+    "collection": null,
+    "id": "res-abc0d8edf3d0d9cb9b06",
+    "path": "docs/media/physical-engineering/guard-bench/README.md",
+    "status": "review",
+    "summary": "An indoor 65 mm quad has two candidate guard walls, 1.00 and 1.40 mm. This companion includes the revised aircraft, two separate printable specimens, a keyed test fixture and a custom three-axis recorder. The nominal tip-to-stop displacement is 2.00 mm for either specimen. Build the virtual station, then compare\u2026",
+    "title": "Rebuild the guard-coupon bench"
+  },
+  {
+    "collection": null,
+    "id": "res-35af5877ecc44ad2118f",
+    "path": "docs/media/physical-engineering/lantern-65-studio/README.md",
+    "status": "extracted",
+    "summary": "First reserve space for the moving parts. In the Studio design the guard leaves **0.93 mm** at the blade tip after the play, tolerance and flex allowances. That clears the 0.80 mm target. Now freeze the frame and its four mounts. How much space can the board designer use between them?",
+    "title": "Lantern 65 Studio"
+  },
+  {
+    "collection": null,
+    "id": "res-8a335bed0408b2ad53d8",
+    "path": "docs/media/physical-engineering/lantern-65-studio/fit/README.md",
+    "status": "extracted",
+    "summary": "Four screws line up on all three boards. Would you keep the extra routing area of the square board? Measure the solids in their installed positions before choosing.",
+    "title": "Which board clears the Lantern 65 Studio frame?"
+  },
+  {
+    "collection": null,
+    "id": "res-3acea5db9b77c732e404",
+    "path": "docs/media/physical-engineering/lantern-65/README.md",
+    "status": "extracted",
+    "summary": "For the December 7 aircraft, see [Lantern 65 Studio](../lantern-65-studio/README.md). This archived workshop uses the earlier 26-placement controller, frame and assembly datum. Use the downloads on this page only with the measurements below.",
+    "title": "Lantern 65 \u00b7 November workshop"
+  },
+  {
+    "collection": null,
+    "id": "res-08146842e37db3d26262",
+    "path": "docs/media/physical-engineering/whoop-flight-controller/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "Whoop 65 flight controller"
+  },
+  {
+    "collection": null,
+    "id": "res-ee0084bfba7e4dd4ae1d",
+    "path": "plugins/autodesk-fusion/README.md",
+    "status": "described",
+    "summary": "Codex plugin giving a typed control layer over Autodesk Fusion desktop operations, scoped Autodesk cloud data, BOM comparison and reviewed automation recipes; an implementation preview with managed writes disabled.",
+    "title": "Autodesk Fusion interoperability for Codex"
+  },
+  {
+    "collection": null,
+    "id": "res-f6fc30aa6737441f9b43",
+    "path": "plugins/autodesk-fusion/addin/README.md",
+    "status": "extracted",
+    "summary": "Use this route only after an administrator chooses it for a recorded native MCP gap or workstation policy. The plugin never switches into this route automatically. It runs the same reviewed Python handlers as the native adapter and exposes no Python evaluator, shell, arbitrary API reflection or machine-control\u2026",
+    "title": "Optional typed Fusion add-in"
+  },
+  {
+    "collection": null,
+    "id": "res-c44bc68a40372c93723e",
+    "path": "plugins/autodesk-fusion/recipes/README.md",
+    "status": "extracted",
+    "summary": "Start with [parameterized-plate](parameterized-plate/README.md). It includes a complete reference script, exact parameter and frozen-source contracts, a disabled manifest, source citations and administrator activation steps.",
+    "title": "Reviewed Automation recipe references"
+  },
+  {
+    "collection": null,
+    "id": "res-8e732c19ad0eb9c1045c",
+    "path": "plugins/autodesk-fusion/recipes/parameterized-plate/README.md",
+    "status": "extracted",
+    "summary": "This directory contains a **disabled** reference for producing a parameterized plate from an existing, reviewed Fusion design. It is an onboarding starting point, not a preapproved tenant deployment. The shipped source fails before opening a document because `REVIEW_BINDINGS` is null. The manifest is an object with\u2026",
+    "title": "Qualified reference Automation recipe"
+  },
+  {
+    "collection": null,
+    "id": "res-dd45b6a4ce346478266d",
+    "path": "plugins/grafana-observability/README.md",
+    "status": "review",
+    "summary": "Codex plugin for investigating infrastructure, performance, logs and business metrics from administrator-approved, read-only Grafana evidence; it collects evidence and changes nothing.",
+    "title": "Grafana Observability for Codex"
+  },
+  {
+    "collection": null,
+    "id": "res-32705cf5f7f3d487dc21",
+    "path": "plugins/local-review-workbench/README.md",
+    "status": "described",
+    "summary": "Preview Codex plugin with one skill, Review Local Changes, that explains what a pull request changes and where review attention belongs, using local code and requirements from the Codex session.",
+    "title": "Local Review Workbench"
+  },
+  {
+    "collection": null,
+    "id": "res-387b5c433d14604c4d04",
+    "path": "plugins/local-review-workbench/evaluations/README.md",
+    "status": "extracted",
+    "summary": "Package checks do not evaluate model quality. Run the following cases manually in a Codex client before claiming installed-client support or review-quality improvements. Record the plugin version, host capabilities, configured model, scope, actual output, runtime, and available token counts. Do not invent missing\u2026",
+    "title": "Evaluation guide"
+  },
+  {
+    "collection": null,
+    "id": "res-e488ddf9ffc79b4a6418",
+    "path": "plugins/pcba-engineering/README.md",
+    "status": "extracted",
+    "summary": "Turn existing PCB assembly data into a traceable, offline assembly packet. Review population and placement discrepancies, preview an exact correction, apply it as a new revision, and verify the files that will be handed off.",
+    "title": "PCBA Engineering"
+  },
+  {
+    "collection": null,
+    "id": "res-c3fdb4c5b07b82821789",
+    "path": "plugins/physical-engineering/README.md",
+    "status": "extracted",
+    "summary": "Design parts and assemblies in Codex. Check how they fit and move, then see which tests to repeat when a design changes.",
+    "title": "Physical Engineering for Codex - Preview"
+  },
+  {
+    "collection": null,
+    "id": "res-4dd16d77a20ac0f8ccaa",
+    "path": "plugins/physical-engineering/references/lantern-65-studio/README.md",
+    "status": "extracted",
+    "summary": "This is the December 7 Studio design. The **Rev A** controller has 46 top-side placements, a four-layer board and a shared mount for the camera deck. The November workshop used a 26-placement controller with a different origin and motor map. Keep its measurements with that design.",
+    "title": "Lantern 65 Studio"
+  },
+  {
+    "collection": null,
+    "id": "res-4849344691d2ab16532f",
+    "path": "plugins/physical-engineering/references/lantern-65-studio/revision/README.md",
+    "status": "extracted",
+    "summary": "Codex widened all four guards. The blades cleared, but the front-left guard clipped a power lead.",
+    "title": "Lantern 65 \u00b7 The front-left guard"
+  },
+  {
+    "collection": null,
+    "id": "res-a192a1d1377e9bc7e6aa",
+    "path": "plugins/physical-engineering/references/new-board/README.md",
+    "status": "extracted",
+    "summary": "Connect a red LED and a 680 \u03a9 resistor in series across a two-pin header. With 3.3 V on pin 1, return on pin 2 and an assumed 2.0 V LED drop, the estimated current is 1.9 mA. The board is 24 \u00d7 14 mm with two copper layers.",
+    "title": "Build a 3.3 V indicator from an empty folder"
+  },
+  {
+    "collection": null,
+    "id": "res-4f60ce186a85b17743ad",
+    "path": "plugins/physical-engineering/references/pip/README.md",
+    "status": "extracted",
+    "summary": "Pip has two custom boards. The one you can see gives Pip a face. The one under the frame reads motion and tells four motors how to respond.",
+    "title": "Build Pip, a palm-sized quadcopter"
+  },
+  {
+    "collection": null,
+    "id": "res-9026050221ec24284818",
+    "path": "plugins/physical-engineering/references/pip/controller/README.md",
+    "status": "extracted",
+    "summary": "Imagine Pip starts rolling right while the pilot holds the sticks still. To slow the roll, Pip needs more thrust on the right relative to the left. Follow one correction across the board.",
+    "title": "How Pip corrects a roll"
+  },
+  {
+    "collection": null,
+    "id": "res-60751cc5b148b603ac9e",
+    "path": "plugins/physical-engineering/references/pip/controller/firmware/README.md",
+    "status": "review",
+    "summary": "Pip revision A has a local **PIPF405** target for [Betaflight 4.5.3](https://github.com/betaflight/betaflight/tree/0e533ba76cb9129458578f7fa2134df1449596ba). The [target header](config.h) tells the firmware where to find the gyro, receiver and motors. You can explore the CAD and both KiCad boards without compiling\u2026",
+    "title": "Set up Pip\u2019s flight controller"
+  },
+  {
+    "collection": null,
+    "id": "res-2701f3c3448cf33cda93",
+    "path": "plugins/react-native-to-swiftui/README.md",
+    "status": "extracted",
+    "summary": "Modernize one bounded React Native or Expo feature slice into native SwiftUI with an evidence trail, not a generic transpiler.",
+    "title": "React Native to SwiftUI"
+  },
+  {
+    "collection": null,
+    "id": "res-9a0e360049889e91a43c",
+    "path": "plugins/reviewops-auditor-benchmark/README.md",
+    "status": "extracted",
+    "summary": "ReviewOps is an offline evidence layer for an existing code-review system. It normalizes declared sanitized exports, checks whether a comparison is fair, benchmarks only eligible runs, and recommends a reversible shadow reference architecture. It does not run reviews, call providers, post comments, or change a\u2026",
+    "title": "ReviewOps Auditor + Benchmark"
+  },
+  {
+    "collection": null,
+    "id": "res-9a4ee0d5b08206e4586a",
+    "path": "plugins/siemens-nx/README.md",
+    "status": "extracted",
+    "summary": "This standalone community preview includes an [interactive review](examples/port-shift/index.html), a local solid checker and a [licensed NXOpen exercise](references/nxopen.md#run-the-licensed-test). The exercise creates a parametric panel, changes `port_center_x` on a copy and checks the reopened model. Physical\u2026",
+    "title": "Siemens NX for Codex"
+  }
+]

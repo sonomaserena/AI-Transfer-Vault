@@ -1,0 +1,74 @@
+[
+  {
+    "collection": null,
+    "id": "res-12c653eba28502ee6dac",
+    "path": "litellm/deploy/terraform/provider/docs/data-sources/skill.md",
+    "status": "review",
+    "summary": "",
+    "title": "skill.md"
+  },
+  {
+    "collection": null,
+    "id": "res-5a289e5f29a1fb213c92",
+    "path": "litellm/deploy/terraform/provider/docs/resources/skill.md",
+    "status": "review",
+    "summary": "",
+    "title": "skill.md"
+  },
+  {
+    "collection": null,
+    "id": "res-3cf1f772440990e1baa7",
+    "path": "litellm/rust/.agents/skills/rust-error/SKILL.md",
+    "status": "review",
+    "summary": "Define, wrap, convert, classify, report or test Rust error types in litellm-rust with thiserror. Use when adding an error type or variant, mapping one crate's error into another, turning an error into a gateway response or Python exception, deciding retry or fault from an error, or replacing call sites that build errors from strings",
+    "title": "rust-error"
+  },
+  {
+    "collection": null,
+    "id": "res-8855ba647de086f7738c",
+    "path": "litellm/rust/.agents/skills/rust-gateway/SKILL.md",
+    "status": "review",
+    "summary": "Add or change an HTTP route, extractor, response envelope, stream or router mount in the litellm-rust gateway crates (crates/gateway and crates/gateway-*). Use when adding an endpoint, parsing a request body, choosing an error envelope for an API surface, relaying SSE, or writing a router-level test",
+    "title": "rust-gateway"
+  },
+  {
+    "collection": null,
+    "id": "res-fe5ca37798c675f7238b",
+    "path": "litellm/rust/.agents/skills/rust-python-boundary/SKILL.md",
+    "status": "review",
+    "summary": "Decide where Python-shaped input becomes typed Rust in litellm-rust. Use when reading config.yaml values, os.environ/ references, REDIS_* or other environment layering, get_secret fallbacks, or kwargs and objects handed over from Python, when coercing text to a bool, int or float the way Python does, or when adding a dependency on litellm-python-compat",
+    "title": "rust-python-boundary"
+  },
+  {
+    "collection": null,
+    "id": "res-71eb82ab8cbfbfb2e61e",
+    "path": "litellm/rust/.agents/skills/rust-redaction/SKILL.md",
+    "status": "review",
+    "summary": "Keep secrets out of Debug output in litellm-rust with SecretValue and veil. Use when a struct or enum holds a password, token, key, credential URL or credential provider, when writing or reviewing a Debug impl, or when a type with secrets gets logged or traced",
+    "title": "rust-redaction"
+  },
+  {
+    "collection": null,
+    "id": "res-066e7f664722e689ce52",
+    "path": "litellm/rust/.agents/skills/rust-string-enums/SKILL.md",
+    "status": "review",
+    "summary": "Define or refactor Rust string-valued enums and their Serde adapters in litellm-rust, using Strum and serde_with while preserving parsing, wire values, and schemas",
+    "title": "rust-string-enums"
+  },
+  {
+    "collection": null,
+    "id": "res-a84eb14f0bb434da2c86",
+    "path": "litellm/rust/.agents/skills/rust-tracing/SKILL.md",
+    "status": "review",
+    "summary": "Add or change Rust diagnostic tracing in litellm-rust, including route spans, subscriber layers, and Python logger delivery",
+    "title": "rust-tracing"
+  },
+  {
+    "collection": null,
+    "id": "res-af842f9ae14f3c9a145b",
+    "path": "litellm/ui/litellm-dashboard/.agents/skills/url-state/SKILL.md",
+    "status": "review",
+    "summary": "Read or write dashboard URL query state (tabs, filters, pagination, deep links, demo flags) with nuqs instead of raw history or URLSearchParams",
+    "title": "url-state"
+  }
+]

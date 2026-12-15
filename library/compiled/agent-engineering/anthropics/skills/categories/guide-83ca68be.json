@@ -1,0 +1,106 @@
+[
+  {
+    "collection": null,
+    "id": "res-17995a38855110280683",
+    "path": "skills/claude-api/csharp/claude-api/README.md",
+    "status": "extracted",
+    "summary": "Types are organized by namespace. If a type you need isn't shown in an example below, locate it via this table first - don't block on fetching SDK source over the network.",
+    "title": "Claude API - C#"
+  },
+  {
+    "collection": null,
+    "id": "res-5aa33c21c1f40dfa68d6",
+    "path": "skills/claude-api/go/claude-api/README.md",
+    "status": "extracted",
+    "summary": "Other task pages: `batches.md` has message batches. `tool-use.md` has code execution results and generated files, Agent Skills, container reuse, programmatic tool calling, input examples and the MCP connector.",
+    "title": "Claude API - Go"
+  },
+  {
+    "collection": null,
+    "id": "res-86f09e89d30f561589cc",
+    "path": "skills/claude-api/go/managed-agents/README.md",
+    "status": "extracted",
+    "summary": "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` / `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \u00a7 Agent Toolset. They also set the `auto`\u2026",
+    "title": "Managed Agents - Go"
+  },
+  {
+    "collection": null,
+    "id": "res-54b50c0bd8aa7d1c2655",
+    "path": "skills/claude-api/java/claude-api/README.md",
+    "status": "extracted",
+    "summary": "Types are organized by package. If a class you need isn't shown in an example below, locate it via this table first - don't block on fetching SDK source over the network.",
+    "title": "Claude API - Java"
+  },
+  {
+    "collection": null,
+    "id": "res-f6794f27789a688f671b",
+    "path": "skills/claude-api/java/managed-agents/README.md",
+    "status": "extracted",
+    "summary": "var environment = client.beta().environments().create(EnvironmentCreateParams.builder() .name(\"my-dev-env\") .config(BetaCloudConfigParams.builder() .networking(BetaLimitedNetworkParams.builder() .allowPackageManagers(true) .allowMcpServers(true) .build()) .build()) .build()); System.out.println(\"Environment ID: \" +\u2026",
+    "title": "Managed Agents - Java"
+  },
+  {
+    "collection": null,
+    "id": "res-e529b1d163a5e217a2ff",
+    "path": "skills/claude-api/php/claude-api/README.md",
+    "status": "extracted",
+    "summary": "Timeouts, retries, raw responses and headers, list paging: `php/claude-api/client-options.md`.",
+    "title": "Claude API - PHP"
+  },
+  {
+    "collection": null,
+    "id": "res-baa1607acdc10d93cb75",
+    "path": "skills/claude-api/php/managed-agents/README.md",
+    "status": "extracted",
+    "summary": "The examples on this page need PHP SDK 1.0.0+; earlier versions require a `type:` argument on most `::with()` calls.",
+    "title": "Managed Agents - PHP"
+  },
+  {
+    "collection": null,
+    "id": "res-c9ec1e3955041361045d",
+    "path": "skills/claude-api/python/claude-api/README.md",
+    "status": "extracted",
+    "summary": "client = anthropic.Anthropic(default_headers={\"anthropic-workspace-id\": \"wrkspc_...\"}) # key not scoped to one workspace",
+    "title": "Claude API - Python"
+  },
+  {
+    "collection": null,
+    "id": "res-a5bc35038d05c23a9f77",
+    "path": "skills/claude-api/python/managed-agents/README.md",
+    "status": "extracted",
+    "summary": "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` / `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \u00a7 Agent Toolset. They also set the `auto`\u2026",
+    "title": "Managed Agents - Python"
+  },
+  {
+    "collection": null,
+    "id": "res-7b7f8da2b4890ed0dfe9",
+    "path": "skills/claude-api/ruby/claude-api/README.md",
+    "status": "extracted",
+    "summary": "A key that isn't scoped to one workspace must name one: pass `workspace_id: \"wrkspc_...\"` on each `create`.",
+    "title": "Claude API - Ruby"
+  },
+  {
+    "collection": null,
+    "id": "res-b711884caa8536c61be3",
+    "path": "skills/claude-api/ruby/managed-agents/README.md",
+    "status": "extracted",
+    "summary": "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` / `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \u00a7 Agent Toolset. They also set the `auto`\u2026",
+    "title": "Managed Agents - Ruby"
+  },
+  {
+    "collection": null,
+    "id": "res-90caec50480f6b338342",
+    "path": "skills/claude-api/typescript/claude-api/README.md",
+    "status": "extracted",
+    "summary": "const client = new Anthropic({ defaultHeaders: { \"anthropic-workspace-id\": \"wrkspc_...\" } }); // key not scoped to one workspace ```",
+    "title": "Claude API - TypeScript"
+  },
+  {
+    "collection": null,
+    "id": "res-f5bc32de8397b4a9c931",
+    "path": "skills/claude-api/typescript/managed-agents/README.md",
+    "status": "extracted",
+    "summary": "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` / `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \u00a7 Agent Toolset. They also set the `auto`\u2026",
+    "title": "Managed Agents - TypeScript"
+  }
+]

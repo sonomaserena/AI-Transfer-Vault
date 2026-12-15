@@ -1,0 +1,1614 @@
+{
+  "directories": {
+    ".claude": "ea674ef3aca3aec1ae91db875e6122d0956f3464",
+    ".claude/hooks": "159bbbe4cc80a1d8e08c6f960b08cf5dc2b1f44a",
+    "docs": "1dd0ef0d114a96ffb5644478a250fdb6676664dd",
+    "docs/client-implementation": "9155eebaa07c807cfb27e702186604991d5de88f",
+    "docs/images": "58e6f8ceb5877007eabd1af21671e27d5ef5264d",
+    "docs/images/logos": "adc96c70d0eb200ddc310af1a3b9b58b81a0b3bf",
+    "docs/images/logos/agentman": "82d33120d98521a4147266d6321ff7b0f64ed388",
+    "docs/images/logos/amp": "5de97bf396c4f9acef71470d56bf9ea561e084b2",
+    "docs/images/logos/autohand": "2b82a22d9b1f6d3b688a8a76f5bdb1f47806d382",
+    "docs/images/logos/block": "2539a9f0dd66e8bc9ca2c7beec059606b784542a",
+    "docs/images/logos/bub": "6345eaf93b8e816e3088245c85842f35db82a9c1",
+    "docs/images/logos/chatgpt": "648eb362f2977667efc9a7c475de9620a5851d1b",
+    "docs/images/logos/claude-ai": "7911f2e6dac66e2482657e1c1d0f1b8bbac0f6ec",
+    "docs/images/logos/claude-code": "744793a0c07f714ddd383726729f2db2e9503959",
+    "docs/images/logos/command-code": "b35c92a01a0bdbab6f8c80454e707d51664c2dcd",
+    "docs/images/logos/cursor": "6af9c4d3c02f48a119883cf7c84564fdd5d4bed8",
+    "docs/images/logos/databricks": "106475d32094b56652030e5640c8c1cfe4293a89",
+    "docs/images/logos/deepcode": "15dea974905dbfca5caeb0608d7598396600df24",
+    "docs/images/logos/emdash": "0f13e7723bd5aec81fe392d0f8da1a2d9e62bbc0",
+    "docs/images/logos/factory": "bb00b39087998e662c6bafc12e3d22698a24e0a8",
+    "docs/images/logos/fast-agent": "66db306061b89b7b3295732ca45f8b8116e6d752",
+    "docs/images/logos/firebender": "84bad580266742c97ceabf257c35489bc04e2f73",
+    "docs/images/logos/gemini-cli": "db0d136d858f6fae2b614bd6e927067f5ebf86e5",
+    "docs/images/logos/github": "c8d4baa7d8fd8f878fcd4d315d1440978c461b20",
+    "docs/images/logos/google-ai-edge-gallery": "16337f891ca5b284bd09067ff796a4a38876d8c1",
+    "docs/images/logos/goose": "84a4fe0da004bb22f7e292c57b395c6fa64cfcd5",
+    "docs/images/logos/hermes-agent": "96e48b6a1ed21dc32bc309c3769d5cea2bdd4802",
+    "docs/images/logos/junie": "646179c33877980261b55b0140de72dd377ae738",
+    "docs/images/logos/kiro": "41a93c1dba81f6437bff2d07342eed7a3fca0f4e",
+    "docs/images/logos/laravel-boost": "3bd3e0b1bdf4cb8c1f026860efcd4a0605f6ee60",
+    "docs/images/logos/letta": "9fa0e727316afdead59f15262363b061911a2d09",
+    "docs/images/logos/mistral-vibe": "6bf8f7212763a100b4debc35b156958e71d4cb6e",
+    "docs/images/logos/mux": "ccf9d310b43cc9ad5d52313497efb223059ee581",
+    "docs/images/logos/nanobot": "297de326ea93d0c5ca74e817766507e670468575",
+    "docs/images/logos/ona": "b412ea8aa20314bfa7d01c8dcb7def6ce14bff2e",
+    "docs/images/logos/openclaw": "4f0a7efb87ffb6a92986b16d9d5e9d9b362d1c88",
+    "docs/images/logos/opencode": "672fca9189ef352fb48ac14e28e3ddb55b6d0c6b",
+    "docs/images/logos/openhands": "17d7a96b43b9dd2370ac2c2dc0b5d487fdcf3c6a",
+    "docs/images/logos/pi": "1b91703e48b6592b7ffaa09843e60c9bc289da1a",
+    "docs/images/logos/piebald": "9d777a9e112f080e0aca38bb9142e760ebe21c9e",
+    "docs/images/logos/pulumi-neo": "4c9c6f347d6b2d7a7e63170a11b1d406880a9163",
+    "docs/images/logos/qodo": "666a3bb23a1461af3ad9926d596318185888cd55",
+    "docs/images/logos/roo-code": "063a133e0b21997ac683439aea66a4209bb90c53",
+    "docs/images/logos/snowflake": "90af5a707ba1e2c2245af2dacc968a3eb6c35f7d",
+    "docs/images/logos/spring-ai": "d278a3ae7b8d7445b5c90cc99c58c5b134d0cb77",
+    "docs/images/logos/superconductor": "03f3e0206905380454c41eed0c3bccba789a1a80",
+    "docs/images/logos/tabnine": "0afa38676a09b178a2526ae78bb078ebd0a3b43e",
+    "docs/images/logos/trae": "452b51b94463ec4a79b6663e0c9d228ff8489b9d",
+    "docs/images/logos/vita": "4f0742d0da0d97c067d5935ccd83251f10d06a9b",
+    "docs/images/logos/vscode": "a77e0c6230fba2e3a1b7e64f7dc50a62202fdcf0",
+    "docs/images/logos/vtcode": "5a487ad927f83a11488b5e661d2ba1c52b7ec437",
+    "docs/images/logos/workshop": "2391432a56fac505989e28903e718789a8dfdfef",
+    "docs/images/logos/zeroclaw": "014f17d64788b70052ad6d97f874f3b6ab83a143",
+    "docs/skill-creation": "a1777db6cdeff3ea9873b707d44ba626ca79597a",
+    "docs/snippets": "611040739cf18dbd8a1a85d76130e3ce75122ec5",
+    "skills-ref": "dc2d22177c5491d688ab4efc9833a622b97822ea",
+    "skills-ref/src": "73493f6578ff43559c0b65c9a05547228793b821",
+    "skills-ref/src/skills_ref": "e8df1f75d8f9e6a99bae6ca55e83cc859bf3f21c",
+    "skills-ref/tests": "297f6e76e7a9b89e4f3ae2d3389db1a9918bc018"
+  },
+  "entries": [
+    {
+      "bytes": 268,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "458b7de9771b3aad2fb3707c5fed2ab31c8cb2f1",
+      "path": ".claude/hooks/session-start.sh",
+      "resource_id": "res-59a0facf5498d52eff81",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 205,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0a01db8574948e637d8bde159d5daab7c8f12cb2",
+      "path": ".claude/settings.json",
+      "resource_id": "res-59a0facf5498d52eff81",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 72,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "dd76036751ca196d9a5a0fb6becbb0a0a334af22",
+      "path": ".gitignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1960,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agent Skills is a small, portable, client-neutral format. Keep the format small: new requirements impose costs on every implementation and should address demonstrated interoperability needs, not hypothetical completeness.",
+        "title": "Agent Instructions"
+      },
+      "mode": "100644",
+      "oid": "8442d59ebfa692dd4b487d0dcba85679f0d774e8",
+      "path": "AGENTS.md",
+      "resource_id": "res-a54ff182c7e8acf56acf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9,
+      "kind": "symlink",
+      "metadata": {
+        "target": "AGENTS.md"
+      },
+      "mode": "120000",
+      "oid": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      "path": "CLAUDE.md",
+      "resource_id": "res-6ebdb617a8104a7756d0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6019,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Thank you for your interest in contributing to Agent Skills! This document explains how to contribute and where different types of feedback belong.",
+        "title": "Contributing to Agent Skills"
+      },
+      "mode": "100644",
+      "oid": "27d7fd5e73d6882d399edd373e3a30a0d74a5275",
+      "path": "CONTRIBUTING.md",
+      "resource_id": "res-eca12c0a30e25b4b4652",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15883,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agent Skills is a lightweight, open format for extending AI agent capabilities with specialized knowledge and workflows. The project maintains the specification, its documentation at agentskills.io, and a reference validation library. This document describes how the project is organized, who makes which decisions,\u2026",
+        "title": "Agent Skills Governance"
+      },
+      "mode": "100644",
+      "oid": "0a65f04ec272d7f84b68e3c4c0af1c2e99a80f67",
+      "path": "GOVERNANCE.md",
+      "resource_id": "res-b60c6a93e9f74ee52e71",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11344,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "a20f4476df158a57a68409015ea607c738856f57",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 843,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document lists the current role holders in the Agent Skills project. Roles and the way people are appointed to them are described in GOVERNANCE.md. Membership belongs to the individual, not the employer.",
+        "title": "Agent Skills Maintainers"
+      },
+      "mode": "100644",
+      "oid": "aad7b20227d6173c2cf9d8c1530c6c93bff83a2b",
+      "path": "MAINTAINERS.md",
+      "resource_id": "res-39da3bd6270d44ea37b6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3361,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A standardized way to give AI agents new capabilities and expertise.",
+        "references": [
+          "https://github.com/anthropics/skills"
+        ],
+        "title": "Agent Skills"
+      },
+      "mode": "100644",
+      "oid": "247e4a18e908d3bf27092f886f25c2515d84ecbc",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18656,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
+      "path": "docs/LICENSE",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 482,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This directory contains the source code for the Agent Skills [documentation site](https://agentskills.io/), which is built using [Mintlify](https://mintlify.com).",
+        "title": "Agent Skills Documentation"
+      },
+      "mode": "100644",
+      "oid": "8c0b44bc296d34a777d94be9a90b47d7738ce336",
+      "path": "docs/README.md",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20254,
+      "kind": "document",
+      "metadata": {
+        "description": "A guide for adding Agent Skills support to an AI agent or development tool.",
+        "excerpt": "This guide walks through how to add Agent Skills support to an AI agent or development tool. It covers the full lifecycle: discovering skills, telling the model about them, loading their content into context, and keeping that content effective over time.",
+        "title": "How to add skills support to your agent"
+      },
+      "mode": "100644",
+      "oid": "6c784309faec4ea27715e57734e1e0b5929c1977",
+      "path": "docs/client-implementation/adding-skills-support.mdx",
+      "resource_id": "res-31b954f982eadc4971dc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 252,
+      "kind": "document",
+      "metadata": {
+        "description": "Agent products that support the Agent Skills format.",
+        "excerpt": "import { clients } from '/snippets/clients.jsx'; import { ClientShowcase } from '/snippets/ClientShowcase.jsx';",
+        "title": "Client Showcase"
+      },
+      "mode": "100644",
+      "oid": "54efbb6c1a2e56d85b0d2c2706408b8d31a5b8bc",
+      "path": "docs/clients.mdx",
+      "resource_id": "res-c300a5867f701b6128fb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1512,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8145589d899ce888c9d352106a4e5a2605012e33",
+      "path": "docs/docs.json",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 190,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "aa0223e96d347c0a5e2e84659d7a129740d35c39",
+      "path": "docs/favicon.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1106,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "48d5aaf588d8d0938e673ae834cf60f05192ec07",
+      "path": "docs/footer.js",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3314,
+      "kind": "document",
+      "metadata": {
+        "description": "A standardized way to give AI agents new capabilities and expertise.",
+        "excerpt": "import { clients } from '/snippets/clients.jsx'; import { LogoCarousel } from '/snippets/LogoCarousel.jsx';",
+        "title": "Agent Skills Overview"
+      },
+      "mode": "100644",
+      "oid": "9c39d88ba0444b21d745cbfcc784f735b4c2297e",
+      "path": "docs/home.mdx",
+      "resource_id": "res-436e5786873236631d89",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8570,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "07e49df0bd4e20590f0e1911255ab01a7a9970a1",
+      "path": "docs/images/logos/agentman/agentman-wordmark-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8559,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "385abda838b3de6620ef6f36a7b319be48a4ae88",
+      "path": "docs/images/logos/agentman/agentman-wordmark-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1713,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c52b73c00475c302b5cdedd04547a4febf4c679d",
+      "path": "docs/images/logos/amp/amp-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1713,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "15b6f7d27268c17c4dd4210c47fde758156b5e6d",
+      "path": "docs/images/logos/amp/amp-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1353,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f095132bff6eb86d796893220cfbb1d0f2461596",
+      "path": "docs/images/logos/autohand/autohand-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1401,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "0da6f50261a7afaf32e94f93883cceab225a5c63",
+      "path": "docs/images/logos/autohand/autohand-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3352,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "bde735cd9e2f729b6418fff75078f8fdc95e3219",
+      "path": "docs/images/logos/block/block-lockup_black.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3352,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "fdf9a0664376c785d4198654d511bdec3c3166e4",
+      "path": "docs/images/logos/block/block-lockup_white.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 24527,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b661dd3c7446d56410494d7dfb4e6bd30660db27",
+      "path": "docs/images/logos/bub/bub-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 24519,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9fd9048a15389657a532db1964d3b7cdeb850ac8",
+      "path": "docs/images/logos/bub/bub-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5420,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8caa92a868c5e2cc04b64ea9463616a1fee099e8",
+      "path": "docs/images/logos/chatgpt/dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5420,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "1cd1dff99fa94033d2d3533f6c91288637125072",
+      "path": "docs/images/logos/chatgpt/light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6337,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b8b6cef6555d57176bda4bc96d74ff7cba11c2a5",
+      "path": "docs/images/logos/claude-ai/Claude-logo-Ivory.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6315,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "1ced12cccb63443b015bc10561106b6cf8ca16c8",
+      "path": "docs/images/logos/claude-ai/Claude-logo-One-color.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6316,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7df2b359bd4e608a1d59b195d68a9f303350c0b8",
+      "path": "docs/images/logos/claude-ai/Claude-logo-Slate.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10027,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "0dc0c2cb74a86ecc61d4c6364189287b98390d04",
+      "path": "docs/images/logos/claude-code/Claude-Code-logo-Ivory.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9987,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "382cbe6eec050ae9e26fc126cb65693d463b177e",
+      "path": "docs/images/logos/claude-code/Claude-Code-logo-One-color.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10022,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "fce673752abbb60a0c2edbb41038f9d820b84b12",
+      "path": "docs/images/logos/claude-code/Claude-Code-logo-Slate.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7602,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "4611272ec41f38dd5918e09f83944e5f12c3639d",
+      "path": "docs/images/logos/command-code/command-code-logo-for-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8507,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ab1ca2a21ba514748f993c6f72dffdf76ba615bc",
+      "path": "docs/images/logos/command-code/command-code-logo-for-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2523,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "552298435b7ccddf11a1ca1b67532a7e3e8777c5",
+      "path": "docs/images/logos/cursor/LOCKUP_HORIZONTAL_2D_DARK.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2523,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b86ccc745651c522be95ba638cdeda33ebbe658a",
+      "path": "docs/images/logos/cursor/LOCKUP_HORIZONTAL_2D_LIGHT.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5598,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5b67a675dc19da3cd6acd49f69843f099c0911dd",
+      "path": "docs/images/logos/databricks/databricks-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5620,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "efea6391dad1adeb22bac9588e8f78eed9f00d21",
+      "path": "docs/images/logos/databricks/databricks-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6588,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cabdba136a8b9ca331745f7483edad4dd435b0a1",
+      "path": "docs/images/logos/deepcode/deepcode-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6588,
+      "duplicate_of": "docs/images/logos/deepcode/deepcode-logo-dark.svg",
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cabdba136a8b9ca331745f7483edad4dd435b0a1",
+      "path": "docs/images/logos/deepcode/deepcode-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3337,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8ee7b30515e7a334838fc812ea8de7c3526a2daa",
+      "path": "docs/images/logos/emdash/emdash-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3337,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ce0f3ed152fe96d16a8a23ce37e33ac52aaeb9ac",
+      "path": "docs/images/logos/emdash/emdash-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7694,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a6215d606ff75da164a90d22cd21410b48915210",
+      "path": "docs/images/logos/factory/factory-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7694,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7e32aa401085c5a25185befb0f93126b9db75ee2",
+      "path": "docs/images/logos/factory/factory-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7093,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "e6eb3498485d1e021ea49f151bf635a0fbfca0dd",
+      "path": "docs/images/logos/fast-agent/fast-agent-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7095,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "cfb66d8395b56812165fa3718cf5cf1382df5859",
+      "path": "docs/images/logos/fast-agent/fast-agent-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4990,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f5b90cd00ca6b8ccaa562c9ca7777a5b8a2f3afd",
+      "path": "docs/images/logos/firebender/firebender-wordmark-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4988,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7e23de463eecad5246b3b97cdedf38cf58f66f1c",
+      "path": "docs/images/logos/firebender/firebender-wordmark-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14907,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f5c6e139d60f63acd620dc9f1aeb6776c11057e9",
+      "path": "docs/images/logos/gemini-cli/gemini-cli-logo_dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14903,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "e3e952ae586d6fe4cbb848f7125c0218bf17afc9",
+      "path": "docs/images/logos/gemini-cli/gemini-cli-logo_light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3088,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f75f0fe2b6550dca006410764701eaa92e423854",
+      "path": "docs/images/logos/github/GitHub_Lockup_Dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3088,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3879c9f274b79152c3a4ad501ed1f0da010ea560",
+      "path": "docs/images/logos/github/GitHub_Lockup_Light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1924,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c74d162489148efd4b65d2f68018064c8f95b7e7",
+      "path": "docs/images/logos/google-ai-edge-gallery/google-ai-edge-gallery-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1924,
+      "duplicate_of": "docs/images/logos/google-ai-edge-gallery/google-ai-edge-gallery-dark.svg",
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c74d162489148efd4b65d2f68018064c8f95b7e7",
+      "path": "docs/images/logos/google-ai-edge-gallery/google-ai-edge-gallery-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10142,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "eda539d2ab4908e84692894111808eed2cb271d1",
+      "path": "docs/images/logos/goose/goose-logo-black.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10192,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "821d4f35016f3ce25ac188f01cfe8757594efc20",
+      "path": "docs/images/logos/goose/goose-logo-white.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 152289,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "0fd73554a1c2d97a90ed96857f52d0b83a74814f",
+      "path": "docs/images/logos/hermes-agent/hermes-agent-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 152289,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "87cd2a7cf0b2efd5279652db780546f5234d794b",
+      "path": "docs/images/logos/hermes-agent/hermes-agent-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3522,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f13065a903483842417e012fecd410651ab6adff",
+      "path": "docs/images/logos/junie/junie-logo-on-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3517,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c379a85ad9dcbb1f75da5dfd830fd7ae58660510",
+      "path": "docs/images/logos/junie/junie-logo-on-white.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7058,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "35e3bbc9ab4279ddae67334591999c4990f105ee",
+      "path": "docs/images/logos/kiro/kiro-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9880,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "49153e2c3db184a0611ab277c01da88a95154f96",
+      "path": "docs/images/logos/kiro/kiro-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11214,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3ebb19967cf016d12093129404dd6de34d9dcf72",
+      "path": "docs/images/logos/laravel-boost/boost-dark-mode.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11594,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7287bb432cf70bc5e48a8c01e429c9d7ce08ccf8",
+      "path": "docs/images/logos/laravel-boost/boost-light-mode.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2181,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8edf738be8f719b21ad61b69192d8c1b80fe8209",
+      "path": "docs/images/logos/letta/Letta-logo-RGB_GreyonTransparent.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2181,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c348e4bfd5f4695df9cb39d7a8ee554525e29f9b",
+      "path": "docs/images/logos/letta/Letta-logo-RGB_OffBlackonTransparent.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 902,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "017c658e43efa15e787d18b7db5fe0240b2cfbff",
+      "path": "docs/images/logos/mistral-vibe/vibe-logo.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 922,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ea5047006c3ff3b54e2775e4b911458721097ca8",
+      "path": "docs/images/logos/mistral-vibe/vibe-logo_black.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 922,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b4612aaab9276d86905cb383bb299217d6b15db5",
+      "path": "docs/images/logos/mistral-vibe/vibe-logo_white.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1751,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b9b161e9d076128fd14668bdf402468adb85ac5e",
+      "path": "docs/images/logos/mux/mux-editor-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1751,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c31296c141358bcb304937b3e5333e400903ec29",
+      "path": "docs/images/logos/mux/mux-editor-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 191443,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "26f21d518bcca1ca18a681391a9baf86db861627",
+      "path": "docs/images/logos/nanobot/nanobot-logo-dark.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 191443,
+      "duplicate_of": "docs/images/logos/nanobot/nanobot-logo-dark.png",
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "26f21d518bcca1ca18a681391a9baf86db861627",
+      "path": "docs/images/logos/nanobot/nanobot-logo-light.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2143,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7ebd2379b78dc68017ddd0329e93853998392c11",
+      "path": "docs/images/logos/ona/ona-wordmark-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2162,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d0a7ff2628e92a5d6b5d2b943996b6edd82eb906",
+      "path": "docs/images/logos/ona/ona-wordmark-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1339,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c77aa41e93a848dae7739f2ace64e980d12aa112",
+      "path": "docs/images/logos/openclaw/dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1339,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d09afae3f12c70995b3aa27e32be599e6fbde21c",
+      "path": "docs/images/logos/openclaw/light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2136,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "987d3931de9b9b7095fc827b6939e6c1b8a8227a",
+      "path": "docs/images/logos/opencode/opencode-wordmark-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2118,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7a134f46920401f2e15a3da6ac9767fdd6e18a72",
+      "path": "docs/images/logos/opencode/opencode-wordmark-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14667,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "523421d913874bbf638bed88bb0ea0ee20c318f6",
+      "path": "docs/images/logos/openhands/openhands-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14669,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "704652265aa8df75998962dc918b081286f0476b",
+      "path": "docs/images/logos/openhands/openhands-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 473,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "ed14b63805790cd1931f34f7dcef8ccbc10d762d",
+      "path": "docs/images/logos/pi/pi-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 479,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "f0ce9cfbae892529005351cc0f5a3b8fdfdfadac",
+      "path": "docs/images/logos/pi/pi-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9879,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "06e2a1f0f631f56a64b9a3834448da6fd2cd133c",
+      "path": "docs/images/logos/piebald/Piebald_wordmark_dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9879,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "a3ced1bdbd7f256082f30c4c63f66d28ff5d4ef3",
+      "path": "docs/images/logos/piebald/Piebald_wordmark_light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6173,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "43eb088b5a61fa46023977f5329987c701910979",
+      "path": "docs/images/logos/pulumi-neo/pulumi-neo-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6173,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "bfe01d79ed523bd9fe7ea0cad946e3dffd1be0d0",
+      "path": "docs/images/logos/pulumi-neo/pulumi-neo-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6165,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "484705d483fd9ac4e4a3ce84f4d30f7aa3547bf1",
+      "path": "docs/images/logos/qodo/qodo-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 85243,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "4bfd6f455ebe71a31a7feeff16ec3007b4adba5b",
+      "path": "docs/images/logos/qodo/qodo-logo-light.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10759,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "d89abdb5861b3b1ec3ead567272d7d5463fa3a4f",
+      "path": "docs/images/logos/roo-code/roo-code-logo-black.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10759,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "412c195605955525c4ec83dd9f67e4d9d1557321",
+      "path": "docs/images/logos/roo-code/roo-code-logo-white.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 61862,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "16005b373eae021cb1db660913bbbbb7d39fad25",
+      "path": "docs/images/logos/snowflake/snowflake-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 61862,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9a5a1e932def018e45c75896ff483e09625ec9ca",
+      "path": "docs/images/logos/snowflake/snowflake-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8708,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "0f92952d8324dcef2521a226099d8f58cc3d39b6",
+      "path": "docs/images/logos/spring-ai/spring-ai-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8732,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7a25d59c6ef5dfe63703026e296e58c666381cba",
+      "path": "docs/images/logos/spring-ai/spring-ai-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6000,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "64d0ddfe156cfd9a4508589b895de16e1610d777",
+      "path": "docs/images/logos/superconductor/superconductor-wordmark-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6028,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "4727ff22bc19094a21c59e9625248b5f394197d1",
+      "path": "docs/images/logos/superconductor/superconductor-wordmark-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2951,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "8467f8a3e13bd99ea41fa4347ec4a62de1bf9f55",
+      "path": "docs/images/logos/tabnine/tabnine-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2965,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "45a141aef39577b6abfa0d469c0e7a09ce563a93",
+      "path": "docs/images/logos/tabnine/tabnine-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3073,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5e648776996e267cb25650210b13a4c1b8e09d82",
+      "path": "docs/images/logos/trae/trae-logo-darkmode.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3073,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "08bdef69c64270bb72446d01180dbd3285d480cc",
+      "path": "docs/images/logos/trae/trae-logo-lightmode.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2802,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "c233e87d206f8e66f716514c40abda6ae134ca5d",
+      "path": "docs/images/logos/vita/logo-horizontal-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2802,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9c9ae55e0864d471409381499e1792011f04b146",
+      "path": "docs/images/logos/vita/logo-horizontal-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6206,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "26c02750f3b964b4c6a06de41b7ed40a63847c01",
+      "path": "docs/images/logos/vscode/vscode-alt.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6207,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "9fb120eb4e854b8313290aab5e0248cc82995ad0",
+      "path": "docs/images/logos/vscode/vscode.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 303,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "323bf30d9462e725aa7455111962acad2d219126",
+      "path": "docs/images/logos/vtcode/vt_code_dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 303,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3bf6bab95d718d80535afaecf0007c0a2768e9ad",
+      "path": "docs/images/logos/vtcode/vt_code_light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8943,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "82bd6cf1eda9efe0a65dc20e21908b8350816964",
+      "path": "docs/images/logos/workshop/workshop-logo-dark.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8954,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "7cfa3ef67659983966c554ec8624fc6de33ec0e6",
+      "path": "docs/images/logos/workshop/workshop-logo-light.svg",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11183,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3aeb6d6c929c41bb6e0f63298273b6d11dbc944f",
+      "path": "docs/images/logos/zeroclaw/zeroclaw-logo-dark.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11183,
+      "duplicate_of": "docs/images/logos/zeroclaw/zeroclaw-logo-dark.png",
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "3aeb6d6c929c41bb6e0f63298273b6d11dbc944f",
+      "path": "docs/images/logos/zeroclaw/zeroclaw-logo-light.png",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14608,
+      "kind": "document",
+      "metadata": {
+        "description": "How to write skills that are well-scoped and calibrated to the task.",
+        "excerpt": "A common pitfall in skill creation is asking an LLM to generate a skill without providing domain-specific context \u2014 relying solely on the LLM's general training knowledge. The result is vague, generic procedures (\"handle errors appropriately,\" \"follow best practices for authentication\") rather than the specific API\u2026",
+        "title": "Best practices for skill creators"
+      },
+      "mode": "100644",
+      "oid": "cfe9188d2d0b3d5106d528e830d6119adb5cff93",
+      "path": "docs/skill-creation/best-practices.mdx",
+      "resource_id": "res-36143ea4c1c8238b19af",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16755,
+      "kind": "document",
+      "metadata": {
+        "description": "How to test whether your skill produces good outputs using eval-driven iteration.",
+        "excerpt": "You wrote a skill, tried it on a prompt, and it seemed to work. But does it work reliably \u2014 across varied prompts, in edge cases, better than no skill at all? Running structured evaluations (evals) answers these questions and gives you a feedback loop for improving the skill systematically.",
+        "title": "Evaluating skill output quality"
+      },
+      "mode": "100644",
+      "oid": "7c90d54295be88ac40de7f19db0876cee6180c4e",
+      "path": "docs/skill-creation/evaluating-skills.mdx",
+      "resource_id": "res-63dc011d2e7a202522d2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13151,
+      "kind": "document",
+      "metadata": {
+        "description": "How to improve your skill's description so it triggers reliably on relevant prompts.",
+        "excerpt": "A skill only helps if it gets activated. The `description` field in your `SKILL.md` frontmatter is the primary mechanism agents use to decide whether to load a skill for a given task. An under-specified description means the skill won't trigger when it should; an over-broad description means it triggers when it\u2026",
+        "title": "Optimizing skill descriptions"
+      },
+      "mode": "100644",
+      "oid": "8bb2a2fc83dcf254a06502a3eba92cc2d9633a4f",
+      "path": "docs/skill-creation/optimizing-descriptions.mdx",
+      "resource_id": "res-c9460bf3aa77fb4ac1a7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3844,
+      "kind": "document",
+      "metadata": {
+        "description": "Create your first Agent Skill and see it work in VS Code.",
+        "excerpt": "In this tutorial, you'll create a skill that gives an agent the capability to roll dice using a random number generator.",
+        "title": "Quickstart"
+      },
+      "mode": "100644",
+      "oid": "0d41a87bf323fcc627440972c21840a7d882eabe",
+      "path": "docs/skill-creation/quickstart.mdx",
+      "resource_id": "res-0f72a086d47a8492bbc9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12405,
+      "kind": "document",
+      "metadata": {
+        "description": "How to run commands and bundle executable scripts in your skills.",
+        "excerpt": "Skills can instruct agents to run shell commands and bundle reusable scripts in a `scripts/` directory. This guide covers one-off commands, self-contained scripts with their own dependencies, and how to design script interfaces for agentic use.",
+        "title": "Using scripts in skills"
+      },
+      "mode": "100644",
+      "oid": "11ce443e9b17281305e2ac593ef155a83a38a1dd",
+      "path": "docs/skill-creation/using-scripts.mdx",
+      "resource_id": "res-d650e566ed35693f213b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3680,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "753ccae454f9565544cf754529585c597c43947e",
+      "path": "docs/snippets/ClientShowcase.jsx",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1667,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "36030c1ca7d667f1a0dca7ba53e2eb367f726d01",
+      "path": "docs/snippets/LogoCarousel.jsx",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 22852,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2e77d9fa09e15f2131bf83db61f76eab1fcf78b8",
+      "path": "docs/snippets/clients.jsx",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7166,
+      "kind": "document",
+      "metadata": {
+        "description": "The complete format specification for Agent Skills.",
+        "excerpt": "A skill is a directory containing, at minimum, a `SKILL.md` file:",
+        "title": "Specification"
+      },
+      "mode": "100644",
+      "oid": "d9a2db099d905da8b879a5c6f996728073985279",
+      "path": "docs/specification.mdx",
+      "resource_id": "res-b3481060ff4152d15168",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2796,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "97ccd03fcfba5b0587c6d09dfc0970da1e20b6cf",
+      "path": "docs/style.css",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 104,
+      "kind": "package",
+      "metadata": {
+        "name": "agentskills"
+      },
+      "mode": "100644",
+      "oid": "2fb658f681bcdcb550dd755ad74ca1386cb8acd8",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 200,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "b10659c84a8352917509919d9b517ecf99ad1dd5",
+      "path": "skills-ref/.gitignore",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11357,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "path": "skills-ref/LICENSE",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2166,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Or using [uv](https://docs.astral.sh/uv/):",
+        "title": "skills-ref"
+      },
+      "mode": "100644",
+      "oid": "9ba700189a98da8fb4433af067aa1ea5a6dbdc33",
+      "path": "skills-ref/README.md",
+      "resource_id": "res-0862af24d6596412dc14",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 571,
+      "kind": "package",
+      "metadata": {
+        "description": "Reference library for Agent Skills",
+        "license": "Apache-2.0",
+        "name": "skills-ref",
+        "version": "0.1.0"
+      },
+      "mode": "100644",
+      "oid": "26f0bd339ff79a1f51a9dbeb10c424fd9c09cb73",
+      "path": "skills-ref/pyproject.toml",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 449,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Reference library for Agent Skills."
+      },
+      "mode": "100644",
+      "oid": "43776daaf113e072d0e3cd7bed8d898ba4e12939",
+      "path": "skills-ref/src/skills_ref/__init__.py",
+      "resource_id": "res-2e6cc0dc9cc5c65327fd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2697,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "CLI for skills-ref library."
+      },
+      "mode": "100644",
+      "oid": "9af9fc3068a6420d8d0715616b11d2628e10a86a",
+      "path": "skills-ref/src/skills_ref/cli.py",
+      "resource_id": "res-d1c9c56c513c18d2b312",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 572,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Skill-related exceptions."
+      },
+      "mode": "100644",
+      "oid": "e9b49b50a02f27a08df2d9561c7d1973974ab17f",
+      "path": "skills-ref/src/skills_ref/errors.py",
+      "resource_id": "res-9a987120587943d873d3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1461,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Data models for Agent Skills."
+      },
+      "mode": "100644",
+      "oid": "77fa89ed2ccce99b10068fccd2ca26a2db24b1b1",
+      "path": "skills-ref/src/skills_ref/models.py",
+      "resource_id": "res-0b7fdfff15f0beeaeb56",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3413,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "YAML frontmatter parsing for SKILL.md files."
+      },
+      "mode": "100644",
+      "oid": "690c14e27b61405e3b1346dc22c8678cd3e79b35",
+      "path": "skills-ref/src/skills_ref/parser.py",
+      "resource_id": "res-c12e95f44535a610f937",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1724,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Generate <available_skills> XML prompt block for agent system prompts."
+      },
+      "mode": "100644",
+      "oid": "3a7d714bf60745a04e025764e724e9043791b6e9",
+      "path": "skills-ref/src/skills_ref/prompt.py",
+      "resource_id": "res-cc6130e890d1d5325e5d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5154,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Skill validation logic."
+      },
+      "mode": "100644",
+      "oid": "22cf6f8ae5f905d780cb097c0938711cc37016a9",
+      "path": "skills-ref/src/skills_ref/validator.py",
+      "resource_id": "res-129708251a1ea3e62f8f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 36,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for skills-ref library."
+      },
+      "mode": "100644",
+      "oid": "e33067fe47fd1bc61c34344e24be742f12d992da",
+      "path": "skills-ref/tests/__init__.py",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4765,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for parser module."
+      },
+      "mode": "100644",
+      "oid": "c1b9c4a1c7c14f55cffcdccfa5028eefb5f9ffd3",
+      "path": "skills-ref/tests/test_parser.py",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1713,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for prompt module."
+      },
+      "mode": "100644",
+      "oid": "3173c5e7b31e129653c7c82fbb9f4be8a5ffde4f",
+      "path": "skills-ref/tests/test_prompt.py",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7220,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for validator module."
+      },
+      "mode": "100644",
+      "oid": "3b5e89da7af4b5db2eb8aa74d35a5f7e2e3893c7",
+      "path": "skills-ref/tests/test_validator.py",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13991,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "747fa032b08b110b164d54d82d247bba2a38c9fd",
+      "path": "skills-ref/uv.lock",
+      "resource_id": "res-a40a6c3550c339e3df3f",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "tree": "4887e8fa23c1fc0aaf43343b2016c182e1238c52"
+  }
+}

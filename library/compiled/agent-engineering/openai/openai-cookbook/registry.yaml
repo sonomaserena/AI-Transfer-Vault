@@ -1,0 +1,3294 @@
+collections: []
+resources:
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    document: 1
+    skill: 1
+  files: 2
+  fingerprint: fb527032ec26a5c90be96a8b154427c1cb97fdbc694ae1723b7431db63e7e9e9
+  id: res-2500beee7f0918da5ba5
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Review and edit OpenAI Cookbook notebooks, Markdown, and MDX for technical accuracy,
+      clarity, grammar, consistency, runnable examples, and repository publication requirements. Use for
+      editorial reviews, pre-merge documentation checks, or notebook Markdown-cell sweeps in openai-cookbook.
+    name: docs-editor
+    title: OpenAI Cookbook docs editor
+  path: .codex/skills/docs-editor/SKILL.md
+  status: review
+  summary: Review and edit OpenAI Cookbook notebooks, Markdown, and MDX for technical accuracy, clarity,
+    grammar, consistency, runnable examples, and repository publication requirements. Use for editorial
+    reviews, pre-merge documentation checks, or notebook Markdown-cell sweeps in openai-cookbook.
+  title: docs-editor
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    data: 2
+    unknown: 1
+  files: 3
+  fingerprint: 9aa2de5e023873dbceb9239d9b5a3671e51087f176e19fae25ab13aa9e1de4af
+  id: res-dbee63d83d3fce3bd787
+  issues:
+  - needs description
+  - unclassified file format
+  kind: support-set
+  path: .github/
+  status: review
+  summary: ''
+  title: .github
+- basis: structure only
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fdb182b9f30618021601b8604cfd79f3fe8a067647482200727056e4551fe3b1
+  id: res-148870715557a1312728
+  issues:
+  - needs description
+  kind: document
+  metadata:
+    name: Feature request
+    title: '[FEATURE]'
+  path: .github/ISSUE_TEMPLATE/feature_request.md
+  status: review
+  summary: ''
+  title: Feature request
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 88dbce15cfabefd10624743341e2096288f5bd3449c3fc1b90515b8da9161f9b
+  id: res-cd3cd83e328129e04ca6
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Feel free to report problems with code examples, suggest new code examples, or ask narrow
+      questions about specific code examples.
+    name: Get help
+    title: '[SUPPORT]'
+  path: .github/ISSUE_TEMPLATE/get-help.md
+  status: extracted
+  summary: Feel free to report problems with code examples, suggest new code examples, or ask narrow questions
+    about specific code examples.
+  title: Get help
+- basis: structure only
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: be365bdd42ea01096a0e32ab676c9d4e80736116f2ec454c49184e807b668344
+  id: res-a7e5921cebb3c25d0715
+  issues:
+  - needs description
+  kind: document
+  metadata:
+    name: Problem report
+    title: '[PROBLEM]'
+  path: .github/ISSUE_TEMPLATE/problem-report.md
+  status: review
+  summary: ''
+  title: Problem report
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 22562fd20e4ac7a3ab89914a8f0f350b0ddaa8bf7e01bb6bbd60b103e74d5291
+  id: res-b2496e80299b8c3150b1
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Briefly describe the changes and the goal of this PR. Make sure the PR title summarizes the
+      changes effectively.
+  path: .github/pull_request_template.md
+  status: extracted
+  summary: Briefly describe the changes and the goal of this PR. Make sure the PR title summarizes the
+    changes effectively.
+  title: pull_request_template.md
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7aeae81dd66db74b70888251095720397865d4f86d699d78120ba84c5f93b62e
+  id: res-b2fc2572eff3a60fb076
+  issues:
+  - needs description
+  kind: code
+  path: .github/scripts/check_notebooks.py
+  status: review
+  summary: ''
+  title: check_notebooks.py
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: d109c527eba069fce8abe999110a9f924129294ae17a31b9ed802d365cff6da9
+  id: res-b5e0854ed0838024d5cc
+  issues:
+  - needs description
+  kind: configuration
+  original_path: .github/workflows/stale.yml
+  path: .github/workflows/stale.yaml
+  status: review
+  summary: ''
+  title: stale.yaml
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: c4abccddc559d663a7d4373b328150cf302ad3ca7cc0f0330cc209b8845016b5
+  id: res-3e7c65de87908b6c897a
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/validate-notebooks.yaml
+  status: review
+  summary: ''
+  title: validate-notebooks.yaml
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: 7015598c8f2c743c836e15a3d596820f035463e3d7980062b9f2a92dcabe98cf
+  id: res-d98449d1d8401ed07b4a
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/validate-usage-budget.yml
+  status: review
+  summary: ''
+  title: validate-usage-budget.yml
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: README.md
+    fingerprint: 6cc725eb25308547d707223189d0ca8266b829d20e071afdb8144626a04c0f0f
+    summary: 'OpenAI''s Cookbook: runnable notebooks and articles for common OpenAI API tasks such as
+      embeddings, retrieval, function calling, fine-tuning, realtime, agents and evaluation, mostly in
+      Python; running them needs an API key.'
+  file_kinds:
+    configuration: 3
+    guide: 1
+    rights: 1
+  files: 5
+  fingerprint: 6cc725eb25308547d707223189d0ca8266b829d20e071afdb8144626a04c0f0f
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Example code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction).
+      To run these examples, you'll need an OpenAI account and associated API key ([create a free account
+      here](https://platform.openai.com/signup)). Set an environment variable called\u2026"
+  path: README.md
+  status: described
+  summary: 'OpenAI''s Cookbook: runnable notebooks and articles for common OpenAI API tasks such as embeddings,
+    retrieval, function calling, fine-tuning, realtime, agents and evaluation, mostly in Python; running
+    them needs an API key.'
+  title: README.md
+- basis: enrichment
+  category: document
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: AGENTS.md
+    fingerprint: 9a9a16ca9bdc0aa7b0fe1dece63cf6e2331a68b4dde56667f8cf34250319cc5c
+    summary: 'Contributor conventions for the Cookbook: notebooks and scripts go under examples/<topic>/,
+      with an isolated virtual environment for dependencies.'
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9a9a16ca9bdc0aa7b0fe1dece63cf6e2331a68b4dde56667f8cf34250319cc5c
+  id: res-a54ff182c7e8acf56acf
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The cookbook is organized around runnable examples and reference articles for OpenAI APIs.
+      Place notebooks and Python scripts under `examples/<topic>/`, grouping related assets inside topic
+      subfolders (for example, `examples/agents_sdk/`). Narrative guides and long-form docs live in `articles/`,
+      and shared diagrams\u2026"
+    title: Repository Guidelines
+  path: AGENTS.md
+  status: described
+  summary: 'Contributor conventions for the Cookbook: notebooks and scripts go under examples/<topic>/,
+    with an isolated virtual environment for dependencies.'
+  title: Repository Guidelines
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 517827258275dbd510b7ca82ae8a27b116c74cf5db49df4e2570c525442d9094
+  id: res-814a5d1f8532b13c3e7d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The OpenAI Cookbook is a community resource for practical patterns, runnable examples, and
+      guides for building with OpenAI technologies. Contributions that fix an existing example or explain
+      a useful workflow are welcome.
+    title: Contributing to the Cookbook
+  original_path: project/rubric.md
+  path: CONTRIBUTING.md
+  status: extracted
+  summary: The OpenAI Cookbook is a community resource for practical patterns, runnable examples, and
+    guides for building with OpenAI technologies. Contributions that fix an existing example or explain
+    a useful workflow are welcome.
+  title: Contributing to the Cookbook
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f17949aed660db9d3a2afce0437d97112323552288c670c76abb6ab6558acc20
+  id: res-2997286a7a446ae8d020
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This cookbook shows how to build a ChatGPT workspace agent that prepares sales meeting briefs
+      using your calendar and your team's customer documents.
+    title: Building workspace agents in ChatGPT to complete repeatable, end-to-end work
+  path: articles/chatgpt-agents-sales-meeting-prep.md
+  status: extracted
+  summary: This cookbook shows how to build a ChatGPT workspace agent that prepares sales meeting briefs
+    using your calendar and your team's customer documents.
+  title: Building workspace agents in ChatGPT to complete repeatable, end-to-end work
+- basis: enrichment
+  category: document
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: articles/codex_exec_plans.md
+    fingerprint: e742d9cd44b48594fac99b7bcf996d53aca6018e405036fc83b31204419c130c
+    summary: 'Article on ExecPlans: a PLANS.md living design document, referenced from AGENTS.md, that
+      lets Codex carry out long research, design and implementation tasks.'
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e742d9cd44b48594fac99b7bcf996d53aca6018e405036fc83b31204419c130c
+  id: res-42c719056684b76a091e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Codex and the `gpt-5.2-codex` model (recommended) can be used to implement complex tasks
+      that take significant time to research, design, and implement. The approach described here is one
+      way to prompt the model to implement these tasks and to steer it towards successful completion of
+      a project.
+    title: Using PLANS.md for multi-hour problem solving
+  path: articles/codex_exec_plans.md
+  status: described
+  summary: 'Article on ExecPlans: a PLANS.md living design document, referenced from AGENTS.md, that lets
+    Codex carry out long research, design and implementation tasks.'
+  title: Using PLANS.md for multi-hour problem solving
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2cdd64ec67d8b951b4ef7615acd46f9a6dd16c07d4356a87d0af7201a156c0fb
+  id: res-9afbb30e889bae55d5bc
+  issues: []
+  kind: document
+  metadata:
+    excerpt: ROOST and OpenAI have prepared a guide that explains how to write policy prompts that maximize
+      [gpt-oss-safeguard's](https://github.com/openai/gpt-oss-safeguard) reasoning power, choose the right
+      policy length for deep analysis, and integrate oss-safeguard's reasoning outputs into production
+      Trust & Safety systems.
+    title: User guide for gpt-oss-safeguard
+  path: articles/gpt-oss-safeguard-guide.md
+  status: extracted
+  summary: ROOST and OpenAI have prepared a guide that explains how to write policy prompts that maximize
+    [gpt-oss-safeguard's](https://github.com/openai/gpt-oss-safeguard) reasoning power, choose the right
+    policy length for deep analysis, and integrate oss-safeguard's reasoning outputs into production Trust
+    & Safety systems.
+  title: User guide for gpt-oss-safeguard
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 5
+  files: 5
+  fingerprint: a648ed2b3b8b5caceade628252f010a08c319b8d6416ffe625587d5aedd264ac
+  id: res-7b43de4408b432caa6c0
+  issues:
+  - needs description
+  kind: support-set
+  path: articles/
+  status: review
+  summary: ''
+  title: articles
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6d3f12d4e413c3cc4b1c57907972a9875634933270c66a5dbac185368d091e5c
+  id: res-c4b18738980f010f0b29
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The [gpt-oss models](https://openai.com/open-models) provide access to a raw chain of thought
+      (CoT) meant for analysis and safety research by model implementors, but it\u2019s also crucial for
+      the performance of tool calling, as tool calls can be performed as part of the CoT. At the same
+      time, the raw CoT might contain\u2026"
+    title: How to handle the raw chain of thought in gpt-oss
+  path: articles/gpt-oss/handle-raw-cot.md
+  status: extracted
+  summary: "The [gpt-oss models](https://openai.com/open-models) provide access to a raw chain of thought
+    (CoT) meant for analysis and safety research by model implementors, but it\u2019s also crucial for
+    the performance of tool calling, as tool calls can be performed as part of the CoT. At the same time,
+    the raw CoT might contain\u2026"
+  title: How to handle the raw chain of thought in gpt-oss
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e7e09bc5663067770cd5013b88c868ca28ccb2d5edd63c36dd0122eb70df58cd
+  id: res-ee0f37934e2c65c73a65
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Note that this guide is meant for consumer hardware, like running gpt-oss on a PC or Mac.
+      For server applications with dedicated GPUs like NVIDIA's H100s, [check out our vLLM guide](https://cookbook.openai.com/articles/gpt-oss/run-vllm).
+    title: How to run gpt-oss locally with LM Studio
+  path: articles/gpt-oss/run-locally-lmstudio.md
+  status: extracted
+  summary: Note that this guide is meant for consumer hardware, like running gpt-oss on a PC or Mac. For
+    server applications with dedicated GPUs like NVIDIA's H100s, [check out our vLLM guide](https://cookbook.openai.com/articles/gpt-oss/run-vllm).
+  title: How to run gpt-oss locally with LM Studio
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d546c894a52f4dee54f8508bc14f8dd1e838dc842f00599915a28509e89fb7ce
+  id: res-fec737f3e04f8b82bbab
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Want to get [**OpenAI gpt-oss**](https://openai.com/open-models) running on your own hardware?
+      This guide will walk you through how to use [Ollama](https://ollama.ai) to set up **gpt-oss-20b**
+      or **gpt-oss-120b** locally, to chat with it offline, use it through an API, and even connect it
+      to the Agents SDK.
+    title: How to run gpt-oss locally with Ollama
+  path: articles/gpt-oss/run-locally-ollama.md
+  status: extracted
+  summary: Want to get [**OpenAI gpt-oss**](https://openai.com/open-models) running on your own hardware?
+    This guide will walk you through how to use [Ollama](https://ollama.ai) to set up **gpt-oss-20b**
+    or **gpt-oss-120b** locally, to chat with it offline, use it through an API, and even connect it to
+    the Agents SDK.
+  title: How to run gpt-oss locally with Ollama
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 0a4468be3b4da4cfd06eedd9ecd97fe6287addce446bf839aec34bc6e0559ce3
+  id: res-60579b065f3963e39fde
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The Transformers library by Hugging Face provides a flexible way to load and run large language
+      models locally or on a server. This guide will walk you through running [OpenAI gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+      or [OpenAI gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) using\u2026"
+    title: How to run gpt-oss with Hugging Face Transformers
+  path: articles/gpt-oss/run-transformers.md
+  status: extracted
+  summary: "The Transformers library by Hugging Face provides a flexible way to load and run large language
+    models locally or on a server. This guide will walk you through running [OpenAI gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+    or [OpenAI gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) using\u2026"
+  title: How to run gpt-oss with Hugging Face Transformers
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 965c5afece89ad794e275395a28199e1bafaf9562d3b85d78f3b50373ae3355b
+  id: res-65fc0f4a56e0238c2c0e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Note that this guide is meant for server applications with dedicated GPUs like NVIDIA\u2019s
+      H100s. For local inference on consumer GPUs, check out our [Ollama](https://cookbook.openai.com/articles/gpt-oss/run-locally-ollama)
+      or [LM Studio](https://cookbook.openai.com/articles/gpt-oss/run-locally-lmstudio) guides."
+    title: How to run gpt-oss with vLLM
+  path: articles/gpt-oss/run-vllm.md
+  status: extracted
+  summary: "Note that this guide is meant for server applications with dedicated GPUs like NVIDIA\u2019s
+    H100s. For local inference on consumer GPUs, check out our [Ollama](https://cookbook.openai.com/articles/gpt-oss/run-locally-ollama)
+    or [LM Studio](https://cookbook.openai.com/articles/gpt-oss/run-locally-lmstudio) guides."
+  title: How to run gpt-oss with vLLM
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 816c472d33412586ae33f276fefbb7931b4255d4ef5b4b7c5bfc0112db878c26
+  id: res-a105d382826e38f2258b
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The [OpenAI gpt-oss models](https://openai.com/open-models) are introducing a lot of new
+      concepts to the open-model ecosystem and [getting them to perform as expected might take some time](https://x.com/ClementDelangue/status/1953119901649891367).
+      This guide is meant to help developers building inference solutions\u2026"
+    title: Verifying gpt-oss implementations
+  path: articles/gpt-oss/verifying-implementations.md
+  status: extracted
+  summary: "The [OpenAI gpt-oss models](https://openai.com/open-models) are introducing a lot of new concepts
+    to the open-model ecosystem and [getting them to perform as expected might take some time](https://x.com/ClementDelangue/status/1953119901649891367).
+    This guide is meant to help developers building inference solutions\u2026"
+  title: Verifying gpt-oss implementations
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2c24b05c736c7bee7e12e05c77868c3a6a8658bc8bd85416b56632a6313d6551
+  id: res-a6b5a03d57b2f0ad093a
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'The magic of large language models is that by being trained to minimize this prediction
+      error over vast quantities of text, the models end up learning concepts useful for these predictions.
+      For example, they learn:'
+    title: How to work with large language models
+  original_path: how_to_work_with_large_language_models.md
+  path: articles/how_to_work_with_large_language_models.md
+  status: extracted
+  summary: 'The magic of large language models is that by being trained to minimize this prediction error
+    over vast quantities of text, the models end up learning concepts useful for these predictions. For
+    example, they learn:'
+  title: How to work with large language models
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cc4565687be48f064776497f09a67e9a0db77249d939d4e10e98a80d38cb58c7
+  id: res-6e94b072c976a49e33ff
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The [`gpt-oss` models](https://openai.com/open-models) were trained on the harmony response
+      format for defining conversation structures, generating reasoning output and structuring function
+      calls. If you are not using `gpt-oss` directly but through an API or a provider like Ollama, you
+      will not have to be concerned\u2026"
+    title: OpenAI harmony response format
+  path: articles/openai-harmony.md
+  status: extracted
+  summary: "The [`gpt-oss` models](https://openai.com/open-models) were trained on the harmony response
+    format for defining conversation structures, generating reasoning output and structuring function
+    calls. If you are not using `gpt-oss` directly but through an API or a provider like Ollama, you will
+    not have to be concerned\u2026"
+  title: OpenAI harmony response format
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b4258af8d97a9390036fa9674d803f5c2956c7f94659f8aaddd83253408a2c8f
+  id: res-4a48e5119c2d53d36b43
+  issues: []
+  kind: document
+  metadata:
+    excerpt: An agent using the Responses API may call a model several times to finish one task. Organization
+      and project spending limits cover overall usage, but they cannot tell you whether that task can
+      afford its next request.
+    title: Build a per-run spending controller with the Responses API
+  path: articles/per_run_spending_controller_responses_api.md
+  status: extracted
+  summary: An agent using the Responses API may call a model several times to finish one task. Organization
+    and project spending limits cover overall usage, but they cannot tell you whether that task can afford
+    its next request.
+  title: Build a per-run spending controller with the Responses API
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e146f5de710270c9c25aabd6d25fb7395eb15a311f745d0008fc64a01a1ad2b9
+  id: res-da981eed3c49284d8b6b
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'People are writing great tools and papers for improving outputs from GPT. Here are some
+      cool ones we''ve seen:'
+    title: Related resources from around the web
+  original_path: related_resources.md
+  path: articles/related_resources.md
+  status: extracted
+  summary: 'People are writing great tools and papers for improving outputs from GPT. Here are some cool
+    ones we''ve seen:'
+  title: Related resources from around the web
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4586efb50df2301109c559105f3f265fec506d0598363f064293d00a436d8415
+  id: res-3c013df5e4f48091d952
+  issues: []
+  kind: document
+  metadata:
+    excerpt: GPT-Live makes it possible to build voice agents that respond with low latency, handle interruptions,
+      and carry on natural conversations. But many applications also need to follow a detailed procedure,
+      SOP, or structured workflow.
+    title: Build a voice agent that follows an SOP
+  path: articles/sop_to_voice_agent_builder.md
+  status: extracted
+  summary: GPT-Live makes it possible to build voice agents that respond with low latency, handle interruptions,
+    and carry on natural conversations. But many applications also need to follow a detailed procedure,
+    SOP, or structured workflow.
+  title: Build a voice agent that follows an SOP
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 0561f9ec1e9af7afcd52d4197fa77633380d20bb7c73941a271c39fce708617d
+  id: res-b0560c3b8dc7c957ffb3
+  issues: []
+  kind: document
+  metadata:
+    excerpt: When GPT-3 fails on a task, what should you do?
+    title: Techniques to improve reliability
+  original_path: techniques_to_improve_reliability.md
+  path: articles/techniques_to_improve_reliability.md
+  status: extracted
+  summary: When GPT-3 fails on a task, what should you do?
+  title: Techniques to improve reliability
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 349294eaeb42c3e0c2c36a431a356dcd8801200f4fb08e254b627f1818844a27
+  id: res-e4651259774cfa309ff7
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The [OpenAI API embeddings endpoint](https://beta.openai.com/docs/guides/embeddings) can
+      be used to measure relatedness or similarity between pieces of text.
+    title: Text comparison examples
+  original_path: text_comparison_examples.md
+  path: articles/text_comparison_examples.md
+  status: extracted
+  summary: The [OpenAI API embeddings endpoint](https://beta.openai.com/docs/guides/embeddings) can be
+    used to measure relatedness or similarity between pieces of text.
+  title: Text comparison examples
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 58a16755847cac908fb7a526f122b736322038a757e46618f09a403e1e431dbd
+  id: res-6ce8647898312b0e5ccd
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "DALL\xB7E-3 is the latest version of our DALL-E text-to-image generation models. As the
+      current state of the art in text-to-image generation, DALL\xB7E is capable of generating high-quality
+      images across a wide variety of domains. If you're interested in more technical details of how DALL\xB7E-3
+      was built, you can read more\u2026"
+    title: "What\u2019s new with DALL\xB7E-3?"
+  path: articles/what_is_new_with_dalle_3.mdx
+  status: extracted
+  summary: "DALL\xB7E-3 is the latest version of our DALL-E text-to-image generation models. As the current
+    state of the art in text-to-image generation, DALL\xB7E is capable of generating high-quality images
+    across a wide variety of domains. If you're interested in more technical details of how DALL\xB7E-3
+    was built, you can read more\u2026"
+  title: "What\u2019s new with DALL\xB7E-3?"
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4960206afb8594604b9c5abc1ecfc52d9a7577e021c333967188f22b3f46a778
+  id: res-5ae57d5e0f910046cf41
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Documentation puts useful information inside other people\u2019s heads. Follow these tips
+      to write better documentation."
+    title: What makes documentation good
+  original_path: what_makes_documentation_good.md
+  path: articles/what_makes_documentation_good.md
+  status: extracted
+  summary: "Documentation puts useful information inside other people\u2019s heads. Follow these tips
+    to write better documentation."
+  title: What makes documentation good
+- basis: structure only
+  category: test-material
+  collection: null
+  file_kinds:
+    asset: 1352
+    code: 351
+    configuration: 7
+    data: 155
+    document: 148
+    unknown: 42
+  files: 2055
+  fingerprint: 0855a6b5db1b968ced053389516cd4caf244b0566548b4d2789e1a0a2d1451f9
+  id: res-e763e76efa556abe41b8
+  issues:
+  - needs description
+  - unclassified file format
+  kind: support-set
+  path: examples/
+  status: review
+  summary: ''
+  title: examples
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    configuration: 1
+    guide: 1
+  files: 4
+  fingerprint: 438dd3730521918ebea4f248d1e4faa7d5291d16cfb85c47f9059f4f7f133842
+  id: res-00846ad88fddf2d9d33a
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Complete applications and sandbox integrations for the Agents API. Each application README
+      walks through the implementation and explains how to run it.
+    title: Agents API examples
+  path: examples/agents_api/README.md
+  status: extracted
+  summary: Complete applications and sandbox integrations for the Agents API. Each application README
+    walks through the implementation and explains how to run it.
+  title: Agents API examples
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 5
+    data: 1
+    document: 1
+    guide: 1
+    template: 1
+  files: 10
+  fingerprint: e6e50e1eb948394293419cdb81d09a3db8e86c4d787654d47329cbaae7041fff
+  id: res-6f9e826bc5e9fcb6c0d9
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Ask questions about your own business data. The agent finds relevant warehouse tables, checks
+      metric definitions and past analyses, runs read-only SQL, and remembers useful corrections for future
+      investigations.
+    title: Build a data analyst with the Agents API
+  path: examples/agents_api/apps/data_analyst/README.md
+  status: extracted
+  summary: Ask questions about your own business data. The agent finds relevant warehouse tables, checks
+    metric definitions and past analyses, runs read-only SQL, and remembers useful corrections for future
+    investigations.
+  title: Build a data analyst with the Agents API
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 4
+    document: 2
+    guide: 1
+    template: 1
+  files: 9
+  fingerprint: 68e134ef2ba94efeb9f10bd214e030fbb7aa104f5f15644dac1f182b1cfcd9c9
+  id: res-e98f9afdcb6a57d4ecde
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Mount a folder of invoices and contracts alongside a reusable accounts-payable policy skill.
+      A `gpt-5.6-luna` agent delegates each document to a specialist subagent, applies the discovered
+      skill, writes individual reports plus a consolidated summary, and leaves every approval to a person.
+    title: Bulk invoice and contract review
+  path: examples/agents_api/apps/document_review/README.md
+  status: extracted
+  summary: Mount a folder of invoices and contracts alongside a reusable accounts-payable policy skill.
+    A `gpt-5.6-luna` agent delegates each document to a specialist subagent, applies the discovered skill,
+    writes individual reports plus a consolidated summary, and leaves every approval to a person.
+  title: Bulk invoice and contract review
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    skill: 1
+  files: 1
+  fingerprint: 93fcefd9f2e7ad01cbc1aca1d1f9b0208a7776055b875c06e682b197d598eb99
+  id: res-25d8f15b4e22b25dff5c
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Review invoices and contracts against accounts-payable policy before human approval.
+    name: expense-review-policy
+    title: Expense review policy
+  path: examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md
+  status: review
+  summary: Review invoices and contracts against accounts-payable policy before human approval.
+  title: expense-review-policy
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 6
+    data: 1
+    guide: 1
+    template: 1
+  files: 10
+  fingerprint: 0a9762ea22244e491aba7db746edf9e27d4d9ff0f5d5b774d2316bbcf525617e
+  id: res-1a3217686ebb25978538
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Someone opens an issue. Your agent checks out the repository, reproduces the problem in an
+      isolated sandbox, and posts a useful investigation back to GitHub.
+    title: Turn a new GitHub issue into an investigation
+  path: examples/agents_api/apps/github_issues/README.md
+  status: extracted
+  summary: Someone opens an issue. Your agent checks out the repository, reproduces the problem in an
+    isolated sandbox, and posts a useful investigation back to GitHub.
+  title: Turn a new GitHub issue into an investigation
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 8
+    configuration: 2
+    data: 3
+    document: 1
+    guide: 1
+    template: 1
+  files: 17
+  fingerprint: ccc70e1613dcfc4a058809dae27c64577693e7216718f283a0a43fa8675aefcd
+  id: res-74414a0c9ffd3e581f2c
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: An incident alert opens a Slack thread in `#oncall`. The agent investigates production telemetry,
+      GitHub pull requests and commits, AWS infrastructure, and similar past incidents. It posts its findings
+      and asks a responder to approve any rollback.
+    references:
+    - https://github.com/aws/agent-toolkit-for-aws
+    - https://github.com/github/github-mcp-server
+    title: Build an SRE agent for incident response
+  path: examples/agents_api/apps/sev_bot/README.md
+  status: extracted
+  summary: An incident alert opens a Slack thread in `#oncall`. The agent investigates production telemetry,
+    GitHub pull requests and commits, AWS infrastructure, and similar past incidents. It posts its findings
+    and asks a responder to approve any rollback.
+  title: Build an SRE agent for incident response
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 5
+    configuration: 1
+    guide: 1
+    template: 1
+  files: 9
+  fingerprint: 42ed89e23aa7461737bfad794f3a79625eed2f1228e2cf9f6d8f9f2b3adaa710
+  id: res-03887d846a712e5c56e2
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Tag your bot in Slack to search conversations, investigate projects, analyze data, or prepare
+      a GitHub pull request. Each Slack thread gets its own Agents API session and isolated workspace.
+    title: Build a Slack bot with the Agents API
+  path: examples/agents_api/apps/slack_bot/README.md
+  status: extracted
+  summary: Tag your bot in Slack to search conversations, investigate projects, analyze data, or prepare
+    a GitHub pull request. Each Slack thread gets its own Agents API session and isolated workspace.
+  title: Build a Slack bot with the Agents API
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    configuration: 1
+    document: 1
+    guide: 1
+  files: 4
+  fingerprint: d058fcf17f5067bfcaeacbef60b89a486812d5aec0e4c1ed90f3dc3dfeaaf1c5
+  id: res-5b833a2d5824035b34cd
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Choose how your application starts sandbox compute. Both modes run the agent in OpenAI's
+      cloud and connect the sandbox through `codex exec-server`.
+    title: Self-hosted sandbox examples
+  path: examples/agents_api/sandboxes/README.md
+  status: extracted
+  summary: Choose how your application starts sandbox compute. Both modes run the agent in OpenAI's cloud
+    and connect the sandbox through `codex exec-server`.
+  title: Self-hosted sandbox examples
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 1
+    guide: 1
+  files: 3
+  fingerprint: aaf9d82ba04380c9c5f0bbfc6da5bcf92de64174f002802bf4b61cf79c6f16c9
+  id: res-390860cd732ac71c01dd
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Use [AWS Lambda MicroVMs](https://docs.aws.amazon.com/lambda/latest/dg/microvms-getting-started.html)
+      to run your agent's tools in your AWS account. OpenAI runs the agent harness; each MicroVM runs
+      `codex exec-server` and holds the session's workspace files.
+    title: AWS Lambda MicroVMs
+  path: examples/agents_api/sandboxes/aws/README.md
+  status: extracted
+  summary: Use [AWS Lambda MicroVMs](https://docs.aws.amazon.com/lambda/latest/dg/microvms-getting-started.html)
+    to run your agent's tools in your AWS account. OpenAI runs the agent harness; each MicroVM runs `codex
+    exec-server` and holds the session's workspace files.
+  title: AWS Lambda MicroVMs
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 5
+    guide: 1
+  files: 6
+  fingerprint: e59f6366f00c62117cb886ad9ac05ba155fbd9208305e83dd69fa02b24dabd4b
+  id: res-0fb998944a7cf2238db1
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'You need Python 3.11+, `uv`, AWS credentials with Lambda MicroVMs access, and an `OPENAI_API_KEY`
+      with Agents API access. Run these commands from the repository root:'
+    title: Application-managed AWS Lambda MicroVM
+  path: examples/agents_api/sandboxes/aws/application_managed/README.md
+  status: extracted
+  summary: 'You need Python 3.11+, `uv`, AWS credentials with Lambda MicroVMs access, and an `OPENAI_API_KEY`
+    with Agents API access. Run these commands from the repository root:'
+  title: Application-managed AWS Lambda MicroVM
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    document: 1
+    guide: 1
+  files: 5
+  fingerprint: 27ca76212a318f47ab1f17f2a5d447336fd74d174b2be38553677dbe37fbe50d
+  id: res-da1ab5503730bf80279b
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: An OpenAI webhook starts a MicroVM through API Gateway and Lambda. [main.py](main.py) asks
+      the agent to write `hello.txt`, then downloads and checks it. It terminates the VM and deletes the
+      session. See the [AWS guide](../README.md) for the architecture.
+    title: Webhook-managed AWS Lambda MicroVM
+  path: examples/agents_api/sandboxes/aws/webhook_managed/README.md
+  status: extracted
+  summary: An OpenAI webhook starts a MicroVM through API Gateway and Lambda. [main.py](main.py) asks
+    the agent to write `hello.txt`, then downloads and checks it. It terminates the VM and deletes the
+    session. See the [AWS guide](../README.md) for the architecture.
+  title: Webhook-managed AWS Lambda MicroVM
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 358634dfedb2b7ee7a0080ad08bb7b0bac2add536fdae7077687eea02128a1c3
+  id: res-03306f85c5830ff1598b
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Run Agents API tasks with `codex exec-server` in Blaxel sandboxes:'
+    title: Blaxel sandboxes
+  path: examples/agents_api/sandboxes/blaxel/README.md
+  status: extracted
+  summary: 'Run Agents API tasks with `codex exec-server` in Blaxel sandboxes:'
+  title: Blaxel sandboxes
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 5e1512c7ad3b0cb1fe4386050a837a72b33d15a28ad454c45d8e7266a3e1f0fa
+  id: res-74de9e3aa679450c8c09
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The application creates an Agents API session and a Blaxel sandbox, starts `codex exec-server`,
+      and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, deletes the sandbox,
+      and deletes the session.
+    references:
+    - https://github.com/blaxel-ai/sdk-python
+    title: Application-managed Blaxel sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/blaxel/README.md
+  path: examples/agents_api/sandboxes/blaxel/application_managed/README.md
+  status: extracted
+  summary: The application creates an Agents API session and a Blaxel sandbox, starts `codex exec-server`,
+    and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, deletes the sandbox, and
+    deletes the session.
+  title: Application-managed Blaxel sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    guide: 1
+  files: 4
+  fingerprint: 7bf274cb1464c383bc926ba0a3c9f80a35a3cbe0d2a8c6e8d3b93bd7f55201cf
+  id: res-73bf5c39218d79f216cf
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: A controller sandbox exposes a signature-verified FastAPI endpoint. It saves work to SQLite
+      before returning `200`; one background worker starts session sandboxes. The queue survives controller
+      process restarts, but not deletion of the controller.
+    title: Blaxel webhook-managed sandbox
+  original_path: examples/agents_api/sandboxes/webhook_managed/blaxel/README.md
+  path: examples/agents_api/sandboxes/blaxel/webhook_managed/README.md
+  status: extracted
+  summary: A controller sandbox exposes a signature-verified FastAPI endpoint. It saves work to SQLite
+    before returning `200`; one background worker starts session sandboxes. The queue survives controller
+    process restarts, but not deletion of the controller.
+  title: Blaxel webhook-managed sandbox
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    configuration: 2
+    data: 2
+    package: 1
+  files: 7
+  fingerprint: fc74e56d83f28ccbea6532f8d48a9a094d908bad38266eff4dbffdb5ae4ca589
+  id: res-5d733ef2ad2302bb967b
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: agents-api-cloudflare
+  path: examples/agents_api/sandboxes/cloudflare/package.json
+  status: review
+  summary: ''
+  title: agents-api-cloudflare
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: d66061a9413832860dd3be61a2ac129a38298486a91fefa3c6274707b9ba34fb
+  id: res-c4ee3dcfece77a923a35
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Choose who starts and reconnects the executor:'
+    title: Cloudflare sandboxes
+  path: examples/agents_api/sandboxes/cloudflare/README.md
+  status: extracted
+  summary: 'Choose who starts and reconnects the executor:'
+  title: Cloudflare sandboxes
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+    unknown: 1
+  files: 4
+  fingerprint: c8b871d496bf5fb086391d149d4f1e0e9664d9bac783377d7d4d290c07cbfa61
+  id: res-3d247ca99f0771cdcfe2
+  issues:
+  - unclassified file format
+  kind: guide
+  metadata:
+    excerpt: The Python application creates an Agents API session and calls your Cloudflare Worker to
+      start a sandbox. The Worker runs `codex exec-server` and returns the agent's generated `plan.md`.
+      The application then destroys the sandbox and deletes the session. Provisioning is driven by the
+      application, not webhooks.
+    title: Application-managed Cloudflare sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/cloudflare/README.md
+  path: examples/agents_api/sandboxes/cloudflare/application_managed/README.md
+  status: review
+  summary: The Python application creates an Agents API session and calls your Cloudflare Worker to start
+    a sandbox. The Worker runs `codex exec-server` and returns the agent's generated `plan.md`. The application
+    then destroys the sandbox and deletes the session. Provisioning is driven by the application, not
+    webhooks.
+  title: Application-managed Cloudflare sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+    unknown: 1
+  files: 4
+  fingerprint: 126b4208382e9aa363bfe0fe025ee56464632e3c0c2d07e462098a4e485d9598
+  id: res-65b98de544d1a4ce002b
+  issues:
+  - unclassified file format
+  kind: guide
+  metadata:
+    excerpt: The Worker verifies the signature and persists a wakeup in a per-session Durable Object.
+      Its alarm starts the Sandbox executor. Durable storage handles retries; the session ID identifies
+      the sandbox, and an OS lock prevents duplicate executors.
+    title: Cloudflare webhook-managed sandbox
+  path: examples/agents_api/sandboxes/cloudflare/webhook_managed/README.md
+  status: review
+  summary: The Worker verifies the signature and persists a wakeup in a per-session Durable Object. Its
+    alarm starts the Sandbox executor. Durable storage handles retries; the session ID identifies the
+    sandbox, and an OS lock prevents duplicate executors.
+  title: Cloudflare webhook-managed sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 1
+    guide: 1
+  files: 3
+  fingerprint: 3fb63e43d96dbbd1d24ec5c25a9e8536cc843d69435604641593768ce3c20478
+  id: res-0c7eb41eca52fe56bdda
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "With this integration, OpenAI handles agent orchestration while Databricks Sandbox provides
+      on-demand compute for executing code and interacting with tools and enterprise resources. Developers
+      can control network connectivity and file access, bringing agent execution into an environment designed
+      for enterprise\u2026"
+    title: Running OpenAI agents using a Databricks Sandbox
+  path: examples/agents_api/sandboxes/databricks/README.md
+  status: extracted
+  summary: "With this integration, OpenAI handles agent orchestration while Databricks Sandbox provides
+    on-demand compute for executing code and interacting with tools and enterprise resources. Developers
+    can control network connectivity and file access, bringing agent execution into an environment designed
+    for enterprise\u2026"
+  title: Running OpenAI agents using a Databricks Sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+  files: 3
+  fingerprint: 455daa73cc19262faaee97c8141abdd30cf3a2200467671b8e0a7f9c9e55edde
+  id: res-49385871ffa8f681daf9
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Your application creates an Agents API session and a Databricks sandbox, starts `codex exec-server`
+      in the sandbox, and runs one turn in which the agent writes a greeting file. The example reads the
+      file back to verify, then stops the executor, deletes the session, and deletes the sandbox. The
+      application drives\u2026"
+    title: Application-managed Databricks Sandbox
+  path: examples/agents_api/sandboxes/databricks/application_managed/README.md
+  status: extracted
+  summary: "Your application creates an Agents API session and a Databricks sandbox, starts `codex exec-server`
+    in the sandbox, and runs one turn in which the agent writes a greeting file. The example reads the
+    file back to verify, then stops the executor, deletes the session, and deletes the sandbox. The application
+    drives\u2026"
+  title: Application-managed Databricks Sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: cd93cb579bee83332bf866945353011d6b426892b65d4cd1475dc0fe28660d30
+  id: res-b0f9e26515f94c9367c5
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Run Agents API tasks with `codex exec-server` in Daytona sandboxes:'
+    title: Daytona sandboxes
+  path: examples/agents_api/sandboxes/daytona/README.md
+  status: extracted
+  summary: 'Run Agents API tasks with `codex exec-server` in Daytona sandboxes:'
+  title: Daytona sandboxes
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: b733fbfbc6d75de2df19d56c9e0892460edade63b624af8d3cd5464bc2cd5fae
+  id: res-5f96e81b65c980bd4920
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The application creates an Agents API session and a Daytona sandbox, starts `codex exec-server`,
+      and asks the agent to turn `brief.txt` into `plan.md`. It downloads the plan, deletes the sandbox,
+      and deletes the session.
+    title: Application-managed Daytona sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/daytona/README.md
+  path: examples/agents_api/sandboxes/daytona/application_managed/README.md
+  status: extracted
+  summary: The application creates an Agents API session and a Daytona sandbox, starts `codex exec-server`,
+    and asks the agent to turn `brief.txt` into `plan.md`. It downloads the plan, deletes the sandbox,
+    and deletes the session.
+  title: Application-managed Daytona sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    guide: 1
+  files: 4
+  fingerprint: 0e82a620c857836653e5f6895c13d3049fd203c24b1c470169dcd5af2f05da8e
+  id: res-5e7344e3eefd18205a3f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: A controller in a dedicated Daytona sandbox receives OpenAI webhooks and queues work in SQLite.
+      It starts or reconnects a separate worker sandbox for each API session. Agent commands run only
+      in the worker sandbox.
+    title: Daytona webhook-managed sandbox
+  original_path: examples/agents_api/sandboxes/webhook_managed/daytona/README.md
+  path: examples/agents_api/sandboxes/daytona/webhook_managed/README.md
+  status: extracted
+  summary: A controller in a dedicated Daytona sandbox receives OpenAI webhooks and queues work in SQLite.
+    It starts or reconnects a separate worker sandbox for each API session. Agent commands run only in
+    the worker sandbox.
+  title: Daytona webhook-managed sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    configuration: 1
+    guide: 1
+  files: 2
+  fingerprint: af158a720ffdb73fb1b34c1aa8ea621574fceba682544c93609865e32292aa80
+  id: res-b077cff10992f63e7660
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Both modes use [environment.yaml](environment.yaml). The `codex-agentapi` template starts
+      the executor, and only the restricted executor key is supplied to the sandbox. The webhook controller
+      is separate from sandbox compute and can run locally or on App Platform.
+    title: DigitalOcean sandboxes
+  path: examples/agents_api/sandboxes/digitalocean/README.md
+  status: extracted
+  summary: Both modes use [environment.yaml](environment.yaml). The `codex-agentapi` template starts the
+    executor, and only the restricted executor key is supplied to the sandbox. The webhook controller
+    is separate from sandbox compute and can run locally or on App Platform.
+  title: DigitalOcean sandboxes
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 8f1bdfbbe7cb99430069f41b69da6aa654a38a5018722e1552f64ba282069c3b
+  id: res-449989c7ede2b8610068
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The application creates an Agents API session and starts a DigitalOcean sandbox using the
+      `codex-agentapi` template. The template runs `codex exec-server`; OpenAI runs the agent. The application
+      downloads the generated `plan.md`, destroys the sandbox, and deletes the session.
+    references:
+    - https://github.com/digitalocean/pydo
+    title: Application-managed DigitalOcean sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/digitalocean/README.md
+  path: examples/agents_api/sandboxes/digitalocean/application_managed/README.md
+  status: extracted
+  summary: The application creates an Agents API session and starts a DigitalOcean sandbox using the `codex-agentapi`
+    template. The template runs `codex exec-server`; OpenAI runs the agent. The application downloads
+    the generated `plan.md`, destroys the sandbox, and deletes the session.
+  title: Application-managed DigitalOcean sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    configuration: 1
+    guide: 1
+  files: 5
+  fingerprint: 81d8c005861b33de7da65de1a207bc20595dd9f8aa93fe7af9be9687825db0a0
+  id: res-0dcf71b4bc1a54c50bb7
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The endpoint verifies the signature and provisions a DigitalOcean Managed Agents Runtime
+      Service (MARS) sandbox for the session that needs one. MARS boots a Firecracker microVM from a published
+      image that already contains the Codex CLI and starts the executor itself, so this handler never
+      runs `codex exec-server`\u2026"
+    title: DigitalOcean webhook-managed sandbox
+  original_path: examples/agents_api/sandboxes/webhook_managed/digitalocean/README.md
+  path: examples/agents_api/sandboxes/digitalocean/webhook_managed/README.md
+  status: extracted
+  summary: "The endpoint verifies the signature and provisions a DigitalOcean Managed Agents Runtime Service
+    (MARS) sandbox for the session that needs one. MARS boots a Firecracker microVM from a published image
+    that already contains the Codex CLI and starts the executor itself, so this handler never runs `codex
+    exec-server`\u2026"
+  title: DigitalOcean webhook-managed sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: e77b45b9854201aa49c6ea7db75d16fe6e72e6d69b4656bfa8eac5843a21ffec
+  id: res-f57a1597410166b837a0
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This example requires Docker. It does not include a webhook controller.
+    title: Docker sandbox
+  path: examples/agents_api/sandboxes/docker/README.md
+  status: extracted
+  summary: This example requires Docker. It does not include a webhook controller.
+  title: Docker sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    document: 1
+    guide: 1
+  files: 5
+  fingerprint: 1bc7d59825a34936933f5a140f411be325ccdc4ff61eed1933d11ecaa116186d
+  id: res-e9152d2b3b7d1a7d3122
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The application builds a local image, starts the executor, runs the agent against `sample_report.txt`,
+      and cleans up the container and API session.
+    title: Application-managed Docker sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/docker/README.md
+  path: examples/agents_api/sandboxes/docker/application_managed/README.md
+  status: extracted
+  summary: The application builds a local image, starts the executor, runs the agent against `sample_report.txt`,
+    and cleans up the container and API session.
+  title: Application-managed Docker sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 5576eff2aaf4507e15f3c6a6d263f9a954ed8bccb318a329e326b0f9fbf2b393
+  id: res-05aaab5ca1744f7f4bcc
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Run Agents API tasks with `codex exec-server` in E2B sandboxes:'
+    title: E2B sandboxes
+  path: examples/agents_api/sandboxes/e2b/README.md
+  status: extracted
+  summary: 'Run Agents API tasks with `codex exec-server` in E2B sandboxes:'
+  title: E2B sandboxes
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 02036afe1b0f1aa3eebb4cda579029d123348562a6e89f7c1a987ecdc3b3d929
+  id: res-fb36216716d5b03b762c
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The application creates an Agents API session and an E2B sandbox, starts `codex exec-server`,
+      and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, kills the sandbox, and
+      deletes the session.
+    title: Application-managed E2B sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/e2b/README.md
+  path: examples/agents_api/sandboxes/e2b/application_managed/README.md
+  status: extracted
+  summary: The application creates an Agents API session and an E2B sandbox, starts `codex exec-server`,
+    and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, kills the sandbox, and
+    deletes the session.
+  title: Application-managed E2B sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    guide: 1
+  files: 4
+  fingerprint: ed993de7344c375b74de90466cce02d73ccf4bf4b60a876ef5e766cc8320468f
+  id: res-e960d136d29b50e410d8
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: A controller in a dedicated E2B sandbox receives OpenAI webhooks and queues work in SQLite.
+      It starts or reconnects a separate worker sandbox for each API session. Agent commands run only
+      in the worker sandbox.
+    title: E2B webhook-managed sandbox
+  original_path: examples/agents_api/sandboxes/webhook_managed/e2b/README.md
+  path: examples/agents_api/sandboxes/e2b/webhook_managed/README.md
+  status: extracted
+  summary: A controller in a dedicated E2B sandbox receives OpenAI webhooks and queues work in SQLite.
+    It starts or reconnects a separate worker sandbox for each API session. Agent commands run only in
+    the worker sandbox.
+  title: E2B webhook-managed sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 9cb5ed7d9dad0df2a7b8a962af5363a3b728e2f81cb0ac6cf4e6a66896b321a1
+  id: res-d257949fbadc8331c22e
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Choose who provisions and cleans up the sandbox:'
+    title: Modal sandboxes
+  path: examples/agents_api/sandboxes/modal/README.md
+  status: extracted
+  summary: 'Choose who provisions and cleans up the sandbox:'
+  title: Modal sandboxes
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    document: 1
+    guide: 1
+  files: 4
+  fingerprint: dd139b49788baf884e6aadf7b348d453ba7bec64a813471df614d3a7af081bf7
+  id: res-19bf62c1e09da3735278
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The application builds an image remotely, starts a Modal sandbox, connects the executor,
+      runs the agent against `sample_report.txt`, and cleans up both resources.
+    title: Application-managed Modal sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/modal/README.md
+  path: examples/agents_api/sandboxes/modal/application_managed/README.md
+  status: extracted
+  summary: The application builds an image remotely, starts a Modal sandbox, connects the executor, runs
+    the agent against `sample_report.txt`, and cleans up both resources.
+  title: Application-managed Modal sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+  files: 3
+  fingerprint: de5299928069f397f4c59747de804d85eca47ba6a4a790168dc6f56ce2af3710
+  id: res-755d5c21a31e50752f85
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The endpoint verifies OpenAI signatures and queues work for a Modal function. One provisioning
+      worker processes requests in order and reuses named sandboxes.
+    title: Modal webhook-managed sandbox
+  original_path: examples/agents_api/sandboxes/webhook_managed/modal/README.md
+  path: examples/agents_api/sandboxes/modal/webhook_managed/README.md
+  status: extracted
+  summary: The endpoint verifies OpenAI signatures and queues work for a Modal function. One provisioning
+    worker processes requests in order and reuses named sandboxes.
+  title: Modal webhook-managed sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 221ac73d4fe9c8b92c480bebcda5cf3f487f3035b7a09e84dfd521901c6d351a
+  id: res-01b1a5c6e80e1025d15f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This example does not include a webhook controller.
+    title: OCI sandbox
+  path: examples/agents_api/sandboxes/oci/README.md
+  status: extracted
+  summary: This example does not include a webhook controller.
+  title: OCI sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+  files: 3
+  fingerprint: 0b2f3a86938fd81fa877afa2fe8f6dee19b54cab30344d6a3ffd94f8f2e7a87b
+  id: res-a3e28a659564f15a8b57
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Your application creates an Agents API session and an OCI GenAI Sandbox, starts `codex exec-server`,
+      and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, stops and deletes the
+      sandbox, and deletes the session.
+    title: Application-managed OCI GenAI Sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/oci/README.md
+  path: examples/agents_api/sandboxes/oci/application_managed/README.md
+  status: extracted
+  summary: Your application creates an Agents API session and an OCI GenAI Sandbox, starts `codex exec-server`,
+    and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, stops and deletes the sandbox,
+    and deletes the session.
+  title: Application-managed OCI GenAI Sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 0f75e0be7456b308ed35145f621567456928d726e2df9f7b010874473224c759
+  id: res-b492288376db9c56202c
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Choose who starts and reconnects the executor:'
+    title: Vercel sandboxes
+  path: examples/agents_api/sandboxes/vercel/README.md
+  status: extracted
+  summary: 'Choose who starts and reconnects the executor:'
+  title: Vercel sandboxes
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 2470b899696ee0d22cb83077014523b827a612e148bd1ffe5376c4087adf81b0
+  id: res-cf62ee506a2ba84b302a
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The application creates an Agents API session and a Vercel sandbox, starts `codex exec-server`,
+      and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, destroys the sandbox,
+      and deletes the session.
+    title: Application-managed Vercel sandbox
+  original_path: examples/agents_api/sandboxes/application_managed/vercel/README.md
+  path: examples/agents_api/sandboxes/vercel/application_managed/README.md
+  status: extracted
+  summary: The application creates an Agents API session and a Vercel sandbox, starts `codex exec-server`,
+    and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, destroys the sandbox, and
+    deletes the session.
+  title: Application-managed Vercel sandbox
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 0fcae7c248a2374314b2598d70713d168b6e1ae58e1cda5f8659590d62102dd9
+  id: res-bd2d84988a3eb2f822f7
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The endpoint verifies the signature and sends the session ID to Vercel Queues. The consumer
+      retrieves current session state and starts a named sandbox. OS locks prevent concurrent jobs from
+      installing twice or starting duplicate executors.
+    title: Vercel webhook-managed sandbox
+  original_path: examples/agents_api/sandboxes/webhook_managed/vercel/README.md
+  path: examples/agents_api/sandboxes/vercel/webhook_managed/README.md
+  status: extracted
+  summary: The endpoint verifies the signature and sends the session ID to Vercel Queues. The consumer
+    retrieves current session state and starts a named sandbox. OS locks prevent concurrent jobs from
+    installing twice or starting duplicate executors.
+  title: Vercel webhook-managed sandbox
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    data: 3
+    package: 1
+  files: 7
+  fingerprint: c653b3115ef12db0abb8f7d5fc309f80957f1507e1bb9fd1a695caceb2d6e338
+  id: res-76523c17353a43ca95dc
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: agents-api-webhook-vercel
+  original_path: examples/agents_api/sandboxes/webhook_managed/vercel/package.json
+  path: examples/agents_api/sandboxes/vercel/webhook_managed/package.json
+  status: review
+  summary: ''
+  title: agents-api-webhook-vercel
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    asset: 4
+    code: 17
+    configuration: 1
+    document: 1
+    package: 1
+  files: 24
+  fingerprint: 11ed82007090675bcfdc2050707c9ee849d036f2ded77a6d297d721d53579867
+  id: res-300a0e6fefa50479d10a
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: agents-sdk-deployment-manager-ui
+    version: 0.1.0
+  path: examples/agents_sdk/deployment_manager/package.json
+  status: review
+  summary: ''
+  title: agents-sdk-deployment-manager-ui
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 139508b3f22448a3ae1b232609262310f42ded45a1a502ca82a7c033156ba056
+  id: res-cc8ec068d075ef989457
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Local control-plane app for running and observing Agents SDK demo projects.
+    title: Agents SDK Deployment Manager
+  path: examples/agents_sdk/deployment_manager/README.md
+  status: extracted
+  summary: Local control-plane app for running and observing Agents SDK demo projects.
+  title: Agents SDK Deployment Manager
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: 0c39105b1bdf9209b08a373fba464bf0f8abc7486279714739a98069bba56161
+  id: res-71aa700f6c9d444c3613
+  issues: []
+  kind: package
+  metadata:
+    description: Local deployment manager for Agents SDK demos
+    name: agents-sdk-deployment-manager
+    version: 0.1.0
+  path: examples/agents_sdk/deployment_manager/pyproject.toml
+  status: extracted
+  summary: Local deployment manager for Agents SDK demos
+  title: agents-sdk-deployment-manager
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 2
+    guide: 1
+  files: 3
+  fingerprint: 734d32ea8a15becf1b0be674d316557acde8fb7460e92f8c8144451483d14ffd
+  id: res-3b18e456c8424022cbc0
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The updated [OpenAI Agents SDK](https://developers.openai.com/api/docs/guides/agents) gives
+      teams a model-native harness for building agents that can coordinate across tools, files, memory,
+      approvals, and sandbox compute. It's open source, so teams can inspect and customize runtime behavior.
+      Instead of rebuilding\u2026"
+    title: Migrate from the Claude Agent SDK to the OpenAI Agents SDK
+  path: examples/agents_sdk/migrate-from-claude-agent-sdk/README.md
+  status: extracted
+  summary: "The updated [OpenAI Agents SDK](https://developers.openai.com/api/docs/guides/agents) gives
+    teams a model-native harness for building agents that can coordinate across tools, files, memory,
+    approvals, and sandbox compute. It's open source, so teams can inspect and customize runtime behavior.
+    Instead of rebuilding\u2026"
+  title: Migrate from the Claude Agent SDK to the OpenAI Agents SDK
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 6
+    document: 1
+    guide: 1
+  files: 8
+  fingerprint: c06798773f6ff2abf086ab13ec3194bec1aaf21be182eb79019659ae860ded64
+  id: res-05e26e3d053dd893cf94
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Small offline fixture for the sandboxed migration cookbook.
+    title: Case summary service
+  path: examples/agents_sdk/sandboxed-code-migration/repo_fixtures/case_summary_service/README.md
+  status: extracted
+  summary: Small offline fixture for the sandboxed migration cookbook.
+  title: Case summary service
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 6
+    document: 1
+    guide: 1
+  files: 8
+  fingerprint: cf3fd8a93ee9c889f15910d479c6227aacd471710409070b84ec11e264b656f7
+  id: res-c29c28fcd0de7f1fe455
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This tiny package drafts a support-agent reply with the OpenAI Python client.
+    title: Customer Support Reply Bot
+  path: examples/agents_sdk/sandboxed-code-migration/repo_fixtures/support_reply_service/README.md
+  status: extracted
+  summary: This tiny package drafts a support-agent reply with the OpenAI Python client.
+  title: Customer Support Reply Bot
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 11
+    code: 18
+    data: 9
+    document: 9
+    guide: 1
+  files: 48
+  fingerprint: 04d101409f38f1373e8cd460db2c2c94f9a584309906b8840fbf574aa4794dc2
+  id: res-94feeab0b10c4b76e85d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Use audio understanding to evaluate recorded conversations, improve GPT-Live system instructions
+      and prompt-to-voice descriptions, and compare each candidate with a baseline.
+    title: Evaluating & Tuning GPT-Live Conversations with Audio Understanding
+  path: examples/audio/audio_understanding_voice_tuning/README.md
+  status: extracted
+  summary: Use audio understanding to evaluate recorded conversations, improve GPT-Live system instructions
+    and prompt-to-voice descriptions, and compare each candidate with a baseline.
+  title: Evaluating & Tuning GPT-Live Conversations with Audio Understanding
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 9
+    configuration: 1
+    data: 4
+    document: 5
+    guide: 1
+    provenance: 1
+    template: 1
+  files: 22
+  fingerprint: 02b9bfea02d4dd06c2bff5041b9ac33a41dae94a2523cce80170d6cab59f7643
+  id: res-e78f4de28bfcc94c0d7d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Send a recording to an audio understanding model, save its first transcript, and let it review
+      uncertain passages with audio tools. The output contains words, anonymous speaker labels, and timestamps.
+      Longer recordings run in consecutive windows, carrying voice examples forward to help preserve speaker
+      labels.
+    references:
+    - https://github.com/pyannote/AMI-diarization-setup
+    title: Audio understanding diarization sample
+  path: examples/audio/diarization/sample/README.md
+  status: extracted
+  summary: Send a recording to an audio understanding model, save its first transcript, and let it review
+    uncertain passages with audio tools. The output contains words, anonymous speaker labels, and timestamps.
+    Longer recordings run in consecutive windows, carrying voice examples forward to help preserve speaker
+    labels.
+  title: Audio understanding diarization sample
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 5
+    data: 6
+    document: 2
+    guide: 1
+  files: 14
+  fingerprint: a6b2d17ab9ef8c26c780d03d7c60112c6df731b98de60808cde5cecf0d20087d
+  id: res-cee9eabca042eb253f6d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: These are the four eight-minute excerpts used by the cookbook, plus its 16-second worked-example
+      clip. All files are mono, 16 kHz, 16-bit PCM WAV. Every WAV has a `.reference.json` file with the
+      same stem.
+    title: Bundled AMI recordings
+  path: examples/audio/diarization/sample/samples/ami/README.md
+  status: extracted
+  summary: These are the four eight-minute excerpts used by the cookbook, plus its 16-second worked-example
+    clip. All files are mono, 16 kHz, 16-bit PCM WAV. Every WAV has a `.reference.json` file with the
+    same stem.
+  title: Bundled AMI recordings
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    asset: 2
+    code: 1
+    configuration: 3
+    data: 4
+    document: 5
+    package: 1
+    template: 1
+  files: 17
+  fingerprint: 65d44144ebc9716cfaf20da2a4aefe45692c82d65fcb34731560b147d5a7029a
+  id: res-ab0633e8676c2cc587e7
+  issues: []
+  kind: package
+  metadata:
+    description: Modular single-turn and full-duplex voice-agent evaluation toolkit
+    name: gpt-live-evals
+    version: 0.1.0
+  path: examples/audio/duplex_voice_agent_evaluation/pyproject.toml
+  status: extracted
+  summary: Modular single-turn and full-duplex voice-agent evaluation toolkit
+  title: gpt-live-evals
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 56ebdc059abeaba49a9f6ab5b567e8d978c4fd38dfd4d59c7fbc983cb1034b29
+  id: res-3f46e70934c28f27b255
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'This repository contains three independently usable evaluation harnesses for the same GPT
+      Live voice assistant: 1. CRAWL: synthetic single-turn requests. 2. WALK: recorded single-turn requests.
+      3. RUN: simulated multi-turn conversations.'
+    title: Evaluating full-duplex voice agents
+  path: examples/audio/duplex_voice_agent_evaluation/README.md
+  status: extracted
+  summary: 'This repository contains three independently usable evaluation harnesses for the same GPT
+    Live voice assistant: 1. CRAWL: synthetic single-turn requests. 2. WALK: recorded single-turn requests.
+    3. RUN: simulated multi-turn conversations.'
+  title: Evaluating full-duplex voice agents
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 15
+    guide: 1
+  files: 16
+  fingerprint: 0b55e14390936963434faf66bc86801a08954f66e2fd6ca58056ea740444138f
+  id: res-e0bdd002350ab9c2dbfd
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "One GPT Live voice frontend supports two backend-delegation architectures. Both use the
+      same evaluation scenarios, application state, and grading. Commands below assume the harness directory;
+      see [setup](../README.md#3-set-up-and-run) for setup and installed-wheel usage. Live commands require
+      model access and incur\u2026"
+    title: Evaluated assistant
+  path: examples/audio/duplex_voice_agent_evaluation/assistants/README.md
+  status: extracted
+  summary: "One GPT Live voice frontend supports two backend-delegation architectures. Both use the same
+    evaluation scenarios, application state, and grading. Commands below assume the harness directory;
+    see [setup](../README.md#3-set-up-and-run) for setup and installed-wheel usage. Live commands require
+    model access and incur\u2026"
+  title: Evaluated assistant
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 15
+    data: 2
+    document: 1
+    guide: 1
+  files: 19
+  fingerprint: 098d39a2e9e07896b900d71f58dd0055b946ecc92cc6f3b58378666eef450f9b
+  id: res-ea7f733d64e528e1872f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Configures GPT Live with `session.delegation.type: "client"`. This assistant owns transcript
+      handoffs, backend conversation memory, application-tool execution, and `session.commentary.append`
+      result injection.'
+    title: Application-managed client delegation
+  path: examples/audio/duplex_voice_agent_evaluation/assistants/client/README.md
+  status: extracted
+  summary: 'Configures GPT Live with `session.delegation.type: "client"`. This assistant owns transcript
+    handoffs, backend conversation memory, application-tool execution, and `session.commentary.append`
+    result injection.'
+  title: Application-managed client delegation
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 6
+    document: 2
+    guide: 1
+  files: 9
+  fingerprint: 2a28ff7cb03c1c8c1a554f5afabd9e7a49663a0852626b41bf5f290048805d3b
+  id: res-e7275cda1018d25cdeb3
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Edit `prompts/voice.txt` to change the assistant's spoken behavior. Configure the GPT Live
+      model, voice, endpoint, and credentials in the selected `.env` file or shell. See [environment-file
+      selection](../../README.md#environment-file-selection) and [security and artifact\u2026"
+    title: Shared GPT Live frontend
+  path: examples/audio/duplex_voice_agent_evaluation/assistants/frontend/README.md
+  status: extracted
+  summary: "Edit `prompts/voice.txt` to change the assistant's spoken behavior. Configure the GPT Live
+    model, voice, endpoint, and credentials in the selected `.env` file or shell. See [environment-file
+    selection](../../README.md#environment-file-selection) and [security and artifact\u2026"
+  title: Shared GPT Live frontend
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 6
+    data: 2
+    document: 1
+    guide: 1
+  files: 10
+  fingerprint: 7ca9f0cc59d8cb1704853b52626c1495df882df3d8d8cb3efaf6a4e525e19b63
+  id: res-87a0317915ecddecea9f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Configures GPT Live with `session.delegation.type: "responses"`. GPT Live owns backend conversation
+      continuity and result injection; application tool calls execute inside the assistant against isolated
+      application-owned state. Evaluators only observe tool events and final state.'
+    title: OpenAI-managed Responses delegation
+  path: examples/audio/duplex_voice_agent_evaluation/assistants/responses/README.md
+  status: extracted
+  summary: 'Configures GPT Live with `session.delegation.type: "responses"`. GPT Live owns backend conversation
+    continuity and result injection; application tool calls execute inside the assistant against isolated
+    application-owned state. Evaluators only observe tool events and final state.'
+  title: OpenAI-managed Responses delegation
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 19
+    configuration: 1
+    data: 1
+    guide: 1
+  files: 23
+  fingerprint: cf8dc65e7a619d8753ba5b8abca270ba8fb0d2cb33f71cfeb04364e5def2a099
+  id: res-4aeb71b6fae2134baa55
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: CRAWL is a repeatable single-turn evaluation harness for GPT Live voice agents. It turns
+      scenario text into reusable caller audio, sends one spoken request to the assistant, and grades
+      the spoken response, delegation and tool behavior, and final application state.
+    title: Crawl harness
+  path: examples/audio/duplex_voice_agent_evaluation/crawl_harness/README.md
+  status: extracted
+  summary: CRAWL is a repeatable single-turn evaluation harness for GPT Live voice agents. It turns scenario
+    text into reusable caller audio, sends one spoken request to the assistant, and grades the spoken
+    response, delegation and tool behavior, and final application state.
+  title: Crawl harness
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 38
+    configuration: 1
+    data: 1
+    guide: 1
+  files: 42
+  fingerprint: 1285e813c60d65e0ad4aa5ac93b22e2cf6f0d982daa8604bb420fbe24dce4277
+  id: res-d9d23464f76c9137cd57
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "RUN evaluates a GPT Live voice agent through a complete, continuously paced conversation.
+      A simulated caller follows a private goal and agenda while the assistant answers, delegates, uses
+      tools, and changes application state. The bundled restaurant scenarios are examples, not a product
+      constraint; customers can\u2026"
+    title: Run harness
+  path: examples/audio/duplex_voice_agent_evaluation/run_harness/README.md
+  status: extracted
+  summary: "RUN evaluates a GPT Live voice agent through a complete, continuously paced conversation.
+    A simulated caller follows a private goal and agenda while the assistant answers, delegates, uses
+    tools, and changes application state. The bundled restaurant scenarios are examples, not a product
+    constraint; customers can\u2026"
+  title: Run harness
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 41
+    guide: 1
+  files: 43
+  fingerprint: 3bdded79621b506c6d0d628e126d72627c76123b2681a3dba47d3630f42cfe8d
+  id: res-6df01a205a3eea02d682
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Each evaluation session receives an isolated tool executor and application state. The phase-specific
+      runner and graders decide how to create the caller, execute the scenario, and interpret the result.
+      RUN keeps its two GPT Live participant sessions, caller agenda, audio relay, completion observer,
+      and post-hoc\u2026"
+    title: Shared evaluation infrastructure
+  path: examples/audio/duplex_voice_agent_evaluation/shared/README.md
+  status: extracted
+  summary: "Each evaluation session receives an isolated tool executor and application state. The phase-specific
+    runner and graders decide how to create the caller, execute the scenario, and interpret the result.
+    RUN keeps its two GPT Live participant sessions, caller agenda, audio relay, completion observer,
+    and post-hoc\u2026"
+  title: Shared evaluation infrastructure
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 27
+    code: 5
+    configuration: 1
+    data: 1
+    guide: 1
+  files: 35
+  fingerprint: a63e6790e74b20e5789abae7b891aa0d598ffb34e6f68aba2c067c50061bb935
+  id: res-d3f77f5d54a93a5e4daa
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "WALK evaluates a GPT Live voice agent using reusable caller recordings. Approved human recordings
+      are strongly preferred because they capture real voices, pronunciation, microphones, and environments.
+      When human audio is unavailable, separately generated synthetic WAVs can provide a controlled fallback.
+      Evaluation\u2026"
+    title: Walk harness
+  path: examples/audio/duplex_voice_agent_evaluation/walk_harness/README.md
+  status: extracted
+  summary: "WALK evaluates a GPT Live voice agent using reusable caller recordings. Approved human recordings
+    are strongly preferred because they capture real voices, pronunciation, microphones, and environments.
+    When human audio is unavailable, separately generated synthetic WAVs can provide a controlled fallback.
+    Evaluation\u2026"
+  title: Walk harness
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 12
+    code: 30
+    configuration: 1
+    data: 10
+    document: 9
+    guide: 1
+  files: 63
+  fingerprint: f523bf8382ac4c39609c85e9c2bbdd32b0180123b17e0a3dd04f4035613b8cf0
+  id: res-7e9fd95f79fefaf2869b
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Use one of these apps to try the pattern from the [Cookbook article](../../../articles/sop_to_voice_agent_builder.md).
+      Blossom Store follows an order-support procedure. The availability interviewer gets its questions
+      from a local applicant tracking system (ATS). Both apps let GPT-Live speak and keep the order or\u2026"
+    title: Voice agents that follow an SOP
+  path: examples/audio/sop_voice_workflows/README.md
+  status: extracted
+  summary: "Use one of these apps to try the pattern from the [Cookbook article](../../../articles/sop_to_voice_agent_builder.md).
+    Blossom Store follows an order-support procedure. The availability interviewer gets its questions
+    from a local applicant tracking system (ATS). Both apps let GPT-Live speak and keep the order or\u2026"
+  title: Voice agents that follow an SOP
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    asset: 3
+    code: 34
+    configuration: 2
+    data: 1
+    document: 8
+    package: 1
+  files: 49
+  fingerprint: c5935864e92b819e4e743914ef22ccfe38da1fe4443464bb9732e3b2808a1f11
+  id: res-5d3d1ee158cfdfb99943
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    license: MIT
+    name: chatgpt-interval-usage-limits
+    version: 1.0.0
+  path: examples/chatgpt/daily_usage_limits/package.json
+  status: review
+  summary: ''
+  title: chatgpt-interval-usage-limits
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 01334586a442af11c2c63ed4bf4752e3d973a90f404f4cef0187a34af7fc2816
+  id: res-bf3bd0d8b2516bfcf34c
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This runnable example automates ChatGPT Enterprise and Edu usage-limit updates with the [ChatGPT
+      Admin API](https://chatgpt.com/public/admin/api-reference). It includes a Node.js program you can
+      try locally, then configure for your workspace.
+    title: Release ChatGPT usage budgets hourly, daily, or weekly
+  path: examples/chatgpt/daily_usage_limits/README.md
+  status: extracted
+  summary: This runnable example automates ChatGPT Enterprise and Edu usage-limit updates with the [ChatGPT
+    Admin API](https://chatgpt.com/public/admin/api-reference). It includes a Node.js program you can
+    try locally, then configure for your workspace.
+  title: Release ChatGPT usage budgets hourly, daily, or weekly
+- basis: structure only
+  category: archive
+  collection: null
+  file_kinds:
+    archive: 1
+  files: 1
+  fingerprint: 8353a85ef908d992a8fc9c369281cdc0a1151f955a55c0c6220ca6b0f34b2c8a
+  id: res-63e79b8a6fc59542b0db
+  issues:
+  - contents not inspected
+  - needs description
+  kind: archive
+  path: examples/chatgpt/daily_usage_limits/assets/chatgpt-usage-budget-starter.zip
+  status: review
+  summary: ''
+  title: chatgpt-usage-budget-starter.zip
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    code: 10
+    configuration: 1
+    data: 2
+    package: 1
+  files: 14
+  fingerprint: 30b61bd3dadc07ab0ad49fc539a73f322f413670bd2605eee848d432cae4e641
+  id: res-467c1bf119731db0ef23
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: cookbook-daily-usage-limits-aws
+    version: 1.0.0
+  path: examples/chatgpt/daily_usage_limits/aws/package.json
+  status: review
+  summary: ''
+  title: cookbook-daily-usage-limits-aws
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    data: 63
+    document: 31
+    guide: 1
+  files: 95
+  fingerprint: da0f18ff91fadde1e5af839d7ff5cd472271fefb9d1a0c80d78a4771cf0486d8
+  id: res-800b6c2d3e83b522a6bc
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Sample data for [`Data_extraction_transformation.ipynb`](../../Data_extraction_transformation.ipynb):'
+    title: Hotel invoice sample data
+  path: examples/data/hotel_invoices/README.md
+  status: extracted
+  summary: 'Sample data for [`Data_extraction_transformation.ipynb`](../../Data_extraction_transformation.ipynb):'
+  title: Hotel invoice sample data
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 5
+    data: 1
+    guide: 1
+  files: 8
+  fingerprint: e6fae46a6ff2117642bf2880c572d754d861c58b857c48be147332dfd7008f6a
+  id: res-2992c9c4b2069db9bef0
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The [Decisions API](https://developers.openai.com/api/docs/guides/decisions) answers focused
+      questions about text, images, and JSON. These examples show how to use its answers in application
+      workflows.
+    title: Decisions API examples
+  path: examples/decisions/README.md
+  status: extracted
+  summary: The [Decisions API](https://developers.openai.com/api/docs/guides/decisions) answers focused
+    questions about text, images, and JSON. These examples show how to use its answers in application
+    workflows.
+  title: Decisions API examples
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 20
+    code: 2
+    configuration: 1
+    data: 1
+    document: 1
+    guide: 1
+    provenance: 1
+  files: 27
+  fingerprint: 2396266979248554f9b148ac63f747e52425554d6f70b2bc76441accc3bf7817
+  id: res-96efff03c487701691e1
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'The [Decisions API](https://developers.openai.com/api/docs/guides/decisions) answers focused
+      questions about text, images, and JSON. You provide evidence and checks; the API returns typed answers.
+      This notebook uses choice questions with three outcomes: `match`, `mismatch`, and `insufficient_evidence`.'
+    title: Review product listings and campaigns with the Decisions API
+  path: examples/decisions/product_content_review/README.md
+  status: extracted
+  summary: 'The [Decisions API](https://developers.openai.com/api/docs/guides/decisions) answers focused
+    questions about text, images, and JSON. You provide evidence and checks; the API returns typed answers.
+    This notebook uses choice questions with three outcomes: `match`, `mismatch`, and `insufficient_evidence`.'
+  title: Review product listings and campaigns with the Decisions API
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    document: 1
+    guide: 1
+  files: 3
+  fingerprint: 48285610bdd21dbf3584d04357c9b908d8bbc908d4c210387ab9263692748fad
+  id: res-ea1031a360b0d27b638d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This is a minimal example of a Deep Research style MCP server for searching and fetching
+      files from the OpenAI file storage service.
+    title: MCP for Deep Research
+  path: examples/deep_research_api/how_to_build_a_deep_research_mcp_server/README.md
+  status: extracted
+  summary: This is a minimal example of a Deep Research style MCP server for searching and fetching files
+    from the OpenAI file storage service.
+  title: MCP for Deep Research
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 10
+    document: 1
+    guide: 1
+  files: 12
+  fingerprint: d3aa5896228b94bc7ba7f693686c6dc53b61637ddb591bddbc26d49f6523c6ab
+  id: res-2eefc8ea75ff89c0eca0
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This folder contains a lightweight vision eval harness plus example runners for image generation
+      and image editing. The code mirrors the structure of `examples/evals/realtime_evals/` so you can
+      adapt it quickly.
+    title: Image Generation + Editing Evals
+  path: examples/evals/imagegen_evals/README.md
+  status: extracted
+  summary: This folder contains a lightweight vision eval harness plus example runners for image generation
+    and image editing. The code mirrors the structure of `examples/evals/realtime_evals/` so you can adapt
+    it quickly.
+  title: Image Generation + Editing Evals
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: bbf729eac73b66f4772fadc7ca304a1e145a8b001831dadc2b2221fc9fcb4c7f
+  id: res-c87d00cf3a402f719235
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'This harness runs two example cases:'
+    title: Editing Harness
+  path: examples/evals/imagegen_evals/editing_harness/README.md
+  status: extracted
+  summary: 'This harness runs two example cases:'
+  title: Editing Harness
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 3660b0d1474237ed81a62a33a6f544595c934a4aa945bb81d19f64a566e13d46
+  id: res-50a4aaeeeb5977cff827
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'This harness runs two example cases:'
+    title: Generation Harness
+  path: examples/evals/imagegen_evals/generation_harness/README.md
+  status: extracted
+  summary: 'This harness runs two example cases:'
+  title: Generation Harness
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    code: 23
+    configuration: 2
+    data: 1
+    document: 3
+    package: 1
+  files: 30
+  fingerprint: 5bf54959378ba39bfc2b5185d02e68027a8528916f5fbc37506fe3fb6a64afdc
+  id: res-bd2074f44bc4226d402a
+  issues: []
+  kind: package
+  metadata:
+    description: Real-time evaluation examples using the OpenAI Realtime API
+    name: realtime-evals
+    version: 0.1.0
+  path: examples/evals/realtime_evals/pyproject.toml
+  status: extracted
+  summary: Real-time evaluation examples using the OpenAI Realtime API
+  title: realtime-evals
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 567096daa20d657f6467e7c2ea8ecf44ea30b394637d02b5b854bbf48f02fd7c
+  id: res-35301e754d3535a827aa
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "This folder contains three evaluation harnesses for the Realtime API that increase in complexity:
+      **crawl \u2192 walk \u2192 run**."
+    title: Realtime Evals
+  path: examples/evals/realtime_evals/README.md
+  status: extracted
+  summary: "This folder contains three evaluation harnesses for the Realtime API that increase in complexity:
+    **crawl \u2192 walk \u2192 run**."
+  title: Realtime Evals
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    data: 1
+    guide: 1
+  files: 3
+  fingerprint: 9755a4d1486feeeafb09518f8dc27551597fb43f8e579a73ee5f5fac3fefbaaa
+  id: res-bcdd17ed502ec2118792
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Deterministic single-turn replay for Realtime evals. This harness feeds fixed audio inputs
+      to a Realtime session so you can compare runs with minimal variance. It is best for quick iteration
+      and controlled comparisons.
+    title: Crawl Harness
+  path: examples/evals/realtime_evals/crawl_harness/README.md
+  status: extracted
+  summary: Deterministic single-turn replay for Realtime evals. This harness feeds fixed audio inputs
+    to a Realtime session so you can compare runs with minimal variance. It is best for quick iteration
+    and controlled comparisons.
+  title: Crawl Harness
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 5
+    configuration: 1
+    guide: 1
+  files: 7
+  fingerprint: 4efd4e247ba72b8b3665261bc67d695e0d2d7212219f1e8b4e008e5a7d609a65
+  id: res-39d06d99f5538ea64953
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This directory contains a [Streamlit](https://streamlit.io/) app for exploring saved realtime
+      eval runs from the crawl, walk, and run harnesses, plus bootstrap-generated eval folders created
+      under `examples/evals/realtime_evals/`.
+    title: Results Viewer
+  path: examples/evals/realtime_evals/results_viewer/README.md
+  status: extracted
+  summary: This directory contains a [Streamlit](https://streamlit.io/) app for exploring saved realtime
+    eval runs from the crawl, walk, and run harnesses, plus bootstrap-generated eval folders created under
+    `examples/evals/realtime_evals/`.
+  title: Results Viewer
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    data: 4
+    guide: 1
+  files: 6
+  fingerprint: 5ca4f85b993c9405bd69a2271b360878a2695c9737ff24d201e444821f968bbd
+  id: res-71810435c28932f874a6
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Model-simulated multi-turn eval harness for the Realtime API. This harness uses one realtime
+      model as the user simulator (audio-only) and another realtime model as the assistant under test.
+      It replays fixed chunking (VAD off), mocks tools from the simulation JSON, and records full traces.
+    title: Run Harness
+  path: examples/evals/realtime_evals/run_harness/README.md
+  status: extracted
+  summary: Model-simulated multi-turn eval harness for the Realtime API. This harness uses one realtime
+    model as the user simulator (audio-only) and another realtime model as the assistant under test. It
+    replays fixed chunking (VAD off), mocks tools from the simulation JSON, and records full traces.
+  title: Run Harness
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    configuration: 1
+    document: 1
+    skill: 1
+  files: 4
+  fingerprint: 602eef20f6b28ce7f1c3bc411188f6ae72ca3b441dcb121989ea7d411f85c1bb
+  id: res-ed96d3ed39a61a6093fd
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Bootstrap a new realtime eval folder inside this cookbook repo by choosing the right
+      harness from examples/evals/realtime_evals, scaffolding prompt/tools/data files, generating a useful
+      README, and validating it with smoke, full eval, and test runs. Use when a user wants to start a
+      new crawl, walk, or run realtime eval in this repository.
+    name: bootstrap-realtime-eval
+    title: Bootstrap Realtime Eval
+  path: examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md
+  status: review
+  summary: Bootstrap a new realtime eval folder inside this cookbook repo by choosing the right harness
+    from examples/evals/realtime_evals, scaffolding prompt/tools/data files, generating a useful README,
+    and validating it with smoke, full eval, and test runs. Use when a user wants to start a new crawl,
+    walk, or run realtime eval in this repository.
+  title: bootstrap-realtime-eval
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 11
+    code: 2
+    data: 1
+    guide: 1
+  files: 15
+  fingerprint: 6af44e86d737ca2609a19eae23df272ef549d6e7a22f866fa48d2b8020b474c1
+  id: res-f23011b2b6b220cb328c
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The walk harness replays saved audio to make realtime eval runs comparable. It streams G.711
+      mu-law WAV files in fixed-size chunks, commits the user turn manually (VAD off), and records responses,
+      tool calls, and latency metrics.
+    title: Walk Harness
+  path: examples/evals/realtime_evals/walk_harness/README.md
+  status: extracted
+  summary: The walk harness replays saved audio to make realtime eval runs comparable. It streams G.711
+    mu-law WAV files in fixed-size chunks, commits the user turn manually (VAD off), and records responses,
+    tool calls, and latency metrics.
+  title: Walk Harness
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 4
+    configuration: 1
+    document: 1
+    guide: 1
+  files: 7
+  fingerprint: 1dde2de4ac3b1daa36cc58153ceb0e71ceafb354390c53a1e6a295aef94a3a4c
+  id: res-6698b0d915fc864910a4
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: A full-stack, Databricks-themed conversational assistant for supply chain queries, powered
+      by OpenAI Agents and Databricks MCP servers. Includes a React chat UI and a FastAPI backend that
+      streams agent responses.
+    title: Databricks MCP Assistant (with React UI)
+  path: examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/README.md
+  status: extracted
+  summary: A full-stack, Databricks-themed conversational assistant for supply chain queries, powered
+    by OpenAI Agents and Databricks MCP servers. Includes a React chat UI and a FastAPI backend that streams
+    agent responses.
+  title: Databricks MCP Assistant (with React UI)
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    asset: 2
+    code: 8
+    configuration: 1
+    data: 1
+    document: 1
+    package: 1
+  files: 14
+  fingerprint: cff7e76d877a907a899c2e6576cecdbee0505de9dc36d8d42df18ac79ff64627
+  id: res-d7d7b5c5789e89e4babf
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: ui
+    version: 0.0.0
+  path: examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/ui/package.json
+  status: review
+  summary: ''
+  title: ui
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: b452c49f4b4a0f659682e8a2b71fce113d7e8fbf31bfe5e2d90a142290da9fb2
+  id: res-1993a3b452fdb3b8b967
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This template provides a minimal setup to get React working in Vite with HMR and some ESLint
+      rules.
+    title: React + Vite
+  path: examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/ui/README.md
+  status: extracted
+  summary: This template provides a minimal setup to get React working in Vite with HMR and some ESLint
+    rules.
+  title: React + Vite
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 2
+    code: 2
+    configuration: 1
+    document: 5
+    guide: 1
+    template: 1
+  files: 12
+  fingerprint: c5091196fd2f65fe0fe8a7743e022dcd0aa8c0ad9b03203ffe818fd5a4668ec9
+  id: res-04bce99d0e8c7973fd2f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "In this cookbook, you'll build a private flight assistant for a fictional airline and learn
+      how to connect ChatGPT to an OpenAI Agents SDK workflow backed by Amazon Bedrock. The sample **Eliza
+      Airlines** flights use `ELZ` identifiers and sample data; the tools can search and report status,
+      but cannot book, change,\u2026"
+    title: Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore
+  path: examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/README.md
+  status: extracted
+  summary: "In this cookbook, you'll build a private flight assistant for a fictional airline and learn
+    how to connect ChatGPT to an OpenAI Agents SDK workflow backed by Amazon Bedrock. The sample **Eliza
+    Airlines** flights use `ELZ` identifiers and sample data; the tools can search and report status,
+    but cannot book, change,\u2026"
+  title: Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    code: 22
+    data: 3
+    document: 1
+    package: 1
+  files: 27
+  fingerprint: 135ab44b67e1f5ede1618422ac8143400fcde16712fad78e62af83a15bcdbd97
+  id: res-7fd8dc7c37603eeccc2e
+  issues: []
+  kind: package
+  metadata:
+    description: Typed MCP server backed by a local Agents SDK workflow with AWS-default tracing
+    license: MIT
+    name: chatgpt-agents-sdk-aws-agentcore-mcp-adapter
+    version: 0.1.0
+  path: examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/mcp-adapter/package.json
+  status: extracted
+  summary: Typed MCP server backed by a local Agents SDK workflow with AWS-default tracing
+  title: chatgpt-agents-sdk-aws-agentcore-mcp-adapter
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    code: 38
+    configuration: 1
+    data: 5
+    package: 1
+  files: 45
+  fingerprint: fb05a2ed3900a1f027daf6efdc84a5f2a8c2fc1d6444e0d6124d10759c137a94
+  id: res-57e822acfa3afcde9c1f
+  issues: []
+  kind: package
+  metadata:
+    description: Local Agents SDK sample with AWS-default tracing and optional AgentCore evaluation
+    license: MIT
+    name: chatgpt-agents-sdk-aws-agentcore-runtime
+    version: 0.1.0
+  path: examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/runtime-agent/package.json
+  status: extracted
+  summary: Local Agents SDK sample with AWS-default tracing and optional AgentCore evaluation
+  title: chatgpt-agents-sdk-aws-agentcore-runtime
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: 83b32c2351663b802d4b0e3267257954825511a18d69f99774c2671afbaa6ae1
+  id: res-a46e2192df37d405d82a
+  issues: []
+  kind: package
+  metadata:
+    description: OpenAI Agents SDK sample using Amazon Bedrock with AWS-default tracing
+    license: MIT
+    name: chatgpt-agents-sdk-aws-agentcore-runtime
+    version: 0.1.0
+  path: examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/runtime-agent/pyproject.toml
+  status: extracted
+  summary: OpenAI Agents SDK sample using Amazon Bedrock with AWS-default tracing
+  title: chatgpt-agents-sdk-aws-agentcore-runtime
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    code: 30
+    configuration: 1
+    package: 1
+    template: 1
+  files: 33
+  fingerprint: 5c93700aaea5b8b9665beeba561e1011ee52dd170be9e33cc58b9b35634a84bf
+  id: res-cbe245dfe0313cdcf54d
+  issues: []
+  kind: package
+  metadata:
+    description: Synthetic agentic-commerce Cookbook using the OpenAI Agents SDK and AgentCore Payments
+    name: agentic-commerce-openai-agentcore-payments
+    version: 0.1.0
+  path: examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/pyproject.toml
+  status: extracted
+  summary: Synthetic agentic-commerce Cookbook using the OpenAI Agents SDK and AgentCore Payments
+  title: agentic-commerce-openai-agentcore-payments
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: cc34ad58a42bc5df5dfc061edd50f917e337ca4b9796da8571cfe69f72f2bd7b
+  id: res-a493ea9b2f818a1c301f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: An agent researching a supplier may need a paid risk report, a sanctions check, or current
+      search results. The application must decide which services the agent can use, how much it can spend,
+      and when a person must approve a purchase.
+    title: Build an AI agent that can pay for APIs using AgentCore Payments
+  path: examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/README.md
+  status: extracted
+  summary: An agent researching a supplier may need a paid risk report, a sanctions check, or current
+    search results. The application must decide which services the agent can use, how much it can spend,
+    and when a person must approve a purchase.
+  title: Build an AI agent that can pay for APIs using AgentCore Payments
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    guide: 1
+  files: 4
+  fingerprint: bfacc1d8b92f6cd0f8ccdda5e0211a38508e000d81d328e2a142c85341e491b3
+  id: res-8d71cd16c9d0d3c93ca8
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The adjacent Cookbook notebook imports this package to keep the walkthrough concise. The
+      `knowledge_base.py` module defines the Bedrock Managed Knowledge Base, S3 connector, and service-managed
+      embedding configuration. The `runtime_source` directory contains the complete Python application
+      and package manifest that\u2026"
+    title: Prior authorization AgentCore support code
+  path: examples/partners/AWS/prior_authorization_agentcore/README.md
+  status: extracted
+  summary: "The adjacent Cookbook notebook imports this package to keep the walkthrough concise. The `knowledge_base.py`
+    module defines the Bedrock Managed Knowledge Base, S3 connector, and service-managed embedding configuration.
+    The `runtime_source` directory contains the complete Python application and package manifest that\u2026"
+  title: Prior authorization AgentCore support code
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    code: 4
+    package: 1
+    template: 1
+  files: 6
+  fingerprint: c906f3d01192eaede8219898175c47c04b18be1ebe3de632798f281ed81bcf66
+  id: res-60f4c2646e47cd327bad
+  issues: []
+  kind: package
+  metadata:
+    description: Prior authorization review with managed hybrid retrieval
+    name: policy-to-review-agent
+    version: 0.2.0
+  path: examples/partners/AWS/prior_authorization_agentcore/runtime_source/pyproject.toml
+  status: extracted
+  summary: Prior authorization review with managed hybrid retrieval
+  title: policy-to-review-agent
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    code: 14
+    configuration: 4
+    data: 5
+    package: 1
+    template: 2
+  files: 26
+  fingerprint: 477b2a5bf6ce54f02983c0c8e1697546e0982d22b7f29b2fc114dbebb6916130
+  id: res-5720e36eabad852ebdb3
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: standalone-bls-mcp-eval
+  path: examples/partners/harness_aware_plugin_evals/package.json
+  status: review
+  summary: ''
+  title: standalone-bls-mcp-eval
+- basis: source metadata
+  category: example
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: d1d29d7ea52506c47d6b4fd5725982983392c29e57cc22f31b74faadd2088de5
+  id: res-425af1f87653df792880
+  issues: []
+  kind: package
+  metadata:
+    description: BLS - Bureau of Labor Statistics plugin.
+    license: MIT
+    name: BLS
+    version: 0.0.1
+  path: examples/partners/harness_aware_plugin_evals/.codex-home/marketplaces/cookbook-plugins/plugins/bls/.codex-plugin/plugin.json
+  status: extracted
+  summary: BLS - Bureau of Labor Statistics plugin.
+  title: BLS
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    data: 1
+    guide: 1
+  files: 2
+  fingerprint: 875bfd04932bf0a595f429c60d071fb288e8a72f3d200a59a60a2851fd09e294
+  id: res-3268ea37ffe861c4443d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Connects Codex to the cookbook's BLS evaluation MCP server in `.mcp.json`.
+    title: BLS Plugin
+  path: examples/partners/harness_aware_plugin_evals/.codex-home/marketplaces/cookbook-plugins/plugins/bls/README.md
+  status: extracted
+  summary: Connects Codex to the cookbook's BLS evaluation MCP server in `.mcp.json`.
+  title: BLS Plugin
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 94ad3f88da1b894226ab9d0d035269cf3506a87291adc5cc3bda52d815ffc459
+  id: res-d931c2f7d3022233c325
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Companion to the [Harness-aware evaluation of plugins](harness_aware_plugin_evals.ipynb)
+      cookbook. Refer to the cookbook for the purpose and tradeoffs of each evaluation approach. This
+      README walks through the steps required to run the example.
+    title: Harness-aware eval example
+  path: examples/partners/harness_aware_plugin_evals/README.md
+  status: extracted
+  summary: Companion to the [Harness-aware evaluation of plugins](harness_aware_plugin_evals.ipynb) cookbook.
+    Refer to the cookbook for the purpose and tradeoffs of each evaluation approach. This README walks
+    through the steps required to run the example.
+  title: Harness-aware eval example
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: 4972cf0af0fa5c0c05a6892ec82e98f5908329f598c895e814d367e6ccaf21e9
+  id: res-b4813d67d3ef9e273e06
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: standalone-bls-mcp-eval
+    version: 0.1.0
+  path: examples/partners/harness_aware_plugin_evals/pyproject.toml
+  status: review
+  summary: ''
+  title: standalone-bls-mcp-eval
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 4
+    data: 3
+    document: 1
+    guide: 1
+  files: 9
+  fingerprint: 27d6407bb682b692183e74e337752ad7928afbd65feee9faf374470392068c8b
+  id: res-66a827191d3486a0066f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "This example is a self-contained OpenAI Cookbook notebook for macro-level evaluation of
+      a traced multi-agent system. It starts from synthetic exported trace bundles plus saved lower-level
+      eval labels, turns each run into compact analysis documents, discovers recurring behavior patterns,
+      and drills into one pattern\u2026"
+    title: Macro Evals for Agentic Systems
+  path: examples/partners/macro_evals_for_agentic_systems/README.md
+  status: extracted
+  summary: "This example is a self-contained OpenAI Cookbook notebook for macro-level evaluation of a
+    traced multi-agent system. It starts from synthetic exported trace bundles plus saved lower-level
+    eval labels, turns each run into compact analysis documents, discovers recurring behavior patterns,
+    and drills into one pattern\u2026"
+  title: Macro Evals for Agentic Systems
+- basis: structure only
+  category: archive
+  collection: null
+  file_kinds:
+    archive: 1
+  files: 1
+  fingerprint: dc03acb0eaed6f7e811624aa197807ce3190e0a9cf85818ecf92d5cdb1ac71f8
+  id: res-a3d64c61d3998adb3863
+  issues:
+  - contents not inspected
+  - needs description
+  kind: archive
+  path: examples/partners/macro_evals_for_agentic_systems/data/trace_bundles.zip
+  status: review
+  summary: ''
+  title: trace_bundles.zip
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 19
+    configuration: 2
+    guide: 1
+  files: 22
+  fingerprint: 8b0f60c118d8f3bddcd80d91b08804ca76b0a86002f4f82c7c6f2f47f8f6abee
+  id: res-a0d8388b2d46e7974d2d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This section of the OpenAI Cookbook showcases many of the vector databases available to support
+      your semantic search use cases.
+    references:
+    - https://github.com/RedisVentures/simple-vecsim-intro
+    title: Vector Databases
+  path: examples/vector_databases/README.md
+  status: extracted
+  summary: This section of the OpenAI Cookbook showcases many of the vector databases available to support
+    your semantic search use cases.
+  title: Vector Databases
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: d5bc59189aecdda75d2533a709ea14814aa1c86904e893039dc126aa649beb87
+  id: res-2f238fc3655b50e786a2
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "SingleStoreDB supports vectors and vector similarity search using dot_product (for cosine
+      similarity) and euclidean_distance functions. These functions are used by our customers for applications
+      including face recognition, visual product photo search and text-based semantic search. With the
+      explosion of generative\u2026"
+  path: examples/vector_databases/SingleStoreDB/README.md
+  status: extracted
+  summary: "SingleStoreDB supports vectors and vector similarity search using dot_product (for cosine
+    similarity) and euclidean_distance functions. These functions are used by our customers for applications
+    including face recognition, visual product photo search and text-based semantic search. With the explosion
+    of generative\u2026"
+  title: README.md
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 3
+    data: 1
+    guide: 1
+  files: 5
+  fingerprint: 69a870b0ab53ee8198c7859f6ca24c38c685ca90d7306f3aec007dea255bb090
+  id: res-3d6662d0ea46bf7132d1
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The demos in this directory show how to use the Vector Search capabilities available today
+      in **DataStax Astra DB**, a serverless Database-as-a-Service built on Apache Cassandra\xAE."
+    title: RAG with Astra DB and Cassandra
+  path: examples/vector_databases/cassandra_astradb/README.md
+  status: extracted
+  summary: "The demos in this directory show how to use the Vector Search capabilities available today
+    in **DataStax Astra DB**, a serverless Database-as-a-Service built on Apache Cassandra\xAE."
+  title: RAG with Astra DB and Cassandra
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+  files: 3
+  fingerprint: fe1d865635d545161db877800b9c0e60860cb2d597c8cc943a1a7b66dc4a3cbc
+  id: res-d191a8cb8c1115a44098
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Elasticsearch is a popular search/analytics engine and [vector database](https://www.elastic.co/elasticsearch/vector-database).
+      Elasticsearch offers an efficient way to create, store, and search vector embeddings at scale.
+    references:
+    - https://github.com/elastic/elasticsearch-labs
+    title: Elasticsearch
+  path: examples/vector_databases/elasticsearch/README.md
+  status: extracted
+  summary: Elasticsearch is a popular search/analytics engine and [vector database](https://www.elastic.co/elasticsearch/vector-database).
+    Elasticsearch offers an efficient way to create, store, and search vector embeddings at scale.
+  title: Elasticsearch
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    asset: 3
+    code: 1
+    guide: 1
+  files: 5
+  fingerprint: a282934df33f54a6b6501fdb749d764a019bb8bd96557d1f069537437057607f
+  id: res-6ed1050efeec96eeec3f
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Kusto supports a special data type called dynamic, which can store unstructured data such
+      as arrays and properties bag. [Dynamic data type](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/scalar-data-types/dynamic)
+      is perfect for storing vector values. You can further augment the vector value by\u2026"
+    title: Kusto as a Vector database
+  path: examples/vector_databases/kusto/README.md
+  status: extracted
+  summary: "Kusto supports a special data type called dynamic, which can store unstructured data such
+    as arrays and properties bag. [Dynamic data type](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/scalar-data-types/dynamic)
+    is perfect for storing vector values. You can further augment the vector value by\u2026"
+  title: Kusto as a Vector database
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: a9bdd6e02165472d3c8a66e80d45ff16bf4751f2eabedd5e92afcba52df26683
+  id: res-975c352dfe459d1bd5d6
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Documentation - [link](https://www.mongodb.com/docs/atlas/atlas-vector-search/vector-search-overview/)
+    title: MongoDB Atlas Vector Search
+  path: examples/vector_databases/mongodb_atlas/README.md
+  status: extracted
+  summary: Documentation - [link](https://www.mongodb.com/docs/atlas/atlas-vector-search/vector-search-overview/)
+  title: MongoDB Atlas Vector Search
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    guide: 1
+  files: 2
+  fingerprint: 297155f2e6924ffbffc1e2794484f7c92c193fc5b93795802595e8f3fc1e088e
+  id: res-c61ea73306e639a1f67d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Neon supports vector search using the [pgvector](https://neon.tech/docs/extensions/pgvector)
+      open-source PostgreSQL extension, which enables Postgres as a vector database for storing and querying
+      embeddings.
+    references:
+    - https://github.com/neondatabase/ask-neon
+    - https://github.com/neondatabase/yc-idea-matcher
+    - https://github.com/pgvector/pgvector
+    title: What is Neon?
+  path: examples/vector_databases/neon/README.md
+  status: extracted
+  summary: Neon supports vector search using the [pgvector](https://neon.tech/docs/extensions/pgvector)
+    open-source PostgreSQL extension, which enables Postgres as a vector database for storing and querying
+    embeddings.
+  title: What is Neon?
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+  files: 3
+  fingerprint: 6124ce3e157cfe88add2977cec6837c486faea0d64193ae219fe31ad4bad4b0f
+  id: res-1719c55beae7508da017
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This folder contains OpenAI examples that use Oracle AI Database for vector search and durable
+      agent memory.
+    title: OpenAI and Oracle AI Database examples
+  path: examples/vector_databases/oracle_db/README.md
+  status: extracted
+  summary: This folder contains OpenAI examples that use Oracle AI Database for vector search and durable
+    agent memory.
+  title: OpenAI and Oracle AI Database examples
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 5
+    configuration: 1
+    guide: 1
+  files: 7
+  fingerprint: 945f46865df84553dd5166da110b0cef0a64f52746148ddfbe241d9021925152
+  id: res-46b1135788ecdfb6baee
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This folder contains examples of using Pinecone and OpenAI together. More will be added over
+      time so check back for updates!
+    title: Pinecone Vector Database
+  path: examples/vector_databases/pinecone/README.md
+  status: extracted
+  summary: This folder contains examples of using Pinecone and OpenAI together. More will be added over
+    time so check back for updates!
+  title: Pinecone Vector Database
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 6
+    configuration: 4
+    document: 13
+    guide: 1
+  files: 24
+  fingerprint: 4f632a02d61c418afc95bd0c9deb0f3ff11d985456fe68f458f88daf747835d7
+  id: res-00c44c05adcde23967d2
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Most developers from a web services background are probably familiar with Redis. At it's
+      core, Redis is an open-source key-value store that can be used as a cache, message broker, and database.
+      Developers choice Redis because it is fast, has a large ecosystem of client libraries, and has been
+      deployed by major\u2026"
+    references:
+    - https://github.com/RedisVentures/Redis-Recsys
+    - https://github.com/RedisVentures/redis-arXiv-search
+    - https://github.com/RedisVentures/redis-product-search
+    - https://github.com/jina-ai/product-recommendation-redis-docarray
+    - https://github.com/lionsoul2014/friso
+    - https://github.com/ruoccofabrizio/azure-open-ai-embeddings-qna
+    title: Redis
+  path: examples/vector_databases/redis/README.md
+  status: extracted
+  summary: "Most developers from a web services background are probably familiar with Redis. At it's core,
+    Redis is an open-source key-value store that can be used as a cache, message broker, and database.
+    Developers choice Redis because it is fast, has a large ecosystem of client libraries, and has been
+    deployed by major\u2026"
+  title: Redis
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    document: 1
+    guide: 1
+  files: 2
+  fingerprint: ca6e26152a9ffc8b03d00094fa965f8c02ef7813524666edace71d271fee605f
+  id: res-a7a2d0adba685787614e
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Supabase adds an ecosystem of services and tools on top of Postgres that makes app development
+      as quick as possible, including:'
+    references:
+    - https://github.com/pgvector/pgvector
+    title: Supabase Vector Database
+  path: examples/vector_databases/supabase/README.md
+  status: extracted
+  summary: 'Supabase adds an ecosystem of services and tools on top of Postgres that makes app development
+    as quick as possible, including:'
+  title: Supabase Vector Database
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 1
+    configuration: 2
+    guide: 1
+  files: 4
+  fingerprint: f0dfec66325d5aed4ef3892382f490eb346c55da3d0e693791e95bb992a754f9
+  id: res-1f051dc774ffae850f53
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Typesense is an open source, in-memory search engine, that you can either [self-host](https://typesense.org/docs/guide/install-typesense.html#option-2-local-machine-self-hosting)
+      or run on [Typesense Cloud](https://cloud.typesense.org/).
+    title: Typesense
+  path: examples/vector_databases/typesense/README.md
+  status: extracted
+  summary: Typesense is an open source, in-memory search engine, that you can either [self-host](https://typesense.org/docs/guide/install-typesense.html#option-2-local-machine-self-hosting)
+    or run on [Typesense Cloud](https://cloud.typesense.org/).
+  title: Typesense
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    code: 5
+    configuration: 1
+    guide: 1
+  files: 7
+  fingerprint: 8826c00b514881f181c089f12602c9bfa7f2300103c3527b886a33a085278dea
+  id: res-2cdb5ed4a455c32c1715
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'You can run Weaviate (including the OpenAI modules if desired) in three ways:'
+    references:
+    - https://github.com/weaviate/weaviate
+    title: Weaviate <> OpenAI
+  path: examples/vector_databases/weaviate/README.md
+  status: extracted
+  summary: 'You can run Weaviate (including the OpenAI modules if desired) in three ways:'
+  title: Weaviate <> OpenAI
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    code: 34
+    configuration: 1
+    data: 2
+    document: 1
+    package: 1
+    template: 1
+    unknown: 8
+  files: 48
+  fingerprint: 4e50c8e98abb985e77e2450c4ba1b94849391e0f922000ba68348561f20e7a18
+  id: res-9f02ee741aa2322ab06f
+  issues:
+  - needs description
+  - unclassified file format
+  kind: package
+  metadata:
+    name: openai-realtime-console
+    version: 0.0.0
+  path: examples/voice_solutions/one_way_translation_using_realtime_api/package.json
+  status: review
+  summary: ''
+  title: openai-realtime-console
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: b0f6115c8efc94c1c93eaf171aa804ab685eead656a0cf3710604906c052d734
+  id: res-9b8a471fda913f8259f8
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "This project demonstrates how to use the [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime)
+      to build a one-way translation application with WebSockets. It is implemented using the [Realtime
+      + Websockets integration](https://platform.openai.com/docs/guides/realtime-websocket). A real-world
+      use\u2026"
+    title: Translation Demo
+  path: examples/voice_solutions/one_way_translation_using_realtime_api/README.md
+  status: extracted
+  summary: "This project demonstrates how to use the [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime)
+    to build a one-way translation application with WebSockets. It is implemented using the [Realtime
+    + Websockets integration](https://platform.openai.com/docs/guides/realtime-websocket). A real-world
+    use\u2026"
+  title: Translation Demo
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    asset: 1
+    code: 15
+    configuration: 2
+    document: 2
+    package: 1
+    template: 1
+  files: 22
+  fingerprint: f1b1ac75536232b68e252a17e027bcced435fd77196c83b5da9a77295d15b4f5
+  id: res-262bbac36e7d999a4353
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: browser-realtime-translation-demo
+    version: 0.1.0
+  path: examples/voice_solutions/realtime_translation_guide/browser-translation-demo/package.json
+  status: review
+  summary: ''
+  title: browser-realtime-translation-demo
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 0797b77192ef883b021042f35bac06a2215ab8606f6a153d3726074fed66a6dc
+  id: res-2bebb7cc497437f26a5d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This is a small browser demo for one-way live translation from tab audio. The server creates
+      a short-lived OpenAI Realtime Translation client secret, and the browser uses WebRTC to send captured
+      tab audio and play translated speech with captions.
+    title: Browser Realtime Translation Demo
+  path: examples/voice_solutions/realtime_translation_guide/browser-translation-demo/README.md
+  status: extracted
+  summary: This is a small browser demo for one-way live translation from tab audio. The server creates
+    a short-lived OpenAI Realtime Translation client secret, and the browser uses WebRTC to send captured
+    tab audio and play translated speech with captions.
+  title: Browser Realtime Translation Demo
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    asset: 10
+    code: 30
+    configuration: 3
+    data: 1
+    package: 1
+    template: 1
+    unknown: 1
+  files: 47
+  fingerprint: 7cfae05e30f996c0156ac514dc0a807ce4204d23e104069efd31b2a521606329
+  id: res-cf84a2dffa4e0cad8497
+  issues:
+  - needs description
+  - unclassified file format
+  kind: package
+  metadata:
+    name: livekit-translation-demo
+    version: 0.1.0
+  path: examples/voice_solutions/realtime_translation_guide/livekit-translation-demo/package.json
+  status: review
+  summary: ''
+  title: livekit-translation-demo
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: ae2260a65d285421e7d5447d8c5e86a8f94a6e1b5601ef3187ef6f76c92ad8de
+  id: res-c91cdd9d3e958495b5bb
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Local Next.js 16 demo for a LiveKit video room with per-listener OpenAI Realtime Translation.
+      LiveKit carries browser-to-browser camera and microphone media. Each browser translates subscribed
+      remote microphone tracks through an OpenAI WebRTC connection and keeps captions/transcripts in local
+      React state.
+    title: LiveKit Realtime Translation Demo
+  path: examples/voice_solutions/realtime_translation_guide/livekit-translation-demo/README.md
+  status: extracted
+  summary: Local Next.js 16 demo for a LiveKit video room with per-listener OpenAI Realtime Translation.
+    LiveKit carries browser-to-browser camera and microphone media. Each browser translates subscribed
+    remote microphone tracks through an OpenAI WebRTC connection and keeps captions/transcripts in local
+    React state.
+  title: LiveKit Realtime Translation Demo
+- basis: structure only
+  category: example
+  collection: null
+  file_kinds:
+    code: 13
+    configuration: 1
+    data: 1
+    package: 1
+    template: 1
+  files: 17
+  fingerprint: 1395151c5a63355b374ff29890012676b412d736d4a7e9a29a772c8cacbdb621
+  id: res-73e5071f78c56231abb9
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: twilio-realtime-translation-demo
+    version: 0.1.0
+  path: examples/voice_solutions/realtime_translation_guide/twilio-translation-demo/package.json
+  status: review
+  summary: ''
+  title: twilio-realtime-translation-demo
+- basis: source excerpt
+  category: example
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 8131a59cf001d37731932403abd022def9d2a622ede3fc8e558e6b611fcd70f8
+  id: res-f366739456c65e6fb04d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This is a server-side demo for two-person phone translation with Twilio Media Streams and
+      `gpt-realtime-translate`.
+    title: Twilio Realtime Translation Demo
+  path: examples/voice_solutions/realtime_translation_guide/twilio-translation-demo/README.md
+  status: extracted
+  summary: This is a server-side demo for two-person phone translation with Twilio Media Streams and `gpt-realtime-translate`.
+  title: Twilio Realtime Translation Demo
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    asset: 556
+  files: 556
+  fingerprint: 1f6b754f1a78bd3fb39ff88ea71c5063a3d7d9af13c47ae4c04923983c887f90
+  id: res-2dc6d307c9b13da01f15
+  issues:
+  - needs description
+  kind: support-set
+  path: images/
+  status: review
+  summary: ''
+  title: images
+snapshots: {}
+source:
+  commit: 70ddb44b10ae224e8ae03e4c8a046c41957a7462
+  tree: 6959ce50278183513dc679ccbb287275a856a525
+version: 1

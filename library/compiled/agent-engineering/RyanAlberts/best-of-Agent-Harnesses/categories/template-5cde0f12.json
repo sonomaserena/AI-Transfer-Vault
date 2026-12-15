@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "res-a164c7ad6f0b2e124914",
+    "path": "templates/agents-md/README.md",
+    "status": "extracted",
+    "summary": "One briefing file that Codex, Claude Code, Cursor, OpenCode, GitHub Copilot, Gemini CLI, and Aider all read, so you write your build commands, conventions, and hard rules once instead of once per tool.",
+    "title": "One AGENTS.md for every coding agent"
+  },
+  {
+    "collection": null,
+    "id": "res-efc58eeefee7c1957088",
+    "path": "templates/claude-code-safe-settings/README.md",
+    "status": "extracted",
+    "summary": "Project settings that stop Claude Code from force-pushing, wiping work, reading secrets, or piping downloads into a shell, while leaving everyday commands alone. Two files, copy and commit.",
+    "title": "Safe Claude Code settings: permissions and a guard hook"
+  },
+  {
+    "collection": null,
+    "id": "res-ff1ad8deb51cc309feb5",
+    "path": "templates/minimal-harness/README.md",
+    "status": "extracted",
+    "summary": "A working coding-agent harness in about 180 lines of Python: the loop, three tools, a permission gate, a context file, a turn budget, and a transcript you can resume after a crash. Copy it to learn how harnesses work, or as the start of your own.",
+    "title": "Minimal agent harness in Python"
+  }
+]

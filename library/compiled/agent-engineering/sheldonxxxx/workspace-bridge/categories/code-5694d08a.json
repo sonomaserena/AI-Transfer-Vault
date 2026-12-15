@@ -1,0 +1,370 @@
+[
+  {
+    "collection": null,
+    "id": "res-d37d9889959b25262529",
+    "path": "hashi/",
+    "status": "review",
+    "summary": "",
+    "title": "hashi"
+  },
+  {
+    "collection": null,
+    "id": "res-0c7b688cf3b5d080166f",
+    "path": "scripts/build_skill_plugin.py",
+    "status": "extracted",
+    "summary": "Build an app-bound, single-skill plugin with private local identity/version state. Initialize once with the exact existing package name and version. Settings can come from .env.skill-plugin, process environment, or CLI overrides. Byte-identical skills produce no replacement ZIP. Only --init selects initialization. No O",
+    "title": "build_skill_plugin.py"
+  },
+  {
+    "collection": null,
+    "id": "res-00a47386799113a3027c",
+    "path": "scripts/check_image_mcp.py",
+    "status": "extracted",
+    "summary": "Read-only local MCP image transport check. Does NOT test model-visible pixels.",
+    "title": "check_image_mcp.py"
+  },
+  {
+    "collection": null,
+    "id": "res-538740cb4c640c8afbc8",
+    "path": "scripts/create_image_probe.py",
+    "status": "extracted",
+    "summary": "Create a fresh local visual marker. Do not paste the answer printed here into ChatGPT.",
+    "title": "create_image_probe.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f20043e3d3d527c64d33",
+    "path": "scripts/gen_profile_vectors.py",
+    "status": "extracted",
+    "summary": "Regenerate tests/fixtures/profile_vectors.json from the Python rules. Usage: uv run python scripts/gen_profile_vectors.py tests/fixtures/profile_vectors.json Review the diff by hand: the vectors are the contract the Pi evaluator is checked against, so a changed expectation is a behavior change on both sides.",
+    "title": "gen_profile_vectors.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1380d4f78c4ac8eef006",
+    "path": "scripts/run_tunnel.py",
+    "status": "extracted",
+    "summary": "Explicit local-only launcher for the official OpenAI tunnel client. Never imported by the MCP server. Secrets stay out of command arguments/history.",
+    "title": "run_tunnel.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bd8b0f3b1343c008ba1b",
+    "path": "scripts/smoke_mcp.py",
+    "status": "extracted",
+    "summary": "Read-only real-HTTP smoke checks for both supported MCP protocol eras.",
+    "title": "smoke_mcp.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b56a89316d45bf90ffb3",
+    "path": "scripts/validate_synthetic.py",
+    "status": "extracted",
+    "summary": "Creates two temporary synthetic projects, starts a local server and cleans up. Optional UI component checks use real assets and a clearly labeled fetch relay. No tunnel, model or coding agent is invoked.",
+    "title": "validate_synthetic.py"
+  },
+  {
+    "collection": null,
+    "id": "res-2e5aec0d80c33c218d97",
+    "path": "web/src/App.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "App.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-5b0afa2184e97ed26cc3",
+    "path": "web/src/ApprovalLog.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "ApprovalLog.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-9e08ad04524a8d468375",
+    "path": "web/src/CommandPalette.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "CommandPalette.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-19b96f4bcac2ce8bf202",
+    "path": "web/src/EditHandoffDialog.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "EditHandoffDialog.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-5ded41407ba1219167af",
+    "path": "web/src/ProfileAssignment.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "ProfileAssignment.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-8e05e0fcca4a01451698",
+    "path": "web/src/ProfileEditor.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "ProfileEditor.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-a5b238b416939731e93b",
+    "path": "web/src/SetupDialogs.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "SetupDialogs.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-1f7db864a4e70e8f461f",
+    "path": "web/src/StartRunDialog.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "StartRunDialog.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-1f098020a4093fcfba62",
+    "path": "web/src/app.css",
+    "status": "review",
+    "summary": "",
+    "title": "app.css"
+  },
+  {
+    "collection": null,
+    "id": "res-41cd13d24fbee1b84555",
+    "path": "web/src/components/manager-types.ts",
+    "status": "review",
+    "summary": "",
+    "title": "manager-types.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-786c776daebabf14516c",
+    "path": "web/src/components/ui/alert-dialog.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "alert-dialog.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-2476d6514570f06b3532",
+    "path": "web/src/components/ui/badge.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "badge.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-ef6a4f275920768932bf",
+    "path": "web/src/components/ui/button.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "button.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-49b0ea03dce7d436278a",
+    "path": "web/src/components/ui/dialog.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "dialog.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-85e45b5a13dbf8907c15",
+    "path": "web/src/components/ui/input.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "input.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-063988adcf5cae5a6e4b",
+    "path": "web/src/components/ui/label.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "label.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-25f2d405f8983f370f0f",
+    "path": "web/src/components/ui/select.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "select.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-fc201292acd3c72b0ba9",
+    "path": "web/src/components/ui/separator.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "separator.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-686ca5838706dd24df2e",
+    "path": "web/src/components/ui/sheet.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "sheet.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-534c504cd0d19f45e401",
+    "path": "web/src/components/ui/skeleton.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "skeleton.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-ad8070538d7921ed95bd",
+    "path": "web/src/components/ui/switch.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "switch.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-062294862ddb55be3214",
+    "path": "web/src/components/ui/textarea.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "textarea.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-31788680651eb1358f9d",
+    "path": "web/src/features/runs/ExecutionStatus.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "ExecutionStatus.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-98dabfdd70ac3ab0dddd",
+    "path": "web/src/features/runs/ManualControl.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "ManualControl.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-83ff05edf766eb2a6b16",
+    "path": "web/src/features/runs/RunChanges.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "RunChanges.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-69bb25184f698ab6b7c4",
+    "path": "web/src/features/runs/RunInspector.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "RunInspector.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-75e3d08eee8bb52d603b",
+    "path": "web/src/features/runs/WorkspaceCheckpoints.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "WorkspaceCheckpoints.tsx"
+  },
+  {
+    "collection": null,
+    "id": "res-f4a1b54839f218f46f3d",
+    "path": "web/src/features/runs/api.ts",
+    "status": "review",
+    "summary": "",
+    "title": "api.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-90d7cd99f19ae45127f9",
+    "path": "web/src/features/runs/feed-preview.ts",
+    "status": "review",
+    "summary": "",
+    "title": "feed-preview.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-44b9a691e93f8ab9f82e",
+    "path": "web/src/features/runs/feed-state.ts",
+    "status": "review",
+    "summary": "",
+    "title": "feed-state.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-150b07462738b1b3ead6",
+    "path": "web/src/features/runs/refresh-queue.ts",
+    "status": "review",
+    "summary": "",
+    "title": "refresh-queue.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-cad725d4c64fc5baf525",
+    "path": "web/src/features/runs/useManagerEvents.ts",
+    "status": "review",
+    "summary": "",
+    "title": "useManagerEvents.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6418379d7c4db07e1e53",
+    "path": "web/src/features/runs/useRunInspector.ts",
+    "status": "review",
+    "summary": "",
+    "title": "useRunInspector.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-ad53ce3f831bc815455b",
+    "path": "web/src/index.css",
+    "status": "review",
+    "summary": "",
+    "title": "index.css"
+  },
+  {
+    "collection": null,
+    "id": "res-af490ef10b2e4da7f805",
+    "path": "web/src/lib/api.ts",
+    "status": "review",
+    "summary": "",
+    "title": "api.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-cccc98dc640c36d2d16e",
+    "path": "web/src/lib/manager-socket.ts",
+    "status": "review",
+    "summary": "",
+    "title": "manager-socket.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a1f003999bc03ab432bc",
+    "path": "web/src/lib/utils.ts",
+    "status": "review",
+    "summary": "",
+    "title": "utils.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-20da45cb8443d5036aea",
+    "path": "web/src/main.tsx",
+    "status": "review",
+    "summary": "",
+    "title": "main.tsx"
+  }
+]

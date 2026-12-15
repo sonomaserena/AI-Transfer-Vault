@@ -1,0 +1,123 @@
+{
+  ".github/scripts/macos-signing/codex-app-server.entitlements.plist": [
+    ".github/scripts/macos-signing/codex-code-mode-host.entitlements.plist",
+    ".github/scripts/macos-signing/codex.entitlements.plist"
+  ],
+  "codex-rs/app-server-protocol/schema/typescript/NetworkPolicyAmendment.ts": [
+    "codex-rs/app-server-protocol/schema/typescript/v2/NetworkPolicyAmendment.ts"
+  ],
+  "codex-rs/app-server-protocol/schema/typescript/NetworkPolicyRuleAction.ts": [
+    "codex-rs/app-server-protocol/schema/typescript/v2/NetworkPolicyRuleAction.ts"
+  ],
+  "codex-rs/app-server/tests/all.rs": [
+    "codex-rs/linux-sandbox/tests/all.rs",
+    "codex-rs/login/tests/all.rs"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/002_multiple_operations/input/delete.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/020_delete_file_success/input/obsolete.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/002_multiple_operations/input/modify.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/006_rejects_missing_context/expected/modify.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/006_rejects_missing_context/input/modify.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/016_pure_addition_update_chunk/input/input.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/004_move_to_new_directory/expected/old/other.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/004_move_to_new_directory/input/old/other.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/010_move_overwrites_existing_destination/expected/old/other.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/010_move_overwrites_existing_destination/input/old/other.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/004_move_to_new_directory/expected/renamed/dir/name.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/011_add_overwrites_existing_file/expected/duplicate.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/004_move_to_new_directory/input/old/name.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/011_add_overwrites_existing_file/input/duplicate.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/005_rejects_empty_patch/expected/foo.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/005_rejects_empty_patch/input/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/007_rejects_missing_file_delete/expected/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/007_rejects_missing_file_delete/input/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/008_rejects_empty_update_hunk/expected/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/008_rejects_empty_update_hunk/input/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/009_requires_existing_file_for_update/expected/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/009_requires_existing_file_for_update/input/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/012_delete_directory_fails/expected/dir/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/012_delete_directory_fails/input/dir/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/013_rejects_invalid_hunk_header/expected/foo.txt",
+    "codex-rs/apply-patch/tests/fixtures/scenarios/013_rejects_invalid_hunk_header/input/foo.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/010_move_overwrites_existing_destination/expected/renamed/dir/name.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/017_whitespace_padded_hunk_header/expected/foo.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/018_whitespace_padded_patch_markers/expected/file.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/020_whitespace_padded_patch_marker_lines/expected/file.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/018_whitespace_padded_patch_markers/input/file.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/020_whitespace_padded_patch_marker_lines/input/file.txt"
+  ],
+  "codex-rs/apply-patch/tests/fixtures/scenarios/020_delete_file_success/expected/keep.txt": [
+    "codex-rs/apply-patch/tests/fixtures/scenarios/020_delete_file_success/input/keep.txt"
+  ],
+  "codex-rs/core/assets/agent/builtins/explorer.toml": [
+    "sdk/python/src/openai_codex/py.typed"
+  ],
+  "codex-rs/core/gpt-5.1-codex-max_prompt.md": [
+    "codex-rs/core/gpt-5.2-codex_prompt.md"
+  ],
+  "codex-rs/core/templates/review/history_message_interrupted.md": [
+    "codex-rs/prompts/templates/review/exit_interrupted.xml"
+  ],
+  "codex-rs/core/tests/suite/snapshots/all__suite__request_plugin_install__catalog_plugin_recommendations_absent.snap": [
+    "codex-rs/core/tests/suite/snapshots/all__suite__request_plugin_install__catalog_plugin_recommendations_blank.snap",
+    "codex-rs/core/tests/suite/snapshots/all__suite__request_plugin_install__catalog_plugin_recommendations_empty.snap",
+    "codex-rs/core/tests/suite/snapshots/all__suite__request_plugin_install__catalog_plugin_recommendations_null.snap",
+    "codex-rs/core/tests/suite/snapshots/all__suite__request_plugin_install__catalog_plugin_recommendations_oversized.snap"
+  ],
+  "codex-rs/core/tests/suite/snapshots/all__suite__scenarios__mailbox_preemption__mailbox_preemption_commentary_deferred_false.snap": [
+    "codex-rs/core/tests/suite/snapshots/all__suite__scenarios__mailbox_preemption__mailbox_preemption_partial_answer_deferred_false.snap"
+  ],
+  "codex-rs/core/tests/suite/snapshots/all__suite__scenarios__mailbox_preemption__mailbox_preemption_commentary_deferred_true.snap": [
+    "codex-rs/core/tests/suite/snapshots/all__suite__scenarios__mailbox_preemption__mailbox_preemption_partial_answer_deferred_true.snap"
+  ],
+  "codex-rs/core/tests/suite/snapshots/all__suite__scenarios__turn_input_agent_message__agent_followup_AfterFinalAnswer.snap": [
+    "codex-rs/core/tests/suite/snapshots/all__suite__scenarios__turn_input_agent_message__agent_followup_BeforeFinalAnswer.snap"
+  ],
+  "codex-rs/models-manager/prompt.md": [
+    "codex-rs/protocol/src/prompts/base_instructions/default.md"
+  ],
+  "codex-rs/skills/src/assets/samples/create-statusline/agents/openai.yaml": [
+    "codex-rs/skills/src/assets/samples/match-settings-to-the-task/agents/openai.yaml"
+  ],
+  "codex-rs/skills/src/assets/samples/create-statusline/references/ui-extensions-versioning.json": [
+    "codex-rs/tui/src/ui_tree/ui-extensions-versioning.json"
+  ],
+  "codex-rs/skills/src/assets/samples/imagegen/LICENSE.txt": [
+    "codex-rs/skills/src/assets/samples/openai-docs/LICENSE.txt"
+  ],
+  "codex-rs/skills/src/assets/samples/skill-creator/license.txt": [
+    "codex-rs/skills/src/assets/samples/skill-installer/LICENSE.txt"
+  ],
+  "codex-rs/tui/src/bottom_pane/snapshots/codex_tui__bottom_pane__chat_composer__tests__footer_mode_esc_hint_backtrack.snap": [
+    "codex-rs/tui/src/bottom_pane/snapshots/codex_tui__bottom_pane__chat_composer__tests__footer_mode_overlay_then_external_esc_hint.snap"
+  ],
+  "codex-rs/tui/src/bottom_pane/snapshots/codex_tui__bottom_pane__footer__tests__footer_composer_has_draft_queue_hint_enabled.snap": [
+    "codex-rs/tui/src/bottom_pane/snapshots/codex_tui__bottom_pane__footer__tests__footer_status_line_yields_to_queue_hint.snap"
+  ],
+  "codex-rs/tui/src/bottom_pane/snapshots/codex_tui__bottom_pane__footer__tests__footer_status_line_overrides_draft_idle.snap": [
+    "codex-rs/tui/src/bottom_pane/snapshots/codex_tui__bottom_pane__footer__tests__footer_status_line_overrides_shortcuts.snap"
+  ],
+  "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__catalog_model_session_header_resume.snap": [
+    "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__catalog_model_session_header_startup.snap"
+  ],
+  "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__direct_budget_limited_turn_message.snap": [
+    "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__interrupted_turn_goal_budget_limited_message.snap"
+  ],
+  "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__paused_unphased_message.snap": [
+    "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__stop_hook_retry_working.snap"
+  ],
+  "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__safety_buffering_side_conversation_without_retry.snap": [
+    "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__safety_buffering_status_without_retry.snap"
+  ],
+  "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__slash_daybreak_api_key_help.snap": [
+    "codex-rs/tui/src/chatwidget/snapshots/codex_tui__chatwidget__tests__slash_daybreak_help_enable.snap"
+  ]
+}

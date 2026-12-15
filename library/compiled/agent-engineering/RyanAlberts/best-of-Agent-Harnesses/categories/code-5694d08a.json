@@ -1,0 +1,122 @@
+[
+  {
+    "collection": null,
+    "id": "res-43f075bd13fdcb4f8122",
+    "path": "scripts/build_site.py",
+    "status": "extracted",
+    "summary": "Static-site generator for best-of-Agent-Harnesses. Renders the GitHub Pages site (one indexable, citeable URL per project, category, and comparison) from the SAME data as the README \u2014 it imports the data structures and helpers from generate.py, so the site can never drift from the list. Each page carries schema.org JSO",
+    "title": "build_site.py"
+  },
+  {
+    "collection": null,
+    "id": "res-608838f7f2e8845e9eff",
+    "path": "scripts/check_integrity.py",
+    "status": "extracted",
+    "summary": "Post-regeneration integrity guardrails. Runs after scripts/generate.py in the weekly Action to fail loud if regeneration silently dropped editorial content or emptied a category. Importing this module (or generate.py) has no side effects.",
+    "title": "check_integrity.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4851518e6a47cc078b91",
+    "path": "scripts/discover_candidates.py",
+    "status": "extracted",
+    "summary": "Discover candidate agent-harness repos via GitHub search. Runs as part of Flow 1 (weekly Action, full GitHub API access). Feeds new candidates into curation-queue.json's `candidates` array for Flow 2's judgment routine to vet. See docs/superpowers/specs/2026-07-03-improve-flow-design.md. Auth: GH_TOKEN or GITHUB_TOKEN ",
+    "title": "discover_candidates.py"
+  },
+  {
+    "collection": null,
+    "id": "res-914d4131bb9f4ecd9840",
+    "path": "scripts/generate.py",
+    "status": "extracted",
+    "summary": "Generator for best-of-Agent-Harnesses projects.yaml and README.md. All project data is defined here as structured Python. Running this script produces both files deterministically.",
+    "title": "generate.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4e7a2511ef9962dcc95e",
+    "path": "scripts/refresh_contributors.py",
+    "status": "review",
+    "summary": "",
+    "title": "refresh_contributors.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7af4726fc04a410953ac",
+    "path": "scripts/refresh_stars.py",
+    "status": "extracted",
+    "summary": "Refresh META star counts in generate.py from the GitHub API. Rewrites each star count in place, bumps STARS_CAPTURED (and the META comment date) to today in America/Chicago, and prints a movers summary. Run scripts/generate.py afterwards to regenerate every derived output. WHERE THIS RUNS: .github/workflows/weekly-resc",
+    "title": "refresh_stars.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5b714621d2cddb0909d4",
+    "path": "scripts/snapshot_traffic.py",
+    "status": "extracted",
+    "summary": "Append a weekly traffic snapshot to traffic-history.jsonl. GitHub's traffic API only retains 14 days, so trend analysis beyond two weeks is impossible unless someone records it. This script captures views, clones, top paths, top referrers, star count, and MCP PyPI downloads into one JSON line per run. Run weekly by .gi",
+    "title": "snapshot_traffic.py"
+  },
+  {
+    "collection": null,
+    "id": "res-bfa31e35a05fee4c213c",
+    "path": "scripts/weekly_digest.py",
+    "status": "extracted",
+    "summary": "Weekly digest: what changed in the list since the previous refresh. Diffs the previous harnesses.json (the committed copy, saved before generate.py rewrites it) against the current one and writes: latest-changes.md the human digest: the weekly release notes and the site's /changes/ page changes.json the same data for a",
+    "title": "weekly_digest.py"
+  },
+  {
+    "collection": null,
+    "id": "res-771860f8b7b3e6e5a383",
+    "path": "scripts/write_queue.py",
+    "status": "review",
+    "summary": "",
+    "title": "write_queue.py"
+  },
+  {
+    "collection": null,
+    "id": "res-45f4d9f02b36e5679e6a",
+    "path": "skills/evals/tools/registry_lint.py",
+    "status": "extracted",
+    "summary": "registry_lint.py \u2014 membership check for skills/registry.json. Discovers every skills/<dir>/SKILL.md the same way skill-evals CI does, projects frontmatter into a committed registry, and fails when a skill is missing from the registry or from either README listing people copy install URLs from. Usage: python3 registry_l",
+    "title": "registry_lint.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c03b80e7ce8963176e22",
+    "path": "skills/evals/tools/run_trigger_evals.py",
+    "status": "review",
+    "summary": "",
+    "title": "run_trigger_evals.py"
+  },
+  {
+    "collection": null,
+    "id": "res-76d648d56ce92cfc4c79",
+    "path": "skills/evals/tools/skill_lint.py",
+    "status": "extracted",
+    "summary": "[vendored] Repo-side CI copy. Origin: the skill-builder skill (revamp branch). If a skill-builder skill ever ships on main, make that the single source of truth. skill_lint.py \u2014 validate an agent skill directory against the agentskills.io spec. Usage: python3 skill_lint.py <skill-dir> [--strict] [--json] Checks (spec: ",
+    "title": "skill_lint.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e7d8aabf42a5c659e8d3",
+    "path": "skills/evals/tools/skill_scanner.py",
+    "status": "review",
+    "summary": "",
+    "title": "skill_scanner.py"
+  },
+  {
+    "collection": null,
+    "id": "res-db10bad75149b8bedb6b",
+    "path": "skills/evals/tools/sync_shared.py",
+    "status": "extracted",
+    "summary": "Copy the shared modules into the skills that use them. A skill installs as one folder, so it cannot import code from another folder. The source of truth is skills/evals/shared/. This script copies each module to skills/<skill>/scripts/<module> with a first line that names the source. It only writes into skill folders t",
+    "title": "sync_shared.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9026256e439c74adaa4f",
+    "path": "skills/evals/tools/test_registry_lint.py",
+    "status": "extracted",
+    "summary": "Unit tests for registry_lint.py (stdlib unittest, temp trees only).",
+    "title": "test_registry_lint.py"
+  }
+]

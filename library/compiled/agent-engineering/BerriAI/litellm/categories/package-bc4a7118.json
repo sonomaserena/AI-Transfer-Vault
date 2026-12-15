@@ -1,0 +1,850 @@
+[
+  {
+    "collection": null,
+    "id": "res-50c86b7ed8ac2cf95bd4",
+    "path": "pyproject.toml",
+    "status": "extracted",
+    "summary": "Library to easily interface with LLM API providers",
+    "title": "litellm"
+  },
+  {
+    "collection": null,
+    "id": "res-502d0ad7219f5c081973",
+    "path": "litellm/deploy/terraform/provider/go.mod",
+    "status": "review",
+    "summary": "",
+    "title": "github.com/BerriAI/terraform-provider-litellm"
+  },
+  {
+    "collection": null,
+    "id": "res-1a0e360e337a665337ad",
+    "path": "litellm/packaging/litellm-core/pyproject.toml",
+    "status": "extracted",
+    "summary": "Library to easily interface with LLM API providers",
+    "title": "litellm-core"
+  },
+  {
+    "collection": null,
+    "id": "res-6cfba6827d340700f929",
+    "path": "litellm/packaging/litellm-proxy/pyproject.toml",
+    "status": "extracted",
+    "summary": "Opt-in Rust HTTP forwarding server for the LiteLLM Python proxy",
+    "title": "litellm-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-3d30266a31c8e935ac46",
+    "path": "litellm/proxy-extras/pyproject.toml",
+    "status": "review",
+    "summary": "Additional files for the LiteLLM Proxy. Reduces the size of the main litellm package.",
+    "title": "litellm-proxy-extras"
+  },
+  {
+    "collection": null,
+    "id": "res-1302a8b7fbed5d491041",
+    "path": "litellm/rust/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "Cargo.toml"
+  },
+  {
+    "collection": null,
+    "id": "res-61972a1fcd62e6d06b68",
+    "path": "litellm/rust/crates/at-rest/Cargo.toml",
+    "status": "extracted",
+    "summary": "Salt-key encryption of the values the Python proxy stores in the DB",
+    "title": "litellm-at-rest"
+  },
+  {
+    "collection": null,
+    "id": "res-c48a333026ec4306ffe2",
+    "path": "litellm/rust/crates/auth-aws/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-auth-aws"
+  },
+  {
+    "collection": null,
+    "id": "res-744a49126ac3c7d94ed8",
+    "path": "litellm/rust/crates/auth-azure/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-auth-azure"
+  },
+  {
+    "collection": null,
+    "id": "res-6fdbba839706b5366ec6",
+    "path": "litellm/rust/crates/auth-gcp/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-auth-gcp"
+  },
+  {
+    "collection": null,
+    "id": "res-03ed52780d42daf8d127",
+    "path": "litellm/rust/crates/auth-store/Cargo.toml",
+    "status": "extracted",
+    "summary": "Database reads of auth objects in the shape the auth cache holds, shared by every host of gateway-auth-core",
+    "title": "litellm-auth-store"
+  },
+  {
+    "collection": null,
+    "id": "res-0443116e03fd64d87815",
+    "path": "litellm/rust/crates/auth-types/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-auth-types"
+  },
+  {
+    "collection": null,
+    "id": "res-7d4504095952e354d9c8",
+    "path": "litellm/rust/crates/auth/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-auth"
+  },
+  {
+    "collection": null,
+    "id": "res-d643bad4f4dffed2c1f0",
+    "path": "litellm/rust/crates/cache-azure-blob/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-azure-blob"
+  },
+  {
+    "collection": null,
+    "id": "res-3b34d78f4d07006c38be",
+    "path": "litellm/rust/crates/cache-disk/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-disk"
+  },
+  {
+    "collection": null,
+    "id": "res-f0566284f5a9a5a3ed50",
+    "path": "litellm/rust/crates/cache-gcs/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-gcs"
+  },
+  {
+    "collection": null,
+    "id": "res-1d8e14a4cc3e4bb83c2e",
+    "path": "litellm/rust/crates/cache-memory/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-memory"
+  },
+  {
+    "collection": null,
+    "id": "res-252f0bcfc7c477baf4d4",
+    "path": "litellm/rust/crates/cache-qdrant-semantic/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-qdrant-semantic"
+  },
+  {
+    "collection": null,
+    "id": "res-7557b752ef5da722c749",
+    "path": "litellm/rust/crates/cache-redis/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-redis"
+  },
+  {
+    "collection": null,
+    "id": "res-204b98b5aa17f119c685",
+    "path": "litellm/rust/crates/cache-response/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-response"
+  },
+  {
+    "collection": null,
+    "id": "res-310208b830c24698e471",
+    "path": "litellm/rust/crates/cache-s3/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-s3"
+  },
+  {
+    "collection": null,
+    "id": "res-817ee2e80d75a4b21aaa",
+    "path": "litellm/rust/crates/cache-testing/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache-testing"
+  },
+  {
+    "collection": null,
+    "id": "res-ede1d5822f9d1021e2f8",
+    "path": "litellm/rust/crates/cache/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cache"
+  },
+  {
+    "collection": null,
+    "id": "res-1ea849d1bfc378912749",
+    "path": "litellm/rust/crates/call-scope/Cargo.toml",
+    "status": "extracted",
+    "summary": "The call a task runs for, carried across the tasks it spawns",
+    "title": "litellm-call-scope"
+  },
+  {
+    "collection": null,
+    "id": "res-ab121cef8a1bf72cdeac",
+    "path": "litellm/rust/crates/callbacks-budgets/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-budgets"
+  },
+  {
+    "collection": null,
+    "id": "res-c006c60244e1321ae217",
+    "path": "litellm/rust/crates/callbacks-legacy-python/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-legacy-python"
+  },
+  {
+    "collection": null,
+    "id": "res-ef3e48d60f4b597287ce",
+    "path": "litellm/rust/crates/callbacks-model-capacity/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-model-capacity"
+  },
+  {
+    "collection": null,
+    "id": "res-5660a8342c9a18e78ad5",
+    "path": "litellm/rust/crates/callbacks-parallel-request-limiter/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-parallel-request-limiter"
+  },
+  {
+    "collection": null,
+    "id": "res-27f8e4bb53bbc6a1fd83",
+    "path": "litellm/rust/crates/callbacks-prometheus/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-prometheus"
+  },
+  {
+    "collection": null,
+    "id": "res-c5ecefbc5d688b2f152f",
+    "path": "litellm/rust/crates/callbacks-python/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-python"
+  },
+  {
+    "collection": null,
+    "id": "res-836ab21621285340a48a",
+    "path": "litellm/rust/crates/callbacks-s3-log/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-s3-log"
+  },
+  {
+    "collection": null,
+    "id": "res-b1967b57b038ab29f2cc",
+    "path": "litellm/rust/crates/callbacks-spend-log/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks-spend-log"
+  },
+  {
+    "collection": null,
+    "id": "res-a507d6644e9230c60928",
+    "path": "litellm/rust/crates/callbacks/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-callbacks"
+  },
+  {
+    "collection": null,
+    "id": "res-f8132822ea418d85fa39",
+    "path": "litellm/rust/crates/circuit-breaker/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-circuit-breaker"
+  },
+  {
+    "collection": null,
+    "id": "res-2fb8849954d8ff9aa829",
+    "path": "litellm/rust/crates/claude/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-claude"
+  },
+  {
+    "collection": null,
+    "id": "res-9f1414b9b03b88d755cb",
+    "path": "litellm/rust/crates/config-load/Cargo.toml",
+    "status": "extracted",
+    "summary": "Reads a LiteLLM config file and the files its `include` names into one typed Config, with its `os.environ/` references resolved",
+    "title": "litellm-config-load"
+  },
+  {
+    "collection": null,
+    "id": "res-d549311c2e9e395169da",
+    "path": "litellm/rust/crates/config/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-config"
+  },
+  {
+    "collection": null,
+    "id": "res-a3c4783b059cd1a247b1",
+    "path": "litellm/rust/crates/core-utils/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-core-utils"
+  },
+  {
+    "collection": null,
+    "id": "res-c3bb206f750e4b5e25e8",
+    "path": "litellm/rust/crates/coroutine/Cargo.toml",
+    "status": "extracted",
+    "summary": "Async coroutines on stable Rust whose every yield carries its own typed reply",
+    "title": "litellm-coroutine"
+  },
+  {
+    "collection": null,
+    "id": "res-e6567a937e91ad50ed5c",
+    "path": "litellm/rust/crates/cost/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-cost"
+  },
+  {
+    "collection": null,
+    "id": "res-f271e49c1a55284e0bf8",
+    "path": "litellm/rust/crates/db-resolve/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-db-resolve"
+  },
+  {
+    "collection": null,
+    "id": "res-34b1297a7fc62b1a3a19",
+    "path": "litellm/rust/crates/db-testing/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-db-testing"
+  },
+  {
+    "collection": null,
+    "id": "res-bf043b0416ea5173f381",
+    "path": "litellm/rust/crates/db/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-db"
+  },
+  {
+    "collection": null,
+    "id": "res-6d97622b9356c8e9c4ae",
+    "path": "litellm/rust/crates/env/Cargo.toml",
+    "status": "extracted",
+    "summary": "Environment and layered settings lookups that config loading reads through",
+    "title": "litellm-env"
+  },
+  {
+    "collection": null,
+    "id": "res-0671d92f539462b2882e",
+    "path": "litellm/rust/crates/error/Cargo.toml",
+    "status": "extracted",
+    "summary": "Shared error rendering and type-erased causes for litellm-rust boundaries",
+    "title": "litellm-error"
+  },
+  {
+    "collection": null,
+    "id": "res-d831abc986a4179dfe85",
+    "path": "litellm/rust/crates/fnmatch/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-fnmatch"
+  },
+  {
+    "collection": null,
+    "id": "res-129abe54695d201b3f88",
+    "path": "litellm/rust/crates/framer/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-framer"
+  },
+  {
+    "collection": null,
+    "id": "res-442c797d8be82f2c64b5",
+    "path": "litellm/rust/crates/gateway-auth-core/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-gateway-auth-core"
+  },
+  {
+    "collection": null,
+    "id": "res-4e387c9d3c2c8287a7cb",
+    "path": "litellm/rust/crates/gateway-auth/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-gateway-auth"
+  },
+  {
+    "collection": null,
+    "id": "res-13ae7bc1ec299eb22db5",
+    "path": "litellm/rust/crates/gateway-forward/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-gateway-forward"
+  },
+  {
+    "collection": null,
+    "id": "res-73a9a968d2398fff38c1",
+    "path": "litellm/rust/crates/gateway-inference/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-gateway-inference"
+  },
+  {
+    "collection": null,
+    "id": "res-ee80f2c4528021844a96",
+    "path": "litellm/rust/crates/gateway/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-gateway"
+  },
+  {
+    "collection": null,
+    "id": "res-1882ae12d00e3e24cf8f",
+    "path": "litellm/rust/crates/host-http/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-host-http"
+  },
+  {
+    "collection": null,
+    "id": "res-5ae113b598998176f060",
+    "path": "litellm/rust/crates/host-python/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-host-python"
+  },
+  {
+    "collection": null,
+    "id": "res-3accac68a16935bf74cd",
+    "path": "litellm/rust/crates/host-rust/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-host-rust"
+  },
+  {
+    "collection": null,
+    "id": "res-e388dff53a0852ce6e11",
+    "path": "litellm/rust/crates/host/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-host"
+  },
+  {
+    "collection": null,
+    "id": "res-8f2d47796b2642f8f33a",
+    "path": "litellm/rust/crates/http/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-http"
+  },
+  {
+    "collection": null,
+    "id": "res-085ed52e87c53d9c2321",
+    "path": "litellm/rust/crates/inference-chat/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-inference-chat"
+  },
+  {
+    "collection": null,
+    "id": "res-a4b2cc35322c5bcbbe3d",
+    "path": "litellm/rust/crates/inference-messages/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-inference-messages"
+  },
+  {
+    "collection": null,
+    "id": "res-6a116c312605d05c56fc",
+    "path": "litellm/rust/crates/inference-ocr/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-inference-ocr"
+  },
+  {
+    "collection": null,
+    "id": "res-f5c0b781a3f5dfb63670",
+    "path": "litellm/rust/crates/inference-responses/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-inference-responses"
+  },
+  {
+    "collection": null,
+    "id": "res-54866d8c6318cd3d6489",
+    "path": "litellm/rust/crates/inference-testing/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-inference-testing"
+  },
+  {
+    "collection": null,
+    "id": "res-ae102f535435e18d696b",
+    "path": "litellm/rust/crates/inference-transcription/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-inference-transcription"
+  },
+  {
+    "collection": null,
+    "id": "res-a2cc7bd314e65c0747f4",
+    "path": "litellm/rust/crates/inference/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-inference"
+  },
+  {
+    "collection": null,
+    "id": "res-53bfc95579483d33301a",
+    "path": "litellm/rust/crates/license/Cargo.toml",
+    "status": "extracted",
+    "summary": "Verifies a LiteLLM license and says what it lets a deployment do",
+    "title": "litellm-license"
+  },
+  {
+    "collection": null,
+    "id": "res-226b853b5c6bd5818ee8",
+    "path": "litellm/rust/crates/litellm/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm"
+  },
+  {
+    "collection": null,
+    "id": "res-f47a26089fc0ecf44c0f",
+    "path": "litellm/rust/crates/llms-types/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-llms-types"
+  },
+  {
+    "collection": null,
+    "id": "res-f2649c9aa48ea9aae7fa",
+    "path": "litellm/rust/crates/llms/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-llms"
+  },
+  {
+    "collection": null,
+    "id": "res-263c1f54bfd3e1cb42f3",
+    "path": "litellm/rust/crates/model-catalog-refresh/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-model-catalog-refresh"
+  },
+  {
+    "collection": null,
+    "id": "res-69cec665bcce778532f6",
+    "path": "litellm/rust/crates/model-catalog/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-model-catalog"
+  },
+  {
+    "collection": null,
+    "id": "res-6fa3cde1c88691bd57b4",
+    "path": "litellm/rust/crates/python-bridge/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-python-bridge"
+  },
+  {
+    "collection": null,
+    "id": "res-070810cbdf99bf1a5263",
+    "path": "litellm/rust/crates/python-compat/Cargo.toml",
+    "status": "extracted",
+    "summary": "Python data formats (repr, literal_eval, json.dumps, pickle) reproduced for interop with persisted LiteLLM state",
+    "title": "litellm-python-compat"
+  },
+  {
+    "collection": null,
+    "id": "res-f9f2e968e1e7a88da5df",
+    "path": "litellm/rust/crates/redaction/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-redaction"
+  },
+  {
+    "collection": null,
+    "id": "res-6ebe47e5bbafc288cd7d",
+    "path": "litellm/rust/crates/redis-client/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-redis-client"
+  },
+  {
+    "collection": null,
+    "id": "res-f936f2653fa6021c2fad",
+    "path": "litellm/rust/crates/redis-connect/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-redis-connect"
+  },
+  {
+    "collection": null,
+    "id": "res-5c40424908b91b5952ab",
+    "path": "litellm/rust/crates/redis-resolve/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-redis-resolve"
+  },
+  {
+    "collection": null,
+    "id": "res-0467a8aa1baf03ca1133",
+    "path": "litellm/rust/crates/redis-store/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-redis-store"
+  },
+  {
+    "collection": null,
+    "id": "res-1e7ab8e92cbed901a4ab",
+    "path": "litellm/rust/crates/redis-testing/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-redis-testing"
+  },
+  {
+    "collection": null,
+    "id": "res-c381b8a348c41e1db83d",
+    "path": "litellm/rust/crates/redis-types/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-redis-types"
+  },
+  {
+    "collection": null,
+    "id": "res-23b8b4f2360424183037",
+    "path": "litellm/rust/crates/repositories/Cargo.toml",
+    "status": "extracted",
+    "summary": "Rust repositories for the auth objects the proxy reads from Postgres on a cache miss, the config tables the gateway loads, and the spend logs it writes",
+    "title": "litellm-repositories"
+  },
+  {
+    "collection": null,
+    "id": "res-d5f33b06d016ac104152",
+    "path": "litellm/rust/crates/router-core/Cargo.toml",
+    "status": "extracted",
+    "summary": "The router core behind litellm.Router: registry, settings, health, selection and the call loop",
+    "title": "litellm-router-core"
+  },
+  {
+    "collection": null,
+    "id": "res-38f9f7798121f5ce2d24",
+    "path": "litellm/rust/crates/router-types/Cargo.toml",
+    "status": "extracted",
+    "summary": "The types of litellm/types/router.py: a deployment's litellm_params as a config or a caller spells them",
+    "title": "litellm-router-types"
+  },
+  {
+    "collection": null,
+    "id": "res-11fa314b53b2f9cc9d0f",
+    "path": "litellm/rust/crates/s3/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-s3"
+  },
+  {
+    "collection": null,
+    "id": "res-0abe8e312386c66c4aab",
+    "path": "litellm/rust/crates/secret-value/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secret-value"
+  },
+  {
+    "collection": null,
+    "id": "res-d2393e6402ffcf7b333f",
+    "path": "litellm/rust/crates/secrets-aws/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secrets-aws"
+  },
+  {
+    "collection": null,
+    "id": "res-4676f77388074f06c213",
+    "path": "litellm/rust/crates/secrets-azure/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secrets-azure"
+  },
+  {
+    "collection": null,
+    "id": "res-f63d979101b7d5005aa9",
+    "path": "litellm/rust/crates/secrets-cyberark/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secrets-cyberark"
+  },
+  {
+    "collection": null,
+    "id": "res-00a27364f14199c0aa55",
+    "path": "litellm/rust/crates/secrets-google/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secrets-google"
+  },
+  {
+    "collection": null,
+    "id": "res-ee653d2ad103bde3c070",
+    "path": "litellm/rust/crates/secrets-hashicorp/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secrets-hashicorp"
+  },
+  {
+    "collection": null,
+    "id": "res-e20ba090dbaa9078b74c",
+    "path": "litellm/rust/crates/secrets-types/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secrets-types"
+  },
+  {
+    "collection": null,
+    "id": "res-5a09fc1750e5d9b07dce",
+    "path": "litellm/rust/crates/secrets/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-secrets"
+  },
+  {
+    "collection": null,
+    "id": "res-1b81a205b278e65bf19c",
+    "path": "litellm/rust/crates/spend-clickhouse/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-spend-clickhouse"
+  },
+  {
+    "collection": null,
+    "id": "res-7de9d88311f92825d9a8",
+    "path": "litellm/rust/crates/spend-log-row/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-spend-log-row"
+  },
+  {
+    "collection": null,
+    "id": "res-93b40f6d94412d8b2e49",
+    "path": "litellm/rust/crates/spend-log-writer/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-spend-log-writer"
+  },
+  {
+    "collection": null,
+    "id": "res-89beb3aa54117cdb6118",
+    "path": "litellm/rust/crates/standard-logging/Cargo.toml",
+    "status": "extracted",
+    "summary": "The StandardLoggingPayload of litellm/types/utils.py: one call as every logging callback receives it",
+    "title": "litellm-standard-logging"
+  },
+  {
+    "collection": null,
+    "id": "res-77bd7823a91b4b446466",
+    "path": "litellm/rust/crates/starlette/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-starlette"
+  },
+  {
+    "collection": null,
+    "id": "res-f473bd194209bfd14a72",
+    "path": "litellm/rust/crates/storage-clickhouse/Cargo.toml",
+    "status": "extracted",
+    "summary": "Shared ClickHouse connection and HTTP storage for LiteLLM features",
+    "title": "litellm-storage-clickhouse"
+  },
+  {
+    "collection": null,
+    "id": "res-7f1706bfdb9fc14a718e",
+    "path": "litellm/rust/crates/testkit/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-testkit"
+  },
+  {
+    "collection": null,
+    "id": "res-15a9f4901e0f3a20dfab",
+    "path": "litellm/rust/crates/token-counter-fast/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-token-counter-fast"
+  },
+  {
+    "collection": null,
+    "id": "res-fd5e535a5f0de9549eb9",
+    "path": "litellm/rust/crates/token-counter-huggingface/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-token-counter-huggingface"
+  },
+  {
+    "collection": null,
+    "id": "res-09dc351131ed0a649c60",
+    "path": "litellm/rust/crates/token-counter-tiktoken/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-token-counter-tiktoken"
+  },
+  {
+    "collection": null,
+    "id": "res-477d6a16366632b07894",
+    "path": "litellm/rust/crates/token-counter/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-token-counter"
+  },
+  {
+    "collection": null,
+    "id": "res-c918022bb05ad851788f",
+    "path": "litellm/rust/crates/tracing/Cargo.toml",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-tracing"
+  },
+  {
+    "collection": null,
+    "id": "res-e7d3f32e79ccf02509ca",
+    "path": "litellm/rust/crates/yaml/Cargo.toml",
+    "status": "extracted",
+    "summary": "PyYAML's safe_load reproduced for LiteLLM config files",
+    "title": "litellm-yaml"
+  },
+  {
+    "collection": null,
+    "id": "res-54dc1ddafd12174f6e29",
+    "path": "litellm/ui/litellm-dashboard/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "litellm-dashboard"
+  },
+  {
+    "collection": null,
+    "id": "res-3b476ed81b79e5375a4a",
+    "path": "litellm/vscode-extension/package.json",
+    "status": "review",
+    "summary": "Chat with every model behind your LiteLLM AI Gateway in VS Code, with live pricing and reasoning effort controls in the model picker",
+    "title": "litellm-vscode"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "res-03400a01834a79fcb1f9": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/defense-factory/.codex-plugin/plugin.json",
+    "fingerprint": "316f39688884c50b0922d0730d73cdac2b58737959b93f93a7ba41cea133299a",
+    "summary": "Codex plugin manifest for Daybreak security review: check a security policy, scan the checkout and fix findings from Codex chat."
+  },
+  "res-37954732b5471ad52c86": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/supabase/.codex-plugin/plugin.json",
+    "fingerprint": "8b08fc32f6e0816d5a2752ad3b144e1de33f3ddd8f3244224843bb4286fb3bbe",
+    "summary": "Codex plugin manifest for Supabase: run SQL against Postgres, design schemas, deploy edge functions, configure authentication and read logs."
+  },
+  "res-74e3c10aaa28832e80ac": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/mixpanel-headless/.codex-plugin/plugin.json",
+    "fingerprint": "a80660f59bef84ff35f228d278c0dfb6d3e70c7a1977d602593d4a781ee0e908",
+    "summary": "Codex plugin manifest for analyzing Mixpanel data with the mixpanel_headless Python SDK and accompanying skills."
+  },
+  "res-7ea7ddee88425d926e7c": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/boltz-api-cli/.codex-plugin/plugin.json",
+    "fingerprint": "97d9a533314098e836fe1d5034ef6dcb484f8277fcc81b1e3871a3dd2da4c9ed",
+    "summary": "Codex plugin manifest for structure prediction, molecule and protein screening and binder design through the Boltz API CLI."
+  },
+  "res-981135f98a9ab806ebdc": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/temporal/.codex-plugin/plugin.json",
+    "fingerprint": "d5438f83fe87e5cc0e202c099c69f2cabd4fb9cdb551820e846c3c3e9b867d60",
+    "summary": "Codex plugin manifest for a Temporal skill covering application development, the Temporal CLI, server operation and Temporal Cloud."
+  },
+  "res-aa82a7c9789c14e6f957": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/expo/.codex-plugin/plugin.json",
+    "fingerprint": "befb7e7c4a5dc17c06f679de22a969aaa11690d4e2d45966528d6340c02c5a3a",
+    "summary": "Codex plugin manifest for Expo's official skills for building, deploying, upgrading and debugging Expo and React Native apps."
+  },
+  "res-d190853630d88437d798": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/zoom/README.md",
+    "fingerprint": "b33fb9ddea37db01d03784dd43c1232ae2181dc865d02b8af46d943358816505",
+    "summary": "Zoom plugin for Codex: brings meeting context through the Zoom app connector and supports planning, building, debugging and reviewing Zoom integrations across APIs, SDKs, webhooks and bots."
+  },
+  "res-d6893ead4d976715bd2d": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "plugins/superpowers/.codex-plugin/plugin.json",
+    "fingerprint": "65ed343af0f4f0e0a867651f811d192eb9ac467b78a10687850be96ad8d8b4e1",
+    "summary": "Codex plugin manifest packaging the Superpowers skills methodology for planning, test-driven development, debugging and collaboration."
+  }
+}

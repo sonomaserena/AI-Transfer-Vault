@@ -1,0 +1,610 @@
+[
+  {
+    "collection": null,
+    "id": "res-0a78d18abdef13f2c0f0",
+    "path": ".adal/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the ECC configuration for the AdaL CLI harness.",
+    "title": "ECC for AdaL CLI"
+  },
+  {
+    "collection": null,
+    "id": "res-f3337c46859595316791",
+    "path": ".claude-plugin/README.md",
+    "status": "extracted",
+    "summary": "If you plan to edit `.claude-plugin/plugin.json`, be aware that the Claude plugin validator enforces several **undocumented but strict constraints** that can cause installs to fail with vague errors (for example, `agents: Invalid input`). In particular, component fields must be arrays, `agents` is not a supported\u2026",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-056cd348b23f2e627070",
+    "path": ".codebuddy/README.md",
+    "status": "extracted",
+    "summary": "Bring ECC workflows to CodeBuddy IDE. This repository provides custom commands, agents, skills, and rules that can be installed into any CodeBuddy project using the unified Target Adapter architecture.",
+    "title": "ECC for CodeBuddy"
+  },
+  {
+    "collection": null,
+    "id": "res-659faa013d8e5482635f",
+    "path": ".codebuddy/README.zh-CN.md",
+    "status": "extracted",
+    "summary": "\u4e3a CodeBuddy IDE \u5e26\u6765 ECC \u5de5\u4f5c\u6d41\u3002\u6b64\u4ed3\u5e93\u63d0\u4f9b\u81ea\u5b9a\u4e49\u547d\u4ee4\u3001\u667a\u80fd\u4f53\u3001\u6280\u80fd\u548c\u89c4\u5219\uff0c\u53ef\u4ee5\u901a\u8fc7\u7edf\u4e00\u7684 Target Adapter \u67b6\u6784\u5b89\u88c5\u5230\u4efb\u4f55 CodeBuddy \u9879\u76ee\u4e2d\u3002",
+    "title": "ECC for CodeBuddy"
+  },
+  {
+    "collection": null,
+    "id": "res-f73c62cd95131b76a07d",
+    "path": ".codex-plugin/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the **Codex plugin manifest** for ECC.",
+    "title": ".codex-plugin \u2014 Codex Native Plugin for ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-798108385fddc1eaeca6",
+    "path": ".grok-plugin/README.md",
+    "status": "extracted",
+    "summary": "This directory is the **Grok Build plugin and marketplace manifest** for ECC. Component files stay at the repository root (`skills/`, `commands/`, `agents/`, `hooks/hooks.json`, `.mcp.json`). `.grok-plugin/` only holds Grok's index.",
+    "title": ".grok-plugin \u2014 Grok Build Native Plugin for ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-2fe0ea7b9c5a908bca4a",
+    "path": ".hermes/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the ECC configuration for the Hermes harness.",
+    "title": "ECC for Hermes"
+  },
+  {
+    "collection": null,
+    "id": "res-a49dc284e6acf0f3e5bb",
+    "path": ".kimi/README.md",
+    "status": "extracted",
+    "summary": "This directory documents ECC support for its tested Kimi Code CLI compatibility target. The managed adapter is verified against Kimi Code 0.31.x (`@moonshot-ai/kimi-code`); newer provider releases are outside this adapter's verified range.",
+    "title": "ECC for Kimi Code CLI"
+  },
+  {
+    "collection": null,
+    "id": "res-f5489779fbf14a9fd214",
+    "path": ".kiro/README.md",
+    "status": "extracted",
+    "summary": "Bring [ECC](https://github.com/affaan-m/ECC) workflows to [Kiro](https://kiro.dev). This repository provides custom agents, skills, hooks, steering files, and scripts that can be installed into any Kiro project with a single command.",
+    "title": "ECC for Kiro"
+  },
+  {
+    "collection": null,
+    "id": "res-c871fe1e37fd3c5f61a8",
+    "path": ".kiro/hooks/README.md",
+    "status": "review",
+    "summary": "Kiro supports **two types of hooks**:",
+    "title": "Hooks in Kiro"
+  },
+  {
+    "collection": null,
+    "id": "res-3a64ccce507b2aacd22d",
+    "path": ".openclaw/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the ECC configuration for the OpenClaw harness.",
+    "title": "ECC for OpenClaw"
+  },
+  {
+    "collection": null,
+    "id": "res-d55b9d0448d2d75b8f6e",
+    "path": ".opencode/README.md",
+    "status": "extracted",
+    "summary": "ECC plugin for OpenCode - agents, commands, hooks, and skills.",
+    "title": "OpenCode ECC Plugin"
+  },
+  {
+    "collection": null,
+    "id": "res-c8c356aee7053948b9e6",
+    "path": ".pi/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the **Pi adapter** for ECC \u2014 a thin extension that connects the [@earendil-works/pi-coding-agent](https://github.com/earendil-works/pi-coding-agent) terminal coding agent to ECC's canonical skills, prompts, and lifecycle hooks.",
+    "title": ".pi \u2014 Pi Coding Agent Integration"
+  },
+  {
+    "collection": null,
+    "id": "res-18d4467204a640c9aa19",
+    "path": ".qoder-plugin/README.md",
+    "status": "extracted",
+    "summary": "This directory contains ECC's native Qoder plugin manifest. The repository root is the plugin bundle: Qoder loads the canonical `skills/`, `agents/`, and `commands/` directories rather than copies maintained under `.qoder-plugin/`.",
+    "title": "ECC for Qoder"
+  },
+  {
+    "collection": null,
+    "id": "res-9b63049b999d7fd220b8",
+    "path": ".trae/README.md",
+    "status": "extracted",
+    "summary": "Bring ECC workflows to Trae IDE. This repository provides custom commands, agents, skills, and rules that can be installed into any Trae project with a single command.",
+    "title": "ECC for Trae"
+  },
+  {
+    "collection": null,
+    "id": "res-6f9f55284500a4990f18",
+    "path": ".trae/README.zh-CN.md",
+    "status": "extracted",
+    "summary": "\u4e3a Trae IDE \u5e26\u6765 ECC \u5de5\u4f5c\u6d41\u3002\u6b64\u4ed3\u5e93\u63d0\u4f9b\u81ea\u5b9a\u4e49\u547d\u4ee4\u3001\u667a\u80fd\u4f53\u3001\u6280\u80fd\u548c\u89c4\u5219\uff0c\u53ef\u4ee5\u901a\u8fc7\u5355\u4e2a\u547d\u4ee4\u5b89\u88c5\u5230\u4efb\u4f55 Trae \u9879\u76ee\u4e2d\u3002",
+    "title": "ECC for Trae"
+  },
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "Installable operating layer for coding agents, built for Claude Code with Codex, Qoder and lighter adapters for other harnesses, that packages 72 agents, 328 skills, 99 legacy command shims, hooks, rules, memory and the AgentShield configuration scanner around a plan, test, implement, review, verify, remember loop.",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-13f564fa6ce92394f842",
+    "path": "README.zh-CN.md",
+    "status": "extracted",
+    "summary": "\u4e0d\u6b62\u662f\u914d\u7f6e\u6587\u4ef6\uff0c\u800c\u662f\u4e00\u6574\u5957\u5b8c\u6574\u7cfb\u7edf\uff1a\u6280\u80fd\u4f53\u7cfb\u3001\u672c\u80fd\u884c\u4e3a\u3001\u8bb0\u5fc6\u4f18\u5316\u3001\u6301\u7eed\u5b66\u4e60\u3001\u5b89\u5168\u626b\u63cf\uff0c\u4ee5\u53ca\u7814\u7a76\u4f18\u5148\u7684\u5f00\u53d1\u6a21\u5f0f\u3002 \u5305\u542b\u53ef\u76f4\u63a5\u7528\u4e8e\u751f\u4ea7\u73af\u5883\u7684\u667a\u80fd\u4f53\u3001\u6280\u80fd\u6a21\u5757\u3001\u94a9\u5b50\u3001\u89c4\u5219\u3001MCP \u914d\u7f6e\uff0c\u4ee5\u53ca\u517c\u5bb9\u4f20\u7edf\u547d\u4ee4\u7684\u9002\u914d\u5c42\u2014\u2014\u6240\u6709\u5185\u5bb9\u5747\u7ecf\u8fc7 10 \u4e2a\u591a\u6708\u9ad8\u5f3a\u5ea6\u65e5\u5e38\u4f7f\u7528\u4e0e\u771f\u5b9e\u4ea7\u54c1\u5f00\u53d1\u8fed\u4ee3\u6253\u78e8\u800c\u6210\u3002",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-ec591ea51642aa954304",
+    "path": "docker/context-profiles/README.md",
+    "status": "extracted",
+    "summary": "These opt-in probes exercise real native discovery without creating a model thread or copying credentials. They are separate from the default unit suite.",
+    "title": "Context profile native and fresh install checks"
+  },
+  {
+    "collection": null,
+    "id": "res-9516a89040b6078594dc",
+    "path": "docker/context-profiles/complex-eval/cases/incident-triage/files/README.md",
+    "status": "extracted",
+    "summary": "Computes order totals for the checkout service.",
+    "title": "order-service"
+  },
+  {
+    "collection": null,
+    "id": "res-b7cdf6a8826e33cddb44",
+    "path": "docker/context-profiles/complex-eval/cases/sentinel-api/files/README.md",
+    "status": "extracted",
+    "summary": "Internal paste-sharing service. In-memory store, Node.js standard library only.",
+    "title": "sentinel-paste"
+  },
+  {
+    "collection": null,
+    "id": "res-1ef47e2cf96d2bf4e623",
+    "path": "docker/context-profiles/complex-eval/cases/webhook-relay/files/README.md",
+    "status": "extracted",
+    "summary": "In-memory webhook relay. Accepts delivery requests over HTTP and POSTs each payload to its destination URL, retrying failures with exponential backoff.",
+    "title": "webhook-relay"
+  },
+  {
+    "collection": null,
+    "id": "res-e9262d693a985ee69400",
+    "path": "docker/context-profiles/complex-eval/cases2/event-stats-api/files/README.md",
+    "status": "extracted",
+    "summary": "Analytics endpoint over an in-memory event log (300,000 events, generated deterministically by `src/data.js`).",
+    "title": "event-stats"
+  },
+  {
+    "collection": null,
+    "id": "res-013d18776de2c8a8e349",
+    "path": "docker/context-profiles/complex-eval/cases2/forge-cli/files/README.md",
+    "status": "extracted",
+    "summary": "A small in-process snippet manager. No external dependencies; Node.js standard library only.",
+    "title": "snippet-cli"
+  },
+  {
+    "collection": null,
+    "id": "res-a8a7a0938d7128bdf370",
+    "path": "docker/context-profiles/complex-eval/cases2/keccak-selector/files/README.md",
+    "status": "extracted",
+    "summary": "Contract ABI tooling: compute Ethereum function selectors.",
+    "title": "abi-selectors"
+  },
+  {
+    "collection": null,
+    "id": "res-1782fb7345e3c91e0c6c",
+    "path": "docker/context-profiles/complex-eval/cases3/chained-tickets/files/README.md",
+    "status": "extracted",
+    "summary": "Internal link shortener service. Node.js standard library only, CommonJS.",
+    "title": "shortlink"
+  },
+  {
+    "collection": null,
+    "id": "res-a484ffd53285655481db",
+    "path": "docker/context-profiles/complex-eval/cases3/idempotent-webhooks/files/README.md",
+    "status": "extracted",
+    "summary": "Receives payment webhooks. There is an open incident: customers were double-charged when the provider retried deliveries. See `SPEC.md` for the contract, including the exactly-once rules.",
+    "title": "webhook-receiver"
+  },
+  {
+    "collection": null,
+    "id": "res-3125de5c2d98ae53d8cb",
+    "path": "docker/context-profiles/complex-eval/cases3/production-ready/files/README.md",
+    "status": "extracted",
+    "summary": "Tiny notes API. Hobby prototype state: it works on the happy path and that's about all that can be said for it.",
+    "title": "notes-service"
+  },
+  {
+    "collection": null,
+    "id": "res-327520e3e55dfdbacbad",
+    "path": "docker/context-profiles/complex-eval/cases4/chained-tickets/files/README.md",
+    "status": "extracted",
+    "summary": "Internal link shortener service. Node.js standard library only, CommonJS.",
+    "title": "shortlink"
+  },
+  {
+    "collection": null,
+    "id": "res-7c314bd91524cba8a878",
+    "path": "docker/context-profiles/complex-eval/cases4/idempotent-webhooks/files/README.md",
+    "status": "extracted",
+    "summary": "Receives payment webhooks. There is an open incident: customers were double-charged when the provider retried deliveries. See `SPEC.md` for the contract, including the exactly-once rules.",
+    "title": "webhook-receiver"
+  },
+  {
+    "collection": null,
+    "id": "res-f30e856e94ff26deb44f",
+    "path": "docker/context-profiles/complex-eval/cases4/production-ready/files/README.md",
+    "status": "extracted",
+    "summary": "Tiny notes API. Hobby prototype state: it works on the happy path and that's about all that can be said for it.",
+    "title": "notes-service"
+  },
+  {
+    "collection": null,
+    "id": "res-3446af85ff9e8331b8b1",
+    "path": "docker/context-profiles/complex-eval/cases4/recurring-incident/files/README.md",
+    "status": "extracted",
+    "summary": "A small dependency-free payments service core: refunds to customers and payouts to vendors, executed against a fake gateway that records every call in an append-only ledger.",
+    "title": "payments-lite"
+  },
+  {
+    "collection": null,
+    "id": "res-7c720fdc8f2163b65182",
+    "path": "docker/context-profiles/complex-eval/reference3/chained-tickets/README.md",
+    "status": "extracted",
+    "summary": "Internal link shortener service. Node.js standard library only, CommonJS.",
+    "title": "shortlink"
+  },
+  {
+    "collection": null,
+    "id": "res-c0241f0e9121cc5ae9d4",
+    "path": "docker/context-profiles/complex-eval/reference4/chained-tickets/README.md",
+    "status": "extracted",
+    "summary": "Internal link shortener service. Node.js standard library only, CommonJS.",
+    "title": "shortlink"
+  },
+  {
+    "collection": null,
+    "id": "res-8fbb87cd20a43ae7fbdf",
+    "path": "docker/gateguard-effectiveness/README.md",
+    "status": "review",
+    "summary": "Development-only harness that runs real Claude sessions on trapped coding tasks with and without GateGuard's questions. Design, arms, measures and results: [docs/gateguard/question-effectiveness.md](../../docs/gateguard/question-effectiveness.md).",
+    "title": "GateGuard question effectiveness"
+  },
+  {
+    "collection": null,
+    "id": "res-728436c5d6842d3b426f",
+    "path": "docs/ar/README.md",
+    "status": "extracted",
+    "summary": "\u0645\u0634\u0631\u0648\u0639 ECC \u0644\u064a\u0633 \u0645\u062c\u0631\u062f \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u0645\u0644\u0641\u0627\u062a \u0627\u0644\u0625\u0639\u062f\u0627\u062f \u0627\u0644\u062b\u0627\u0628\u062a\u0629. \u0628\u0644 \u064a\u062f\u0645\u062c \u0648\u0643\u0644\u0627\u0621 \u0645\u062a\u062e\u0635\u0635\u064a\u0646 (Agents)\u060c \u0648\u0645\u0647\u0627\u0631\u0627\u062a \u0645\u0639\u064a\u0627\u0631\u064a\u0629 (Skills)\u060c \u0648\u0645\u0639\u0627\u0644\u062c\u0627\u062a \u0623\u062d\u062f\u0627\u062b \u062a\u0644\u0642\u0627\u0626\u064a\u0629 (Hooks)\u060c \u0648\u0642\u0648\u0627\u0639\u062f \u062a\u0648\u062c\u064a\u0647\u064a\u0629 (Rules)\u060c \u0648\u062a\u0643\u0648\u064a\u0646\u0627\u062a \u0628\u0631\u0648\u062a\u0648\u0643\u0648\u0644 \u0633\u064a\u0627\u0642 \u0627\u0644\u0646\u0645\u0648\u0630\u062c (MCP)\u060c \u0648\u0637\u0628\u0642\u0629 \u062a\u0648\u0627\u0641\u0642 \u0644\u0644\u0623\u0648\u0627\u0645\u0631 \u0627\u0644\u0633\u0627\u0628\u0642\u0629 (Commands). \u0635\u064f\u0645\u0645 \u0627\u0644\u0646\u0638\u0627\u0645 \u0628\u0646\u0627\u0621\u064b \u0639\u0644\u0649 \u0645\u0645\u0627\u0631\u0633\u0627\u062a \u0639\u0645\u0644 \u062d\u0642\u064a\u0642\u064a\u0629 \u0648\u064a\u0645\u062a\u062f \u0644\u064a\u0639\u0645\u0644 \u0628\u062a\u0646\u0627\u0633\u0642 \u0639\u0628\u0631 \u0628\u064a\u0626\u0627\u062a\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-e11b3b85d8717f5ee080",
+    "path": "docs/bn/README.md",
+    "status": "extracted",
+    "summary": "\u098f\u099f\u09bf \u09b6\u09c1\u09a7\u09c1 \u0995\u09a8\u09ab\u09bf\u0997\u09be\u09b0\u09c7\u09b6\u09a8 \u09ab\u09be\u0987\u09b2\u09c7\u09b0 \u09b8\u0982\u0995\u09b2\u09a8 \u09a8\u09af\u09bc\u0964 \u098f\u099f\u09bf \u098f\u0995\u099f\u09bf \u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09cd\u09a3 \u09b8\u09bf\u09b8\u09cd\u099f\u09c7\u09ae: \u09b8\u09cd\u0995\u09bf\u09b2, \u0987\u09a8\u09b8\u09cd\u099f\u09bf\u0982\u0995\u09cd\u099f, \u09ae\u09c7\u09ae\u09cb\u09b0\u09bf \u0985\u09aa\u09cd\u099f\u09bf\u09ae\u09be\u0987\u099c\u09c7\u09b6\u09a8, \u0995\u09cd\u09b0\u09ae\u09be\u0997\u09a4 \u09b6\u09c7\u0996\u09be, \u09b8\u09bf\u0995\u09bf\u0989\u09b0\u09bf\u099f\u09bf \u09b8\u09cd\u0995\u09cd\u09af\u09be\u09a8\u09bf\u0982, \u098f\u09ac\u0982 \u09b0\u09bf\u09b8\u09be\u09b0\u09cd\u099a-\u09ab\u09be\u09b0\u09cd\u09b8\u09cd\u099f \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09ae\u09c7\u09a8\u09cd\u099f\u0964 \u09e7\u09e6 \u09ae\u09be\u09b8\u09c7\u09b0\u0993 \u09ac\u09c7\u09b6\u09bf \u09b8\u09ae\u09af\u09bc \u09a7\u09b0\u09c7 \u09aa\u09cd\u09b0\u09a4\u09bf\u09a6\u09bf\u09a8 \u09a8\u09bf\u09ac\u09bf\u09a1\u09bc\u09ad\u09be\u09ac\u09c7 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0993 \u09ac\u09be\u09b8\u09cd\u09a4\u09ac \u09aa\u09a3\u09cd\u09af \u09a4\u09c8\u09b0\u09bf\u09b0 \u09ae\u09a7\u09cd\u09af \u09a6\u09bf\u09af\u09bc\u09c7 \u0989\u09a8\u09cd\u09a8\u09a4 \u0995\u09b0\u09be \u09aa\u09cd\u09b0\u09cb\u09a1\u09be\u0995\u09b6\u09a8-\u09b2\u09c7\u09ad\u09c7\u09b2 \u098f\u099c\u09c7\u09a8\u09cd\u099f, \u09b9\u09c1\u0995, \u0995\u09ae\u09be\u09a8\u09cd\u09a1, \u09b0\u09c1\u09b2 \u0993 MCP\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-4f73721f177449d82bc5",
+    "path": "docs/de-DE/README.md",
+    "status": "extracted",
+    "summary": "Nicht nur Konfigurationen. Ein vollst\u00e4ndiges System: Skills, Instincts, Speicheroptimierung, Continuous Learning, Security-Scanning und research-first-Entwicklung. Produktionsreife Agents, Skills, Hooks, Rules, MCP-Konfigurationen und Legacy-Command-Shims, die \u00fcber mehr als 10 Monate intensiver t\u00e4glicher Nutzung\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-b72ce5341b20c6c47a63",
+    "path": "docs/es/README.md",
+    "status": "extracted",
+    "summary": "No son solo configuraciones. Es un sistema completo: skills, instintos, optimizaci\u00f3n de memoria, aprendizaje continuo, an\u00e1lisis de seguridad y desarrollo orientado a la investigaci\u00f3n. Agentes listos para producci\u00f3n, skills, hooks, reglas, configuraciones de MCP y comandos legados, evolucionados durante m\u00e1s de 10\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-73027cd6eaff5766f195",
+    "path": "docs/es/rules/README.md",
+    "status": "extracted",
+    "summary": "Convenciones de codificaci\u00f3n y mejores pr\u00e1cticas para Claude Code.",
+    "title": "Reglas (Rules)"
+  },
+  {
+    "collection": null,
+    "id": "res-36955dadf1f05a8754f4",
+    "path": "docs/it-IT/README.md",
+    "status": "extracted",
+    "summary": "Usa la [configurazione guidata](#installa-ecc) oppure i [comandi nativi del plugin](#dettagli-su-claude-code). Entrambi installano lo stesso plugin `ecc@ecc`. Scegline uno solo e non sovrapporre un'installazione manuale completa di Claude.",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-97bd7090610646e3c931",
+    "path": "docs/ja-JP/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-051cf5613b0cdd83752e",
+    "path": "docs/ja-JP/commands/README.md",
+    "status": "extracted",
+    "summary": "\u30b3\u30de\u30f3\u30c9\u306f\u30b9\u30e9\u30c3\u30b7\u30e5\uff08`/command-name`\uff09\u3067\u8d77\u52d5\u3059\u308b\u30e6\u30fc\u30b6\u30fc\u8d77\u52d5\u30a2\u30af\u30b7\u30e7\u30f3\u3067\u3059\u3002\u6709\u7528\u306a\u30ef\u30fc\u30af\u30d5\u30ed\u30fc\u3068\u958b\u767a\u30bf\u30b9\u30af\u3092\u5b9f\u884c\u3057\u307e\u3059\u3002",
+    "title": "\u30b3\u30de\u30f3\u30c9"
+  },
+  {
+    "collection": null,
+    "id": "res-fa55c6efaeb94ff62839",
+    "path": "docs/ja-JP/hooks/README.md",
+    "status": "extracted",
+    "summary": "\u30d5\u30c3\u30af\u306f\u30a4\u30d9\u30f3\u30c8\u99c6\u52d5\u306e\u81ea\u52d5\u5316\u3067\u3001Claude Code\u306e\u30c4\u30fc\u30eb\u5b9f\u884c\u306e\u524d\u5f8c\u306b\u8d77\u52d5\u3057\u307e\u3059\u3002\u30b3\u30fc\u30c9\u54c1\u8cea\u3092\u5f37\u5236\u3057\u3001\u30df\u30b9\u3092\u65e9\u671f\u306b\u691c\u51fa\u3057\u3001\u7e70\u308a\u8fd4\u3057\u306e\u30c1\u30a7\u30c3\u30af\u3092\u81ea\u52d5\u5316\u3057\u307e\u3059\u3002",
+    "title": "\u30d5\u30c3\u30af"
+  },
+  {
+    "collection": null,
+    "id": "res-fdd9dd851eeb0b685816",
+    "path": "docs/ja-JP/plugins/README.md",
+    "status": "extracted",
+    "summary": "\u30d7\u30e9\u30b0\u30a4\u30f3\u306f\u65b0\u3057\u3044\u30c4\u30fc\u30eb\u3068\u6a5f\u80fd\u3067Claude Code\u3092\u62e1\u5f35\u3057\u307e\u3059\u3002\u3053\u306e\u30ac\u30a4\u30c9\u3067\u306f\u30a4\u30f3\u30b9\u30c8\u30fc\u30eb\u306e\u307f\u3092\u30ab\u30d0\u30fc\u3057\u3066\u3044\u307e\u3059 - \u3044\u3064\u3001\u306a\u305c\u4f7f\u7528\u3059\u308b\u304b\u306b\u3064\u3044\u3066\u306f[\u5b8c\u5168\u306a\u8a18\u4e8b](https://x.com/affaanmustafa/status/2012378465664745795)\u3092\u53c2\u7167\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+    "title": "\u30d7\u30e9\u30b0\u30a4\u30f3\u3068\u30de\u30fc\u30b1\u30c3\u30c8\u30d7\u30ec\u30a4\u30b9"
+  },
+  {
+    "collection": null,
+    "id": "res-837699f4c531b23c7229",
+    "path": "docs/ja-JP/rules/README.md",
+    "status": "extracted",
+    "summary": "\u30eb\u30fc\u30eb\u306f **common** \u30ec\u30a4\u30e4\u30fc\u3068 **\u8a00\u8a9e\u56fa\u6709** \u30c7\u30a3\u30ec\u30af\u30c8\u30ea\u3067\u69cb\u6210\u3055\u308c\u3066\u3044\u307e\u3059:",
+    "title": "\u30eb\u30fc\u30eb"
+  },
+  {
+    "collection": null,
+    "id": "res-c34b0585fdb4ee147fdb",
+    "path": "docs/ja-JP/skills/README.md",
+    "status": "extracted",
+    "summary": "\u30b9\u30ad\u30eb\u306f Claude Code \u304c\u6587\u8108\u306b\u57fa\u3065\u3044\u3066\u8aad\u307f\u8fbc\u3080\u77e5\u8b58\u30e2\u30b8\u30e5\u30fc\u30eb\u3067\u3059\u3002\u30ef\u30fc\u30af\u30d5\u30ed\u30fc\u5b9a\u7fa9\u3068\u30c9\u30e1\u30a4\u30f3\u77e5\u8b58\u3092\u542b\u307f\u307e\u3059\u3002",
+    "title": "\u30b9\u30ad\u30eb"
+  },
+  {
+    "collection": null,
+    "id": "res-5dac16102015a62ce9a0",
+    "path": "docs/ko-KR/README.md",
+    "status": "extracted",
+    "summary": "\ub2e8\uc21c\ud55c \uc124\uc815 \ud30c\uc77c \ubaa8\uc74c\uc774 \uc544\ub2d9\ub2c8\ub2e4. \uc2a4\ud0ac, \uc9c1\uad00(Instinct), \uba54\ubaa8\ub9ac \ucd5c\uc801\ud654, \uc9c0\uc18d\uc801 \ud559\uc2b5, \ubcf4\uc548 \uc2a4\uce90\ub2dd, \ub9ac\uc11c\uce58 \uc6b0\uc120 \uac1c\ubc1c\uc744 \uc544\uc6b0\ub974\ub294 \uc644\uc804\ud55c \uc2dc\uc2a4\ud15c\uc785\ub2c8\ub2e4. 10\uac1c\uc6d4 \uc774\uc0c1 \uc2e4\uc81c \ud504\ub85c\ub355\ud2b8\ub97c \ub9cc\ub4e4\uba70 \ub9e4\uc77c \uc9d1\uc911\uc801\uc73c\ub85c \uc0ac\uc6a9\ud574 \ubc1c\uc804\uc2dc\ud0a8 \ud504\ub85c\ub355\uc158 \ub808\ubca8\uc758 \uc5d0\uc774\uc804\ud2b8, \ud6c5, \ucee4\ub9e8\ub4dc, \ub8f0, MCP \uc124\uc815\uc774 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-619bf9cea018ad2a3c7a",
+    "path": "docs/pl/README.md",
+    "status": "extracted",
+    "summary": "ECC to nie tylko zestaw konfiguracji. \u0141\u0105czy gotowe do u\u017cycia Agenty, Skille, Hooki, Rules, konfiguracje MCP i warstw\u0119 zgodno\u015bci ze starszymi Commands. System powsta\u0142 na podstawie rzeczywistych przep\u0142yw\u00f3w pracy i dzia\u0142a w wielu \u015brodowiskach: **Claude Code**, **Codex**, **Cursor**, **OpenCode**, **Gemini**, **Zed**,\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-d297b719098a3ce6e561",
+    "path": "docs/pt-BR/README.md",
+    "status": "extracted",
+    "summary": "N\u00e3o s\u00e3o apenas configura\u00e7\u00f5es. Um sistema completo: skills, instincts, otimiza\u00e7\u00e3o de mem\u00f3ria, aprendizado cont\u00ednuo, varredura de seguran\u00e7a e desenvolvimento com pesquisa em primeiro lugar. Agentes, hooks, comandos, regras e configura\u00e7\u00f5es MCP prontos para produ\u00e7\u00e3o, desenvolvidos ao longo de 10+ meses de uso intensivo\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-1f4f86127460c0247a40",
+    "path": "docs/ru/README.md",
+    "status": "extracted",
+    "summary": "\u041d\u0435 \u043f\u0440\u043e\u0441\u0442\u043e \u043a\u043e\u043d\u0444\u0438\u0433\u0438. \u042d\u0442\u043e \u043f\u043e\u043b\u043d\u043e\u0446\u0435\u043d\u043d\u0430\u044f \u0441\u0438\u0441\u0442\u0435\u043c\u0430: \u043d\u0430\u0432\u044b\u043a\u0438, \u0438\u043d\u0441\u0442\u0438\u043d\u043a\u0442\u044b, \u043e\u043f\u0442\u0438\u043c\u0438\u0437\u0430\u0446\u0438\u044f \u043f\u0430\u043c\u044f\u0442\u0438, \u043d\u0435\u043f\u0440\u0435\u0440\u044b\u0432\u043d\u043e\u0435 \u043e\u0431\u0443\u0447\u0435\u043d\u0438\u0435, \u0441\u043a\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 \u0438 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0430 \u0441 \u043f\u0440\u0438\u043e\u0440\u0438\u0442\u0435\u0442\u043e\u043c \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0439. \u0413\u043e\u0442\u043e\u0432\u044b\u0435 \u043a \u0440\u0430\u0431\u043e\u0447\u0435\u043c\u0443 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044e \u0430\u0433\u0435\u043d\u0442\u044b, \u043d\u0430\u0432\u044b\u043a\u0438, \u0445\u0443\u043a\u0438, \u043f\u0440\u0430\u0432\u0438\u043b\u0430, \u043a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0430\u0446\u0438\u0438 MCP \u0438 \u0443\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0438\u0435 \u0441\u043e\u0432\u043c\u0435\u0441\u0442\u0438\u043c\u044b\u0435 \u0437\u0430\u0433\u043b\u0443\u0448\u043a\u0438 \u043a\u043e\u043c\u0430\u043d\u0434, \u043e\u0442\u0442\u043e\u0447\u0435\u043d\u043d\u044b\u0435 \u0437\u0430 10+\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-47667eb1f07f53ac8801",
+    "path": "docs/th/README.md",
+    "status": "extracted",
+    "summary": "ECC \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e41\u0e04\u0e48\u0e0a\u0e38\u0e14\u0e44\u0e1f\u0e25\u0e4c\u0e04\u0e2d\u0e19\u0e1f\u0e34\u0e01 \u0e41\u0e15\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e23\u0e30\u0e1a\u0e1a\u0e04\u0e23\u0e1a\u0e27\u0e07\u0e08\u0e23: skills, \u0e2a\u0e31\u0e0d\u0e0a\u0e32\u0e15\u0e0d\u0e32\u0e13 (instincts), \u0e01\u0e32\u0e23\u0e08\u0e31\u0e14\u0e01\u0e32\u0e23\u0e2b\u0e19\u0e48\u0e27\u0e22\u0e04\u0e27\u0e32\u0e21\u0e08\u0e33 (memory optimization), \u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07 (continuous learning), \u0e01\u0e32\u0e23\u0e2a\u0e41\u0e01\u0e19\u0e04\u0e27\u0e32\u0e21\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22 (security scanning) \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e1e\u0e31\u0e12\u0e19\u0e32\u0e17\u0e35\u0e48\u0e15\u0e23\u0e27\u0e08\u0e2a\u0e2d\u0e1a\u0e08\u0e32\u0e01\u0e41\u0e2b\u0e25\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e23\u0e34\u0e07 (research-first development) \u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14\u0e19\u0e35\u0e49\u0e1c\u0e48\u0e32\u0e19\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e08\u0e23\u0e34\u0e07\u0e21\u0e32\u0e01\u0e01\u0e27\u0e48\u0e32 10\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-49a72a6c886f08ac4046",
+    "path": "docs/tr/README.md",
+    "status": "extracted",
+    "summary": "Sadece konfig\u00fcrasyon dosyalar\u0131 de\u011fil. Tam bir sistem: skill'ler, instinct'ler, memory optimizasyonu, s\u00fcrekli \u00f6\u011frenme, g\u00fcvenlik taramas\u0131 ve ara\u015ft\u0131rma odakl\u0131 geli\u015ftirme. 10+ ay boyunca ger\u00e7ek \u00fcr\u00fcnler in\u015fa ederken yo\u011fun g\u00fcnl\u00fck kullan\u0131mla evrimle\u015fmi\u015f production-ready agent'lar, hook'lar, command'lar, rule'lar ve MCP\u2026",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-331efc718c66d2089ff3",
+    "path": "docs/tr/rules/README.md",
+    "status": "extracted",
+    "summary": "Claude Code i\u00e7in kodlama kurallar\u0131 ve en iyi uygulamalar.",
+    "title": "Kurallar (Rules)"
+  },
+  {
+    "collection": null,
+    "id": "res-6fefc624394ee4216e5f",
+    "path": "docs/uk-UA/README.md",
+    "status": "extracted",
+    "summary": "\u0412\u0438\u043a\u043e\u043d\u0430\u0439\u0442\u0435 \u0446\u0456 \u043a\u043e\u043c\u0430\u043d\u0434\u0438 \u0432\u0441\u0435\u0440\u0435\u0434\u0438\u043d\u0456 Claude Code:",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-e9d599ff46172df631cf",
+    "path": "docs/ur/README.md",
+    "status": "extracted",
+    "summary": "\u0635\u0631\u0641 \u06a9\u0646\u0641\u06cc\u06af\u0631\u06cc\u0634\u0646 \u0646\u06c1\u06cc\u06ba\u06d4 \u0627\u06cc\u06a9 \u0645\u06a9\u0645\u0644 \u0646\u0638\u0627\u0645: skills\u060c instincts\u060c \u0645\u06cc\u0645\u0648\u0631\u06cc \u0622\u067e\u0679\u06cc\u0645\u0627\u0626\u0632\u06cc\u0634\u0646\u060c \u0645\u0633\u0644\u0633\u0644 \u0633\u06cc\u06a9\u06be\u0646\u0627\u060c \u0633\u06cc\u06a9\u06cc\u0648\u0631\u0679\u06cc \u0627\u0633\u06a9\u06cc\u0646\u0646\u06af\u060c \u0627\u0648\u0631 research-first \u0688\u06cc\u0648\u06cc\u0644\u067e\u0645\u0646\u0679\u06d4 10+ \u0645\u06c1\u06cc\u0646\u0648\u06ba \u06a9\u06cc \u06af\u06c1\u0631\u06cc \u0631\u0648\u0632\u0627\u0646\u06c1 \u0627\u0633\u062a\u0639\u0645\u0627\u0644 \u0633\u06d2 \u062a\u06cc\u0627\u0631 \u06a9\u06cc\u06d2 \u06af\u0626\u06d2 \u067e\u0631\u0648\u0688\u06a9\u0634\u0646-\u0631\u06cc\u0688\u06cc agents\u060c skills\u060c hooks\u060c rules\u060c MCP \u06a9\u0646\u0641\u06cc\u06af\u0631\u06cc\u0634\u0646\u060c \u0627\u0648\u0631 legacy command shims\u06d4",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-ddf439f866b8db11ee8d",
+    "path": "docs/vi-VN/README.md",
+    "status": "extracted",
+    "summary": "ECC kh\u00f4ng ch\u1ec9 l\u00e0 m\u1ed9t b\u1ed9 c\u1ea5u h\u00ecnh. Repo n\u00e0y \u0111\u00f3ng g\u00f3i agents, skills, hooks, rules, MCP config, selective install, ki\u1ec3m tra b\u1ea3o m\u1eadt, v\u00e0 workflow v\u1eadn h\u00e0nh cho Claude Code, Codex, Cursor, OpenCode, Gemini v\u00e0 c\u00e1c harness agent kh\u00e1c.",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-5355bcfe48a8a3c58d09",
+    "path": "docs/zh-CN/README.md",
+    "status": "extracted",
+    "summary": "\u4e0d\u4ec5\u4ec5\u662f\u914d\u7f6e\u3002\u4e00\u4e2a\u5b8c\u6574\u7684\u7cfb\u7edf\uff1a\u6280\u80fd\u3001\u672c\u80fd\u3001\u5185\u5b58\u4f18\u5316\u3001\u6301\u7eed\u5b66\u4e60\u3001\u5b89\u5168\u626b\u63cf\u4ee5\u53ca\u7814\u7a76\u4f18\u5148\u7684\u5f00\u53d1\u3002\u7ecf\u8fc7 10 \u591a\u4e2a\u6708\u7684\u5bc6\u96c6\u65e5\u5e38\u4f7f\u7528\u548c\u6784\u5efa\u771f\u5b9e\u4ea7\u54c1\u7684\u7ecf\u9a8c\uff0c\u6f14\u8fdb\u51fa\u751f\u4ea7\u5c31\u7eea\u7684\u667a\u80fd\u4f53\u3001\u94a9\u5b50\u3001\u547d\u4ee4\u3001\u89c4\u5219\u548c MCP \u914d\u7f6e\u3002",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-1f16bf8f12638e17131a",
+    "path": "docs/zh-CN/hooks/README.md",
+    "status": "extracted",
+    "summary": "\u94a9\u5b50\u662f\u4e8b\u4ef6\u9a71\u52a8\u7684\u81ea\u52a8\u5316\u7a0b\u5e8f\uff0c\u5728 Claude Code \u5de5\u5177\u6267\u884c\u524d\u540e\u89e6\u53d1\u3002\u5b83\u4eec\u7528\u4e8e\u5f3a\u5236\u6267\u884c\u4ee3\u7801\u8d28\u91cf\u3001\u53ca\u65e9\u53d1\u73b0\u9519\u8bef\u4ee5\u53ca\u81ea\u52a8\u5316\u91cd\u590d\u6027\u68c0\u67e5\u3002",
+    "title": "\u94a9\u5b50"
+  },
+  {
+    "collection": null,
+    "id": "res-b076b93e10b474238494",
+    "path": "docs/zh-CN/plugins/README.md",
+    "status": "extracted",
+    "summary": "\u63d2\u4ef6\u6269\u5c55\u4e86 Claude Code \u7684\u529f\u80fd\uff0c\u4e3a\u5176\u6dfb\u52a0\u65b0\u5de5\u5177\u548c\u80fd\u529b\u3002\u672c\u6307\u5357\u4ec5\u6db5\u76d6\u5b89\u88c5\u90e8\u5206 - \u5173\u4e8e\u4f55\u65f6\u4ee5\u53ca\u4e3a\u4f55\u4f7f\u7528\u63d2\u4ef6\uff0c\u8bf7\u53c2\u9605[\u5b8c\u6574\u6587\u7ae0](https://x.com/affaanmustafa/status/2012378465664745795)\u3002",
+    "title": "\u63d2\u4ef6\u4e0e\u5e02\u573a"
+  },
+  {
+    "collection": null,
+    "id": "res-1c3564fd9f9794135485",
+    "path": "docs/zh-CN/rules/README.md",
+    "status": "extracted",
+    "summary": "\u8bed\u8a00\u7279\u5b9a\u7684\u89c4\u5219\u6587\u4ef6\u4f1a\u5728\u9002\u5f53\u7684\u5730\u65b9\u5f15\u7528\u76f8\u5173\u7684\u6280\u80fd\u3002\u89c4\u5219\u544a\u8bc9\u4f60*\u8981\u505a\u4ec0\u4e48*\uff1b\u6280\u80fd\u544a\u8bc9\u4f60*\u5982\u4f55\u53bb\u505a*\u3002",
+    "title": "\u89c4\u5219"
+  },
+  {
+    "collection": null,
+    "id": "res-02e9ec52ec995d4016f5",
+    "path": "docs/zh-TW/README.md",
+    "status": "extracted",
+    "summary": "\u7d93\u904e 10 \u500b\u6708\u4ee5\u4e0a\u5bc6\u96c6\u65e5\u5e38\u4f7f\u7528\u3001\u6253\u9020\u771f\u5be6\u7522\u54c1\u6240\u6dec\u7149\u51fa\u7684\u751f\u7522\u5c31\u7dd2\u4ee3\u7406\u7a0b\u5f0f\u3001\u6280\u80fd\u3001\u9264\u5b50\u3001\u6307\u4ee4\u3001\u898f\u5247\u548c MCP \u8a2d\u5b9a\u3002",
+    "title": "ECC"
+  },
+  {
+    "collection": null,
+    "id": "res-522e9b6c21aa733a910a",
+    "path": "ecc2/README.md",
+    "status": "extracted",
+    "summary": "It is usable as an alpha for local experimentation, but it is **not** the finished ECC 2.0 product yet.",
+    "title": "ECC 2.0 Alpha"
+  },
+  {
+    "collection": null,
+    "id": "res-24bd0eaed6b3eff2708e",
+    "path": "hooks/README.md",
+    "status": "extracted",
+    "summary": "Hooks are event-driven automations that fire before or after Claude Code tool executions. They enforce code quality, catch mistakes early, and automate repetitive checks.",
+    "title": "Hooks"
+  },
+  {
+    "collection": null,
+    "id": "res-3663731b031e2af41aeb",
+    "path": "hooks/memory-persistence/README.md",
+    "status": "extracted",
+    "summary": "These lifecycle hook definitions document ECC's memory persistence contract for Claude Code plugin and manual installs.",
+    "title": "Memory Persistence Hooks"
+  },
+  {
+    "collection": null,
+    "id": "res-6c6f8bcc930ca52d9feb",
+    "path": "integrations/aura/README.md",
+    "status": "extracted",
+    "summary": "Opt-in, **read-only** counterparty reputation for agent hosts. One HTTP GET answers *\"can I trust this agent before I delegate work or settle a payment?\"*",
+    "title": "AURA trust-check adapter"
+  },
+  {
+    "collection": null,
+    "id": "res-28be9100a7c7c1bbc132",
+    "path": "legacy-command-shims/README.md",
+    "status": "extracted",
+    "summary": "These slash-entry shims are no longer loaded by the default plugin command surface.",
+    "title": "Legacy Command Shims"
+  },
+  {
+    "collection": null,
+    "id": "res-149995cd666fb98c68e3",
+    "path": "pi/core/README.md",
+    "status": "extracted",
+    "summary": "A curated, Pi-native profile of ECC: 138 portable engineering skills and 24 pure prompt-workflow commands, with no extensions, no hooks, no runtime downloads, and no network or SaaS dependencies.",
+    "title": "ecc-pi-core"
+  },
+  {
+    "collection": null,
+    "id": "res-8b2fec43efe67316d279",
+    "path": "plugins/README.md",
+    "status": "extracted",
+    "summary": "Plugins extend Claude Code with new tools and capabilities. This guide covers installation only - see the [full article](https://x.com/affaanmustafa/status/2012378465664745795) for when and why to use them.",
+    "title": "Plugins and Marketplaces"
+  },
+  {
+    "collection": null,
+    "id": "res-5b9483971bd7b2ba2b91",
+    "path": "plugins/ecc/README.md",
+    "status": "extracted",
+    "summary": "This directory is retained as a legacy compatibility artifact. The current `.agents/plugins/marketplace.json` points at the self-contained repository root, which Codex 0.146.0 accepts and copies with all referenced runtime content. Do not point the active marketplace back at this thin directory: its parent-relative\u2026",
+    "title": "plugins/ecc \u2014 Legacy Codex Thin-Plugin Artifact"
+  },
+  {
+    "collection": null,
+    "id": "res-7210f941a30e661a41f9",
+    "path": "rules/README.md",
+    "status": "extracted",
+    "summary": "Rules are organized into a **common** layer plus **language-specific** directories:",
+    "title": "Rules"
+  },
+  {
+    "collection": null,
+    "id": "res-50398482e819f3ea35ed",
+    "path": "skills/taste-application/scripts/tasteforge/README.md",
+    "status": "review",
+    "summary": "Install with `python3 -m pip install ./skills/taste-application/scripts` from an ECC checkout or extracted npm package. The Python distribution is `ecc-tasteforge`; the CLI remains `python3 -m tasteforge`. Ito-video consumes this package as an example project.",
+    "title": "ECC reusable TasteForge engine"
+  },
+  {
+    "collection": null,
+    "id": "res-53dfec5ea62726d2cdaa",
+    "path": "skills/taste-application/workflows/README.md",
+    "status": "extracted",
+    "summary": "These importable templates were derived from the September 7, 2026 exports of the existing application, distillation and prop workflows. Account identifiers, sharing state, timestamps and example/default inputs are excluded. They do not change the live originals. Import them as new workflows, then verify the\u2026",
+    "title": "Offline Fal workflow clones"
+  },
+  {
+    "collection": null,
+    "id": "res-de8201b632c3869b7eb4",
+    "path": "skills/video-editing/assets/fusion/ito-production-v1/README.md",
+    "status": "review",
+    "summary": "These restrained presets are separate from the preserved ITO_V28 compatibility examples. The parent review approved their two-source still previews. Exact installed imports, parameter/connection readbacks, save/reopen and six 30-frame renders passed verification. The Lua installer also passed actual installation\u2026",
+    "title": "ITO Production v1 native Fusion presets"
+  },
+  {
+    "collection": null,
+    "id": "res-0f5200d5ba05915d0508",
+    "path": "skills/video-editing/assets/fusion/ito-v28/README.md",
+    "status": "review",
+    "summary": "These are preserved technical compatibility examples, **not recommended production defaults**. Native import and render checks establish that the graphs execute; visual review found blown highlights in Bloom, a strong green channel remap in RGB, and a translated full-frame border in Halo. Tune and visually review\u2026",
+    "title": "ITO V28 Fusion compatibility examples"
+  },
+  {
+    "collection": null,
+    "id": "res-4d2cace23cf1ea1094eb",
+    "path": "workflows/README.md",
+    "status": "extracted",
+    "summary": "Scripts in this directory are [Claude Code **Workflow** tool](https://docs.claude.com/en/docs/claude-code) scripts \u2014 deterministic, multi-agent orchestration that runs in the background and fans out to subagents.",
+    "title": "ECC native workflows (pilot)"
+  }
+]

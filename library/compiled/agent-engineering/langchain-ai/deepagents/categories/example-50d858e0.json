@@ -1,0 +1,338 @@
+[
+  {
+    "collection": null,
+    "id": "res-49aaa2819e35a856818e",
+    "path": "examples/README.md",
+    "status": "extracted",
+    "summary": "A pre-built coding Deep Agent in your terminal \u2014 similar to Claude Code or Codex \u2014 powered by any LLM. Includes an interactive TUI, web search, remote sandboxes, persistent memory, custom skills, and human-in-the-loop approval.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-33b804a9b188d58f02cc",
+    "path": "examples/async-subagent-server/pyproject.toml",
+    "status": "extracted",
+    "summary": "Self-hosted async subagent server example using deepagents",
+    "title": "async-subagent-server-example"
+  },
+  {
+    "collection": null,
+    "id": "res-373583f3528681a37354",
+    "path": "examples/async-subagent-server/README.md",
+    "status": "extracted",
+    "summary": "A self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) server that exposes a Deep Agents researcher as an async subagent. Use this as a starting point for hosting your own agent on any infrastructure and connecting it to a Deep Agents supervisor.",
+    "title": "Async Subagent Server"
+  },
+  {
+    "collection": null,
+    "id": "res-0f1392c66e4b0ae29bc4",
+    "path": "examples/better-harness/pyproject.toml",
+    "status": "extracted",
+    "summary": "Small eval-driven harness optimizer for agent systems",
+    "title": "better-harness"
+  },
+  {
+    "collection": null,
+    "id": "res-51d2492f3e2abdc85e62",
+    "path": "examples/better-harness/README.md",
+    "status": "extracted",
+    "summary": "System for autonomous harness optimization. Inspired by previous harness engineering work at LangChain in [Improving Deep Agents with Harness Engineering](https://blog.langchain.com/improving-deep-agents-with-harness-engineering/), [karpathy/autoresearch](https://github.com/karpathy/autoresearch), and\u2026",
+    "title": "better-harness"
+  },
+  {
+    "collection": null,
+    "id": "res-518b13a57f1fcdd9f765",
+    "path": "examples/content-builder-agent/pyproject.toml",
+    "status": "extracted",
+    "summary": "A content writer agent configured entirely through files on disk",
+    "title": "content-builder-agent"
+  },
+  {
+    "collection": null,
+    "id": "res-3eb54af9787d6c318b97",
+    "path": "examples/content-builder-agent/README.md",
+    "status": "extracted",
+    "summary": "A content writing agent for writing blog posts, LinkedIn posts, and tweets with cover images included.",
+    "title": "Content Builder Agent"
+  },
+  {
+    "collection": null,
+    "id": "res-de771954befe71618bed",
+    "path": "examples/content-builder-agent/skills/blog-post/SKILL.md",
+    "status": "review",
+    "summary": "Writes and structures long-form blog posts, creates tutorial outlines, and optimizes content for SEO with cover image generation. Use when the user asks to write a blog post, article, how-to guide, tutorial, technical writeup, thought leadership piece, or long-form content.",
+    "title": "blog-post"
+  },
+  {
+    "collection": null,
+    "id": "res-9769403dfaa220ad20e9",
+    "path": "examples/content-builder-agent/skills/social-media/SKILL.md",
+    "status": "review",
+    "summary": "Drafts engaging social media posts, writes hooks, suggests hashtags, creates thread structures, and generates companion images. Use when the user asks to write a LinkedIn post, tweet, Twitter/X thread, social media caption, social post, or repurpose content for social platforms.",
+    "title": "social-media"
+  },
+  {
+    "collection": null,
+    "id": "res-022244838f6cb8dd1c84",
+    "path": "examples/deep_research/pyproject.toml",
+    "status": "extracted",
+    "summary": "Deep research agent example using deepagents package",
+    "title": "deep-research-example"
+  },
+  {
+    "collection": null,
+    "id": "res-2102c93ad5fb40838b49",
+    "path": "examples/deep_research/README.md",
+    "status": "extracted",
+    "summary": "Ensure you are in the `deep_research` directory:",
+    "title": "\ud83d\ude80 Deep Research"
+  },
+  {
+    "collection": null,
+    "id": "res-5a330096448f98be50a7",
+    "path": "examples/deploy-coding-agent/README.md",
+    "status": "extracted",
+    "summary": "An autonomous coding agent deployed with `deepagents deploy`. Given a task description, it plans, implements, tests, and commits changes inside a LangSmith sandbox with full shell access.",
+    "title": "deploy-coding-agent"
+  },
+  {
+    "collection": null,
+    "id": "res-5c6737165886568b5c29",
+    "path": "examples/deploy-coding-agent/skills/code-review/SKILL.md",
+    "status": "review",
+    "summary": "Perform a structured code review of changes, checking for correctness, style, tests, and potential issues.",
+    "title": "code-review"
+  },
+  {
+    "collection": null,
+    "id": "res-cdde3c6b9a4f7979a4ef",
+    "path": "examples/deploy-coding-agent/skills/coding-prefs/SKILL.md",
+    "status": "review",
+    "summary": "Read the user's coding preferences from /memory/coding-prefs.md before making non-trivial style decisions, and append new preferences when the user gives durable feedback.",
+    "title": "coding-prefs"
+  },
+  {
+    "collection": null,
+    "id": "res-8e85b3ed2b78287a7f01",
+    "path": "examples/deploy-coding-agent/skills/planning/SKILL.md",
+    "status": "review",
+    "summary": "Break down a coding task into a structured implementation plan with clear steps, file identification, and risk assessment.",
+    "title": "planning"
+  },
+  {
+    "collection": null,
+    "id": "res-857bf8b4320f66c9caf3",
+    "path": "examples/deploy-content-writer/README.md",
+    "status": "extracted",
+    "summary": "A content writing agent deployed with `deepagents deploy`. It writes blog posts, LinkedIn posts, and tweets \u2014 and remembers each user's preferences across sessions using per-user memory scoped by their identity.",
+    "title": "deploy-content-writer"
+  },
+  {
+    "collection": null,
+    "id": "res-2acf135f61f48a7a9963",
+    "path": "examples/deploy-content-writer/skills/blog-post/SKILL.md",
+    "status": "review",
+    "summary": "Write structured long-form blog posts with research, SEO optimization, and cover image generation.",
+    "title": "blog-post"
+  },
+  {
+    "collection": null,
+    "id": "res-809942628ecf2bfe63b3",
+    "path": "examples/deploy-content-writer/skills/social-media/SKILL.md",
+    "status": "review",
+    "summary": "Create social media content including Twitter/X threads, LinkedIn posts, and short-form updates.",
+    "title": "social-media"
+  },
+  {
+    "collection": null,
+    "id": "res-5dc518849dd32b30da4b",
+    "path": "examples/deploy-gtm-agent/README.md",
+    "status": "extracted",
+    "summary": "A go-to-market strategy agent deployed with `deepagents deploy`. Given a product or feature, it coordinates a **sync** market-researcher subagent and an **async** content-writer subagent to produce a full GTM plan with supporting marketing materials.",
+    "title": "deploy-gtm-agent"
+  },
+  {
+    "collection": null,
+    "id": "res-651fc0f6d33af197b4c1",
+    "path": "examples/deploy-gtm-agent/skills/competitor-analysis/SKILL.md",
+    "status": "review",
+    "summary": "Analyze competitors in a given market segment. Trigger on: competitive landscape, competitor analysis, market comparison, competitive positioning.",
+    "title": "competitor-analysis"
+  },
+  {
+    "collection": null,
+    "id": "res-39f5fe75d768f54d039b",
+    "path": "examples/deploy-gtm-agent/subagents/market-researcher/skills/analyze-market/SKILL.md",
+    "status": "review",
+    "summary": "Perform a market analysis for a product category or segment. Trigger on: market analysis, market size, TAM SAM SOM, market opportunity, industry analysis.",
+    "title": "analyze-market"
+  },
+  {
+    "collection": null,
+    "id": "res-04fde642b956a11ac5da",
+    "path": "examples/deploy-mcp-docs-agent/README.md",
+    "status": "extracted",
+    "summary": "A documentation research agent deployed with `deepagents deploy`. It answers developer questions about LangChain, LangGraph, and Deep Agents by searching the live docs via MCP before relying on general knowledge.",
+    "title": "deploy-mcp-docs-agent"
+  },
+  {
+    "collection": null,
+    "id": "res-de382dee182e52b0ed2c",
+    "path": "examples/downloading_agents/README.md",
+    "status": "extracted",
+    "summary": "Agents are just folders. This means you can share, download, and run them instantly.",
+    "title": "Downloading Agents"
+  },
+  {
+    "collection": null,
+    "id": "res-6d1f5ff6d390c478db51",
+    "path": "examples/llm-wiki/README.md",
+    "status": "extracted",
+    "summary": "A script-first Deep Agents example that builds a persistent wiki and syncs it through `langsmith hub` commands.",
+    "title": "LLM Wiki"
+  },
+  {
+    "collection": null,
+    "id": "res-4460942826dc80eb705b",
+    "path": "examples/llm-wiki/pyproject.toml",
+    "status": "extracted",
+    "summary": "LLM wiki using Deep Agents + LangSmith CLI",
+    "title": "llm-wiki-example"
+  },
+  {
+    "collection": null,
+    "id": "res-9b7b40461ce791194595",
+    "path": "examples/nvidia_deep_agent/pyproject.toml",
+    "status": "extracted",
+    "summary": "General-purpose deep agent: frontier orchestrator + Nemotron Super subagents + NVIDIA GPU skills",
+    "title": "nemotron-deep-agent"
+  },
+  {
+    "collection": null,
+    "id": "res-36a3f9c3cf668fc4616d",
+    "path": "examples/nvidia_deep_agent/README.md",
+    "status": "extracted",
+    "summary": "General-purpose deep agent showcasing **multi-model architecture** with **GPU code execution**: a frontier model orchestrates and processes data while NVIDIA Nemotron Super handles research, all backed by a GPU sandbox running NVIDIA RAPIDS.",
+    "title": "Nemotron Deep Agent + GPU Skills"
+  },
+  {
+    "collection": null,
+    "id": "res-ec9c586dfe607d94ed60",
+    "path": "examples/nvidia_deep_agent/skills/cudf-analytics/SKILL.md",
+    "status": "review",
+    "summary": "Use for GPU-accelerated data analysis on datasets, CSVs, or tabular data using NVIDIA cuDF. Triggers when tasks involve groupby aggregations, statistical summaries, anomaly detection, or large-scale data profiling.",
+    "title": "cudf-analytics"
+  },
+  {
+    "collection": null,
+    "id": "res-47cfded50e0b2afb8021",
+    "path": "examples/nvidia_deep_agent/skills/cuml-machine-learning/SKILL.md",
+    "status": "review",
+    "summary": "Use for GPU-accelerated machine learning on tabular data using NVIDIA cuML. Triggers when tasks involve classification, regression, clustering, dimensionality reduction, or model training on datasets.",
+    "title": "cuml-machine-learning"
+  },
+  {
+    "collection": null,
+    "id": "res-050b9ce97f983f69cfae",
+    "path": "examples/nvidia_deep_agent/skills/data-visualization/SKILL.md",
+    "status": "review",
+    "summary": "Use for creating publication-quality charts and multi-panel analysis summaries. Triggers when tasks involve visualizing data, plotting results, creating charts, or producing visual reports from analysis output.",
+    "title": "data-visualization"
+  },
+  {
+    "collection": null,
+    "id": "res-b5e43051190efdbb91f8",
+    "path": "examples/nvidia_deep_agent/skills/gpu-document-processing/SKILL.md",
+    "status": "review",
+    "summary": "Use when processing large PDFs, document collections, or bulk text extraction tasks that benefit from GPU-accelerated processing. Triggers when the user provides large documents or needs bulk document analysis.",
+    "title": "gpu-document-processing"
+  },
+  {
+    "collection": null,
+    "id": "res-0f3509368629a6840d56",
+    "path": "examples/ralph_mode/README.md",
+    "status": "extracted",
+    "summary": "Ralph is an autonomous looping pattern created by [Geoff Huntley](https://ghuntley.com) that went viral in late 2025. The original implementation is literally one line:",
+    "title": "Ralph Mode for Deep Agents"
+  },
+  {
+    "collection": null,
+    "id": "res-0fad62c4dcd3cc2f05f9",
+    "path": "examples/rubric_middleware/README.md",
+    "status": "extracted",
+    "summary": "A runnable version of the `RubricMiddleware` end-to-end tests, driven by real models. The agent drafts an engineering brief, a grader model scores it against a rubric, and the middleware feeds the failing criteria back to the agent until every criterion is verifiably satisfied or the iteration budget runs out.",
+    "title": "RubricMiddleware with LangSmith tracing"
+  },
+  {
+    "collection": null,
+    "id": "res-31f4c75c64f62ff2cbf5",
+    "path": "examples/talon/README.md",
+    "status": "extracted",
+    "summary": "This example runs a Talon host process with one or more channel adapters in the same container. The host `~/talon-workspace/` directory is mounted at `/workspace`.",
+    "title": "Talon Example"
+  },
+  {
+    "collection": null,
+    "id": "res-9f85564d66dd86dad4f5",
+    "path": "examples/text-to-sql-agent/pyproject.toml",
+    "status": "extracted",
+    "summary": "A natural language to SQL query agent powered by LangChain's Deep Agents framework and Claude Sonnet 4.5",
+    "title": "text2sql-deepagent"
+  },
+  {
+    "collection": null,
+    "id": "res-374f147d45915906ee3f",
+    "path": "examples/text-to-sql-agent/README.md",
+    "status": "extracted",
+    "summary": "A natural language to SQL query agent powered by LangChain's **Deep Agents** framework. This is an advanced version of a text-to-SQL agent with planning, filesystem, and subagent capabilities.",
+    "title": "Text-to-SQL Deep Agent"
+  },
+  {
+    "collection": null,
+    "id": "res-fffd0b79b2996f3de44d",
+    "path": "examples/text-to-sql-agent/skills/query-writing/SKILL.md",
+    "status": "review",
+    "summary": "Writes and executes SQL queries from simple SELECTs to complex multi-table JOINs, aggregations, and subqueries. Use when the user asks to query a database, write SQL, run a SELECT statement, retrieve data, filter records, or generate reports from database tables.",
+    "title": "query-writing"
+  },
+  {
+    "collection": null,
+    "id": "res-63f1d599618ea5624329",
+    "path": "examples/text-to-sql-agent/skills/schema-exploration/SKILL.md",
+    "status": "review",
+    "summary": "Lists tables, describes columns and data types, identifies foreign key relationships, and maps entity relationships in a database. Use when the user asks about database schema, table structure, column types, what tables exist, ERD, foreign keys, or how entities relate.",
+    "title": "schema-exploration"
+  },
+  {
+    "collection": null,
+    "id": "res-ecb01c4f61049d6f82da",
+    "path": "libs/code/examples/skills/arxiv-search/SKILL.md",
+    "status": "review",
+    "summary": "Searches arXiv for preprints and academic papers, retrieves abstracts, and filters by topic. Use when the user asks to find research papers, search arXiv, look up preprints, find academic articles in physics, math, CS, biology, statistics, or related fields.",
+    "title": "arxiv-search"
+  },
+  {
+    "collection": null,
+    "id": "res-9fd8fd4962e6fda3fdc8",
+    "path": "libs/code/examples/skills/langgraph-docs/SKILL.md",
+    "status": "review",
+    "summary": "Fetches and references LangGraph Python documentation to build stateful agents, create multi-agent workflows, and implement human-in-the-loop patterns. Use when the user asks about LangGraph, graph agents, state machines, agent orchestration, LangGraph API, or needs LangGraph implementation guidance.",
+    "title": "langgraph-docs"
+  },
+  {
+    "collection": null,
+    "id": "res-d3e22c89c815fb8a82cf",
+    "path": "libs/code/examples/skills/skill-creator/SKILL.md",
+    "status": "review",
+    "summary": "Guide for creating effective skills that extend agent capabilities with specialized knowledge, workflows, or tool integrations. Use this skill when the user asks to: (1) create a new skill, (2) make a skill, (3) build a skill, (4) set up a skill, (5) initialize a skill, (6) scaffold a skill, (7) update or modify an existing skill, (8) validate a skill, (9) learn about skill structure, (10) understand how skills work, or (11) get guidance on skill design patterns. Trigger on phrases like \"create a skill\", \"new skill\", \"make a skill\", \"skill for X\", \"how do I create a skill\", or \"help me build a",
+    "title": "skill-creator"
+  },
+  {
+    "collection": null,
+    "id": "res-04930f4dccbfdeaa0fb2",
+    "path": "libs/code/examples/skills/web-research/SKILL.md",
+    "status": "review",
+    "summary": "Searches multiple web sources, synthesizes findings, and produces cited research reports using delegated subagents. Use when the user asks to research a topic online, search the web, look something up, find current information, compare options, or produce a research report.",
+    "title": "web-research"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "collection": null,
+    "id": "res-b686b75b86397f2d869a",
+    "path": ".github/release-please/package.json",
+    "status": "review",
+    "summary": "Pinned, patched release-please run by .github/workflows/release-please.yml. See README.md.",
+    "title": "deepagents-release-please"
+  },
+  {
+    "collection": null,
+    "id": "res-eef59a560e4c53115750",
+    "path": "libs/acp/pyproject.toml",
+    "status": "extracted",
+    "summary": "Agent Client Protocol integration for Deep Agents",
+    "title": "deepagents-acp"
+  },
+  {
+    "collection": null,
+    "id": "res-046bbead7059bb7e34c6",
+    "path": "libs/code/pyproject.toml",
+    "status": "review",
+    "summary": "Terminal coding agent built on the Deep Agents SDK - works with any model, with persistent memory, customizable skills, subagents, and approval controls.",
+    "title": "deepagents-code"
+  },
+  {
+    "collection": null,
+    "id": "res-50c86b7ed8ac2cf95bd4",
+    "path": "libs/deepagents/pyproject.toml",
+    "status": "extracted",
+    "summary": "Production-ready, extensible agent harness with a built-in filesystem and context management, sub-agent delegation, skills, and long-term memory.",
+    "title": "deepagents"
+  },
+  {
+    "collection": null,
+    "id": "res-9f56b37ecf5fa43d2141",
+    "path": "libs/evals/pyproject.toml",
+    "status": "extracted",
+    "summary": "Evaluation suite and Harbor integration for Deep Agents",
+    "title": "deepagents-evals"
+  },
+  {
+    "collection": null,
+    "id": "res-37808301d81afc47073d",
+    "path": "libs/partners/daytona/pyproject.toml",
+    "status": "extracted",
+    "summary": "Daytona sandbox integration for Deep Agents",
+    "title": "langchain-daytona"
+  },
+  {
+    "collection": null,
+    "id": "res-4976dbe28496d5267661",
+    "path": "libs/partners/modal/pyproject.toml",
+    "status": "extracted",
+    "summary": "Modal sandbox integration for Deep Agents",
+    "title": "langchain-modal"
+  },
+  {
+    "collection": null,
+    "id": "res-5286efecfc24ef0a3444",
+    "path": "libs/partners/quickjs/pyproject.toml",
+    "status": "extracted",
+    "summary": "JavaScript REPL middleware for deepagents",
+    "title": "langchain-quickjs"
+  },
+  {
+    "collection": null,
+    "id": "res-260e2cf8275fdfa801e1",
+    "path": "libs/partners/runloop/pyproject.toml",
+    "status": "extracted",
+    "summary": "Runloop sandbox integration for Deep Agents",
+    "title": "langchain-runloop"
+  },
+  {
+    "collection": null,
+    "id": "res-de71c79a04b5ab641923",
+    "path": "libs/partners/vercel/pyproject.toml",
+    "status": "extracted",
+    "summary": "Vercel Sandbox integration for Deep Agents",
+    "title": "langchain-vercel-sandbox"
+  },
+  {
+    "collection": null,
+    "id": "res-868490663d19ffedeae7",
+    "path": "libs/talon/pyproject.toml",
+    "status": "extracted",
+    "summary": "Local runtime host for long-running Deep Agents channels and schedules (experimental)",
+    "title": "deepagents-talon"
+  },
+  {
+    "collection": null,
+    "id": "res-604aec461b1ea74f58b4",
+    "path": "libs/talon/deepagents_talon/channels/whatsapp_bridge/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "deepagents-talon-whatsapp-bridge"
+  }
+]

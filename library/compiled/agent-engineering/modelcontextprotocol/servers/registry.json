@@ -1,0 +1,5102 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "guide": 1
+      },
+      "files": 2,
+      "fingerprint": "4bd3cc74ddf7e10d2266e38b6a0fea89a8dc24c7476d4b8a36d1892cc01b937a",
+      "id": "res-a34534bc93c6a37355ab",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The four TypeScript servers (`everything`, `filesystem`, `memory`, `sequentialthinking`) are versioned with [changesets](https://github.com/changesets/changesets). This directory holds the pending ones: one small Markdown file per change, each naming the packages it bumps, the bump type, and the line that becomes\u2026",
+        "references": [
+          "https://github.com/changesets/changesets"
+        ],
+        "title": "Changesets"
+      },
+      "path": ".changeset/README.md",
+      "status": "extracted",
+      "summary": "The four TypeScript servers (`everything`, `filesystem`, `memory`, `sequentialthinking`) are versioned with [changesets](https://github.com/changesets/changesets). This directory holds the pending ones: one small Markdown file per change, each naming the packages it bumps, the bump type, and the line that becomes\u2026",
+      "title": "Changesets"
+    },
+    {
+      "basis": "structure only",
+      "category": "support-set",
+      "collection": null,
+      "file_kinds": {
+        "data": 1
+      },
+      "files": 1,
+      "fingerprint": "fa741c6abadb2ed96cb3890ca3bf332e0af7f4562f4939cde8c87d818dc132ec",
+      "id": "res-59a0facf5498d52eff81",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": ".claude/",
+      "status": "review",
+      "summary": "",
+      "title": ".claude"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "39adba7a7d0c4dfb76695e705c87c57f50b91f50cfd7ed9adde104f14d5f7e2e",
+      "id": "res-9b79b74e58b85841aaca",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "gh recipes for the Servers V2 project board (#43): add an issue's card, move its Status, set or change its Priority, delete a card, and recover from a deleted single-select option. Use when moving a card between columns; when setting Status or Priority; when an option ID is rejected; before editing a board field's options; or when cards lost their Status or Priority.",
+        "name": "board-ops",
+        "title": "Board operations"
+      },
+      "path": ".claude/skills/board-ops/SKILL.md",
+      "status": "review",
+      "summary": "gh recipes for the Servers V2 project board (#43): add an issue's card, move its Status, set or change its Priority, delete a card, and recover from a deleted single-select option. Use when moving a card between columns; when setting Status or Priority; when an option ID is rejected; before editing a board field's options; or when cards lost their Status or Priority.",
+      "title": "board-ops"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "27def7a9a88504650e273e01b0f3a35c5c93ee55685113d0567b244c949c2f32",
+      "id": "res-463dc1da9faabeefa720",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Drive a locally built server with a real client: the Inspector CLI (scripted), the Inspector web UI (through Playwright) and an LLM client. Use when smoke-testing a server change; when calling a tool, reading a resource or getting a prompt from the command line; when choosing a protocol era; or when the Inspector CLI will not connect to, or misreads, a server command.",
+        "name": "client-smoke",
+        "title": "Client smoke"
+      },
+      "path": ".claude/skills/client-smoke/SKILL.md",
+      "status": "review",
+      "summary": "Drive a locally built server with a real client: the Inspector CLI (scripted), the Inspector web UI (through Playwright) and an LLM client. Use when smoke-testing a server change; when calling a tool, reading a resource or getting a prompt from the command line; when choosing a protocol era; or when the Inspector CLI will not connect to, or misreads, a server command.",
+      "title": "client-smoke"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "dc902ca2143906898c2c82443818f900d850bc9c3fffcc22419f20319f40a710",
+      "id": "res-dd17322de15f73a36e43",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Create a tracked issue in this repo end to end \u2014 duplicate check, v2 label, type label, server-scope label, milestone, board card, Status and Priority. Use when asked to file, create, open or raise an issue; when picking its labels or its milestone; when checking whether one already exists; or when work discovered mid-task needs an issue of its own.",
+        "name": "issue-create",
+        "title": "Creating an issue"
+      },
+      "path": ".claude/skills/issue-create/SKILL.md",
+      "status": "review",
+      "summary": "Create a tracked issue in this repo end to end \u2014 duplicate check, v2 label, type label, server-scope label, milestone, board card, Status and Priority. Use when asked to file, create, open or raise an issue; when picking its labels or its milestone; when checking whether one already exists; or when work discovered mid-task needs an issue of its own.",
+      "title": "issue-create"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "dc079c3811006c4cc726f02dadbe0f3af7813df80de7bd8d8a1230ef216a1608",
+      "id": "res-684cee86a62daf94be3f",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Triage this repo's inflow \u2014 sweep unboarded issues onto the Servers V2 board (#43) as Incoming, score Priority with the rubric and post the score, classify outside PRs and spam (server listings, new servers, duplicates, no-ops) and close them with their canned comments, and run the board audit. Use for \"triage new issues\" or \"triage the PRs\"; when scoring an issue's Priority; when answering or closing an outside PR; or when auditing the board for drift.",
+        "name": "issue-triage",
+        "title": "Triaging issues and outside PRs"
+      },
+      "path": ".claude/skills/issue-triage/SKILL.md",
+      "status": "review",
+      "summary": "Triage this repo's inflow \u2014 sweep unboarded issues onto the Servers V2 board (#43) as Incoming, score Priority with the rubric and post the score, classify outside PRs and spam (server listings, new servers, duplicates, no-ops) and close them with their canned comments, and run the board audit. Use for \"triage new issues\" or \"triage the PRs\"; when scoring an issue's Priority; when answering or closing an outside PR; or when auditing the board for drift.",
+      "title": "issue-triage"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "9eb604ec1216e0d5873a0a3dabc70249add2f1da36200ecddecd39424ddbfda5",
+      "id": "res-95a120fd6d27886c1214",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Install, build and run a server from this checkout. Use when starting a server locally over stdio, SSE or Streamable HTTP; when pointing npx, uvx or an MCP client config at the local build; when a running server still shows old code, or dist is missing; when setting up a git worktree; or when adding an overrides pin.",
+        "name": "local-dev",
+        "title": "Local development"
+      },
+      "path": ".claude/skills/local-dev/SKILL.md",
+      "status": "review",
+      "summary": "Install, build and run a server from this checkout. Use when starting a server locally over stdio, SSE or Streamable HTTP; when pointing npx, uvx or an MCP client config at the local build; when a running server still shows old code, or dist is missing; when setting up a git worktree; or when adding an overrides pin.",
+      "title": "local-dev"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "9189ef775b32a0f61df0b6fd75ae133eecb7c6e782aac3fe0e53b00fdf151e0c",
+      "id": "res-17d892ee9cdc7d991962",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Take an issue through to a PR in this repo and close it out after merge. Use when asked to open, create or submit a PR; when naming a branch; when signing off commits or repairing a missing Signed-off-by; when recording client evidence for a PR; when requesting a Copilot review, answering its comments or deciding whether to run another round; or when closing out after a merge.",
+        "name": "pr-flow",
+        "title": "PR flow"
+      },
+      "path": ".claude/skills/pr-flow/SKILL.md",
+      "status": "review",
+      "summary": "Take an issue through to a PR in this repo and close it out after merge. Use when asked to open, create or submit a PR; when naming a branch; when signing off commits or repairing a missing Signed-off-by; when recording client evidence for a PR; when requesting a Copilot review, answering its comments or deciding whether to run another round; or when closing out after a merge.",
+      "title": "pr-flow"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "4bfa5e0a0c3dcbb4c9b1189c400635404f79400f1b75efe07e17c9cb607278ba",
+      "id": "res-3adefbb0df60afe58a03",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Run this repo's pre-push gate and fix it when it goes red. Use when npm run local:gate fails or a stage of it does (verify:install-fresh, a root guard, lint, typecheck, ruff, pyright, pytest, verify:skills:cli, the boot smoke); when the gate says it is waiting on the gate lease; or when checking whether a gate run really passed.",
+        "name": "pre-push-gate",
+        "title": "The pre-push gate"
+      },
+      "path": ".claude/skills/pre-push-gate/SKILL.md",
+      "status": "review",
+      "summary": "Run this repo's pre-push gate and fix it when it goes red. Use when npm run local:gate fails or a stage of it does (verify:install-fresh, a root guard, lint, typecheck, ruff, pyright, pytest, verify:skills:cli, the boot smoke); when the gate says it is waiting on the gate lease; or when checking whether a gate run really passed.",
+      "title": "pre-push-gate"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "8f038e04333b81927f5177a36eafffc47e4154a5947831b80396de6a39c5003b",
+      "id": "res-fe3b1ce89fa98e91680b",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Find where code lives in this repo's seven servers and decide where a new file goes. Use when choosing the file or directory for a new tool, resource, prompt, transport, helper module, command-line flag or root script; when a server's layout is unclear; or when asking whether code belongs in a server's entry file or a module of its own.",
+        "name": "project-structure",
+        "title": "Project structure"
+      },
+      "path": ".claude/skills/project-structure/SKILL.md",
+      "status": "review",
+      "summary": "Find where code lives in this repo's seven servers and decide where a new file goes. Use when choosing the file or directory for a new tool, resource, prompt, transport, helper module, command-line flag or root script; when a server's layout is unclear; or when asking whether code belongs in a server's entry file or a module of its own.",
+      "title": "project-structure"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "skill": 1
+      },
+      "files": 1,
+      "fingerprint": "a8e7f665e315e710f01f10623026787eaf53b564473393d0302d0b4053bdc9c4",
+      "id": "res-140a5ca4cb06c7ba6a65",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Cut a milestone release: the release issue, the preparation PRs on v2/main (audit, changesets Version Packages, Python CalVer), the pure v2/main to main merge PR with its release ledger, then the GitHub Release a maintainer publishes.",
+        "name": "release",
+        "title": "Cutting a milestone release"
+      },
+      "path": ".claude/skills/release/SKILL.md",
+      "status": "review",
+      "summary": "Cut a milestone release: the release issue, the preparation PRs on v2/main (audit, changesets Version Packages, Python CalVer), the pure v2/main to main merge PR with its release ledger, then the GitHub Release a maintainer publishes.",
+      "title": "release"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "f080939add4485f999293f6ff96bb0bfa16fe5a7f7755cc32cdaaa753a754246",
+      "id": "res-c3568aa85d110d87d148",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Take a privately reported vulnerability through this repo's security advisory flow: board it as a draft card, check whether the code is this repo's server or the SDK underneath, accept or reject, fix it in the private fork, release, publish, then turn the card into public tracking. Use when a vulnerability is reported privately; when deciding whether an advisory is ours to fix or belongs to an SDK; when looking up or creating its private fork; when answering a reporter; or when a GHSA-titled board card needs handling.",
+        "name": "security-advisory",
+        "title": "Handling a security advisory"
+      },
+      "path": ".claude/skills/security-advisory/SKILL.md",
+      "status": "review",
+      "summary": "Take a privately reported vulnerability through this repo's security advisory flow: board it as a draft card, check whether the code is this repo's server or the SDK underneath, accept or reject, fix it in the private fork, release, publish, then turn the card into public tracking. Use when a vulnerability is reported privately; when deciding whether an advisory is ours to fix or belongs to an SDK; when looking up or creating its private fork; when answering a reporter; or when a GHSA-titled board card needs handling.",
+      "title": "security-advisory"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "data": 1,
+        "skill": 1
+      },
+      "files": 2,
+      "fingerprint": "53ec48d405fdfa813ea38fa2e900b0e7448704d3d6cdec8766ef0755a3e16631",
+      "id": "res-b1da981924f7a8ebe7d2",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Write, place and run tests for a server in this repo. Use when choosing between driving the server through an MCP client and calling its functions directly; when writing a protocol-level test for a TypeScript or Python server; when choosing the command that runs one suite or a coverage report; or when a test is skipped or passes against a stale build.",
+        "name": "testing",
+        "title": "Testing"
+      },
+      "path": ".claude/skills/testing/SKILL.md",
+      "status": "review",
+      "summary": "Write, place and run tests for a server in this repo. Use when choosing between driving the server through an MCP client and calling its functions directly; when writing a protocol-level test for a TypeScript or Python server; when choosing the command that runs one suite or a coverage report; or when a test is skipped or passes against a stale build.",
+      "title": "testing"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 3,
+        "package": 1,
+        "rights": 1
+      },
+      "files": 5,
+      "fingerprint": "6eb08581b3ced35c4c7c537ed54d6623942e8a971b60cdc745fb7dcdbd9dc5d9",
+      "id": "res-7ae45ad102eab3b6d7e7",
+      "issues": [],
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "Model Context Protocol servers",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/servers",
+        "version": "0.6.2"
+      },
+      "path": "package.json",
+      "status": "extracted",
+      "summary": "Model Context Protocol servers",
+      "title": "@modelcontextprotocol/servers"
+    },
+    {
+      "basis": "structure only",
+      "category": "support-set",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 3
+      },
+      "files": 3,
+      "fingerprint": "32957f9f74e0b9d8c7c097a641af611405b0d476752da3ecf2524c78af9e6130",
+      "id": "res-dbee63d83d3fce3bd787",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": ".github/",
+      "status": "review",
+      "summary": "",
+      "title": ".github"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "e7d8db05b81a9568c9ed770694748368fb3fa615eca51cc93f25c2956b2e23c0",
+      "id": "res-b2496e80299b8c3150b1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "path": ".github/pull_request_template.md",
+      "status": "review",
+      "summary": "",
+      "title": "pull_request_template.md"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "36298e639d8fdab543a02ec5e08c6bed4f114a3f3b9aed14d7735f4704c90a78",
+      "id": "res-6d726f6fb9f8c8fc6941",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/dco.yml",
+      "status": "review",
+      "summary": "",
+      "title": "dco.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "94d882c4e35bc12ec1735447c2b8b9f47b33a5283ca02c45de5f3d541e40b868",
+      "id": "res-e2aacc9a5bf5b741ebb5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/dependabot-alerts.yml",
+      "status": "review",
+      "summary": "",
+      "title": "dependabot-alerts.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "7be35715c3ac60879d44a6de71ddf291344035f687af80bd4a74a50cf4f27a5b",
+      "id": "res-f723a9c1a21109052585",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/dependency-refresh.yml",
+      "status": "review",
+      "summary": "",
+      "title": "dependency-refresh.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "92b74414d415a6b579ce636258d544d12006112a2a4318bf3b52b31079823fab",
+      "id": "res-d10e0b899ca238aee42d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/image-smoke.yml",
+      "status": "review",
+      "summary": "",
+      "title": "image-smoke.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "34f43fcfd1cad50c1a6dfa4e3c8e6d48d3e2ffbc6f1f42e399d419378b4f5c05",
+      "id": "res-9dd24a5d0b35a0eaa8d1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/main-source.yml",
+      "status": "review",
+      "summary": "",
+      "title": "main-source.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "9f818759294998e2cace1018270fbc7f2e2cdb28c3372cc958c809b457150b17",
+      "id": "res-f684bb71c0848124efc4",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/mcp-interface-diff.yml",
+      "status": "review",
+      "summary": "",
+      "title": "mcp-interface-diff.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "2775c6f922830e1a2678b1d124c7bc8254831d5e07f772ecc2dae2a491b7d8a4",
+      "id": "res-5f05e1ad36c131ad2346",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/prepare-python-release.yml",
+      "status": "review",
+      "summary": "",
+      "title": "prepare-python-release.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "1bcdf7ba76ea38a2ea167b41e010afcefa2a7de9cefbc352ba7da5b92c203643",
+      "id": "res-092659a9bd0068791326",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/python.yml",
+      "status": "review",
+      "summary": "",
+      "title": "python.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "2634a1d445e4225308e654e22ed69db426d3c3273c83c56f26f38e63ba44a1df",
+      "id": "res-87db21a973eed4fef5f3",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/release.yml",
+      "status": "review",
+      "summary": "",
+      "title": "release.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "5c9d3a4c7a292d2f941a3279746632cd3a96c8dce8213c559b94bdc9d5bc3889",
+      "id": "res-c30fbcb51930c0ed45e2",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/sdk-watch.yml",
+      "status": "review",
+      "summary": "",
+      "title": "sdk-watch.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "82c5b8d4e93ab6e94dd7c3d4a7598bebd8182dd1c20c456d523242498520d174",
+      "id": "res-7829468e86c1cc5d5133",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "original_path": ".github/workflows/main.yml",
+      "path": ".github/workflows/typescript.yml",
+      "status": "review",
+      "summary": "",
+      "title": "typescript.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "28607b6ae5aab804c61dff68943c4f44a03b45c1c1f5ff7f4d786b463b3d8564",
+      "id": "res-ccf83fa0c0e91f42e5ac",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/version-packages.yml",
+      "status": "review",
+      "summary": "",
+      "title": "version-packages.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "data",
+      "collection": null,
+      "file_kinds": {
+        "data": 1
+      },
+      "files": 1,
+      "fingerprint": "57d9af14d98510b82fcfc9d9e3c92eab918a3717a9382038157eb307f6cfd02d",
+      "id": "res-d5d3368a61f8d02e085f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "data",
+      "path": ".mcp.json",
+      "status": "review",
+      "summary": "",
+      "title": ".mcp.json"
+    },
+    {
+      "basis": "structure only",
+      "category": "unknown",
+      "collection": null,
+      "file_kinds": {
+        "unknown": 1
+      },
+      "files": 1,
+      "fingerprint": "7b91d1506ed0dd6c111bdf2e1484250f214c8d6bc9de555fbad63e8f30314f36",
+      "id": "res-b640b344ee7f3f03d2a4",
+      "issues": [
+        "needs description",
+        "unclassified file format"
+      ],
+      "kind": "unknown",
+      "path": ".prettierignore",
+      "status": "review",
+      "summary": "",
+      "title": ".prettierignore"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "4bb434fc315abe35dfbc8daf5e0f527a49fbad87873030140e0e4f98e7085e9a",
+      "id": "res-bec5ccf260538c9d1646",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This is a curated collection of community-built frameworks and resources that simplify building MCP servers and clients, along with other useful tools, libraries, and references for working with MCP.",
+        "title": "Additional links"
+      },
+      "path": "ADDITIONAL.md",
+      "status": "extracted",
+      "summary": "This is a curated collection of community-built frameworks and resources that simplify building MCP servers and clients, along with other useful tools, libraries, and references for working with MCP.",
+      "title": "Additional links"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "b4448504af291a3d67dfa474ec49be4abd03d82f6fd61e28edf2104aba6d0e74",
+      "id": "res-a54ff182c7e8acf56acf",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository holds the official Model Context Protocol reference servers: seven standalone packages under `src/`, four in TypeScript (published to npm) and three in Python (published to PyPI). They are reference implementations, meant to show how each part of the protocol is used, not general-purpose products.",
+        "title": "MCP reference servers"
+      },
+      "path": "AGENTS.md",
+      "status": "extracted",
+      "summary": "This repository holds the official Model Context Protocol reference servers: seven standalone packages under `src/`, four in TypeScript (published to npm) and three in Python (published to PyPI). They are reference implementations, meant to show how each part of the protocol is used, not general-purpose products.",
+      "title": "MCP reference servers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "e935586d216f9b7e38143c30d7e75b1fc4028ff6694c9eea6b7340efe9c35556",
+      "id": "res-ffdbe3a1e7ee93cacfc0",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status,\u2026",
+        "title": "Contributor Covenant Code of Conduct"
+      },
+      "path": "CODE_OF_CONDUCT.md",
+      "status": "extracted",
+      "summary": "We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status,\u2026",
+      "title": "Contributor Covenant Code of Conduct"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "2c6e82001945fddd1ddab981ec7ee0249b32a2cd30ebd7818327520f91ba14b6",
+      "id": "res-eca12c0a30e25b4b4652",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Thank you for your interest in improving the MCP reference servers. Contributors are genuinely valued, and this document explains how to get your input into a form the maintainers can act on quickly and consistently.",
+        "title": "Contributing to MCP Servers"
+      },
+      "path": "CONTRIBUTING.md",
+      "status": "extracted",
+      "summary": "Thank you for your interest in improving the MCP reference servers. Contributors are genuinely valued, and this document explains how to get your input into a form the maintainers can act on quickly and consistently.",
+      "title": "Contributing to MCP Servers"
+    },
+    {
+      "basis": "enrichment",
+      "category": "guide",
+      "collection": null,
+      "enrichment": {
+        "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+        "evidence": "README.md",
+        "fingerprint": "036b4b5977ebfff3c4868423f85412cabe8c58bfdc14fe9c5cae61f4da2464a9",
+        "summary": "The Model Context Protocol's reference servers (Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time), offered as educational examples of MCP features and the official SDKs rather than production services."
+      },
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "036b4b5977ebfff3c4868423f85412cabe8c58bfdc14fe9c5cae61f4da2464a9",
+      "id": "res-b335630551682c19a781",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This repository is a collection of *reference implementations* for the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP), as well as references to community-built servers and additional resources.",
+        "references": [
+          "https://github.com/brave/brave-search-mcp-server",
+          "https://github.com/modelcontextprotocol/csharp-sdk",
+          "https://github.com/modelcontextprotocol/go-sdk",
+          "https://github.com/modelcontextprotocol/inspector",
+          "https://github.com/modelcontextprotocol/java-sdk",
+          "https://github.com/modelcontextprotocol/kotlin-sdk",
+          "https://github.com/modelcontextprotocol/php-sdk",
+          "https://github.com/modelcontextprotocol/python-sdk",
+          "https://github.com/modelcontextprotocol/ruby-sdk",
+          "https://github.com/modelcontextprotocol/rust-sdk",
+          "https://github.com/modelcontextprotocol/servers-archived",
+          "https://github.com/modelcontextprotocol/swift-sdk",
+          "https://github.com/modelcontextprotocol/typescript-sdk",
+          "https://github.com/zencoderai/slack-mcp-server"
+        ],
+        "title": "Model Context Protocol servers"
+      },
+      "path": "README.md",
+      "status": "described",
+      "summary": "The Model Context Protocol's reference servers (Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time), offered as educational examples of MCP features and the official SDKs rather than production services.",
+      "title": "Model Context Protocol servers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "56336748065ec5582ad35317a2f6af8660d9c5011aaa55b67f983e56af3795fd",
+      "id": "res-87d6a57a759f2386bf9c",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "How the packages in this repository are versioned and published, and what to do when a publish fails.",
+        "title": "Releasing"
+      },
+      "path": "RELEASING.md",
+      "status": "extracted",
+      "summary": "How the packages in this repository are versioned and published, and what to do when a publish fails.",
+      "title": "Releasing"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "1f09d25dbc3cdf1fb93d9d85041ecf48eccd3eb50df930e859e0cd684c7bf22a",
+      "id": "res-f6ed156e4bf5c7916806",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Thank you for helping keep the Model Context Protocol and its ecosystem secure. This page says how to report a vulnerability in one of the servers in this repository, and where to send a report that belongs somewhere else.",
+        "title": "Security Policy"
+      },
+      "path": "SECURITY.md",
+      "status": "extracted",
+      "summary": "Thank you for helping keep the Model Context Protocol and its ecosystem secure. This page says how to report a vulnerability in one of the servers in this repository, and where to send a report that belongs somewhere else.",
+      "title": "Security Policy"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "c0e52e6fa354ab6c8f1d5fbd40bd657abadd6fc909a98609dbb593d49f10df69",
+      "id": "res-afe7cebe540dc925e328",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Inventory of the MCP Inspector's agentic software factory, a verdict on how each part carries over to this repo, and the ordered sub-issues that build our own. Tracker: [#4858](https://github.com/modelcontextprotocol/servers/issues/4858). This doc: [#4859](https://github.com/modelcontextprotocol/servers/issues/4859).",
+        "title": "Agentic software factory: inception"
+      },
+      "path": "docs/agent-guidance-inception.md",
+      "status": "extracted",
+      "summary": "Inventory of the MCP Inspector's agentic software factory, a verdict on how each part carries over to this repo, and the ordered sub-issues that build our own. Tracker: [#4858](https://github.com/modelcontextprotocol/servers/issues/4858). This doc: [#4859](https://github.com/modelcontextprotocol/servers/issues/4859).",
+      "title": "Agentic software factory: inception"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "901bd6c5cf83dda7ce24feb5b065cf9ac96f6e6ea5db9a55a0fd4efa730cb021",
+      "id": "res-811502e6b87dc37ba039",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document is the overview of how work gets done in this repository: the rules, the procedures, the gates and the scheduled automation that let a coding agent, driven by a maintainer, take an approved issue to a merged PR. It is written for someone who was not part of building it. It explains rather than rules:\u2026",
+        "title": "MCP reference servers: the AI software factory"
+      },
+      "path": "docs/ai-software-factory.md",
+      "status": "extracted",
+      "summary": "This document is the overview of how work gets done in this repository: the rules, the procedures, the gates and the scheduled automation that let a coding agent, driven by a maintainer, take an approved issue to a merged PR. It is written for someone who was not part of building it. It explains rather than rules:\u2026",
+      "title": "MCP reference servers: the AI software factory"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "022de4bb243db77264a7eeb70a81023207ab31f878a80278f2cca4ee9cdd5d36",
+      "id": "res-a8aba6ab7ec6a6e072f7",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document records the repository's contribution model and the plan for the open backlog of outside pull requests it leaves behind. The policy itself is stated for contributors in [`CONTRIBUTING.md`](../CONTRIBUTING.md) and for agents in [`AGENTS.md`](../AGENTS.md) (Contributing); this document does not restate\u2026",
+        "title": "Contribution model: issues, not pull requests"
+      },
+      "path": "docs/contribution-model.md",
+      "status": "extracted",
+      "summary": "This document records the repository's contribution model and the plan for the open backlog of outside pull requests it leaves behind. The policy itself is stated for contributors in [`CONTRIBUTING.md`](../CONTRIBUTING.md) and for agents in [`AGENTS.md`](../AGENTS.md) (Contributing); this document does not restate\u2026",
+      "title": "Contribution model: issues, not pull requests"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "1922e559f90ab9d2a3d2747bffb4e5e9945a9f22b6e82cff5d34f71412d168ec",
+      "id": "res-f0a0699819cd4ad704fd",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This is the reference for what is checked before code reaches `v2/main`: the stages of the pre-push gate, what GitHub CI runs and where, and how the two relate. The rule itself (run the gate before every push) is in [`AGENTS.md`](../AGENTS.md#before-pushing). Diagnosing a failing stage is the `pre-push-gate` skill.\u2026",
+        "title": "The quality gate"
+      },
+      "path": "docs/quality-gate.md",
+      "status": "extracted",
+      "summary": "This is the reference for what is checked before code reaches `v2/main`: the stages of the pre-push gate, what GitHub CI runs and where, and how the two relate. The rule itself (run the gate before every push) is in [`AGENTS.md`](../AGENTS.md#before-pushing). Diagnosing a failing stage is the `pre-push-gate` skill.\u2026",
+      "title": "The quality gate"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "a712d009adad35c38289db36bb0dec4b2d1a555694aa58af261d7f2124d261af",
+      "id": "res-3484dfd1df81e3e65fe3",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The **rules** for skill maintenance \u2014 the four numbered requirements, the invocation-mode policy, the listing budget \u2014 are in [`AGENTS.md`](../AGENTS.md#maintaining-the-skills). This page is the _how_: what makes a description fire, what makes an eval case measure the right thing, and the loop for tuning both. It\u2026",
+        "title": "Writing a skill and its eval cases"
+      },
+      "path": "docs/skill-authoring.md",
+      "status": "extracted",
+      "summary": "The **rules** for skill maintenance \u2014 the four numbered requirements, the invocation-mode policy, the listing budget \u2014 are in [`AGENTS.md`](../AGENTS.md#maintaining-the-skills). This page is the _how_: what makes a description fire, what makes an eval case measure the right thing, and the loop for tuning both. It\u2026",
+      "title": "Writing a skill and its eval cases"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7268134768f9bc39dbe04ab4e6754d60365048a253812bfe8ae6dd80934945df",
+      "id": "res-a32a0887ed9d1d707bbb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "eslint.config.js",
+      "status": "review",
+      "summary": "",
+      "title": "eslint.config.js"
+    },
+    {
+      "basis": "structure only",
+      "category": "data",
+      "collection": null,
+      "file_kinds": {
+        "data": 1
+      },
+      "files": 1,
+      "fingerprint": "8a3b76a49eb2cdaa2c51d5d802d78af72b47c2e7b3d48d552a122d82810be9cb",
+      "id": "res-053150b640a7ce75eff6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "data",
+      "path": "package-lock.json",
+      "status": "review",
+      "summary": "",
+      "title": "package-lock.json"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d43da6c6eda6ce831a917155981726b0046c72bd956749212ab0fc79d49c734a",
+      "id": "res-8f07a86362480ef6ba40",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/coverage-py.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "coverage-py.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "aadea4308c7ec1a3b90b69b49ac9cb4e648806d67faa9d9649410fadabbd55b9",
+      "id": "res-0d45eef28f7ad36f7c24",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/coverage-py.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "coverage-py.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a0a345783b2fab56a09223e656bcaaffeea9e142fbbf4cfde73beda842e8b18b",
+      "id": "res-d787a0a507e708507fc5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/dependabot-alerts.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "dependabot-alerts.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e366d5a7dafb55522d00ad55b8cad6a600d48ab4d87116cd0fa0d93e852cd5eb",
+      "id": "res-cb2b85bf648c904728bd",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/dependabot-alerts.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "dependabot-alerts.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "fbe7e0032bdf58d3b0a3bb72e16ef585d9afd1c67fdb8bc04624db7dc99713c0",
+      "id": "res-c333c977c621d9e8d37d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/dependency-refresh.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "dependency-refresh.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7be76a77aea676bd676fd55c0f0a19df4ad67289a015c81809748074bf356bfa",
+      "id": "res-3b2308cb182d7d2037a2",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/dependency-refresh.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "dependency-refresh.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e5e4fa06bc3132b478e347e59310247553e5d160c73f9d2a64acc9a57bd5b6d8",
+      "id": "res-141d0456d8235cdd6725",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/gate-lease.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "gate-lease.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2f6e5a8a794228997d0f0bb5fb83978a8848406fbe39bb58473d8416e373c076",
+      "id": "res-3067176efd27150e31f9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/gate-lease.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "gate-lease.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "24447a5cf6b22cf9a3f9b14c6509637aee8992efa70dd0e1d902ff2ee2ff1b3e",
+      "id": "res-c1b06a4fdae892445adb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/gate-servers.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "gate-servers.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ebe5fb10ece880a20650f9092b38e5dc57229f975caeace3c60f8ff3b165d35c",
+      "id": "res-e4022e2d8dce91421c13",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/gate-servers.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "gate-servers.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "edd9016ce9c42073d003ed6864c884c0210ebf832e1fa6d22f16524b4dfa24e1",
+      "id": "res-cbee4d0dab3a96ba289c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/image-smoke.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "image-smoke.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "00decdcfe9faecbe082b6a4d80dd92d596214b64721a13fe80fe8fe3405c3db2",
+      "id": "res-b23226d09f548a32bfa9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/image-smoke.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "image-smoke.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c08861b9685bd048c17b655b17f42455e49285c68c018d706fd96c2333a4e232",
+      "id": "res-79e3f1c79811de62b005",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/interface-diff.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "interface-diff.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e47cc46d71373a6097e79ff035e1451fa2c43140d2ab34697edce7d9f6e76f93",
+      "id": "res-6082f9857d4a5ef53ad3",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/interface-diff.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "interface-diff.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 30
+      },
+      "files": 30,
+      "fingerprint": "d757c9e8d84467cc4f73ac6babe12c21d90be8b151f32be0a0bf1dad069967a8",
+      "id": "res-a3e5b0c952772d5628c9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": "scripts/",
+      "status": "review",
+      "summary": "",
+      "title": "scripts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "cf55ebed0e90b357a3544d9c6d0ccfae52296be31b6462d38f1bbf5055bd176b",
+      "id": "res-1b7434da590de600c112",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/mcp-registry-entries.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "mcp-registry-entries.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d84285f0d9d5c15cfeb77157e723724be02bacb7cd3fea524d7f3f036e944af8",
+      "id": "res-938ea971f2f38e717ccc",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/mcp-registry-entries.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "mcp-registry-entries.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "986610c6c7ad4476af85e99eb00a13f0b688c3bce9043e4359068d5a4ed8a30a",
+      "id": "res-15f3c2656eab99c7edaa",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/npm-publish-guard.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "npm-publish-guard.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "399e207e372f21deedbdec6af451df732b0cc4d1d32c0b18d9c916a7defeecba",
+      "id": "res-4f78d6fa589dd1616c0e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/npm-publish-guard.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "npm-publish-guard.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0f1845f3d79b0a0d6a5ad47de3ce8f050040a0eca740e97081e8ebfb04cdd663",
+      "id": "res-7fa5849cad0c589cadbd",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/pack-and-verify.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "pack-and-verify.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "497468487654b0012e71c1032bd784840c87dcec5af19d54832520669cf254a4",
+      "id": "res-cac723f9e61617bccb91",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/pack-and-verify.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "pack-and-verify.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "30631092e318d7b757228bc647a10f60d7b7bb64f7c5985a029fe370cef56517",
+      "id": "res-3b3f0abb05b00c6eb012",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/prepare-python-release.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "prepare-python-release.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2c509e8979fec2f87e1a8dcaee8daea02818abbfc61198453a31664a0a6d45e6",
+      "id": "res-85bc7815a7c9166c2f68",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/prepare-python-release.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "prepare-python-release.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4f2327e39e628f7241747fccc2c55281e9193e56f08c34fe4e141a58484b3b83",
+      "id": "res-fc0a550713fd536da78e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/release-dist-tag.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "release-dist-tag.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1341624919c94f0d3961c0687107cbd379376c76397ec93e036d99e574fc3150",
+      "id": "res-ce4fbc4b74e2cab361b4",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/release-manifest.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "release-manifest.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2533d69acbfcca8f748a3f7d3b199cf1e1348b36273467a12dfd2d83cc42d6e2",
+      "id": "res-4efeefbf21e39c13ac07",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/release-manifest.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "release-manifest.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "6132d918a1cb6771a17b96cbd2f68bb42e21b16ee1428591a89b66f89be0f483",
+      "id": "res-fc9bddd6fe83999aa39a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/release-mcp-registry.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "release-mcp-registry.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7bff924561e7a17dccd73cf3d41d6577e14ee4757e6dbf5cb254216c6d59e3fc",
+      "id": "res-57c1766a46e500cd0d7d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/release-notes.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "release-notes.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7b41fc8c5e53b9e25fe6ca51fa99f4e950ae7b215ed71a4aac000805ad1209b3",
+      "id": "res-fe515fb34406e2149935",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/release-notes.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "release-notes.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "535d9928281f1cde8f99576225e1854b1973e687b54375b6bf068c8036ec23c0",
+      "id": "res-f6fc56824057f406072d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/release-npm-floor.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "release-npm-floor.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1a6646deb2cfb9c144c3cf754f196c37e14e3281dc418865376bc6da1a5ebf58",
+      "id": "res-91d051b04a1f732ba68a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/sdk-watch.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "sdk-watch.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7508977b6ee3a7282efe0e007bba351835210c10882f6b8066ee13c412d5054a",
+      "id": "res-a0801dc1181a59036b8c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/sdk-watch.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "sdk-watch.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ab103b268a22c32e48976b7252b9a48a803eed3f0490d6ee64e9872d2d2890d3",
+      "id": "res-f6e178edbb6b02a7569c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/session-instructions-check.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "session-instructions-check.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "027f020361d90dade883e3d093e8aee1ad9319dec44cb4c1a366cba726136ca1",
+      "id": "res-307e87ad7e8882ea40a1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/session-instructions-check.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "session-instructions-check.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "37eb3bc33cf4fa2c9c0454f42822b04e5eecb686ec328c7848be6c8509c1dc72",
+      "id": "res-8bee49c894476b55e6b2",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/skill-eval.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "skill-eval.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "93f0787d1176be54cc181f81aa7ea4c79ab19dc1a5268851459c62abd98e7ac6",
+      "id": "res-82f8d3669ab703c02bb1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/skill-eval.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "skill-eval.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "5049e837337b507594910630e8d1a64a3a489e4787f0f564d124b8d54917e494",
+      "id": "res-71b90a4de31501e45452",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/smoke-servers.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "smoke-servers.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ff09acbe0acef995c956f3727b2a382b802d7142d24ae9cdc9aa680ba3ba6fe7",
+      "id": "res-e44ee21bd353e55843e0",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/smoke-servers.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "smoke-servers.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d2de42ae32a82518154de17c87195927aeda2f37bc91e6151c6e1694b521d9a9",
+      "id": "res-7bee91681df7ba28115b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/validate-py.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "validate-py.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a58dad10f60397f2d84ddbfe11af440efcdac3186531a439254c462841699ded",
+      "id": "res-987dac713a5e7f2011f8",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/validate-py.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "validate-py.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3ac453043a4035dc831062f4e98b8cfff1ed844d1232c4836b68934ecff6d35a",
+      "id": "res-4bcb3f333b956232da90",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-action-pins.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-action-pins.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3215b8d005fd270f46e99bf6235413b074be7b89b1aebe8820ab15be4e921324",
+      "id": "res-c7a31833ba0c484ba439",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-action-pins.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-action-pins.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0922f1ca18b6fb90301d7c919b009b392b2c3ef48ab5cb681b92495f0cf21827",
+      "id": "res-b94efef3fca8b029a47a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-dco.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-dco.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "77c7f4ede6be7b73d7f8dd43009dc573905df7a9b3b0df0c2223b2f4a18c046c",
+      "id": "res-f70a63680f0c805727dd",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-dco.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-dco.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "8587fc43cb5cc1dfead954a6790f2a0e8a5aebd7a15389518de25458ce8c0070",
+      "id": "res-5a17bf97067e4e283670",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-dep-lockstep.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-dep-lockstep.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a6ecca6706d094ed658d8b22d47b9236ec921f58de8b09747acffd7e65be3d8c",
+      "id": "res-d4956764a076d6e638dc",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-dep-lockstep.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-dep-lockstep.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "93aee165887eecf8656998addfe157d01e70982a2fe679b478c69b5d288a59ab",
+      "id": "res-03d88a94ec65bd7dc6c5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-format-coverage.main.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-format-coverage.main.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a7cda6b139af31d98c4981ec82b95e255d47e801fa91c0039dc4a45b0f111dd8",
+      "id": "res-f4eaee1c08f7a644b0e9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-format-coverage.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-format-coverage.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e4d3e907c8ab18f977bcf7802dddb995999135030f2d53d2223640bf913dda7c",
+      "id": "res-c07cdcecffb4a69dee18",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-install-fresh.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-install-fresh.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3e08bba7ef61d5a9727d8192d1e5675ea993905e906588f6776e40c7daa52d63",
+      "id": "res-4e0702b2037ff0726f07",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-install-fresh.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-install-fresh.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1f96e69d13125258a30c25e3cfc4ced046485e246e864dd908f62d1516e9fa05",
+      "id": "res-d3f7ec9cb84d481a1a6e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-main-source.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-main-source.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "5480c785d05af78138587188e4b18173719b7f646279642c55920e428d1d69a7",
+      "id": "res-fdab64a393eaadb428fa",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-main-source.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-main-source.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0ecc18cf755425cc0d0ce9addcf7c9b814737e2039fe043494ef5c3e663bb0d0",
+      "id": "res-dee8aaf7c75b11e40f1d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-no-test-retries.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-no-test-retries.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "dc54b7eb5b747f8d19d65209fb55490a38d9588e7d38c9afc3eb6f787a70204c",
+      "id": "res-12741998d1ed31b93de6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-no-test-retries.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-no-test-retries.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9b9b5519caf41f4b8c557115eb8d31588236cbb24e0478457fdb515e47efc471",
+      "id": "res-abe8ead44c0ebd67c2a1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-skills-cli.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-skills-cli.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a814c136397a374691ff0e58a0e38c2fcc91dad1b16705683847e610ce6751ee",
+      "id": "res-c858e788152e7361f0e7",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-skills-cli.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-skills-cli.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0bad65f4b29519cb4711a02f9b352680967792883aec5635a956a75577b87a48",
+      "id": "res-9189e0df5f6f32a23f34",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-skills.main.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-skills.main.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "5137cce91b7dfc354715abcd43cf630e4ce22fc2a801ae96799eab21148de5cd",
+      "id": "res-f8ce0f2c3b6d684cfedf",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-skills.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-skills.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3a5d922661655b8d164c2595d83fbf97d26c6e404d152bbbc5d9b834d3b34637",
+      "id": "res-78967fbebb7e239bce7a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-typecheck-coverage.main.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-typecheck-coverage.main.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4dd91c0e88bee2599745a9982182d1cc3abbb1b5dc18b7b891cab50b1ed13c4c",
+      "id": "res-a8a3f6bb38e373a20feb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-typecheck-coverage.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-typecheck-coverage.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "8b3d06d3fc50359b3525d6aae2f41f22a1ff939f98467e4f2f138dafb949e6f9",
+      "id": "res-a3bccb56f0afef35174d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/verify-typecheck-coverage.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "verify-typecheck-coverage.test.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c5ba986eb70d14234d21ee9fb5472b035a7a23b6d2c8a8ae4bdd3636b768c88e",
+      "id": "res-1cf134157d6b5ed29ecb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/version-pr-ci.test.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "version-pr-ci.test.mjs"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "8ab0b956047b0532ab7025a76be06079d5fdecb2253c88869067d3d89b2822d6",
+      "id": "res-760917151a6370b5d44c",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The repo-wide TypeScript, naming and MCP rules are in the root [`AGENTS.md`](../../AGENTS.md), which is loaded in every session. This file holds only what is specific to this server, and is loaded when a file in this directory is read. Beyond the root rules:",
+        "title": "MCP \"Everything\" Server - Development Guidelines"
+      },
+      "path": "src/everything/AGENTS.md",
+      "status": "extracted",
+      "summary": "The repo-wide TypeScript, naming and MCP rules are in the root [`AGENTS.md`](../../AGENTS.md), which is loaded in every session. This file holds only what is specific to this server, and is loaded when a file in this directory is read. Beyond the root rules:",
+      "title": "MCP \"Everything\" Server - Development Guidelines"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "cf9550f1129093ece4fe6754d8542f748bbf0c03acbb98e80f1798946b3a5e84",
+      "id": "res-26938eb8eb1ff1c5259e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-everything"
+      },
+      "path": "src/everything/CHANGELOG.md",
+      "status": "review",
+      "summary": "",
+      "title": "@modelcontextprotocol/server-everything"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9182b3f6a30b383a0b9b4080958cd9db96299654bee0d44c10abc9a5d2c15de7",
+      "id": "res-46e598005a1b2b051e9d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/Dockerfile",
+      "status": "review",
+      "summary": "",
+      "title": "Dockerfile"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 34,
+        "configuration": 1,
+        "data": 3,
+        "package": 1,
+        "rights": 1
+      },
+      "files": 40,
+      "fingerprint": "fa1943f182549572334b897c39abef1e736502f4b88578b03e7ad757540c7d10",
+      "id": "res-6e94b62f9bcf255436c0",
+      "issues": [],
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server that exercises all the features of the MCP protocol",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-everything",
+        "version": "2.4.1"
+      },
+      "path": "src/everything/package.json",
+      "status": "extracted",
+      "summary": "MCP server that exercises all the features of the MCP protocol",
+      "title": "@modelcontextprotocol/server-everything"
+    },
+    {
+      "basis": "enrichment",
+      "category": "guide",
+      "collection": null,
+      "enrichment": {
+        "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+        "evidence": "src/everything/README.md",
+        "fingerprint": "541b0bff094359150942e0f88e7cd19c51ba8096fa96b151caa1dee6b355ec67",
+        "summary": "Test server that exercises every MCP feature, with prompts, resources and tools, documented by architecture, structure and startup notes."
+      },
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "541b0bff094359150942e0f88e7cd19c51ba8096fa96b151caa1dee6b355ec67",
+      "id": "res-7e93812c60d75987a2f0",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This MCP server attempts to exercise all the features of the MCP protocol. It is not intended to be a useful server, but rather a test server for builders of MCP clients. It implements prompts, tools, resources, sampling, and more to showcase MCP capabilities.",
+        "title": "Everything MCP Server"
+      },
+      "path": "src/everything/README.md",
+      "status": "described",
+      "summary": "Test server that exercises every MCP feature, with prompts, resources and tools, documented by architecture, structure and startup notes.",
+      "title": "Everything MCP Server"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "8d15374cde995691eb615cd0be67f7efd6255e1923fc31b79b04a5a048829eb4",
+      "id": "res-79c8f174234c6ad2455c",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This documentation summarizes the current layout and runtime architecture of the `src/everything` package. It explains how the server starts, how transports are wired, where tools, prompts, and resources are registered, and how to extend the system.",
+        "title": "Everything Server \u2013 Architecture"
+      },
+      "path": "src/everything/docs/architecture.md",
+      "status": "extracted",
+      "summary": "This documentation summarizes the current layout and runtime architecture of the `src/everything` package. It explains how the server starts, how transports are wired, where tools, prompts, and resources are registered, and how to extend the system.",
+      "title": "Everything Server \u2013 Architecture"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "6dc53c7f32edf712c61a85e39f4a71abd53ed917cb50ae21cd18c3eb7a063c89",
+      "id": "res-212adb979c3509bc7748",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "metadata": {
+        "title": "Everything Server - Extension Points"
+      },
+      "path": "src/everything/docs/extension.md",
+      "status": "review",
+      "summary": "",
+      "title": "Everything Server - Extension Points"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "d16d4fb8724ae7847b54b44c481f06ed18e3f8034720f9df8b9d33ca020949f6",
+      "id": "res-56295a5367231619cc5a",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The server serves two protocol eras from one process, over stdio and over Streamable HTTP. A client's first message picks its era:",
+        "title": "Everything Server - Features"
+      },
+      "path": "src/everything/docs/features.md",
+      "status": "extracted",
+      "summary": "The server serves two protocol eras from one process, over stdio and over Streamable HTTP. A client's first message picks its era:",
+      "title": "Everything Server - Features"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "7f99dc36f5eed9c06595d91338c7e226783f43bff69ee988744d32551107108a",
+      "id": "res-a038fad4c4f17494a688",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "metadata": {
+        "title": "Everything Server - How It Works"
+      },
+      "path": "src/everything/docs/how-it-works.md",
+      "status": "review",
+      "summary": "",
+      "title": "Everything Server - How It Works"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "289e7d8f465748180151b0fcaceb45576166b7e88f83d56a2ed8034490b21826",
+      "id": "res-e50c8330c7d7da20a450",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Audience: These instructions are written for an LLM or autonomous agent integrating with the Everything MCP Server. Follow them to use, extend, and troubleshoot the server safely and effectively.",
+        "title": "Everything Server \u2013 Server Instructions"
+      },
+      "path": "src/everything/docs/instructions.md",
+      "status": "extracted",
+      "summary": "Audience: These instructions are written for an LLM or autonomous agent integrating with the Everything MCP Server. Follow them to use, extend, and troubleshoot the server safely and effectively.",
+      "title": "Everything Server \u2013 Server Instructions"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "fb69a863d1c82b4e2f67d34ff08314483141ef43bb19d670084f3469c0cd656d",
+      "id": "res-824410e0ddf61762964e",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Every piece of per-connection state lives on the server instance that serves the connection: there are no maps keyed by session id. On stdio and on a 2025-era session one instance serves the whole connection; on the 2026-07-28 HTTP path each request gets its own instance, so what must outlive a request (a task, a\u2026",
+        "title": "Everything Server - Startup Process"
+      },
+      "path": "src/everything/docs/startup.md",
+      "status": "extracted",
+      "summary": "Every piece of per-connection state lives on the server instance that serves the connection: there are no maps keyed by session id. On stdio and on a 2025-era session one instance serves the whole connection; on the 2026-07-28 HTTP path each request gets its own instance, so what must outlive a request (a task, a\u2026",
+      "title": "Everything Server - Startup Process"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "021d8314a36122f42bb001350613bbe58f6c2ee50d5cdfeead0747ae7ee4768b",
+      "id": "res-98db2ba09c6d53836b08",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "metadata": {
+        "title": "Everything Server - Project Structure"
+      },
+      "path": "src/everything/docs/structure.md",
+      "status": "review",
+      "summary": "",
+      "title": "Everything Server - Project Structure"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a0cb2bb4fa7f9422501dedf624d1490c5519de5b47efda0db7366756c8eac96d",
+      "id": "res-0ec7b23ec086d91a20b0",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "6274096acdb9110472bf4ff3fef9083b6fbb0bf2092ab14f02312ff4dfb31453",
+      "id": "res-bf4b197747ab8788081f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/prompts/args.ts",
+      "status": "review",
+      "summary": "",
+      "title": "args.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e26714b591e97114f1cb8acf61c07387d3e75be4a1eab9ea39e830157e1b34cc",
+      "id": "res-60d218ac4afa76ecc21e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/prompts/completions.ts",
+      "status": "review",
+      "summary": "",
+      "title": "completions.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d361115b2e27d9cf47787e4c6586a7c801645b7f5fb1a869c229da58010461a3",
+      "id": "res-459e34dfa7eabab37b5f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/prompts/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b426000c1b35e15c06162c79d45a002e742355d8ae1026379380685fb8d1caa4",
+      "id": "res-c42fff6640ca0cae46a4",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/prompts/resource.ts",
+      "status": "review",
+      "summary": "",
+      "title": "resource.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "471dd2554c04aae72c2a1521eb304614be0bf38830288a7bb0ebdff0f5df1be9",
+      "id": "res-4aeed4268b16ea1f8082",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/prompts/simple.ts",
+      "status": "review",
+      "summary": "",
+      "title": "simple.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "61f3b6d49d66e23ae8204f8041f4b3df6cdb260745157fdb63a7814df4171084",
+      "id": "res-55cdb02002c73f83c2fe",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/resources/collections.ts",
+      "status": "review",
+      "summary": "",
+      "title": "collections.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9c93d885a26f3683c7cb48bc2bfecf7a07317cda0ee06620ac5402fdd7723fd7",
+      "id": "res-3e64b2b762973a0a531f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/resources/files.ts",
+      "status": "review",
+      "summary": "",
+      "title": "files.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "f6424219bad81afae6cdd0c48d11c9b76fe9215ff0e1f51ae9108925fa1596e7",
+      "id": "res-33341c00718ec4158658",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/resources/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ad027d7b975fa9dcf78f9bb0aff92acd3acee42765cb3e310dc5f90c12855915",
+      "id": "res-80d1a1baad1c2934213e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/resources/minted.ts",
+      "status": "review",
+      "summary": "",
+      "title": "minted.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "166e792b1d61c0d73937e0bdbfd320a192d7c3dbfc0bd6f088d4d24a9479066b",
+      "id": "res-a3a1c2749d4ab59552b6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/resources/session.ts",
+      "status": "review",
+      "summary": "",
+      "title": "session.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "60b29ece03896405f127157238cb938a5388007566546470e57aa08f91778078",
+      "id": "res-0065de4c8ad001308a18",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/resources/subscriptions.ts",
+      "status": "review",
+      "summary": "",
+      "title": "subscriptions.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "fb87041ae7f80436e37fbf8f787111b01e67a5ce0a7d887791ba45ad102e2927",
+      "id": "res-fd574ef778a82fd53b1e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/resources/templates.ts",
+      "status": "review",
+      "summary": "",
+      "title": "templates.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d0459472361484037713ad362bbfb18c3f22bc1844c51adcafd5b01476c81bff",
+      "id": "res-d633202f41c329d13851",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/server/context.ts",
+      "status": "review",
+      "summary": "",
+      "title": "context.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d23f0d87398bd8d455892d3faf0c22aa852ef035e4e0b23788ecfde37fea4572",
+      "id": "res-52c8717ad0c30a67c5f5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/server/events.ts",
+      "status": "review",
+      "summary": "",
+      "title": "events.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "28eef5c9fabf7633fd6e29ecd4baa1914490993c6d7f096a993b23b85fe15585",
+      "id": "res-c278af27ad5bda032125",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/server/icons.ts",
+      "status": "review",
+      "summary": "",
+      "title": "icons.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ea8c79af11aa2d4f6f73699819748eb9d18a27b4f4469b9976c617488ec5a0b6",
+      "id": "res-bd2de63715d1cc59f30b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/server/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a4486efc9eb093875cde31a2cdca7ffb4e6a5395e9b5c0c17ad43c767caa3eb6",
+      "id": "res-f538ecf33c7ece66c15d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/server/logging.ts",
+      "status": "review",
+      "summary": "",
+      "title": "logging.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "63a83058334a31f049a32deeff09349a354510482ff98a6542415994fe6f4449",
+      "id": "res-ade87b7caa99d52c9c4d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/server/roots.ts",
+      "status": "review",
+      "summary": "",
+      "title": "roots.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "bfe6cf2b654d7bc6716aa6cc1c758eaa962fc96b9c15fe4d7bba68a5f171f00c",
+      "id": "res-e6e2951eeed886acccf5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/server/tasks.ts",
+      "status": "review",
+      "summary": "",
+      "title": "tasks.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "8fa8ccf56c2e1850fc53c14545ef30e2b13fc0fdae824996322d76b1f820a2fa",
+      "id": "res-a3334a7366c57969cfc1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/echo.ts",
+      "status": "review",
+      "summary": "",
+      "title": "echo.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3c221db717901d6502d1f02d278f4dda40cf79c82ee7b4d478656fa5072643c7",
+      "id": "res-2f56803bf5f1eca971f8",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-annotated-message.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-annotated-message.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ec4274236c37588284d023200f725a316492b181e290aad1147a2192d13e8bf5",
+      "id": "res-f0244f4e419d710bec92",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-env.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-env.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "afa2f7ee085ec4c2243038d91cf8d6fee9ab4d0f86a9c213e2c9f323f30c0694",
+      "id": "res-e16c89ced216958b4386",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-header-params.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-header-params.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "f536b38c800fe1cda08d93aff415743df08e92245aba8b6e7d4c65f13c81fe80",
+      "id": "res-22c148b707843136093b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-resource-links.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-resource-links.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d4a4ad3b7c1ad9958ff7073c4e56cbc253125af5a6c78c4c89bf55256826042b",
+      "id": "res-0aa3959959b80cc47e51",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-resource-reference.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-resource-reference.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d67bba6208c29e75410978e660fbc254bb41a6c5b60883522f07ca647172a953",
+      "id": "res-881576405bbf49edea60",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-roots-list.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-roots-list.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2b58c3d9cbf68587e83d7c6e4cd9642f254d8d3f69aa04007cadceab845eb1af",
+      "id": "res-9a97ee3ed0b5700e16c1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-structured-content.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-structured-content.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c2efa04033d3f975b53c4a0038280f0b631c14c1083dbe76c582a1358dab8a29",
+      "id": "res-fa61497cbba2b41b659a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-sum.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-sum.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4bb95d3e033757408f0637b97329a423703e860cbe36613afa5d30f10bd2ac24",
+      "id": "res-a4721645fbf549d5d468",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/get-tiny-image.ts",
+      "status": "review",
+      "summary": "",
+      "title": "get-tiny-image.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4dce4a1bd59b116add6007f91a2f212f2863856db0031d3ca6b7b479756bf4cf",
+      "id": "res-7a28366d7dc89e66b687",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/gzip-file-as-resource.ts",
+      "status": "review",
+      "summary": "",
+      "title": "gzip-file-as-resource.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "61429b2814dee8e8030e86f9b4fe16202141d4e70a625c3f29d4c01329a40410",
+      "id": "res-b9bf2b537badf1eb4acb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9ccf187e4ba8a7048f652282bca9383e5fda9352ed9559c789906a0e0262b230",
+      "id": "res-b8a2b1f976d9ffb801bb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/simulate-research-query.ts",
+      "status": "review",
+      "summary": "",
+      "title": "simulate-research-query.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "dd390e5d63ab8e39d93af3da33bec02a77c509119425b2fd6cda2ee754779cd9",
+      "id": "res-3b25bbb012a84ab747db",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/toggle-simulated-logging.ts",
+      "status": "review",
+      "summary": "",
+      "title": "toggle-simulated-logging.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3433a6b59d44c36717d523568dfd80870af5d33be77d178fed6f6daa144e7448",
+      "id": "res-92237eab716e2f8e4521",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/toggle-subscriber-updates.ts",
+      "status": "review",
+      "summary": "",
+      "title": "toggle-subscriber-updates.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c16ab79f1a8f8bd92f7b0617aa7f4356b265a8a7bc5571ab7ec64d16aa252da2",
+      "id": "res-fe9542f553eb5fbeab7d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-elicitation-request-async.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-elicitation-request-async.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "89e65d14f3f084d0a0d7de53a033bd1f7a3a054e8c93f68586de6ee124e66709",
+      "id": "res-2ea26bbb230ce7f048a6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-elicitation-request.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-elicitation-request.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "615fea0f7a9f7587407d88cb7642e76e7d71ea0fd54cad7025ca089c1138df29",
+      "id": "res-3228d18029ae7a285a8c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-event.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-event.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "15f001fc12ea80ba58179a24677f2690b97653d7128e1f1caa743aa46c2ceaa2",
+      "id": "res-75459ef94413b9cbeafe",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-list-changed.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-list-changed.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2b50f549fa714ee7be99e2c7f294abe62455bd09978382a90efe05db125e9a24",
+      "id": "res-9549935431f0a8cd1c4c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-log-messages.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-log-messages.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4ea392cd0db90833828c843a8eacfc11c9082ba9149e34daa958dad4b530708f",
+      "id": "res-5eb2a2e77be4a283f98d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-long-running-operation.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-long-running-operation.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1352d41a442eb009f8235a1c27e2355f7e6c3e24be48f14e842170f84b6c3035",
+      "id": "res-ac42b55cbc0832456bbb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-multi-step-elicitation.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-multi-step-elicitation.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "dbb96000b601e42ddc43dfffa31c1b76df9755b1a1a030950053a3e71c0b2b78",
+      "id": "res-891cdf71c7b0dce4caaf",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-resource-update.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-resource-update.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3a37cf43df173ef21317a32e4e01f369e615741bebc831e627222f0506aaa8bc",
+      "id": "res-3a1010ae6dd6f47205f8",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-sampling-request-async.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-sampling-request-async.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "15031f31ca53d45650dd68d9c30c7fe5534b324484b000b2af962e037e90ac40",
+      "id": "res-3a4a3fc3d5e0c45acdc6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-sampling-request.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-sampling-request.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4debc5e81529d2ce1948021e3e00cf6d89408bfde3234c26e1dbcb28f8ac1fcf",
+      "id": "res-a65475b5ae9fa4322f96",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/tools/trigger-url-elicitation.ts",
+      "status": "review",
+      "summary": "",
+      "title": "trigger-url-elicitation.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0b44fd27016b401b8d3607dd9682417d77f0f26a32e3bb99f06d27d98a6dd2cb",
+      "id": "res-0fa0e4a667d9a02485b1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/transports/idle-sessions.ts",
+      "status": "review",
+      "summary": "",
+      "title": "idle-sessions.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "798faa6fff4a438bffd080c623296d88c37b064d3990afacab513161e4030782",
+      "id": "res-5dfa2b03eb1294bb43b9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/transports/in-memory-event-store.ts",
+      "status": "review",
+      "summary": "",
+      "title": "in-memory-event-store.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "929b38256180d073be5bcea782390735547fc1a7396d558f18bbff0f7429d8f6",
+      "id": "res-d558ac70e30be7579172",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/transports/listen.ts",
+      "status": "review",
+      "summary": "",
+      "title": "listen.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "eeed179267edea22df5563f5fb74131d7bf3b877c7bb1fb7109308472447de01",
+      "id": "res-bd0d8ac30f41b83f077e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/transports/sse.ts",
+      "status": "review",
+      "summary": "",
+      "title": "sse.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a73e8807163b4f4f811979bd47ac4eb0199c63a281c4610a294c87ef85ad1953",
+      "id": "res-f50fbea3a6b5757d5c3f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/transports/stdio.ts",
+      "status": "review",
+      "summary": "",
+      "title": "stdio.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "561181fb2128ebda2d727e70e4f29b8d9fa18c3414d557dc1d46f2c2952fd072",
+      "id": "res-2ce70bdb8feb1852ac6f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/transports/streamableHttp.ts",
+      "status": "review",
+      "summary": "",
+      "title": "streamableHttp.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "16b73e23e3738cd11ae5541ec4d7f7d86a6fb104d119f8398648b0e1f5365b9a",
+      "id": "res-9177101c39fbf40ccfde",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/version.ts",
+      "status": "review",
+      "summary": "",
+      "title": "version.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "cf096ab6e8b7038aaac7c075e88e50e38511ab245b9debbac81f2e46bc1697dd",
+      "id": "res-7605d76729602b3a2911",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/everything/vitest.config.ts",
+      "status": "review",
+      "summary": "",
+      "title": "vitest.config.ts"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 30,
+        "configuration": 2,
+        "data": 1,
+        "package": 1,
+        "rights": 1,
+        "unknown": 1
+      },
+      "files": 36,
+      "fingerprint": "96213aa39828da210237aa4a9a77279e2b768bb445c9f06eccb4b4866deb0821",
+      "id": "res-9ebddfcba72039508888",
+      "issues": [
+        "unclassified file format"
+      ],
+      "kind": "package",
+      "metadata": {
+        "description": "A Model Context Protocol server providing tools to fetch and convert web content for usage by LLMs",
+        "name": "mcp-server-fetch",
+        "version": "2026.12.11"
+      },
+      "path": "src/fetch/pyproject.toml",
+      "status": "review",
+      "summary": "A Model Context Protocol server providing tools to fetch and convert web content for usage by LLMs",
+      "title": "mcp-server-fetch"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "69984df79fb671f887192d0b2c834f3c58e331d014ce533440a9d5db1538546f",
+      "id": "res-be1ae08166549983b690",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/Dockerfile",
+      "status": "review",
+      "summary": "",
+      "title": "Dockerfile"
+    },
+    {
+      "basis": "enrichment",
+      "category": "guide",
+      "collection": null,
+      "enrichment": {
+        "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+        "evidence": "src/fetch/README.md",
+        "fingerprint": "aff6fdda0993ef0e85da275187f9802dde3ef0bb1cc2a490b8d4189c5f930674",
+        "summary": "Reference MCP server that fetches web pages and converts HTML to Markdown for a model to read."
+      },
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "aff6fdda0993ef0e85da275187f9802dde3ef0bb1cc2a490b8d4189c5f930674",
+      "id": "res-e0b258c696d0d11fe5c0",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A Model Context Protocol server that provides web content fetching capabilities. This server enables LLMs to retrieve and process content from web pages, converting HTML to markdown for easier consumption.",
+        "references": [
+          "https://github.com/alan-turing-institute/ReadabiliPy"
+        ],
+        "title": "Fetch MCP Server"
+      },
+      "path": "src/fetch/README.md",
+      "status": "described",
+      "summary": "Reference MCP server that fetches web pages and converts HTML to Markdown for a model to read.",
+      "title": "Fetch MCP Server"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d0797d5578051975539738cea3d4d5908a4a7a0fa364edc828038f26bf081b0c",
+      "id": "res-50c2b3c42773a643b565",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/__init__.py",
+      "status": "review",
+      "summary": "",
+      "title": "__init__.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d66ac7be646c4c693906162f0b0453bedd67ae8dd2b14d45565f30207ee5b2df",
+      "id": "res-80ee723c942e33f57d0f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/__main__.py",
+      "status": "review",
+      "summary": "",
+      "title": "__main__.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1b53c99f9c57c2c058fa137999bd69005902178911e720ee3442b2ea9fbf62dc",
+      "id": "res-b7b94ae6bb55601ae529",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/allowlist.py",
+      "status": "review",
+      "summary": "",
+      "title": "allowlist.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "43f6a867b55e6357d81dbb95d4aff51f424b75cb020f5419c8be37bbe57f1b54",
+      "id": "res-c643ff2a5551d935d741",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/concurrency.py",
+      "status": "review",
+      "summary": "",
+      "title": "concurrency.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "94ec9b63caf45120fddc60f47773a6ba55c0f727ccb4f65a34770b1f4485fea5",
+      "id": "res-bb9db8c7b8d50afa4cdb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/mathml.py",
+      "status": "review",
+      "summary": "",
+      "title": "mathml.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "50617a747d0ebd8cbb5d2bfd52a47c3e48d841b38ec7afae4bb15111ebcc9992",
+      "id": "res-fafa7a9811ca517bbe54",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/memory.py",
+      "status": "review",
+      "summary": "",
+      "title": "memory.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "5d2271b22a8216c7e255ef8b2e5edf4e8d7fb93b9aee4336226bf8eb6630ea29",
+      "id": "res-8b18e1a8558a19fb71d1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/pinning.py",
+      "status": "review",
+      "summary": "",
+      "title": "pinning.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0b8fc6804b6e4f2402c71d34503e61e597e8c167a4cd158e739873256a0feb4d",
+      "id": "res-9c86e0b73524cd3ebd04",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/readability_js.py",
+      "status": "review",
+      "summary": "",
+      "title": "readability_js.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b25cb45e887881a953b2a4de5690e9d19cdb15b8c4f9990693958130f20e113a",
+      "id": "res-8a48ec76795dce62f485",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/server.py",
+      "status": "review",
+      "summary": "",
+      "title": "server.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "f35bf66d84ed600481d5384fc625ffea30a21254ab8f129b98392c04e4474036",
+      "id": "res-69cf202568236cfbdd8b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/simplify.py",
+      "status": "review",
+      "summary": "",
+      "title": "simplify.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0cfc82472c522cf8e57e75acf55ce3f203999c55cbfb5b93206b6e60a9fb9ee6",
+      "id": "res-f323cf8fe4aa6c193916",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/timeout.py",
+      "status": "review",
+      "summary": "",
+      "title": "timeout.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "cc0df9b0d667692b21ff0f43146fa72ff76501f90592d32b8e00184d223798ec",
+      "id": "res-30c7b81a927f495c76e5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/fetch/src/mcp_server_fetch/title.py",
+      "status": "review",
+      "summary": "",
+      "title": "title.py"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "80afb10d04af784afde63682b40eddc7491b223b731f4eea5504dcae964efbc2",
+      "id": "res-5150e352bff788aaa1ae",
+      "issues": [],
+      "kind": "code",
+      "metadata": {
+        "excerpt": "How the fetch server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by defau"
+      },
+      "path": "src/fetch/src/mcp_server_fetch/transport.py",
+      "status": "extracted",
+      "summary": "How the fetch server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by defau",
+      "title": "transport.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "55e041d69f658a27d1212f7eca4dbd773ba32e5d3eb8a93bdc4f69b6cc13d2f6",
+      "id": "res-aed3ce87d8c0c76b868c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-filesystem"
+      },
+      "path": "src/filesystem/CHANGELOG.md",
+      "status": "review",
+      "summary": "",
+      "title": "@modelcontextprotocol/server-filesystem"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "8ad33d3196cb4133f4ba53030c98998afbb5641d6416c2f582d1370072df4b77",
+      "id": "res-ee1c07127a4fb50e45fb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/Dockerfile",
+      "status": "review",
+      "summary": "",
+      "title": "Dockerfile"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 52,
+        "configuration": 1,
+        "data": 3,
+        "package": 1,
+        "rights": 1
+      },
+      "files": 58,
+      "fingerprint": "4f0c62bcab4880392929011203cfc909a3715bccadedcb278d7a2a46730c45bf",
+      "id": "res-c843856b90ba629bccdd",
+      "issues": [],
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server for filesystem access",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-filesystem",
+        "version": "2.4.3"
+      },
+      "path": "src/filesystem/package.json",
+      "status": "extracted",
+      "summary": "MCP server for filesystem access",
+      "title": "@modelcontextprotocol/server-filesystem"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "d12b3270ad16540a958d9ac19df97bf25f95effd8eed5b69d16ae893a7a7983b",
+      "id": "res-62110ab5b73d21cd73b8",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Node.js server implementing Model Context Protocol (MCP) for filesystem operations.",
+        "title": "Filesystem MCP Server"
+      },
+      "path": "src/filesystem/README.md",
+      "status": "extracted",
+      "summary": "Node.js server implementing Model Context Protocol (MCP) for filesystem operations.",
+      "title": "Filesystem MCP Server"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "01d8edd9ffc0cae3ba1eecd61d3b30efd2ebcd30a3a7a1b46a062fb2b4654dfc",
+      "id": "res-31b0e371234fde80a991",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/allowed-directories.ts",
+      "status": "review",
+      "summary": "",
+      "title": "allowed-directories.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "13305242663933d7d554a301984f38aed42878e9c9a84c1ba05f93b3ee5c9bd5",
+      "id": "res-a129c561874d80ffd9cb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/file-resources.ts",
+      "status": "review",
+      "summary": "",
+      "title": "file-resources.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4f9710991d61a13df27ed3380a162181896dc8e04b899842787638f2c24b379e",
+      "id": "res-74fe85269d592ec8b210",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/http.ts",
+      "status": "review",
+      "summary": "",
+      "title": "http.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4a9e81098b3dd2da47b2a27ac239faeda69b534365e75a128316f97f93118328",
+      "id": "res-aa601c5b57e1ae1d4df8",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ef091f1b6eac073edae296840cad842a4f33cc8a779825410925dc4ec87d0897",
+      "id": "res-aa739ab454bd9612b585",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/lib.ts",
+      "status": "review",
+      "summary": "",
+      "title": "lib.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d70ac5a4679ddb46b70ec1b9c0250e00994c7aac08cb13607631d28473c1ae1b",
+      "id": "res-2a968f5abcd2e0e56b27",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/path-utils.ts",
+      "status": "review",
+      "summary": "",
+      "title": "path-utils.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ad41391097ea81f7678d4ae265b0acf6578129e5231f8895aa3d7ef0a1962ff6",
+      "id": "res-abb37d0f78b7f6a8fac1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/path-validation.ts",
+      "status": "review",
+      "summary": "",
+      "title": "path-validation.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "bbeb78731c3ef3785fc3e43874829fabd9a83ab06238bce129b7cfbcf3f0c965",
+      "id": "res-1d65e84e627caa33cb46",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/pinned-directory.ts",
+      "status": "review",
+      "summary": "",
+      "title": "pinned-directory.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "166d146c435706122dfb3638d624aa224d280c2469e243a2ff9dfe959e6df106",
+      "id": "res-b7611c6841cf0123b697",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/read-only-directories.ts",
+      "status": "review",
+      "summary": "",
+      "title": "read-only-directories.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9874e764f503c9188905baf3c8910cfcb26c224ba0c9b3afa7fb81bfa4353d86",
+      "id": "res-b7f5ef07e9a9c45d0034",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/roots-utils.ts",
+      "status": "review",
+      "summary": "",
+      "title": "roots-utils.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7ca280ea59aa2aca22f3dd57be1c1b69663f48a2adee066b7d59e0ce7c0c7666",
+      "id": "res-1a6709bb8df2eb5be305",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/server.ts",
+      "status": "review",
+      "summary": "",
+      "title": "server.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e71b771337afce3c415931d04040a482b59275d4fdbff28b5ffa6f4b05543521",
+      "id": "res-2c9f5a89ad837b450975",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/version.ts",
+      "status": "review",
+      "summary": "",
+      "title": "version.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "434276dfd430b16c2b0bad230b44adccfda440205d161238178aa7c7726ef6d7",
+      "id": "res-de4ebf886b2f336018f0",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/filesystem/vitest.config.ts",
+      "status": "review",
+      "summary": "",
+      "title": "vitest.config.ts"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 13,
+        "configuration": 3,
+        "data": 2,
+        "package": 1,
+        "rights": 1,
+        "unknown": 1
+      },
+      "files": 21,
+      "fingerprint": "7b010a1e64c6ba48bcbe24acce03aeb86b65b32819014465422ea1f588bec66b",
+      "id": "res-0258d4dd5dd89355c4fe",
+      "issues": [
+        "unclassified file format"
+      ],
+      "kind": "package",
+      "metadata": {
+        "description": "A Model Context Protocol server providing tools to read, search, and manipulate Git repositories programmatically via LLMs",
+        "name": "mcp-server-git",
+        "version": "2026.12.11"
+      },
+      "path": "src/git/pyproject.toml",
+      "status": "review",
+      "summary": "A Model Context Protocol server providing tools to read, search, and manipulate Git repositories programmatically via LLMs",
+      "title": "mcp-server-git"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e84c0fffff606d6e9592c9cf5e8dd2f9a32d619b5fbe41762f27730efbf7377a",
+      "id": "res-196c631006cd2a5c1824",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/git/Dockerfile",
+      "status": "review",
+      "summary": "",
+      "title": "Dockerfile"
+    },
+    {
+      "basis": "enrichment",
+      "category": "guide",
+      "collection": null,
+      "enrichment": {
+        "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+        "evidence": "src/git/README.md",
+        "fingerprint": "c62e7d9d915b92ce04bd9fcf0b3175a9aed2f61dca247438313ef1efd03577e9",
+        "summary": "Reference MCP server with tools to read, search and manipulate Git repositories."
+      },
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "c62e7d9d915b92ce04bd9fcf0b3175a9aed2f61dca247438313ef1efd03577e9",
+      "id": "res-5d147d50ead3ef1486f3",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A Model Context Protocol server for Git repository interaction and automation. This server provides tools to read, search, and manipulate Git repositories via Large Language Models.",
+        "references": [
+          "https://github.com/zed-industries/zed"
+        ],
+        "title": "mcp-server-git: A git MCP server"
+      },
+      "path": "src/git/README.md",
+      "status": "described",
+      "summary": "Reference MCP server with tools to read, search and manipulate Git repositories.",
+      "title": "mcp-server-git: A git MCP server"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "dab0e15be64702972f3f2ec03a4ed2fa77ee8719dc1338f8e45c8a929337407a",
+      "id": "res-56c28c9a83c24e0302ea",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/git/src/mcp_server_git/__init__.py",
+      "status": "review",
+      "summary": "",
+      "title": "__init__.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "8a701dd853b2da54e959509d2e160e2920fe201a876e9ca27086346d64f5440b",
+      "id": "res-5b0894c3255a9c75011a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/git/src/mcp_server_git/__main__.py",
+      "status": "review",
+      "summary": "",
+      "title": "__main__.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "aea0efb317bc2ba70b5d3674b88ba74a12e850c74e1a00d1eea10201e06f6450",
+      "id": "res-130b069792c5b5f936fb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/git/src/mcp_server_git/server.py",
+      "status": "review",
+      "summary": "",
+      "title": "server.py"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7410644e38888322a736ac9a08835bf8a3407929581f5de1bdfcd951d3359246",
+      "id": "res-2c182bce1104a2085f69",
+      "issues": [],
+      "kind": "code",
+      "metadata": {
+        "excerpt": "How the git server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by default"
+      },
+      "path": "src/git/src/mcp_server_git/transport.py",
+      "status": "extracted",
+      "summary": "How the git server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by default",
+      "title": "transport.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "490d687acf5088e3819d5ff4a71d61d71c1f9c2a7f47a77ce189309becd0837f",
+      "id": "res-f99b73a3cbfa35000926",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-memory"
+      },
+      "path": "src/memory/CHANGELOG.md",
+      "status": "review",
+      "summary": "",
+      "title": "@modelcontextprotocol/server-memory"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "df6c6960e253daa269d5e41786260f719af470b1677848259e65e54277610d1d",
+      "id": "res-c3c5f593091071e90afb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/memory/Dockerfile",
+      "status": "review",
+      "summary": "",
+      "title": "Dockerfile"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 30,
+        "configuration": 1,
+        "data": 3,
+        "package": 1,
+        "rights": 1
+      },
+      "files": 36,
+      "fingerprint": "c5140bb900ffb5f0dcf8a6aad35a321cc2c13f750f84b1802a38bcdfa57c78eb",
+      "id": "res-83a5116b5b4df477fd8b",
+      "issues": [],
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server for enabling memory for Claude through a knowledge graph",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-memory",
+        "version": "2.2.3"
+      },
+      "path": "src/memory/package.json",
+      "status": "extracted",
+      "summary": "MCP server for enabling memory for Claude through a knowledge graph",
+      "title": "@modelcontextprotocol/server-memory"
+    },
+    {
+      "basis": "enrichment",
+      "category": "guide",
+      "collection": null,
+      "enrichment": {
+        "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+        "evidence": "src/memory/README.md",
+        "fingerprint": "04e4b322ada96fd7572ba3c3a320e7bcc66440a4a2205576424dd87e9566c055",
+        "summary": "Reference MCP server that gives persistent memory as a local knowledge graph of entities, relations and observations."
+      },
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "04e4b322ada96fd7572ba3c3a320e7bcc66440a4a2205576424dd87e9566c055",
+      "id": "res-19d796b24145a78c0158",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A basic implementation of persistent memory using a local knowledge graph. This lets Claude remember information about the user across chats.",
+        "title": "Knowledge Graph Memory Server"
+      },
+      "path": "src/memory/README.md",
+      "status": "described",
+      "summary": "Reference MCP server that gives persistent memory as a local knowledge graph of entities, relations and observations.",
+      "title": "Knowledge Graph Memory Server"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a4274aec284c0794988094fa8a90213a06e212a325ae09021c4f5b1eb85bfaff",
+      "id": "res-3d2e9f5b5dee1ffa18a7",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/memory/http.ts",
+      "status": "review",
+      "summary": "",
+      "title": "http.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "f8a1071c55012f2d6911dd7b13eb3850e6d62e208d3676758e26c17bf9c8a7c2",
+      "id": "res-cca3638bb34132b76f64",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/memory/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9dad0818c3a1be0d8272d3c2284720f07e773db60bfebc9a4a688465d25a13c5",
+      "id": "res-0b7ba527f084d9ccef71",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/memory/version.ts",
+      "status": "review",
+      "summary": "",
+      "title": "version.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "78ce05e6c8d8136def4399abf4494a89d9268a68aa64be4ca97da83f14cf540c",
+      "id": "res-75a87246cf90cff43a56",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/memory/vitest.config.ts",
+      "status": "review",
+      "summary": "",
+      "title": "vitest.config.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "9bbdbf1d626b79d27f766a94d25c25f942e321d3553ef292dcde0913712b434c",
+      "id": "res-e98e2cd3dcac098a306b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-sequential-thinking"
+      },
+      "path": "src/sequentialthinking/CHANGELOG.md",
+      "status": "review",
+      "summary": "",
+      "title": "@modelcontextprotocol/server-sequential-thinking"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "45e0043d36651ec20b9a669a431b9db85021237abb0108c9845c9c5f337cbe4a",
+      "id": "res-ee21c42a5e4d5b4247f3",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/sequentialthinking/Dockerfile",
+      "status": "review",
+      "summary": "",
+      "title": "Dockerfile"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 12,
+        "configuration": 1,
+        "data": 3,
+        "package": 1,
+        "rights": 1
+      },
+      "files": 18,
+      "fingerprint": "31bb8acdcfc98b342016ae630c999dea9d0b44469fe37336532f3e377bf8394c",
+      "id": "res-dd1755bce04c379b06ac",
+      "issues": [],
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server for sequential thinking and problem solving",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-sequential-thinking",
+        "version": "2.2.1"
+      },
+      "path": "src/sequentialthinking/package.json",
+      "status": "extracted",
+      "summary": "MCP server for sequential thinking and problem solving",
+      "title": "@modelcontextprotocol/server-sequential-thinking"
+    },
+    {
+      "basis": "enrichment",
+      "category": "guide",
+      "collection": null,
+      "enrichment": {
+        "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+        "evidence": "src/sequentialthinking/README.md",
+        "fingerprint": "ea895b7ad7387a2c53f81239827ac66ade9e3186dba63ce9522c6180a033cebd",
+        "summary": "Reference MCP server with a tool for step-by-step, revisable problem solving."
+      },
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "ea895b7ad7387a2c53f81239827ac66ade9e3186dba63ce9522c6180a033cebd",
+      "id": "res-7bd7bc5e701a2ed3150e",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "An MCP server implementation that provides a tool for dynamic and reflective problem-solving through a structured thinking process.",
+        "title": "Sequential Thinking MCP Server"
+      },
+      "path": "src/sequentialthinking/README.md",
+      "status": "described",
+      "summary": "Reference MCP server with a tool for step-by-step, revisable problem solving.",
+      "title": "Sequential Thinking MCP Server"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b3323173b592677d4f2c430ffbc1b0149ff2610a5cad48cbb2e6c5d09f340576",
+      "id": "res-d94932e22a4ed23dd678",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/sequentialthinking/http.ts",
+      "status": "review",
+      "summary": "",
+      "title": "http.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c8f35cfe8be2f6ee82219692210c57cc7b391abef7d6895e4f681f65bccbc03c",
+      "id": "res-a82c6228d78600aa4445",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/sequentialthinking/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1ddcc2cbba95b6b55dd654c1d85a8776afbd4238f8e1d7eed5ba83dd8e64dd63",
+      "id": "res-c0eee4641c92fe786c6e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/sequentialthinking/lib.ts",
+      "status": "review",
+      "summary": "",
+      "title": "lib.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "22c8f38507bd7d30357f90536c1e853351a643e46833c3d41b3b4d72bc77d4ef",
+      "id": "res-6f893baba00d1a25505c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/sequentialthinking/version.ts",
+      "status": "review",
+      "summary": "",
+      "title": "version.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "f6fbb8623907418d4c9857ca0077277fa40eb7a89e61cfcdc200413b2733aa74",
+      "id": "res-27f8074b1dfbebd05a59",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/sequentialthinking/vitest.config.ts",
+      "status": "review",
+      "summary": "",
+      "title": "vitest.config.ts"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 5,
+        "configuration": 2,
+        "data": 1,
+        "package": 1,
+        "unknown": 1
+      },
+      "files": 10,
+      "fingerprint": "8b0089ddb55951d4fec65563e2034a9510b3facdcb3e290c2c0be2adf70fa861",
+      "id": "res-6463bc847e7a4a1c35b8",
+      "issues": [
+        "unclassified file format"
+      ],
+      "kind": "package",
+      "metadata": {
+        "description": "A Model Context Protocol server providing tools for time queries and timezone conversions for LLMs",
+        "name": "mcp-server-time",
+        "version": "2026.12.5"
+      },
+      "path": "src/time/pyproject.toml",
+      "status": "review",
+      "summary": "A Model Context Protocol server providing tools for time queries and timezone conversions for LLMs",
+      "title": "mcp-server-time"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "8d48b390b7fd5f3e3f2610867d1c8411ec2318760ffcbb53f0157ccc31b6ec20",
+      "id": "res-e53bd5f1d67ab1be0317",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/time/Dockerfile",
+      "status": "review",
+      "summary": "",
+      "title": "Dockerfile"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "de34a219ba5ad303658b42a6ea81092e735c4f3ffaa8f8976a7488b033cd032a",
+      "id": "res-c1a80897fc4408321394",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A Model Context Protocol server that provides time and timezone conversion capabilities. This server enables LLMs to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.",
+        "title": "Time MCP Server"
+      },
+      "path": "src/time/README.md",
+      "status": "extracted",
+      "summary": "A Model Context Protocol server that provides time and timezone conversion capabilities. This server enables LLMs to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.",
+      "title": "Time MCP Server"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "866dc170e9db8799f9ee58ddcd02db413751c0d1cbf67e076087e56abafa81e8",
+      "id": "res-2f403708207329539e51",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/time/src/mcp_server_time/__init__.py",
+      "status": "review",
+      "summary": "",
+      "title": "__init__.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0d0bc671b4ead2035ed7e3127c5c55e6ce977288218c2545fb2aff6d90b597f8",
+      "id": "res-926530a318eefe990708",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/time/src/mcp_server_time/__main__.py",
+      "status": "review",
+      "summary": "",
+      "title": "__main__.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "25297ca95091e2e033fd7c711b936a9d16df71994da27c408c0e15d816460774",
+      "id": "res-5501d8e7e48bca6dc557",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/time/src/mcp_server_time/server.py",
+      "status": "review",
+      "summary": "",
+      "title": "server.py"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "8e705d2ae380757175f11ca39b09d454f2c3576c6c70d663bfc2a119d101a378",
+      "id": "res-fc4c92fd52d4eef0656b",
+      "issues": [],
+      "kind": "code",
+      "metadata": {
+        "excerpt": "How the time server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by defaul"
+      },
+      "path": "src/time/src/mcp_server_time/transport.py",
+      "status": "extracted",
+      "summary": "How the time server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by defaul",
+      "title": "transport.py"
+    },
+    {
+      "basis": "structure only",
+      "category": "data",
+      "collection": null,
+      "file_kinds": {
+        "data": 1
+      },
+      "files": 1,
+      "fingerprint": "dfbb845a6e5d11d11b6bb7cbf5fc0201ec629d3d2c33d5d5299c1617c7bd0e5d",
+      "id": "res-b55cdbef4907b7045f32",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "data",
+      "path": "tsconfig.json",
+      "status": "review",
+      "summary": "",
+      "title": "tsconfig.json"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "737de9c1ab999b034db5ff7e1087d5622deda03c27a73d6d6e4bbab6dd2cc32e",
+      "id": "ref-96ead94ac60c415aa56f",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/brave/brave-search-mcp-server",
+      "provenance": {
+        "repository": "https://github.com/brave/brave-search-mcp-server",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/brave/brave-search-mcp-server"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/brave/brave-search-mcp-server"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "7c55d7b09f7d54f3190fd5d1936aac6cc705635af1a1dc1d61ec2b2bb1807134",
+      "id": "ref-4da789d49e778f643d49",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/csharp-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/csharp-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/csharp-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/csharp-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "6e01d924e36274eafda1b81302deba6ea517b32f9e510594ae7ad1555a4056a2",
+      "id": "ref-b5b98b08f9034021cb06",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/go-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/go-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/go-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/go-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "682dcb61957b47ead02292a729ee0a339adf2d9acdd34a32baa5601d39543cfa",
+      "id": "ref-f7daa8dde74bba8af2ec",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/inspector",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/inspector",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/inspector"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/inspector"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "b4afeda067eb3a2a8fe1b56ae8622924230123b4c1df6a8528224abddda1477e",
+      "id": "ref-4295f3824299dff11a8d",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/java-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/java-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/java-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/java-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "aaebcd406c4fe4b43f25334181f88b725675caa7c897ae457cb442eeec47bbeb",
+      "id": "ref-dcc129398cfd6a40689f",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/kotlin-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/kotlin-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/kotlin-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/kotlin-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "13528e408847a22d58f12a98ea3995510b8ff559520bbcbd0e34a46f168eddb1",
+      "id": "ref-9b223ff5e878e702febb",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/php-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/php-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/php-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/php-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "1774ddc37cc982c39df84f2cc8476c72aed2975c02f6bb28264dd421234c1af8",
+      "id": "ref-b275ec28fddd14c2c067",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/python-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/python-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/python-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/python-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "8f31408b0762ee4e22892be29edef5873bfc4f19332f11d1ae421f47ebf77312",
+      "id": "ref-ae78ccc3b285a5d52f52",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/ruby-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/ruby-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/ruby-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/ruby-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "47af31a2f54572f5d1c63e8e76c2551e8709533a54543078ad0413459953eeb0",
+      "id": "ref-e0e0a627bf7fd23921fc",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/rust-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/rust-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/rust-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/rust-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "348c6e725d79cf1fbebb4e99a2fd12941a686e82d39c564b6a090bf46e3c2923",
+      "id": "ref-70e031efafd0dec341d2",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/servers-archived",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/servers-archived",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/servers-archived"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/servers-archived"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "a7b835bf3ec78608c9de6bea98b73c57cde01a5d7ac11de93286342d58e46d2c",
+      "id": "ref-8c8d0c0131df1ccfdcea",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/swift-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/swift-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/swift-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/swift-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "2f6467f2bcabe55523dd9dc2fe0653f7a299fc85160d9bf7669054f15e9c1135",
+      "id": "ref-f7fb7d70e0ff6a4e7a73",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "provenance": {
+        "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/modelcontextprotocol/typescript-sdk"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/modelcontextprotocol/typescript-sdk"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "1b3d3a882d346016e187ab451abe3e3a4fc9726c4f585ab7e5917f42efd0d280",
+      "id": "ref-b200f2a2f23fa5959346",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/zencoderai/slack-mcp-server",
+      "provenance": {
+        "repository": "https://github.com/zencoderai/slack-mcp-server",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/zencoderai/slack-mcp-server"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/zencoderai/slack-mcp-server"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+    "tree": "fd71024647509f99ef31d3e900ad2909c69df741"
+  },
+  "version": 1
+}

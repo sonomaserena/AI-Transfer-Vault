@@ -1,0 +1,20 @@
+{
+  "res-217ed82f87b78b399e30": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "python/README.md",
+    "fingerprint": "c64763ab754eb24eb26eba144dd2202bdbe6f600b67f0da47de65846ed230016",
+    "summary": "Python package openai-mcp-extensions for adding the ChatGPT extensions to an MCP server; requires Python 3.10 or later and MCP SDK 2.x."
+  },
+  "res-65d4f0efeab8ea5a4ef1": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "typescript/README.md",
+    "fingerprint": "5628920713ba9cfdd5c209e4f7ddb1f28d346b0dae880850be8539cf7fdaabd0",
+    "summary": "TypeScript package @openai/mcp-extensions, used with zod and the MCP server SDK 2.x, for adding the ChatGPT extensions to an MCP server."
+  },
+  "res-b335630551682c19a781": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "README.md",
+    "fingerprint": "0dc200b5de0f0ec24c7e8cf42777866458e6732fbfa2bb7ced8117d5202880c4",
+    "summary": "OpenAI's extensions to MCP for ChatGPT plugins, covering sidebar entry points, file-extension viewers, composer mentions and richer form elicitation, demonstrated by the Bits & Bolts sample plugin."
+  }
+}

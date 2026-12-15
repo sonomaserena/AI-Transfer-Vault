@@ -1,0 +1,56 @@
+{
+  "categories": {
+    "code": 42,
+    "configuration": 2,
+    "data": 2,
+    "document": 8,
+    "external": 1,
+    "guide": 1,
+    "package": 1,
+    "template": 1
+  },
+  "compatibility": {},
+  "counts": {
+    "acquisition_records": 0,
+    "archives": 0,
+    "blobs": 66,
+    "directories": 15,
+    "distinct_blobs": 66,
+    "duplicate_groups": 0,
+    "duplicate_paths": 0,
+    "entrypoints": 56,
+    "external": 1,
+    "extracted_unreviewed": 9,
+    "generated_excluded": 0,
+    "imported_collections": 0,
+    "lfs_pointers": 0,
+    "needing_review": 48,
+    "paths": 66,
+    "resources": 58,
+    "review_records": 48,
+    "submodules": 0,
+    "support_paths": 10,
+    "symlinks": 0,
+    "unknown_files": 0
+  },
+  "issues": {
+    "external reference not inspected": 1,
+    "needs description": 47
+  },
+  "kinds": {
+    "code": 46,
+    "configuration": 6,
+    "data": 2,
+    "document": 8,
+    "guide": 1,
+    "package": 1,
+    "rights": 1,
+    "template": 1
+  },
+  "semantic_review": "open",
+  "source": {
+    "commit": "e8177df1c5aa01e95d723a9824a152fa6298e6a8",
+    "tree": "9a949cb7fb61beeee5b77390dd29bf376c8ff530"
+  },
+  "structural_checks": "passed"
+}

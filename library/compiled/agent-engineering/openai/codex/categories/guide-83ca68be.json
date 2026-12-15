@@ -1,0 +1,466 @@
+[
+  {
+    "collection": null,
+    "id": "res-74296f6af7d71e20b6d2",
+    "path": ".github/scripts/macos-signing/README.md",
+    "status": "review",
+    "summary": "The provisioned CLI has two deliberately separate identifiers:",
+    "title": "Provisioned CLI signing identity"
+  },
+  {
+    "collection": null,
+    "id": "res-636942e0afa55e1aea02",
+    "path": ".github/workflows/README.md",
+    "status": "extracted",
+    "summary": "The workflows in this directory are split so that pull requests get fast, review-friendly signal while `main` still gets the full cross-platform verification pass.",
+    "title": "Workflow Strategy"
+  },
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "OpenAI's open-source Codex coding agent: installation and quickstart for the Codex CLI through npm, Homebrew or standalone installers, with the Rust implementation in codex-rs and language SDKs in sdk.",
+    "title": "Install using npm"
+  },
+  {
+    "collection": null,
+    "id": "res-e9f0f24a55185d645acf",
+    "path": "codex-cli/scripts/README.md",
+    "status": "extracted",
+    "summary": "Use the staging helper in the repo root to generate npm tarballs for a release. For example, to stage the CLI, responses proxy, and SDK packages for version `0.6.0`:",
+    "title": "npm releases"
+  },
+  {
+    "collection": null,
+    "id": "res-9f4bccdb542bc7624fac",
+    "path": "codex-rs/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "Codex CLI"
+  },
+  {
+    "collection": null,
+    "id": "res-db51f33b1b9c31502e00",
+    "path": "codex-rs/ansi-escape/README.md",
+    "status": "extracted",
+    "summary": "Small helper functions that wrap functionality from <https://crates.io/crates/ansi-to-tui>:",
+    "title": "oai-codex-ansi-escape"
+  },
+  {
+    "collection": null,
+    "id": "res-866508d12b607a3f8fe0",
+    "path": "codex-rs/app-server-client/README.md",
+    "status": "extracted",
+    "summary": "Shared in-process app-server client used by conversational CLI surfaces:",
+    "title": "codex-app-server-client"
+  },
+  {
+    "collection": null,
+    "id": "res-ba85bf31de3e81112a19",
+    "path": "codex-rs/app-server-daemon/README.md",
+    "status": "extracted",
+    "summary": "The daemon supports Linux, macOS, and Windows using platform-specific process and file-locking primitives. Windows startup requires a non-elevated terminal whose host permits detached child processes.",
+    "title": "codex-app-server-daemon"
+  },
+  {
+    "collection": null,
+    "id": "res-03361d82cdc4cdcef3e6",
+    "path": "codex-rs/app-server-test-client/README.md",
+    "status": "extracted",
+    "summary": "Quickstart for running and hitting `codex app-server`.",
+    "title": "App Server Test Client"
+  },
+  {
+    "collection": null,
+    "id": "res-f9f912202d7006031e77",
+    "path": "codex-rs/app-server/README.md",
+    "status": "extracted",
+    "summary": "Managed `requirements.toml` prefix rules with `decision = \"prompt-user\"` are stable in the interactive Codex CLI. A matching command requires a fresh human decision before it can run, including when automatic review is enabled. Session and persistent approvals cannot satisfy the checkpoint. Rules follow the usual\u2026",
+    "title": "Managed human command checkpoints"
+  },
+  {
+    "collection": null,
+    "id": "res-12a169deaf942bdd99f9",
+    "path": "codex-rs/chatgpt/README.md",
+    "status": "extracted",
+    "summary": "This crate pertains to first party ChatGPT APIs and products such as Codex agent.",
+    "title": "ChatGPT"
+  },
+  {
+    "collection": null,
+    "id": "res-ec26a1b2c1a6970a515e",
+    "path": "codex-rs/cloud-client/README.md",
+    "status": "extracted",
+    "summary": "Reusable Rust client for native ThreadService gRPC over HTTP/2, with no TUI, conventional app-server or private monorepo dependency. This slice supports `Resume` and live `Attach`. It does not use the HTTP `/grpc` JSON gateway.",
+    "title": "Codex cloud client"
+  },
+  {
+    "collection": null,
+    "id": "res-e80ef67a095170a00787",
+    "path": "codex-rs/codex-api/README.md",
+    "status": "extracted",
+    "summary": "Typed clients for Codex/OpenAI APIs built on top of the generic transport in `codex-client`.",
+    "title": "codex-api"
+  },
+  {
+    "collection": null,
+    "id": "res-5ad4d8f21eb31f1aed3a",
+    "path": "codex-rs/codex-client/README.md",
+    "status": "extracted",
+    "summary": "Higher-level request policy layered on `codex-http-client` without any Codex/OpenAI API awareness.",
+    "title": "codex-client"
+  },
+  {
+    "collection": null,
+    "id": "res-3b2b93bc8807790c25b0",
+    "path": "codex-rs/codex-mcp/README.md",
+    "status": "extracted",
+    "summary": "This crate manages Codex's MCP connections, tool calls, and their captured authority.",
+    "title": "Codex MCP runtime"
+  },
+  {
+    "collection": null,
+    "id": "res-aecc1f0a7e1825f8c615",
+    "path": "codex-rs/config/src/loader/README.md",
+    "status": "extracted",
+    "summary": "This module is the canonical place to **load and describe Codex configuration layers** (user config, CLI/session overrides, cloud-managed config, managed config, and MDM-managed preferences) and to produce:",
+    "title": "`codex-config` loader"
+  },
+  {
+    "collection": null,
+    "id": "res-695536600575daebc54e",
+    "path": "codex-rs/core/README.md",
+    "status": "extracted",
+    "summary": "This crate implements the business logic for Codex. It is designed to be used by the various Codex UIs written in Rust.",
+    "title": "codex-core"
+  },
+  {
+    "collection": null,
+    "id": "res-65622a2500beb5e85797",
+    "path": "codex-rs/exec-server/README.md",
+    "status": "extracted",
+    "summary": "This crate owns the transport, protocol, and filesystem/process handlers. The `codex-exec-server-cli` crate shares startup between the two executables. Both use `codex-arg0` for hidden filesystem, process, and platform sandbox dispatch. The standalone executable accepts the same executor arguments and `-c` config\u2026",
+    "title": "codex-exec-server"
+  },
+  {
+    "collection": null,
+    "id": "res-c8b85ca58cd0b681a679",
+    "path": "codex-rs/exec-server/testing/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the small Windows exec-server binary used by foreign-OS tests. It links only `codex-exec-server` because the full Codex Windows graph does not yet cross-build with Bazel.",
+    "title": "Windows exec-server fixture"
+  },
+  {
+    "collection": null,
+    "id": "res-aa63d35072404892b315",
+    "path": "codex-rs/execpolicy/README.md",
+    "status": "extracted",
+    "summary": "Note: `execpolicy` commands are still in preview. The API may have breaking changes in the future.",
+    "title": "codex-execpolicy"
+  },
+  {
+    "collection": null,
+    "id": "res-0f30803b9fd3ad083eef",
+    "path": "codex-rs/ext/agent-message-board/README.md",
+    "status": "extracted",
+    "summary": "Create an empty chat, then load its initial channels before starting the agents:",
+    "title": "Load a local board template"
+  },
+  {
+    "collection": null,
+    "id": "res-0b8e1e83d598220b6f6e",
+    "path": "codex-rs/file-search/README.md",
+    "status": "extracted",
+    "summary": "Fast fuzzy file search tool for Codex.",
+    "title": "codex_file_search"
+  },
+  {
+    "collection": null,
+    "id": "res-a67df4ba92246ef8b00e",
+    "path": "codex-rs/git-utils/README.md",
+    "status": "extracted",
+    "summary": "Helpers for interacting with git, including patch application. The crate also exposes a lightweight baseline API for internal directories that use git only as a resettable diff mechanism: `ensure_git_baseline_repository` preserves a usable `root/.git` baseline or creates one when it is missing or unusable,\u2026",
+    "title": "codex-git-utils"
+  },
+  {
+    "collection": null,
+    "id": "res-116dfda4483901cb3f0e",
+    "path": "codex-rs/http-client/README.md",
+    "status": "extracted",
+    "summary": "Centralizing client construction keeps outbound requests on the same policies and avoids creating short-lived clients that fragment reqwest's connection pool. In particular, this crate owns:",
+    "title": "codex-http-client"
+  },
+  {
+    "collection": null,
+    "id": "res-95f660c65a790735c963",
+    "path": "codex-rs/linux-sandbox/README.md",
+    "status": "extracted",
+    "summary": "This crate is responsible for producing:",
+    "title": "codex-linux-sandbox"
+  },
+  {
+    "collection": null,
+    "id": "res-7e498e4c4dfc560ff7dd",
+    "path": "codex-rs/memories/README.md",
+    "status": "extracted",
+    "summary": "This directory owns reusable memory crates and the memory pipeline documentation.",
+    "title": "Memories"
+  },
+  {
+    "collection": null,
+    "id": "res-fad1350b4906ed2d9a30",
+    "path": "codex-rs/mermaid/README.md",
+    "status": "extracted",
+    "summary": "Standalone, bounded Mermaid text renderer. It uses the existing `unicode-width` dependency; no Mermaid runtime or new external production dependency is needed.",
+    "title": "codex-mermaid"
+  },
+  {
+    "collection": null,
+    "id": "res-7301c1e49fe462e3fc39",
+    "path": "codex-rs/message-board-mcp/README.md",
+    "status": "extracted",
+    "summary": "A host supplies an authorized board connection, caller ID and caller path, then serves one adapter instance per MCP session using its chosen `rmcp` transport:",
+    "title": "Message-board MCP adapter"
+  },
+  {
+    "collection": null,
+    "id": "res-0230b11c019eff38e22e",
+    "path": "codex-rs/mxc-sandbox/README.md",
+    "status": "extracted",
+    "summary": "This crate routes a command through the current Codex executable and directly into Microsoft's public MXC V1 SDK with inherited stdio. It requires a working Windows process security environment (PSEC). It never invokes MXC's AppContainer dispatcher, edits host ACLs, creates sandbox users, runs setup, or requests\u2026",
+    "title": "Native Windows MXC sandbox"
+  },
+  {
+    "collection": null,
+    "id": "res-d555b4c58ce372eb02ab",
+    "path": "codex-rs/network-proxy/README.md",
+    "status": "extracted",
+    "summary": "On Windows, managed HTTP listeners prefer ports `3128-3159`, and SOCKS5 listeners prefer ports `8081-8112`. An explicitly configured port is attempted first. If every preferred port is occupied, the proxy preserves its existing ephemeral loopback fallback.",
+    "title": "codex-network-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-e293fdc0cfa6904bdb47",
+    "path": "codex-rs/otel/README.md",
+    "status": "extracted",
+    "summary": "With a managed `[gateway]` enrollment and OAuth header delivery, select the gateway independently for each signal in the OTEL configuration.",
+    "title": "codex-otel"
+  },
+  {
+    "collection": null,
+    "id": "res-fcac0b8459b3ede535be",
+    "path": "codex-rs/process-hardening/README.md",
+    "status": "extracted",
+    "summary": "This crate provides `pre_main_hardening()`, which is designed to be called pre-`main()` (using `#[ctor::ctor]`) to perform various process hardening steps, such as",
+    "title": "codex-process-hardening"
+  },
+  {
+    "collection": null,
+    "id": "res-5d83e31fa89a2fbe4299",
+    "path": "codex-rs/protocol/README.md",
+    "status": "extracted",
+    "summary": "This crate defines the \"types\" for the protocol used by Codex CLI, which includes both \"internal types\" for communication between `codex-core` and `codex-tui`, as well as \"external types\" used with `codex app-server`.",
+    "title": "codex-protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-8d1d7f914bdcdec16c64",
+    "path": "codex-rs/responses-api-proxy/README.md",
+    "status": "extracted",
+    "summary": "A strict HTTP proxy that forwards `POST /v1/responses` to the OpenAI API (`https://api.openai.com`). It authenticates with an API key by default, or with short-lived OpenAI credentials obtained through GitHub Actions OIDC. Other requests are rejected with `403 Forbidden`, except for the optional shutdown endpoint\u2026",
+    "title": "codex-responses-api-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-eff3105885afd9e19a18",
+    "path": "codex-rs/responses-api-proxy/npm/README.md",
+    "status": "extracted",
+    "summary": "This package distributes the prebuilt [Codex Responses API proxy binary](https://github.com/openai/codex/tree/main/codex-rs/responses-api-proxy) for macOS, Linux, and Windows.",
+    "title": "@openai/codex-responses-api-proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-5c1a638d13ce54ab9547",
+    "path": "codex-rs/rollout-trace/README.md",
+    "status": "extracted",
+    "summary": "Rollout tracing is an opt-in diagnostic path for understanding what happened during a Codex session. It records raw runtime evidence into a local bundle on disk, then replays that bundle into a semantic graph that a debugger or UI can inspect.",
+    "title": "Rollout Trace"
+  },
+  {
+    "collection": null,
+    "id": "res-5da69aac30ddd8f6ba38",
+    "path": "codex-rs/tcp-tunnel/README.md",
+    "status": "extracted",
+    "summary": "Use `codex tcp-tunnel --environment-id ENV` as an OpenSSH `ProxyCommand`. The helper prefers QUIC/HTTP/3, starts TLS/HTTP/2 after 250 ms, and selects the first authenticated CONNECT accepted by the verified gateway. A single ten-second setup deadline covers transport, credential retrieval, and admission. SSH bytes\u2026",
+    "title": "SSH portal transport"
+  },
+  {
+    "collection": null,
+    "id": "res-3350ae05330262efa2ea",
+    "path": "codex-rs/thread-manager-sample/README.md",
+    "status": "extracted",
+    "summary": "Small one-shot binary that starts a Codex thread with `ThreadManager` from `codex-core-api`, submits a single user turn, and prints the final assistant message.",
+    "title": "ThreadManager Sample"
+  },
+  {
+    "collection": null,
+    "id": "res-ee8bb24a24cf1c209535",
+    "path": "codex-rs/thread-store/README.md",
+    "status": "extracted",
+    "summary": "New metadata observation semantics should live above `ThreadStore`. Stores persist explicit metadata fields, but raw history appends remain history-only.",
+    "title": "Thread Store"
+  },
+  {
+    "collection": null,
+    "id": "res-595d9b4cfba7cf60eb29",
+    "path": "codex-rs/tools/README.md",
+    "status": "extracted",
+    "summary": "Today this crate owns the host-facing tool models and helpers that no longer need to live in `core/src/tools/spec.rs` or `core/src/client_common.rs`:",
+    "title": "codex-tools"
+  },
+  {
+    "collection": null,
+    "id": "res-fa8d673912362c3602ba",
+    "path": "codex-rs/tui/src/ui_tree/README.md",
+    "status": "extracted",
+    "summary": "Each [fixture][fixtures] is a Markdown file discovered by the Rust test runner. The filename identifies the fixture. Start with a fenced JSON `# Input`, then add one or more `# Render(width,height) @ <blake3>` sections. The fenced text under each Render heading is the expected terminal output, including blank\u2026",
+    "title": "UI Tree renderer review"
+  },
+  {
+    "collection": null,
+    "id": "res-25221f6c1be6cefa9f2e",
+    "path": "codex-rs/tui/tools/ui_tree/vendor/unifont/README",
+    "status": "extracted",
+    "summary": "OVERVIEW -------- GNU Unifont is an official GNU package. It is a dual-width bitmap font, 16 pixels tall by 8 or 16 pixels wide. Experimental use of 24 and 32 pixel wide glyphs is also supported by some utility programs; consult the man pages and texinfo documentation. Unifont is designed to provide coverage for\u2026",
+    "title": "README"
+  },
+  {
+    "collection": null,
+    "id": "res-6c820afd7730892f4a6e",
+    "path": "codex-rs/user-verification/README.md",
+    "status": "extracted",
+    "summary": "Run on a physical Touch ID Mac with fingerprints enrolled and the lid open. Use an existing **isolated development app** with a valid provisioning profile and Keychain Sharing entitlements, plus its Apple Development signing identity. The test does not use a Wallet account or submit a purchase. Run only one copy at\u2026",
+    "title": "Native hardware test"
+  },
+  {
+    "collection": null,
+    "id": "res-f1ac5ec7c7d6411462fd",
+    "path": "codex-rs/utils/cargo-bin/README.md",
+    "status": "extracted",
+    "summary": "We disable the directory-based runfiles strategy and rely on the manifest strategy across all platforms. This avoids Windows path length issues and keeps behavior consistent in local and remote builds on all platforms. Bazel sets `RUNFILES_MANIFEST_FILE`, and the `codex-utils-cargo-bin` helpers use the `runfiles`\u2026",
+    "title": "codex-utils-cargo-bin runfiles strategy"
+  },
+  {
+    "collection": null,
+    "id": "res-253eeae4808cc19ecd8a",
+    "path": "codex-rs/utils/pty/README.md",
+    "status": "extracted",
+    "summary": "Lightweight helpers for spawning interactive processes either under a PTY (pseudo terminal) or regular pipes. The public API is minimal and mirrors both backends so callers can switch based on their needs (e.g., enabling or disabling TTY).",
+    "title": "codex-utils-pty"
+  },
+  {
+    "collection": null,
+    "id": "res-86f9be128aafb321e8b3",
+    "path": "codex-rs/utils/stream-parser/README.md",
+    "status": "extracted",
+    "summary": "Small, dependency-free utilities for parsing streamed text incrementally.",
+    "title": "codex-utils-stream-parser"
+  },
+  {
+    "collection": null,
+    "id": "res-df896d5ef062299591b2",
+    "path": "codex-rs/utils/template/README.md",
+    "status": "extracted",
+    "summary": "Small, strict string templating for prompt and text assets.",
+    "title": "codex-utils-template"
+  },
+  {
+    "collection": null,
+    "id": "res-7abc99d770e8b5f7db19",
+    "path": "codex-rs/vendor/bubblewrap/README.md",
+    "status": "review",
+    "summary": "Many container runtime tools like `systemd-nspawn`, `docker`, etc. focus on providing infrastructure for system administrators and orchestration tools (e.g. Kubernetes) to run containers.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-606e365586e64d3f175b",
+    "path": "codex-rs/voice-host/README.md",
+    "status": "extracted",
+    "summary": "Frames are a big-endian u32 length followed by at most 128 KiB of JSON. SDP is limited to 64 KiB and redacted in diagnostics. The parent sends `hello` with protocol `1` and the helper's exact `buildCommit` before receiving `ready`. It then sends `close` and receives `closed` before process exit. After `ready`, the\u2026",
+    "title": "Private voice helper foundation"
+  },
+  {
+    "collection": null,
+    "id": "res-3465f78635abfbafc73a",
+    "path": "codex-rs/workload-identity/README.md",
+    "status": "extracted",
+    "summary": "This crate exchanges an assertion for a short-lived OpenAI access token. The exchange caches the access token in memory and reacquires an assertion when it needs to refresh. The login crate selects and pins the source from the process environment.",
+    "title": "Workload identity assertions"
+  },
+  {
+    "collection": null,
+    "id": "res-b4920c85edc2f41f8b39",
+    "path": "scripts/codex_package/README.md",
+    "status": "review",
+    "summary": "This package contains the implementation behind `scripts/build_codex_package.py`. The top-level script is the stable executable entry point; these modules keep the package-building logic split by responsibility.",
+    "title": "Codex package builder"
+  },
+  {
+    "collection": null,
+    "id": "res-aae4c472cb3608fc8c68",
+    "path": "scripts/mcp_conformance/README.md",
+    "status": "extracted",
+    "summary": "This directory tests the actual Codex executable against the official Model Context Protocol client conformance suite. It exercises the shipping legacy, intermediate `2025-11-25`, and modern `2026-07-28` protocols, localhost HTTP, stdio, OAuth, and additional transport and security regression fixtures.",
+    "title": "MCP client conformance"
+  },
+  {
+    "collection": null,
+    "id": "res-c9527c4f25b197ed2287",
+    "path": "sdk/python-runtime/README.md",
+    "status": "extracted",
+    "summary": "Platform-specific runtime package consumed by the published `openai-codex`.",
+    "title": "Codex CLI Runtime for Python SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-73be8f6fa2dd9e669bfd",
+    "path": "sdk/python/README.md",
+    "status": "extracted",
+    "summary": "Build Python applications that start Codex threads, run turns, stream progress, and control workspace access.",
+    "title": "OpenAI Codex Python SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-9be9f99d130daf9a9aea",
+    "path": "sdk/typescript/README.md",
+    "status": "described",
+    "summary": "TypeScript SDK that embeds the Codex agent in other programs by spawning the codex CLI and exchanging JSONL events over standard input and output.",
+    "title": "Codex SDK"
+  },
+  {
+    "collection": null,
+    "id": "res-2141578d7e3ae50ab8fa",
+    "path": "third_party/v8/README.md",
+    "status": "review",
+    "summary": "This directory wires the `v8` crate to exact-version Bazel inputs. Bazel consumers build V8 archives from source and generate matching Rust bindings on Darwin, GNU/musl Linux, and Windows MSVC/GNU. `MODULE.bazel` wires `RUSTY_V8_ARCHIVE` and `RUSTY_V8_SRC_BINDING_PATH` to the `@v8_targets` copy of these\u2026",
+    "title": "`rusty_v8` Consumer Artifacts"
+  },
+  {
+    "collection": null,
+    "id": "res-8a7bc72de068ca8e23ec",
+    "path": "third_party/voice/README.md",
+    "status": "review",
+    "summary": "This stage pins and prepares sources for a privately bundled, GStreamer-based audio runtime, including its native dependencies and build tools. It does not compile native libraries, link them into Codex or enable voice.",
+    "title": "Native voice source inputs"
+  },
+  {
+    "collection": null,
+    "id": "res-ac83f58af716032ae3a0",
+    "path": "tools/argument-comment-lint/README.md",
+    "status": "extracted",
+    "summary": "Isolated [Dylint](https://github.com/trailofbits/dylint) library for enforcing Rust argument comments in the exact `/*param*/` shape.",
+    "title": "argument-comment-lint"
+  }
+]

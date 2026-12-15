@@ -1,0 +1,163 @@
+{
+  "LICENSE": [
+    "libs/acp/LICENSE",
+    "libs/code/LICENSE",
+    "libs/deepagents/LICENSE",
+    "libs/evals/LICENSE",
+    "libs/partners/daytona/LICENSE",
+    "libs/partners/modal/LICENSE",
+    "libs/partners/quickjs/LICENSE",
+    "libs/partners/runloop/LICENSE",
+    "libs/talon/LICENSE"
+  ],
+  "examples/nvidia_deep_agent/src/__init__.py": [
+    "libs/acp/deepagents_acp/py.typed",
+    "libs/acp/tests/__init__.py",
+    "libs/code/deepagents_code/py.typed",
+    "libs/code/tests/integration_tests/__init__.py",
+    "libs/code/tests/integration_tests/benchmarks/__init__.py",
+    "libs/code/tests/unit_tests/__init__.py",
+    "libs/code/tests/unit_tests/smoke_tests/__init__.py",
+    "libs/code/tests/unit_tests/tools/__init__.py",
+    "libs/code/tests/unit_tests/tui/__init__.py",
+    "libs/code/tests/unit_tests/tui/widgets/__init__.py",
+    "libs/deepagents/deepagents/py.typed",
+    "libs/deepagents/tests/__init__.py",
+    "libs/deepagents/tests/benchmarks/__init__.py",
+    "libs/deepagents/tests/unit_tests/_api/__init__.py",
+    "libs/deepagents/tests/unit_tests/_typing_fixtures/__init__.py",
+    "libs/deepagents/tests/unit_tests/backends/__init__.py",
+    "libs/deepagents/tests/unit_tests/middleware/__init__.py",
+    "libs/deepagents/tests/unit_tests/smoke_tests/__init__.py",
+    "libs/deepagents/tests/unit_tests/test_timing.py",
+    "libs/evals/harbor_adapters/__init__.py",
+    "libs/evals/tests/__init__.py",
+    "libs/evals/tests/evals/__init__.py",
+    "libs/evals/tests/evals/data/bfcl_apis/__init__.py",
+    "libs/evals/tests/evals/tau2_airline/__init__.py",
+    "libs/evals/tests/evals/test__reporter_sample.py",
+    "libs/evals/tests/unit_tests/__init__.py",
+    "libs/partners/daytona/tests/__init__.py",
+    "libs/partners/daytona/tests/integration_tests/__init__.py",
+    "libs/partners/daytona/tests/unit_tests/__init__.py",
+    "libs/partners/modal/tests/__init__.py",
+    "libs/partners/modal/tests/integration_tests/__init__.py",
+    "libs/partners/modal/tests/unit_tests/__init__.py",
+    "libs/partners/quickjs/langchain_quickjs/py.typed",
+    "libs/partners/quickjs/tests/__init__.py",
+    "libs/partners/quickjs/tests/integration_tests/__init__.py",
+    "libs/partners/quickjs/tests/unit_tests/__init__.py",
+    "libs/partners/quickjs/tests/unit_tests/smoke_tests/__init__.py",
+    "libs/partners/runloop/tests/__init__.py",
+    "libs/partners/runloop/tests/integration_tests/__init__.py",
+    "libs/partners/runloop/tests/unit_tests/__init__.py"
+  ],
+  "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/custom_system_message_tools.json": [
+    "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/system_prompt_with_memory_and_skills_tools.json",
+    "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/system_prompt_without_execute_tools.json"
+  ],
+  "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/system_prompt_with_execute.md": [
+    "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/system_prompt_with_sync_and_async_subagents.md",
+    "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/system_prompt_without_execute.md",
+    "libs/talon/deepagents_talon/py.typed"
+  ],
+  "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/system_prompt_with_execute_tools.json": [
+    "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/system_prompt_with_routed_backend_tools.json"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-1/environment/.dockerignore": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-10/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-21/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-22/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-33/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-35/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-38/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-4/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-48/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-49/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-53/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-54/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-55/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-56/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-57/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-6/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-62/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-65/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-67/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-68/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-69/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-7/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-70/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-73/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-78/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-79/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-81/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-83/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-88/environment/.dockerignore",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-9/environment/.dockerignore"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-1/environment/Dockerfile": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-10/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-21/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-22/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-33/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-35/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-38/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-4/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-48/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-49/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-53/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-54/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-55/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-56/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-57/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-6/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-62/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-65/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-67/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-68/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-69/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-7/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-70/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-73/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-78/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-79/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-81/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-83/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-88/environment/Dockerfile",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-9/environment/Dockerfile"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-10/solution/solve.sh": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-70/solution/solve.sh"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-10/task.toml": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-57/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-62/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-67/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-69/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-73/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-79/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-88/task.toml"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-21/task.toml": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-38/task.toml"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-33/task.toml": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-56/task.toml"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-35/task.toml": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-49/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-55/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-65/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-68/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-70/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-81/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-83/task.toml"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-48/task.toml": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-54/task.toml",
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-6/task.toml"
+  ],
+  "libs/evals/datasets/context-retrieval-evals/cb-cloud-55/solution/solve.sh": [
+    "libs/evals/datasets/context-retrieval-evals/cb-cloud-68/solution/solve.sh"
+  ]
+}

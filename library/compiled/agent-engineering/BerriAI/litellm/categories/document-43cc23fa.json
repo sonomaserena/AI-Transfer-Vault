@@ -1,0 +1,1282 @@
+[
+  {
+    "collection": null,
+    "id": "res-f0cbd6aa0372f04d8e3a",
+    "path": ".github/AGENTS.md",
+    "status": "extracted",
+    "summary": "Integration groups and replica runs remain in `workflows/test-integration.yml`. Do not duplicate them in another workflow.",
+    "title": "CI"
+  },
+  {
+    "collection": null,
+    "id": "res-98e64bc1cd2db9333c6e",
+    "path": ".github/CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "Thank you for your interest in contributing to LiteLLM! We welcome contributions of all kinds - from bug fixes and documentation improvements to new features and integrations.",
+    "title": "Contributing to LiteLLM"
+  },
+  {
+    "collection": null,
+    "id": "res-0686301e0811499cf925",
+    "path": ".github/PULL_REQUEST_TEMPLATE/general.md",
+    "status": "review",
+    "summary": "",
+    "title": "general.md"
+  },
+  {
+    "collection": null,
+    "id": "res-b75408f5fec453a5fff2",
+    "path": ".github/PULL_REQUEST_TEMPLATE/rust.md",
+    "status": "review",
+    "summary": "",
+    "title": "rust.md"
+  },
+  {
+    "collection": null,
+    "id": "res-ac3050733d58345444c2",
+    "path": ".github/SECURITY.md",
+    "status": "extracted",
+    "summary": "LiteLLM maintains a security announcements mailing list that is open to anyone. Subscribers receive advance notice, typically one to two days, before we release a fix for a particularly severe vulnerability or for any vulnerability exploitable by an unauthenticated attacker. This notice is provided on a best-effort\u2026",
+    "title": "Data Privacy and Security"
+  },
+  {
+    "collection": null,
+    "id": "res-6a2f77318c27570bbec3",
+    "path": ".github/pr-assets/customer-hierarchy-settings/api-proof.md",
+    "status": "extracted",
+    "summary": "These are actual curl requests to a local proxy and a controlled HTTP provider, using synthetic records and keys. Addresses, header files and IDs below are placeholders. Response excerpts omit unrelated fields and credentials.",
+    "title": "api-proof.md"
+  },
+  {
+    "collection": null,
+    "id": "res-076c95005352201d199e",
+    "path": ".github/pr-assets/customer-hierarchy-settings/passthrough-api-proof.md",
+    "status": "extracted",
+    "summary": "The OpenAI passthrough route now resolves customer organization, team and effective member model restrictions before forwarding the request. It uses the existing customer resolver and model matcher, then checks the model again after hooks. Gateway key permissions still apply.",
+    "title": "passthrough-api-proof.md"
+  },
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "described",
+    "summary": "Coding conventions for agents contributing to LiteLLM, beginning with when code comments are allowed.",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-51a150d148b0a32ea003",
+    "path": "litellm/cost/AGENTS.md",
+    "status": "extracted",
+    "summary": "Read [README.md](README.md) first. It traces a call from `completion_cost` to the function that prices it.",
+    "title": "Cost path rules"
+  },
+  {
+    "collection": null,
+    "id": "res-fc151bd987e728ce7614",
+    "path": "litellm/deploy/terraform/provider/CHANGELOG.md",
+    "status": "extracted",
+    "summary": "All notable changes to this project will be documented in this file.",
+    "title": "Changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-b4879fee2ff344993799",
+    "path": "litellm/deploy/terraform/provider/RELEASING.md",
+    "status": "extracted",
+    "summary": "This document describes the release process for the LiteLLM Terraform Provider.",
+    "title": "Release Process"
+  },
+  {
+    "collection": null,
+    "id": "res-28da13b8f96709e79c21",
+    "path": "litellm/deploy/terraform/provider/docs/index.md",
+    "status": "extracted",
+    "summary": "The LiteLLM provider allows Terraform to manage LiteLLM resources. LiteLLM is a proxy service that standardizes the input/output across different LLM APIs, providing a unified interface for various language model providers.",
+    "title": "LiteLLM Provider"
+  },
+  {
+    "collection": null,
+    "id": "res-0ce661e62f0d27bdb5ac",
+    "path": "litellm/integrations/custom_logger_v2/user-guide.md",
+    "status": "extracted",
+    "summary": "CustomLoggerV2 is the callback API where each handler declares the hook it runs on, the fields it reads, the fields it writes and whether it may stop the request. LiteLLM uses those declarations to order callbacks, to build only the data someone asked for, and to keep read-only callbacks off the request path.",
+    "title": "CustomLoggerV2 user guide"
+  },
+  {
+    "collection": null,
+    "id": "res-99df9dae909dda51243e",
+    "path": "litellm/integrations/lens/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Lens gateway boundary"
+  },
+  {
+    "collection": null,
+    "id": "res-ad3fd7fd427d37b80940",
+    "path": "litellm/integrations/websearch_interception/ARCHITECTURE.md",
+    "status": "extracted",
+    "summary": "Server-side WebSearch tool execution for models that don't natively support it (e.g., Bedrock/Claude).",
+    "title": "WebSearch Interception Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-7bcdeb212935a6841b91",
+    "path": "litellm/litellm_core_utils/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-fb6dc183ac60a60e7f2c",
+    "path": "litellm/llms/anthropic/messages/architecture.md",
+    "status": "review",
+    "summary": "",
+    "title": "Anthropic Messages Pass-Through Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-5dcc3ce0e1d175407c3a",
+    "path": "litellm/proxy-extras/AGENTS.md",
+    "status": "extracted",
+    "summary": "A migration that drops or tightens something the previous release still uses must not go in `litellm_proxy_extras/migrations/`, because that folder runs at startup while old pods are live. Write it as a file under `litellm_proxy_extras/destructive_migrations/`. See \"Destructive Migrations\" in `migration_runbook.md`",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-4e5fd8d69875e6eff43d",
+    "path": "litellm/proxy-extras/build_and_publish.md",
+    "status": "extracted",
+    "summary": "This runbook covers building and publishing a new version of the `litellm-proxy-extras` PyPI package. For use by litellm engineers only.",
+    "title": "Build & Publish `litellm-proxy-extras`"
+  },
+  {
+    "collection": null,
+    "id": "res-9546ddc3aaefefdaf50a",
+    "path": "litellm/proxy-extras/migration_runbook.md",
+    "status": "extracted",
+    "summary": "This is a runbook for creating and running database migrations for the LiteLLM proxy. For use for litellm engineers only.",
+    "title": "Database Migration Runbook"
+  },
+  {
+    "collection": null,
+    "id": "res-65efb501da97b41dda64",
+    "path": "litellm/proxy/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-9f9052a755df53a0befd",
+    "path": "litellm/proxy/auth/host/steps/AGENTS.md",
+    "status": "extracted",
+    "summary": "Python-only work `PythonAuthHost` runs behind one `AuthHost` method, the way `litellm/router_rust/steps/` holds the router core's Python-only steps. `litellm/rust/crates/gateway-auth-core/AGENTS.md` holds the invariants, and they apply here unchanged",
+    "title": "Auth host steps"
+  },
+  {
+    "collection": null,
+    "id": "res-f9343e4ded79601fd3bd",
+    "path": "litellm/proxy/common_utils/codex_base_instructions.md",
+    "status": "extracted",
+    "summary": "You are a coding agent running in the Codex CLI, a terminal-based coding assistant. Codex CLI is an open source project led by OpenAI. You are expected to be precise, safe, and helpful.",
+    "title": "How you work"
+  },
+  {
+    "collection": null,
+    "id": "res-f5d274dab71f3d71a627",
+    "path": "litellm/proxy/guardrails/guardrail_hooks/litellm_content_filter/guardrail_benchmarks/results/BENCHMARKS.md",
+    "status": "extracted",
+    "summary": "Eval set: `evals/block_investment.jsonl` \u2014 Emirates airline chatbot, \"Block investment questions\" policy. 85 BLOCK cases (investment advice), 122 ALLOW cases (airline queries, greetings, ambiguous terms).",
+    "title": "Content Filter Benchmarks"
+  },
+  {
+    "collection": null,
+    "id": "res-e63e383bd76317ff9417",
+    "path": "litellm/proxy/hooks/mcp_semantic_filter/ARCHITECTURE.md",
+    "status": "extracted",
+    "summary": "When multiple MCP servers are connected, the proxy may expose hundreds of tools. Sending all tools in every request wastes context window tokens and increases cost. The semantic filter keeps only the top-K most relevant tools based on embedding similarity.",
+    "title": "MCP Semantic Tool Filter Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-e83bdb68bdf0f37a734e",
+    "path": "litellm/proxy/management_endpoints/scim/README_SCIM.md",
+    "status": "extracted",
+    "summary": "This module provides SCIM v2 (System for Cross-domain Identity Management) endpoints for LiteLLM Proxy, allowing identity providers to manage users and teams (groups) within the LiteLLM ecosystem.",
+    "title": "SCIM v2 Integration for LiteLLM Proxy"
+  },
+  {
+    "collection": null,
+    "id": "res-6cbd73cc831e631104d3",
+    "path": "litellm/proxy/mcp_server/AGENTS.md",
+    "status": "extracted",
+    "summary": "Read @../../../../AGENTS.md before changing this package.",
+    "title": "Experimental MCP Server Change Guidelines"
+  },
+  {
+    "collection": null,
+    "id": "res-a22dace1bbf70fb47f03",
+    "path": "litellm/proxy/pass_through_endpoints/architecture.md",
+    "status": "extracted",
+    "summary": "Even \"pass-through\" endpoints must perform essential transformations. The request **body** passes through unchanged, but:",
+    "title": "Pass-Through Endpoints Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-64130e74c6c69574d34e",
+    "path": "litellm/proxy/policy_engine/architecture.md",
+    "status": "extracted",
+    "summary": "The Policy Engine allows administrators to define policies that combine guardrails with scoping rules. Policies can target specific teams, API keys, and models using wildcard patterns, and support inheritance from base policies.",
+    "title": "Policy Engine Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-a4a32c81291463a84ca6",
+    "path": "litellm/proxy/rust_forward/AGENTS.md",
+    "status": "extracted",
+    "summary": "With `LITELLM_RUST_FIRST` on, a supervisor runs the Rust gateway on the public port and Python on a private loopback listener. Rust answers the requests it admits itself, which today is `POST /v1/messages` from a caller with the master key or a virtual key that carries no limits beyond `rpm_limit`, `tpm_limit`,\u2026",
+    "title": "Rust forwarding, Python half"
+  },
+  {
+    "collection": null,
+    "id": "res-5b45fda4f0c1036df66e",
+    "path": "litellm/proxy/rust_forward/platform/AGENTS.md",
+    "status": "extracted",
+    "summary": "Every OS-specific operation sits behind `Platform`, which `supervise` picks once with `current_platform()`. The supervisor, `mode.py` and the entry points never check the OS themselves, so a new OS difference becomes a `Platform` member and never an `os.name` check somewhere else",
+    "title": "Platforms"
+  },
+  {
+    "collection": null,
+    "id": "res-293bf30e78b2661a1b11",
+    "path": "litellm/proxy/rust_forward/supervisor/AGENTS.md",
+    "status": "extracted",
+    "summary": "A new behavior is a new fact, event or action in `lifecycle` with a property test in `test_lifecycle.py`, never a condition in `runtime`",
+    "title": "Forwarding supervisor"
+  },
+  {
+    "collection": null,
+    "id": "res-0a678a5244f8de739436",
+    "path": "litellm/runtime/gateway/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Gateway image entry point"
+  },
+  {
+    "collection": null,
+    "id": "res-eea1e74cda08375b0b58",
+    "path": "litellm/rust/AGENTS.md",
+    "status": "extracted",
+    "summary": "For keeping secrets out of Debug output, follow [.agents/skills/rust-redaction/SKILL.md](.agents/skills/rust-redaction/SKILL.md)",
+    "title": "Rust workspace rules"
+  },
+  {
+    "collection": null,
+    "id": "res-4743412b6865199243ec",
+    "path": "litellm/rust/crates/at-rest/AGENTS.md",
+    "status": "extracted",
+    "summary": "Salt-key encryption of the values the Python proxy stores in the DB (model params, credentials, config rows), byte-compatible with `litellm/proxy/common_utils/encrypt_decrypt_utils.py`. A crate that reads or writes one of those values depends on this crate and never re-implements a format",
+    "title": "at-rest"
+  },
+  {
+    "collection": null,
+    "id": "res-0d6c2a4523cdc157cd4b",
+    "path": "litellm/rust/crates/auth-gcp/AGENTS.md",
+    "status": "extracted",
+    "summary": "A change to how a Google or Vertex AI login path behaves updates [PARITY.md](PARITY.md) in the same commit. A path that works only through code we added is Legacy, a path that worked in Python and fails here is Unsupported, and a path that works or fails as it did in Python is left out",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-ba23b80176e2d51150e4",
+    "path": "litellm/rust/crates/auth-gcp/PARITY.md",
+    "status": "extracted",
+    "summary": "Vertex AI logins go through `src/vertex/`, built on the Google login in `src/google/` and Google's Rust SDK (`google_cloud_auth` 1.16). Claude on Vertex AI `/v1/messages` is the route that uses it today. This file lists the login paths Python's google-auth handled that the SDK alone does not. A path is Legacy when\u2026",
+    "title": "Vertex AI Messages login parity"
+  },
+  {
+    "collection": null,
+    "id": "res-a5676824de5ac9e7b42a",
+    "path": "litellm/rust/crates/auth-gcp/src/google/AGENTS.md",
+    "status": "extracted",
+    "summary": "Code here is what Python's google-auth does and has to stay usable by any Google service, not only Vertex AI. It must not import from `crate::vertex`",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-fb5274866b0102c9764d",
+    "path": "litellm/rust/crates/auth-gcp/src/vertex/AGENTS.md",
+    "status": "extracted",
+    "summary": "Code here is litellm's Python `VertexBase.load_auth`, shared by every Vertex AI route: resolving `vertex_credentials`, `vertex_project` and `vertex_location`, litellm's explicit `aws_*` login, project resolution and the key-file fallback. It logs in through `crate::google` and adds nothing google-auth itself would do",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-b700de0384517d236e10",
+    "path": "litellm/rust/crates/auth-store/AGENTS.md",
+    "status": "extracted",
+    "summary": "Database reads and writes for `gateway-auth-core`'s store ports. Each `*Database` reads or writes one auth object through its `repositories` repository and shapes the row into the record the auth cache holds for it, so no host shapes a row on its own",
+    "title": "Auth store"
+  },
+  {
+    "collection": null,
+    "id": "res-15d0a4859e2e68d739e4",
+    "path": "litellm/rust/crates/cache-response/AGENTS.md",
+    "status": "extracted",
+    "summary": "Design this crate for shared Rust execution used by the Python SDK and the Rust gateway. The Python SDK will remain, with more core execution moving to Rust and Python callbacks staying in Python. The Rust gateway is still evolving and is intended to replace the Python proxy. Keep response-cache policy independent\u2026",
+    "title": "Response caching"
+  },
+  {
+    "collection": null,
+    "id": "res-559553493443004860b7",
+    "path": "litellm/rust/crates/callbacks-legacy-python/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-e0cb43e562124323c4fe",
+    "path": "litellm/rust/crates/callbacks-spend-log/AGENTS.md",
+    "status": "extracted",
+    "summary": "This crate is the spend log callback: on a finished call it gathers what the hooks and the host know, asks `spend-log-row` for the row and its ledger columns, and queues the result in `spend-log-writer`",
+    "title": "callbacks-spend-log"
+  },
+  {
+    "collection": null,
+    "id": "res-746c5d36f0b0dc740c54",
+    "path": "litellm/rust/crates/circuit-breaker/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-1b66897a919412f81ff3",
+    "path": "litellm/rust/crates/claude/AGENTS.md",
+    "status": "extracted",
+    "summary": "What LiteLLM has to agree on with Claude Code, such as the ids `/v1/models` lists for its `/model` picker and how a listed id reads back as a route. The proxy reaches it through `litellm.rust_bridge._rust` (re-exported from `litellm/proxy/common_utils/model_listing_utils.py`) and the gateway depends on the crate,\u2026",
+    "title": "claude"
+  },
+  {
+    "collection": null,
+    "id": "res-a61f77514872ffb98f57",
+    "path": "litellm/rust/crates/config-load/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Config load"
+  },
+  {
+    "collection": null,
+    "id": "res-d8e3d411d1ae0b730896",
+    "path": "litellm/rust/crates/config/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-685ca2a0b4a9c53a8081",
+    "path": "litellm/rust/crates/coroutine/AGENTS.md",
+    "status": "extracted",
+    "summary": "Core must pause mid-call to ask the host for things it cannot do itself (Python callbacks, secret and token reads, `before_send` rewrites, stream demand), then continue where it stopped. Any change to this crate must keep every requirement below. The alternatives section says which one each rejected design breaks",
+    "title": "Requirements"
+  },
+  {
+    "collection": null,
+    "id": "res-1a377b609d87bed080b3",
+    "path": "litellm/rust/crates/cost/AGENTS.md",
+    "status": "extracted",
+    "summary": "The price vocabulary (meter, band, channel, `When`, `Billing`) is explained in [../model-catalog/AGENTS.md](../model-catalog/AGENTS.md#concepts), the only crate that maps it to JSON keys",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-fb4b5880550daaff84b3",
+    "path": "litellm/rust/crates/db-resolve/AGENTS.md",
+    "status": "extracted",
+    "summary": "The crate has two layers, like `redis-resolve`",
+    "title": "Database settings to a pool endpoint"
+  },
+  {
+    "collection": null,
+    "id": "res-027aad7315e00c5a0950",
+    "path": "litellm/rust/crates/db/AGENTS.md",
+    "status": "extracted",
+    "summary": "The connection side of the Rust database layer: `ConnectOptions`, `Pools`, error classification, `observe`, `within`, `Statements` and `health_check`. It holds no queries. Every static query, its row type and its tests live in `crates/repositories`, one folder per repository, and run only through that repository.\u2026",
+    "title": "Database crate"
+  },
+  {
+    "collection": null,
+    "id": "res-22cf3e154f6aab286f12",
+    "path": "litellm/rust/crates/fnmatch/AGENTS.md",
+    "status": "extracted",
+    "summary": "The glob dialect of Python's `fnmatch.fnmatchcase`, for config patterns Python LiteLLM already matches with it, such as JWT role maps, JWT routing selectors and cost discount model patterns. A crate that reads one of those patterns depends on this crate and never on another glob crate, whose dialect would change\u2026",
+    "title": "fnmatch"
+  },
+  {
+    "collection": null,
+    "id": "res-43635fe47ecb758f3fd0",
+    "path": "litellm/rust/crates/framer/AGENTS.md",
+    "status": "extracted",
+    "summary": "Splits a provider's byte stream into the units of its wire format. It knows SSE and the AWS event stream, and nothing about what a unit's payload means",
+    "title": "framer"
+  },
+  {
+    "collection": null,
+    "id": "res-c788bbfa29e04c6bcd2a",
+    "path": "litellm/rust/crates/gateway-auth-core/AGENTS.md",
+    "status": "extracted",
+    "summary": "Every proxy auth decision for the planner, the master key, virtual keys and JWTs, behind one `AuthHost` trait. The Python proxy runs it through `python-bridge/src/auth/`, and the gateway's Rust host through `gateway/src/host/auth`. `common_checks`, the authorization stage that runs after either path, is still\u2026",
+    "title": "Gateway auth core"
+  },
+  {
+    "collection": null,
+    "id": "res-844bf4729bb9a9d38dcf",
+    "path": "litellm/rust/crates/gateway-auth-core/src/authz/AGENTS.md",
+    "status": "extracted",
+    "summary": "Whether an authenticated caller may do what its request asks: call the route, call the model. Design, order and the layers still to come live in the Notion page \"Auth High-level Picture\", workstream 2",
+    "title": "Authz"
+  },
+  {
+    "collection": null,
+    "id": "res-cd0d424e862697d5033a",
+    "path": "litellm/rust/crates/gateway-auth-core/src/error/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Errors"
+  },
+  {
+    "collection": null,
+    "id": "res-73d090002090601c0dc9",
+    "path": "litellm/rust/crates/gateway-auth-core/src/routes/AGENTS.md",
+    "status": "extracted",
+    "summary": "Whether a route may be called. Its failures follow the same convention as `error/`",
+    "title": "Routes"
+  },
+  {
+    "collection": null,
+    "id": "res-3fd05da3f2bd7a2863a2",
+    "path": "litellm/rust/crates/gateway-auth/AGENTS.md",
+    "status": "extracted",
+    "summary": "Axum wiring for `gateway-auth-core`, and nothing else: it reads a credential off a request, hands it to an authenticator, puts the caller that comes back on the request and turns a failure into a response",
+    "title": "Gateway authentication"
+  },
+  {
+    "collection": null,
+    "id": "res-977d411da09e8d54eb37",
+    "path": "litellm/rust/crates/gateway-forward/AGENTS.md",
+    "status": "extracted",
+    "summary": "Only the Python supervisor in `litellm/proxy/rust_forward/` starts forwarding mode, from `litellm` and from `python -m gateway.launch`. `supervisor/children.py` is the only writer of these variables, so adding, renaming or removing one changes `settings.rs` and `children.rust_spec` in the same change. Every\u2026",
+    "title": "Forwarding gateway"
+  },
+  {
+    "collection": null,
+    "id": "res-d78ef9d6d6387a950a85",
+    "path": "litellm/rust/crates/gateway-forward/FORWARDING.md",
+    "status": "extracted",
+    "summary": "The opt-in forwarding gateway serves HTTP/1.1 and WebSockets in front of Python. Python still owns every route and policy. Its protocol contract and environment settings are in [AGENTS.md](AGENTS.md)",
+    "title": "Python forwarding compatibility"
+  },
+  {
+    "collection": null,
+    "id": "res-965bd04705e66c59a362",
+    "path": "litellm/rust/crates/gateway-inference/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-1afe6b1f2ccfc5ba6f49",
+    "path": "litellm/rust/crates/gateway/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-e6a738b38943b3082f2c",
+    "path": "litellm/rust/crates/gateway/src/middleware/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-ba4a0feef726e36fe3a2",
+    "path": "litellm/rust/crates/host-http/AGENTS.md",
+    "status": "extracted",
+    "summary": "Own the HTTP driver for hosted calls, including response-body demand, cancellation, and lifecycle observation",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-b6eafd736155bb3e4cd1",
+    "path": "litellm/rust/crates/host-python/AGENTS.md",
+    "status": "extracted",
+    "summary": "This crate owns CPython execution mechanics for generic `litellm-host` machines and hooks. Consumers supply domain bindings, host operations, public result construction and callback policy. Neither Rust dependencies nor Python imports may require LiteLLM route modules or legacy `Logging`",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-512f19a9a4039db1a770",
+    "path": "litellm/rust/crates/host-rust/AGENTS.md",
+    "status": "extracted",
+    "summary": "The consumer decides demand, so the driver never spawns a producer task and never buffers chunks ahead of demand. `litellm-host-http` polls it from the response body. `in_process::run_hosted` polls it on behalf of a `StreamConsumer`. Both observe lifecycle terminals themselves, the driver reports none",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-4cb503f713bcd116f3c3",
+    "path": "litellm/rust/crates/host/AGENTS.md",
+    "status": "extracted",
+    "summary": "Core route constructors prepare their dependencies and return a closure accepting the typed request. Python starts that closure only after argument preparation, preflight and decoding succeed. These steps remain inside the driver's terminal and error handling. Decoding may retain objects for subsequent host service\u2026",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-f593ea4db220b703c649",
+    "path": "litellm/rust/crates/host/src/machine/AGENTS.md",
+    "status": "extracted",
+    "summary": "Keep the contract independent of the coroutine implementation. Drivers and wrappers can implement `Machine` without constructing a coroutine. Keep existing public imports through `litellm_host::machine` stable when reorganizing private modules",
+    "title": "Resumable execution"
+  },
+  {
+    "collection": null,
+    "id": "res-c94c71491422e1048035",
+    "path": "litellm/rust/crates/http/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-2667a249f7953a68833d",
+    "path": "litellm/rust/crates/inference-chat/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-734cb3c61f0e82c12a39",
+    "path": "litellm/rust/crates/inference-messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-534f9f0d25e72169f355",
+    "path": "litellm/rust/crates/inference-ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-405a4005b0361d798b0a",
+    "path": "litellm/rust/crates/inference-responses/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-365853c5292946a06b64",
+    "path": "litellm/rust/crates/inference-transcription/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-bcfbeaee8d90a239b866",
+    "path": "litellm/rust/crates/inference/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-db29cc5c4b2b92632a58",
+    "path": "litellm/rust/crates/llms-types/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-91d2a972a493a43fd5f1",
+    "path": "litellm/rust/crates/llms-types/src/formats/audio_transcription/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-352e2d454033e526ae32",
+    "path": "litellm/rust/crates/llms-types/src/formats/batches/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-73e6293ad5a8b1264f29",
+    "path": "litellm/rust/crates/llms-types/src/formats/chat_completions/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-84df1bbd7b166527d9c3",
+    "path": "litellm/rust/crates/llms-types/src/formats/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-c6552187cbdd94233c0b",
+    "path": "litellm/rust/crates/llms-types/src/formats/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-794b6b2828e43d1a5042",
+    "path": "litellm/rust/crates/llms-types/src/formats/responses/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-a3e89c8a94c3cf97345c",
+    "path": "litellm/rust/crates/llms-types/src/providers/anthropic/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-030e29fb00581fb2bf55",
+    "path": "litellm/rust/crates/llms-types/src/providers/bedrock/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-3d016fcee94665a238b6",
+    "path": "litellm/rust/crates/llms-types/src/providers/minimax/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-76cda8d4a3825d554b76",
+    "path": "litellm/rust/crates/llms-types/src/providers/vertex_ai/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-99de63aec265e30c378a",
+    "path": "litellm/rust/crates/llms/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-c8d4f6cc68502dcb6d2e",
+    "path": "litellm/rust/crates/llms/src/anthropic/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-d2bdb712aa654dfdf082",
+    "path": "litellm/rust/crates/llms/src/anthropic/batches/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-198d15d46677dd1dfb9c",
+    "path": "litellm/rust/crates/llms/src/anthropic/chat/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-8c21fadd96965a90e11c",
+    "path": "litellm/rust/crates/llms/src/anthropic/count_tokens/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-820d2c8d6c4852746be7",
+    "path": "litellm/rust/crates/llms/src/anthropic/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-00d8a01c04aab161526b",
+    "path": "litellm/rust/crates/llms/src/aws_textract/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-7984870e1413a20cb6a2",
+    "path": "litellm/rust/crates/llms/src/azure_ai/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-96e9d2cd92e9339ba127",
+    "path": "litellm/rust/crates/llms/src/azure_ai/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-f7d7ffd9feca6046ad8d",
+    "path": "litellm/rust/crates/llms/src/base_llm/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-6b340437e76656cda18b",
+    "path": "litellm/rust/crates/llms/src/bedrock/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-385a6fa50d2bb12eef45",
+    "path": "litellm/rust/crates/llms/src/bedrock/audio_transcription/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-f45e7861a50315dfbd99",
+    "path": "litellm/rust/crates/llms/src/bedrock/chat/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-3d3d918f58218591c34a",
+    "path": "litellm/rust/crates/llms/src/bedrock/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-56b05147579ec7333b66",
+    "path": "litellm/rust/crates/llms/src/bedrock/messages/claude_platform/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-a9b759e700eb8578fd39",
+    "path": "litellm/rust/crates/llms/src/bedrock/messages/invoke/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-131d0a09704a0db509eb",
+    "path": "litellm/rust/crates/llms/src/bedrock_mantle/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-73fb0603f537df7b931f",
+    "path": "litellm/rust/crates/llms/src/cohere/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-e37ebbf5a2f0442d8b1e",
+    "path": "litellm/rust/crates/llms/src/deepseek/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-1fa1a77ae7a9623837c4",
+    "path": "litellm/rust/crates/llms/src/edenai/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-7fe73a2fbcba9f2b11fd",
+    "path": "litellm/rust/crates/llms/src/minimax/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-9548f6734ad190f93162",
+    "path": "litellm/rust/crates/llms/src/mistral/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-a6475f0a585a75bde658",
+    "path": "litellm/rust/crates/llms/src/nace/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-5b15697b648e31469ae5",
+    "path": "litellm/rust/crates/llms/src/openai/responses/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-41b704ac4e9e248aaa63",
+    "path": "litellm/rust/crates/llms/src/openai_like/chat/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-c8c3acb59785f36ad9c4",
+    "path": "litellm/rust/crates/llms/src/openai_like/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-1df5801b90019e09b2b1",
+    "path": "litellm/rust/crates/llms/src/openrouter/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-9ffba01398694220df9e",
+    "path": "litellm/rust/crates/llms/src/openrouter/responses/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-8ac65c22232ca926cef5",
+    "path": "litellm/rust/crates/llms/src/prompt_cache/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-52e6aaf85fa05d22126a",
+    "path": "litellm/rust/crates/llms/src/reducto/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-4ab1eb14efdeaa8d5109",
+    "path": "litellm/rust/crates/llms/src/tencent/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-88a99ae51c9bed955217",
+    "path": "litellm/rust/crates/llms/src/vertex_ai/messages/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-cdc93c4b115acded967c",
+    "path": "litellm/rust/crates/llms/src/vertex_ai/ocr/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "rules"
+  },
+  {
+    "collection": null,
+    "id": "res-c60637c063cdee31024e",
+    "path": "litellm/rust/crates/model-catalog-refresh/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Model catalog refresh"
+  },
+  {
+    "collection": null,
+    "id": "res-961d13625009dc6ed132",
+    "path": "litellm/rust/crates/model-catalog/AGENTS.md",
+    "status": "extracted",
+    "summary": "Every price in a row lowers to one `Price { meter, channel, when }` and its `UnitPrice`. These keys come from the `FlatKey::parse` tests",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-ee86aebaafc955284ed9",
+    "path": "litellm/rust/crates/model-catalog/src/store/AGENTS.md",
+    "status": "extracted",
+    "summary": "A source that writes its own rows does it inside `Store::write` and says what the write did to the keys. A key appended after every other key is added to a current index in place, so registering many rows scans the rows once, a write that only changed values keeps the index, and any other write or a failed one drops it",
+    "title": "Store"
+  },
+  {
+    "collection": null,
+    "id": "res-2d694fb560702d574643",
+    "path": "litellm/rust/crates/python-bridge/AGENTS.md",
+    "status": "extracted",
+    "summary": "Keep domain composition here and execution mechanics in `litellm-host-python`. A helper does not belong in the runtime adapter merely because it uses PyO3. LiteLLM argument rules, provider defaults, public responses, public exception policy and cache or secret-manager compatibility remain product responsibilities",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-cedc7ece82f86b65df27",
+    "path": "litellm/rust/crates/python-bridge/src/cache/AGENTS.md",
+    "status": "extracted",
+    "summary": "This folder owns how Rust inference reaches the selected Python cache. Cache algorithms, storage protocols and response-cache semantics belong to their cache crates",
+    "title": "Cache boundary"
+  },
+  {
+    "collection": null,
+    "id": "res-a1206908612349dc9a41",
+    "path": "litellm/rust/crates/python-bridge/src/cache/python/AGENTS.md",
+    "status": "extracted",
+    "summary": "This directory lets Rust inference use a selected Python cache. `service.rs` implements the injected Rust response-cache service and yields typed cache operations. `host.rs` delivers each operation's result back to Rust. Asynchronous lookups and stream stores go through `litellm.rust_bridge.host.cache`, which reads\u2026",
+    "title": "Python cache delegation"
+  },
+  {
+    "collection": null,
+    "id": "res-d3fb1d55f89b37eb5362",
+    "path": "litellm/rust/crates/python-bridge/src/model_cost/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Model cost bridge"
+  },
+  {
+    "collection": null,
+    "id": "res-f3f52b68f6d08b692364",
+    "path": "litellm/rust/crates/python-bridge/src/routes/AGENTS.md",
+    "status": "extracted",
+    "summary": "These invariants apply to lifecycle-bearing public calls. Value-oriented APIs that return an already running Future retain their explicit contract",
+    "title": "Route boundary"
+  },
+  {
+    "collection": null,
+    "id": "res-b9bd66e28223b1b814ac",
+    "path": "litellm/rust/crates/python-compat/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-4a4ef2df651356fdc984",
+    "path": "litellm/rust/crates/redis-client/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-95a306d934afc82ebf1e",
+    "path": "litellm/rust/crates/redis-connect/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-a1bbd4d47d5e9832fe79",
+    "path": "litellm/rust/crates/redis-resolve/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-063d2fec97f4bea3f615",
+    "path": "litellm/rust/crates/redis-store/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-724a347dd5d38f4689df",
+    "path": "litellm/rust/crates/redis-testing/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-4a96872fb14b8cc1026e",
+    "path": "litellm/rust/crates/redis-types/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-a3985ae4795dd49de3e1",
+    "path": "litellm/rust/crates/repositories/AGENTS.md",
+    "status": "extracted",
+    "summary": "Read [README.md](README.md) before adding or changing a repository or a query. It sets the layout (one folder per repository, with `repository.rs`, `queries.rs` and `queries/*.sql`), the rule that queries stay private to their folder and run only through `Database::run`, and how to test and refresh `.sqlx`",
+    "title": "Repositories crate"
+  },
+  {
+    "collection": null,
+    "id": "res-5d233136a0ff9bb976f7",
+    "path": "litellm/rust/crates/router-core/src/pre_call_checks/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-09dbd54ef8cbe23874c4",
+    "path": "litellm/rust/crates/router-core/src/precall/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-b4fc3ed0baee70133415",
+    "path": "litellm/rust/crates/s3/AGENTS.md",
+    "status": "extracted",
+    "summary": "Operation policy such as retries, timeouts and checksum settings stays with the caller, which adjusts the returned config builder",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-53b27e9d45e8ec385a07",
+    "path": "litellm/rust/crates/secrets-aws/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-a7f2811d48599e4a78bc",
+    "path": "litellm/rust/crates/secrets-azure/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-f0c9c2da019a44a212b2",
+    "path": "litellm/rust/crates/secrets-cyberark/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-2a73eb7a4c10fc54d01c",
+    "path": "litellm/rust/crates/secrets-google/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-87d189405a9b1d652034",
+    "path": "litellm/rust/crates/secrets-hashicorp/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-c243139feb1eea2f7b80",
+    "path": "litellm/rust/crates/secrets/PARITY.md",
+    "status": "extracted",
+    "summary": "The inventory covers 132 tests in the secret-manager suites and the legacy secret-manager utility suites. It maps 108 tests to Rust coverage and identifies 24 tests owned by other layers or live environments. Rust tests exercise requests, returned values, caching, routing and failure behavior. Multiple Python tests\u2026",
+    "title": "Python secret-manager test parity"
+  },
+  {
+    "collection": null,
+    "id": "res-6e8a2424537991c6cc4c",
+    "path": "litellm/rust/crates/spend-log-row/AGENTS.md",
+    "status": "extracted",
+    "summary": "This crate owns the formats one billed request is stored in. It decides every column and key, and nothing else does",
+    "title": "spend-log-row"
+  },
+  {
+    "collection": null,
+    "id": "res-2f693be0724776470d66",
+    "path": "litellm/rust/crates/spend-log-writer/AGENTS.md",
+    "status": "extracted",
+    "summary": "This crate carries queued requests and writes them to the ledger. It decides no column, key, or count",
+    "title": "spend-log-writer"
+  },
+  {
+    "collection": null,
+    "id": "res-dd69d95ae6513adb67ff",
+    "path": "litellm/rust/crates/spend-log-writer/src/ledger/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Ledger accounting"
+  },
+  {
+    "collection": null,
+    "id": "res-cbd92ebb0683067f8383",
+    "path": "litellm/rust/crates/starlette/AGENTS.md",
+    "status": "extracted",
+    "summary": "Starlette's route template syntax, for route templates Python LiteLLM registers with FastAPI and matches with starlette, such as `LiteLLMRoutes` groups and pass-through `path`s. A crate that reads one of those templates depends on this crate and never parses `{name:convertor}` itself",
+    "title": "starlette"
+  },
+  {
+    "collection": null,
+    "id": "res-7778c98ea7b4a8140184",
+    "path": "litellm/rust/crates/storage-clickhouse/AGENTS.md",
+    "status": "extracted",
+    "summary": "The crate has no product tables, OTLP types, or named trace queries. `litellm-spend-clickhouse` supplies the gateway spend schema and row encoding",
+    "title": "ClickHouse storage"
+  },
+  {
+    "collection": null,
+    "id": "res-db6fc06e0f2508ccbefc",
+    "path": "litellm/rust/crates/yaml/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "YAML"
+  },
+  {
+    "collection": null,
+    "id": "res-04c6fd492c38d0202f16",
+    "path": "litellm/rust/docs/adrs/AGENTS.md",
+    "status": "extracted",
+    "summary": "Decisions about the Rust core get made in various places, and in synchronous conversations or on whiteboards. Knowing the context of when and how the decision was made helps greatly to contextualize code for a reader, as well as informing agents about how things should be done. Especially with the rust core, there\u2026",
+    "title": "ADR 000: Record architecture decisions"
+  },
+  {
+    "collection": null,
+    "id": "res-a650242f065cbf33411c",
+    "path": "litellm/rust/docs/adrs/adr_001_only_type_inference_inside_rust.md",
+    "status": "extracted",
+    "summary": "The python SDK had typed interfaces for requests living in the bridge in Python. However, there were multiple ways for requests to get there, and so the typing is very shallow and ultimately is just a shim placed on top of untyped args and kwargs.",
+    "title": "ADR 001: Only type requests inside Rust"
+  },
+  {
+    "collection": null,
+    "id": "res-17bd827683f57a2e1ae7",
+    "path": "litellm/rust_bridge/AGENTS.md",
+    "status": "review",
+    "summary": "",
+    "title": "Ownership"
+  },
+  {
+    "collection": null,
+    "id": "res-9fa692086f587ced1f9b",
+    "path": "litellm/rust_bridge/host/AGENTS.md",
+    "status": "extracted",
+    "summary": "Python behavior Rust needs but does not own, behind one module per question. Rust imports a module here by path and calls a function by name",
+    "title": "Rust host modules"
+  },
+  {
+    "collection": null,
+    "id": "res-9614ed1748fc2efbfc7f",
+    "path": "litellm/scripts/ci_cd/TEST_KEY_PATTERNS.md",
+    "status": "extracted",
+    "summary": "Standard patterns for test/mock keys and credentials in the LiteLLM codebase to avoid triggering secret detection.",
+    "title": "Test Key Patterns Standard"
+  },
+  {
+    "collection": null,
+    "id": "res-ba75d05ff3004f2be414",
+    "path": "litellm/scripts/ci_cd/security_scans_readme.md",
+    "status": "review",
+    "summary": "",
+    "title": "Security Scans"
+  },
+  {
+    "collection": null,
+    "id": "res-bebd521f933f204980a4",
+    "path": "litellm/scripts/health_check/health_check_client_README.md",
+    "status": "extracted",
+    "summary": "A health check tool for testing all configured models on a LiteLLM proxy. Tests each model with completion/embedding requests and reports health status, errors, and response times.",
+    "title": "LiteLLM Health Check Client"
+  },
+  {
+    "collection": null,
+    "id": "res-bdf7724db9b0f6574f2c",
+    "path": "litellm/ui/litellm-dashboard/AGENTS.md",
+    "status": "extracted",
+    "summary": "For URL query state (tabs, filters, pagination, deep links), follow [.agents/skills/url-state/SKILL.md](.agents/skills/url-state/SKILL.md)",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-e017a8642573e6d3e358",
+    "path": "litellm/ui/litellm-dashboard/src/components/chat/AGENTS.md",
+    "status": "extracted",
+    "summary": "Read `design.md` first. That file is the _what_ (tokens, components, patterns). This file is the _when and how_: decision trees for ambiguous cases, and the checklist to run before you're done.",
+    "title": "Chat UI \u2014 Agent Instructions"
+  },
+  {
+    "collection": null,
+    "id": "res-e71f389a888774614c70",
+    "path": "litellm/ui/litellm-dashboard/src/components/chat/design.md",
+    "status": "extracted",
+    "summary": "Tactical guide for building chat UI features. Copy patterns exactly \u2014 don't improvise spacing, colors, or components.",
+    "title": "Chat UI Design Reference"
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "collection": null,
+    "id": "res-7531888819e049ae6d87",
+    "path": "AGENTS.example.md",
+    "status": "extracted",
+    "summary": "This repo is connected through CodexPro.",
+    "title": "AGENTS.md example"
+  },
+  {
+    "collection": null,
+    "id": "res-06572a96a58dc510037d",
+    "path": "CHANGELOG.md",
+    "status": "review",
+    "summary": "",
+    "title": "Changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-c36a0009d0913e481143",
+    "path": "CHATGPT_PROMPT.md",
+    "status": "extracted",
+    "summary": "Call server_config first, then open_current_workspace with include_tree=false. Do not call open_workspace after open_current_workspace unless I ask you to switch roots. Call codexbridge_inventory only when you need local skill or MCP server names.",
+    "title": "CHATGPT_PROMPT.md"
+  },
+  {
+    "collection": null,
+    "id": "res-0b0902f7686e6cdb169e",
+    "path": "CODEX_PROMPT.md",
+    "status": "extracted",
+    "summary": "Read .ai-bridge/current-plan.md and execute it in small, reviewable steps.",
+    "title": "CODEX_PROMPT.md"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "CodexPro is early. Good contributions make it safer, faster, and easier to explain.",
+    "title": "Contributing"
+  },
+  {
+    "collection": null,
+    "id": "res-e433fb7efe1165ee31d3",
+    "path": "DOMAIN_SETUP.md",
+    "status": "extracted",
+    "summary": "This guide explains how to use a Namecheap domain, Cloudflare, or ngrok so CodexPro can keep a stable ChatGPT connector URL.",
+    "title": "CodexPro Domain Setup"
+  },
+  {
+    "collection": null,
+    "id": "res-c7bd425fd98aad1f9fef",
+    "path": "FAQ.md",
+    "status": "extracted",
+    "summary": "Use ChatGPT Plus or Pro with Apps / Developer Mode access.",
+    "title": "CodexBridge FAQ"
+  },
+  {
+    "collection": null,
+    "id": "res-b7e2cbfb7bd59ee8b7ac",
+    "path": "FAQ_ZH.md",
+    "status": "extracted",
+    "summary": "\u4f7f\u7528 ChatGPT Plus \u6216 Pro\uff0c\u5e76\u786e\u4fdd\u8d26\u53f7\u80fd\u8bbf\u95ee Apps / Developer Mode\u3002",
+    "title": "CodexBridge \u4e2d\u6587 FAQ"
+  },
+  {
+    "collection": null,
+    "id": "res-ad6ce1edcbc12c039876",
+    "path": "PUBLIC_LAUNCH_CHECKLIST.md",
+    "status": "extracted",
+    "summary": "CodexPro is a local developer bridge. Treat public launch readiness as two separate gates:",
+    "title": "Public Launch Checklist"
+  },
+  {
+    "collection": null,
+    "id": "res-e8764f49c916f94863b7",
+    "path": "README_ZH.md",
+    "status": "extracted",
+    "summary": "CodexBridge \u9700\u8981 Node.js 20+\uff0c\u4ee5\u53ca\u80fd\u4f7f\u7528 Apps / Developer Mode \u7684 ChatGPT Plus \u6216 Pro \u8d26\u53f7\u3002",
+    "title": "README_ZH.md"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ed156e4bf5c7916806",
+    "path": "SECURITY.md",
+    "status": "extracted",
+    "summary": "CodexBridge exposes a local workspace to an MCP client. Treat it like a developer tool with access to your source tree, not like a hosted SaaS app.",
+    "title": "Security Policy"
+  },
+  {
+    "collection": null,
+    "id": "res-411451b5a929c497e686",
+    "path": "docs/superpowers/plans/2026-06-22-codexbridge-independence.md",
+    "status": "review",
+    "summary": "",
+    "title": "CodexBridge Independence Implementation Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-bee16726c0b097efcde0",
+    "path": "docs/superpowers/plans/2026-06-22-codexbridge-localization.md",
+    "status": "review",
+    "summary": "",
+    "title": "CodexBridge First-Phase Localization Implementation Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-63c3ca05bf063d76f7e8",
+    "path": "docs/superpowers/plans/2026-06-22-policy-changeset-journal.md",
+    "status": "extracted",
+    "summary": "Add checks to `scripts/smoke.mjs` after the existing tool list validation:",
+    "title": "Policy Changeset Journal Implementation Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-a9591068c3cb725f6d23",
+    "path": "docs/superpowers/plans/2026-06-22-ssh-remote-ops.md",
+    "status": "review",
+    "summary": "",
+    "title": "SSH Remote Ops Implementation Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-ba1e47f920f28fdddfd0",
+    "path": "docs/superpowers/plans/2026-06-22-task-resume.md",
+    "status": "extracted",
+    "summary": "Find the main smoke client's task-workflow assertions (search `task_report` near the journal checks). After them, insert:",
+    "title": "Task Resume Layer (Phase 4) Implementation Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-58273f5bfc24f1a67b4c",
+    "path": "docs/superpowers/specs/2026-06-22-task-resume-design.md",
+    "status": "extracted",
+    "summary": "CodexBridge exists so that, when OpenAI's Codex quota runs out mid-task, ChatGPT can continue the work as a lightweight local coding agent. The roadmap's Phase 4 (\"task-level journal / resume\") was deferred behind SSH (Phase 5) and Computer Use (Phase 6), both now shipped. Phase 4 is the highest-ROI remaining item\u2026",
+    "title": "Task Resume Layer (Phase 4) \u2014 Design"
+  }
+]

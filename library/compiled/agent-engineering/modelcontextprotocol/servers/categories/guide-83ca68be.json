@@ -1,0 +1,74 @@
+[
+  {
+    "collection": null,
+    "id": "res-a34534bc93c6a37355ab",
+    "path": ".changeset/README.md",
+    "status": "extracted",
+    "summary": "The four TypeScript servers (`everything`, `filesystem`, `memory`, `sequentialthinking`) are versioned with [changesets](https://github.com/changesets/changesets). This directory holds the pending ones: one small Markdown file per change, each naming the packages it bumps, the bump type, and the line that becomes\u2026",
+    "title": "Changesets"
+  },
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "The Model Context Protocol's reference servers (Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time), offered as educational examples of MCP features and the official SDKs rather than production services.",
+    "title": "Model Context Protocol servers"
+  },
+  {
+    "collection": null,
+    "id": "res-7e93812c60d75987a2f0",
+    "path": "src/everything/README.md",
+    "status": "described",
+    "summary": "Test server that exercises every MCP feature, with prompts, resources and tools, documented by architecture, structure and startup notes.",
+    "title": "Everything MCP Server"
+  },
+  {
+    "collection": null,
+    "id": "res-e0b258c696d0d11fe5c0",
+    "path": "src/fetch/README.md",
+    "status": "described",
+    "summary": "Reference MCP server that fetches web pages and converts HTML to Markdown for a model to read.",
+    "title": "Fetch MCP Server"
+  },
+  {
+    "collection": null,
+    "id": "res-62110ab5b73d21cd73b8",
+    "path": "src/filesystem/README.md",
+    "status": "extracted",
+    "summary": "Node.js server implementing Model Context Protocol (MCP) for filesystem operations.",
+    "title": "Filesystem MCP Server"
+  },
+  {
+    "collection": null,
+    "id": "res-5d147d50ead3ef1486f3",
+    "path": "src/git/README.md",
+    "status": "described",
+    "summary": "Reference MCP server with tools to read, search and manipulate Git repositories.",
+    "title": "mcp-server-git: A git MCP server"
+  },
+  {
+    "collection": null,
+    "id": "res-19d796b24145a78c0158",
+    "path": "src/memory/README.md",
+    "status": "described",
+    "summary": "Reference MCP server that gives persistent memory as a local knowledge graph of entities, relations and observations.",
+    "title": "Knowledge Graph Memory Server"
+  },
+  {
+    "collection": null,
+    "id": "res-7bd7bc5e701a2ed3150e",
+    "path": "src/sequentialthinking/README.md",
+    "status": "described",
+    "summary": "Reference MCP server with a tool for step-by-step, revisable problem solving.",
+    "title": "Sequential Thinking MCP Server"
+  },
+  {
+    "collection": null,
+    "id": "res-c1a80897fc4408321394",
+    "path": "src/time/README.md",
+    "status": "extracted",
+    "summary": "A Model Context Protocol server that provides time and timezone conversion capabilities. This server enables LLMs to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.",
+    "title": "Time MCP Server"
+  }
+]

@@ -1,0 +1,5365 @@
+{
+  "directories": {
+    ".changeset": "656ca4f86057f94957378182472dfb09f40c4226",
+    ".claude": "e106f666ffc9fbc46542e3b138a1b4ffcd1e542d",
+    ".claude/skills": "86544e4077dd1ca7dfd0cffdd23dd54ab1552578",
+    ".claude/skills/board-ops": "f27a9e8e1842405ed4ca63cd9892311d5aa90f4f",
+    ".claude/skills/board-ops/evals": "75222b0133728eebe4038ce66fd59202b8c05276",
+    ".claude/skills/client-smoke": "2e0182edfba3b83ac977e9829f72e10e17137031",
+    ".claude/skills/client-smoke/evals": "c139491d9015ee58abae8616f3c9baba359fbc7e",
+    ".claude/skills/issue-create": "a888d8f0355cdf445e3e7ce3dadac508cf848989",
+    ".claude/skills/issue-create/evals": "3846fe212f2a200d3dbbae3400da814daf33db23",
+    ".claude/skills/issue-triage": "c9ba925a892415e887b561bc1dc5f39b2fdf22b5",
+    ".claude/skills/issue-triage/evals": "b6e5512ca5699e04f81179c7faa2f122e69890bc",
+    ".claude/skills/local-dev": "83a8786ec235633b6a24e30c5ee7327a7484a74c",
+    ".claude/skills/local-dev/evals": "dd17639942152e80fad79edf1ec99b607080a7b7",
+    ".claude/skills/pr-flow": "270d47d6cf8b717bcb712a641d50c10cdb77232e",
+    ".claude/skills/pr-flow/evals": "7cd46cbe125d1b63d395dac9185f0bc82b2aaa47",
+    ".claude/skills/pre-push-gate": "e431b99e7af695bfd7290f01ccbf60f2dd58c909",
+    ".claude/skills/pre-push-gate/evals": "fc570ff8927bf644d3c0dd520654944725ab75bc",
+    ".claude/skills/project-structure": "d2f685ea6fac84dcd6bb370c79690c81168dece1",
+    ".claude/skills/project-structure/evals": "b53da5e92e16c0cdffd50efc82d2faa70d543c01",
+    ".claude/skills/release": "da4081470f6f0c66d902ca8779ab632dda953b30",
+    ".claude/skills/security-advisory": "cd00e0841228870347c5bf45b37eb3a180270d1f",
+    ".claude/skills/security-advisory/evals": "a8b735dde8d9c8c1699a38d439f9114184e5d28d",
+    ".claude/skills/testing": "257c045747479a1155141ff03f72477f051a34ed",
+    ".claude/skills/testing/evals": "1ccb991641e3caffc44fd438aaabd4ee34f0dfac",
+    ".github": "4471311e0460c6c82e2e2443e1e6db4f327850f8",
+    ".github/ISSUE_TEMPLATE": "cca4791ee4c428863e60670ec2db53f80dd33a22",
+    ".github/workflows": "814385d23c3ce6055a13c83279c1c8b64790cdcb",
+    "docs": "2ed7e5363e2d2badd2298338ab1e3f5f85471bb0",
+    "scripts": "ccfc34cecd6294700260a608dfc803b9cdde0b20",
+    "scripts/lib": "aaff47844e942ed00232f59ed7fca9c10a83480a",
+    "src": "13e75b51b53810fd4cfddd58ff6cf59b005b5056",
+    "src/everything": "67dc106d7129b0d62b261b8d6c830775ca724684",
+    "src/everything/__tests__": "0167bfa83b1e911fb88ac69cd0f31f466fabe489",
+    "src/everything/docs": "34715c2ffff24e9fc57109a3be153b2dbe313f57",
+    "src/everything/prompts": "0e6f4e7cdb674f3af0b6db1a24aeaa93f9d8eaa2",
+    "src/everything/resources": "6a599d9c5ee436660500409f6f3cc1c359bbcf88",
+    "src/everything/server": "71a6ace956b8e3410c21bc26e9316aae8c3cf128",
+    "src/everything/tools": "ba7931f5db741507a943844fdeaa68d5d6e7bca8",
+    "src/everything/transports": "9849e899ce641c612c3c9a9c62a5b1d738cefe88",
+    "src/fetch": "886d6ab607f846705556a29bc7b79b6f85130082",
+    "src/fetch/src": "a540c615aebcddae7a95d5687cb169a5340ac274",
+    "src/fetch/src/mcp_server_fetch": "00f3101b0a401a5c2963460504ced5a1baf2f335",
+    "src/fetch/tests": "3107cb3c6d4a1ce93192d2b048b3dca3e3798ea7",
+    "src/filesystem": "db1268d1a8cad2b08777402ba274761541db87ce",
+    "src/filesystem/__tests__": "6644898b80072d408f101175fcf275a77730e72c",
+    "src/git": "cd6e562eec0a2229c9b6a398bf96e7699d0c1054",
+    "src/git/src": "aa503c95ee10060e186f9d53797ebcb1b6affd5f",
+    "src/git/src/mcp_server_git": "c8e7253cc5571b5aec0b98cd396364501932b6db",
+    "src/git/tests": "d1ef5214997fae4d478c4b32c13f0b00cf68efa9",
+    "src/git/tests/snapshots": "b6682ff8d7447fe377e6b3ee18b1f571233a179f",
+    "src/memory": "97a862b757549ac7fe6192b67fcf956e41615982",
+    "src/memory/__tests__": "1b5627ead966c4ed82f504802d28c8031dff86d5",
+    "src/sequentialthinking": "a859a5cc8c48d884e13e7aa94f847f2fab81e4ec",
+    "src/sequentialthinking/__tests__": "d4e0fd06b4c40a055454d0fc0928f0a6c14cbc8f",
+    "src/time": "bfd33d95ea65b0ece4a37c6fdd77275db3ee00e4",
+    "src/time/src": "9910f8c3c55d52058b558311da41e68de5ea188d",
+    "src/time/src/mcp_server_time": "73aa2a65988154ee644d79b573908c480fb0dbda",
+    "src/time/tests": "8ba38925a898bf09b8e8a54418f82e584803bce1"
+  },
+  "entries": [
+    {
+      "bytes": 1485,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The four TypeScript servers (`everything`, `filesystem`, `memory`, `sequentialthinking`) are versioned with [changesets](https://github.com/changesets/changesets). This directory holds the pending ones: one small Markdown file per change, each naming the packages it bumps, the bump type, and the line that becomes\u2026",
+        "references": [
+          "https://github.com/changesets/changesets"
+        ],
+        "title": "Changesets"
+      },
+      "mode": "100644",
+      "oid": "876e491424665c89674ca058f7add671bc14d3ee",
+      "path": ".changeset/README.md",
+      "resource_id": "res-a34534bc93c6a37355ab",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 410,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "83eaed43f87aefe880881e77f6bc2bfba03ccd14",
+      "path": ".changeset/config.json",
+      "resource_id": "res-a34534bc93c6a37355ab",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 269,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "20eb8a2492da1e3746cc72d67d2352f18dd93c93",
+      "path": ".claude/settings.json",
+      "resource_id": "res-59a0facf5498d52eff81",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 27241,
+      "kind": "skill",
+      "metadata": {
+        "description": "gh recipes for the Servers V2 project board (#43): add an issue's card, move its Status, set or change its Priority, delete a card, and recover from a deleted single-select option. Use when moving a card between columns; when setting Status or Priority; when an option ID is rejected; before editing a board field's options; or when cards lost their Status or Priority.",
+        "name": "board-ops",
+        "title": "Board operations"
+      },
+      "mode": "100644",
+      "oid": "bd6c9a87bc1dcea2e1fcb4d6bbb69da1a33da6a6",
+      "path": ".claude/skills/board-ops/SKILL.md",
+      "resource_id": "res-9b79b74e58b85841aaca",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1334,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "af55659f1b4212615dfe254fb60b073f3cfda2df",
+      "path": ".claude/skills/board-ops/evals/evals.json",
+      "resource_id": "res-9b79b74e58b85841aaca",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20814,
+      "kind": "skill",
+      "metadata": {
+        "description": "Drive a locally built server with a real client: the Inspector CLI (scripted), the Inspector web UI (through Playwright) and an LLM client. Use when smoke-testing a server change; when calling a tool, reading a resource or getting a prompt from the command line; when choosing a protocol era; or when the Inspector CLI will not connect to, or misreads, a server command.",
+        "name": "client-smoke",
+        "title": "Client smoke"
+      },
+      "mode": "100644",
+      "oid": "e4730108974b43fd418dd83cac79862e39694cc4",
+      "path": ".claude/skills/client-smoke/SKILL.md",
+      "resource_id": "res-463dc1da9faabeefa720",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1014,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "2771763c82360524402095a56c004328adda27dd",
+      "path": ".claude/skills/client-smoke/evals/evals.json",
+      "resource_id": "res-463dc1da9faabeefa720",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9640,
+      "kind": "skill",
+      "metadata": {
+        "description": "Create a tracked issue in this repo end to end \u2014 duplicate check, v2 label, type label, server-scope label, milestone, board card, Status and Priority. Use when asked to file, create, open or raise an issue; when picking its labels or its milestone; when checking whether one already exists; or when work discovered mid-task needs an issue of its own.",
+        "name": "issue-create",
+        "title": "Creating an issue"
+      },
+      "mode": "100644",
+      "oid": "4dcbf2e5fc444c2aee6c1c9c358028423914c6e1",
+      "path": ".claude/skills/issue-create/SKILL.md",
+      "resource_id": "res-dd17322de15f73a36e43",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 873,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3877b1b0730760c1a067cc7f408a13767d1df0d8",
+      "path": ".claude/skills/issue-create/evals/evals.json",
+      "resource_id": "res-dd17322de15f73a36e43",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 41546,
+      "kind": "skill",
+      "metadata": {
+        "description": "Triage this repo's inflow \u2014 sweep unboarded issues onto the Servers V2 board (#43) as Incoming, score Priority with the rubric and post the score, classify outside PRs and spam (server listings, new servers, duplicates, no-ops) and close them with their canned comments, and run the board audit. Use for \"triage new issues\" or \"triage the PRs\"; when scoring an issue's Priority; when answering or closing an outside PR; or when auditing the board for drift.",
+        "name": "issue-triage",
+        "title": "Triaging issues and outside PRs"
+      },
+      "mode": "100644",
+      "oid": "62e82eeb55d7b13240285272789517869485b568",
+      "path": ".claude/skills/issue-triage/SKILL.md",
+      "resource_id": "res-684cee86a62daf94be3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 879,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "121c6692deda91c3ffa12b0ea66fb8139a57da81",
+      "path": ".claude/skills/issue-triage/evals/evals.json",
+      "resource_id": "res-684cee86a62daf94be3f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9158,
+      "kind": "skill",
+      "metadata": {
+        "description": "Install, build and run a server from this checkout. Use when starting a server locally over stdio, SSE or Streamable HTTP; when pointing npx, uvx or an MCP client config at the local build; when a running server still shows old code, or dist is missing; when setting up a git worktree; or when adding an overrides pin.",
+        "name": "local-dev",
+        "title": "Local development"
+      },
+      "mode": "100644",
+      "oid": "852bfd5c4481660e4af6c7a816f4108d8b53769f",
+      "path": ".claude/skills/local-dev/SKILL.md",
+      "resource_id": "res-95a120fd6d27886c1214",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1048,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "5ac578695da210fef7ea6dfe3edc2ef3c73ee87c",
+      "path": ".claude/skills/local-dev/evals/evals.json",
+      "resource_id": "res-95a120fd6d27886c1214",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25956,
+      "kind": "skill",
+      "metadata": {
+        "description": "Take an issue through to a PR in this repo and close it out after merge. Use when asked to open, create or submit a PR; when naming a branch; when signing off commits or repairing a missing Signed-off-by; when recording client evidence for a PR; when requesting a Copilot review, answering its comments or deciding whether to run another round; or when closing out after a merge.",
+        "name": "pr-flow",
+        "title": "PR flow"
+      },
+      "mode": "100644",
+      "oid": "a157765e79eea71b100ba765cd836189a66f0ebb",
+      "path": ".claude/skills/pr-flow/SKILL.md",
+      "resource_id": "res-17d892ee9cdc7d991962",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1291,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e47e1011f598dc7018e79ad9d4c4fd2f17e35a03",
+      "path": ".claude/skills/pr-flow/evals/evals.json",
+      "resource_id": "res-17d892ee9cdc7d991962",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 21126,
+      "kind": "skill",
+      "metadata": {
+        "description": "Run this repo's pre-push gate and fix it when it goes red. Use when npm run local:gate fails or a stage of it does (verify:install-fresh, a root guard, lint, typecheck, ruff, pyright, pytest, verify:skills:cli, the boot smoke); when the gate says it is waiting on the gate lease; or when checking whether a gate run really passed.",
+        "name": "pre-push-gate",
+        "title": "The pre-push gate"
+      },
+      "mode": "100644",
+      "oid": "4fa7bf67cd9dad8c721c8a325c1ea5b84facd60f",
+      "path": ".claude/skills/pre-push-gate/SKILL.md",
+      "resource_id": "res-3adefbb0df60afe58a03",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1271,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "6e88397e4c19764c612eb83e4cada20151053380",
+      "path": ".claude/skills/pre-push-gate/evals/evals.json",
+      "resource_id": "res-3adefbb0df60afe58a03",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8833,
+      "kind": "skill",
+      "metadata": {
+        "description": "Find where code lives in this repo's seven servers and decide where a new file goes. Use when choosing the file or directory for a new tool, resource, prompt, transport, helper module, command-line flag or root script; when a server's layout is unclear; or when asking whether code belongs in a server's entry file or a module of its own.",
+        "name": "project-structure",
+        "title": "Project structure"
+      },
+      "mode": "100644",
+      "oid": "2937c0d9559f10347c5cabf0b3c75cb1b8a0b7db",
+      "path": ".claude/skills/project-structure/SKILL.md",
+      "resource_id": "res-fe3b1ce89fa98e91680b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1005,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "fb736849b604ae9cb36dbd114baca7fb1b6950b7",
+      "path": ".claude/skills/project-structure/evals/evals.json",
+      "resource_id": "res-fe3b1ce89fa98e91680b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 41790,
+      "kind": "skill",
+      "metadata": {
+        "description": "Cut a milestone release: the release issue, the preparation PRs on v2/main (audit, changesets Version Packages, Python CalVer), the pure v2/main to main merge PR with its release ledger, then the GitHub Release a maintainer publishes.",
+        "name": "release",
+        "title": "Cutting a milestone release"
+      },
+      "mode": "100644",
+      "oid": "ae08d2915f371b8e91df820e215b1d30189f2954",
+      "path": ".claude/skills/release/SKILL.md",
+      "resource_id": "res-140a5ca4cb06c7ba6a65",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 39827,
+      "kind": "skill",
+      "metadata": {
+        "description": "Take a privately reported vulnerability through this repo's security advisory flow: board it as a draft card, check whether the code is this repo's server or the SDK underneath, accept or reject, fix it in the private fork, release, publish, then turn the card into public tracking. Use when a vulnerability is reported privately; when deciding whether an advisory is ours to fix or belongs to an SDK; when looking up or creating its private fork; when answering a reporter; or when a GHSA-titled board card needs handling.",
+        "name": "security-advisory",
+        "title": "Handling a security advisory"
+      },
+      "mode": "100644",
+      "oid": "39d977eaf17d2b34dba9bc7224bdbd7a2e97e834",
+      "path": ".claude/skills/security-advisory/SKILL.md",
+      "resource_id": "res-c3568aa85d110d87d148",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1812,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c08fc4b9bcc6edf88277036603e4f44c1ef0039e",
+      "path": ".claude/skills/security-advisory/evals/evals.json",
+      "resource_id": "res-c3568aa85d110d87d148",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16878,
+      "kind": "skill",
+      "metadata": {
+        "description": "Write, place and run tests for a server in this repo. Use when choosing between driving the server through an MCP client and calling its functions directly; when writing a protocol-level test for a TypeScript or Python server; when choosing the command that runs one suite or a coverage report; or when a test is skipped or passes against a stale build.",
+        "name": "testing",
+        "title": "Testing"
+      },
+      "mode": "100644",
+      "oid": "0cf090d7fe5194a6f12a7a03f6aa844866ab343b",
+      "path": ".claude/skills/testing/SKILL.md",
+      "resource_id": "res-b1da981924f7a8ebe7d2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1018,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "12268893c9521f53fbbcf6d583a2a558b838e36d",
+      "path": ".claude/skills/testing/evals/evals.json",
+      "resource_id": "res-b1da981924f7a8ebe7d2",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 42,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "cf9687215b2cb3f1984eb29cf0896bff9a215ab0",
+      "path": ".gitattributes",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6921,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "752ceb698cc2eee9027edfa4f6ef8d6202569c06",
+      "path": ".github/ISSUE_TEMPLATE/1-bug_report.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4958,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "32ca5fe8301e46353db84a114c7b5b622d078c39",
+      "path": ".github/ISSUE_TEMPLATE/2-feature_request.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2961,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "e05ce1099fe2d579fe620b5b7170034e4ccbd588",
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "resource_id": "res-dbee63d83d3fce3bd787",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 504,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "90f4c2921eef5249f8182900fefe0a6ee9e671df",
+      "path": ".github/pull_request_template.md",
+      "resource_id": "res-b2496e80299b8c3150b1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6534,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "5e73d413b7b78d832f31194fcf339a0947883217",
+      "path": ".github/workflows/dco.yml",
+      "resource_id": "res-6d726f6fb9f8c8fc6941",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3297,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "4f1371765dac5a2968f397bba4fc5a1cf928674c",
+      "path": ".github/workflows/dependabot-alerts.yml",
+      "resource_id": "res-e2aacc9a5bf5b741ebb5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2617,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "84f1f9cdad2e8ca3eea957466ef957a2b9ff04b3",
+      "path": ".github/workflows/dependency-refresh.yml",
+      "resource_id": "res-f723a9c1a21109052585",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6317,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "7ec3283ded3e3d915d61a74e80261c4d0c0c31fa",
+      "path": ".github/workflows/image-smoke.yml",
+      "resource_id": "res-d10e0b899ca238aee42d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2347,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "d1da81dd27849274499d2d488a66fcab96d61abf",
+      "path": ".github/workflows/main-source.yml",
+      "resource_id": "res-9dd24a5d0b35a0eaa8d1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20373,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "47108093d6f31a06e478d82b33899ac3c7e88f76",
+      "path": ".github/workflows/mcp-interface-diff.yml",
+      "resource_id": "res-f684bb71c0848124efc4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6373,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "78dbb4e873414f3f27c1fa4562a323df6f7811bf",
+      "path": ".github/workflows/prepare-python-release.yml",
+      "resource_id": "res-5f05e1ad36c131ad2346",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12865,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "54afcdab6563aefc61d4ca12abdd5becb87c705e",
+      "path": ".github/workflows/python.yml",
+      "resource_id": "res-092659a9bd0068791326",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 35257,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "f6b32b27acce75baf182d04b89e1d34878d209ff",
+      "path": ".github/workflows/release.yml",
+      "resource_id": "res-87db21a973eed4fef5f3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16948,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "0e9ebf957d93b1b03a63f216d754e58d76d77939",
+      "path": ".github/workflows/sdk-watch.yml",
+      "resource_id": "res-c30fbcb51930c0ed45e2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15747,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "d727e9411087769d2d1f4c9f2bf5504d1c5e9c10",
+      "path": ".github/workflows/typescript.yml",
+      "resource_id": "res-7829468e86c1cc5d5133",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4258,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "4805685692c4e2beb0e232590390e2b1170221ad",
+      "path": ".github/workflows/version-packages.yml",
+      "resource_id": "res-ccf83fa0c0e91f42e5ac",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5444,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "f9155c13984d107b957f8b9f4724f0394e2b5f19",
+      "path": ".gitignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 123,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "5f68642aa159fa1582f62b8b0d914694d3eebc36",
+      "path": ".mcp.json",
+      "resource_id": "res-d5d3368a61f8d02e085f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 100,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "1a3d6209588d5e03490ac7530827f2ec523ef44c",
+      "path": ".npmrc",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 328,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "f6556453b72fcda04b4fa62731c22faff02f49f1",
+      "path": ".prettierignore",
+      "resource_id": "res-b640b344ee7f3f03d2a4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16001,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This is a curated collection of community-built frameworks and resources that simplify building MCP servers and clients, along with other useful tools, libraries, and references for working with MCP.",
+        "title": "Additional links"
+      },
+      "mode": "100644",
+      "oid": "b8e849c3457172f09b2c71f1349efb15c0c17da9",
+      "path": "ADDITIONAL.md",
+      "resource_id": "res-bec5ccf260538c9d1646",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 57952,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository holds the official Model Context Protocol reference servers: seven standalone packages under `src/`, four in TypeScript (published to npm) and three in Python (published to PyPI). They are reference implementations, meant to show how each part of the protocol is used, not general-purpose products.",
+        "title": "MCP reference servers"
+      },
+      "mode": "100644",
+      "oid": "af89c6d557db6c80754546e7b6156aa7acbcbe9a",
+      "path": "AGENTS.md",
+      "resource_id": "res-a54ff182c7e8acf56acf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5223,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status,\u2026",
+        "title": "Contributor Covenant Code of Conduct"
+      },
+      "mode": "100644",
+      "oid": "05c32c6053c1edd9a2faaf1b6ebf565c6650fa28",
+      "path": "CODE_OF_CONDUCT.md",
+      "resource_id": "res-ffdbe3a1e7ee93cacfc0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8685,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Thank you for your interest in improving the MCP reference servers. Contributors are genuinely valued, and this document explains how to get your input into a form the maintainers can act on quickly and consistently.",
+        "title": "Contributing to MCP Servers"
+      },
+      "mode": "100644",
+      "oid": "f87b8bbb129c889bf9d50a76c9601c18f36c6028",
+      "path": "CONTRIBUTING.md",
+      "resource_id": "res-eca12c0a30e25b4b4652",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12227,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4a93985763241755401a10678395303de4e720ba",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10844,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This repository is a collection of *reference implementations* for the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP), as well as references to community-built servers and additional resources.",
+        "references": [
+          "https://github.com/brave/brave-search-mcp-server",
+          "https://github.com/modelcontextprotocol/csharp-sdk",
+          "https://github.com/modelcontextprotocol/go-sdk",
+          "https://github.com/modelcontextprotocol/inspector",
+          "https://github.com/modelcontextprotocol/java-sdk",
+          "https://github.com/modelcontextprotocol/kotlin-sdk",
+          "https://github.com/modelcontextprotocol/php-sdk",
+          "https://github.com/modelcontextprotocol/python-sdk",
+          "https://github.com/modelcontextprotocol/ruby-sdk",
+          "https://github.com/modelcontextprotocol/rust-sdk",
+          "https://github.com/modelcontextprotocol/servers-archived",
+          "https://github.com/modelcontextprotocol/swift-sdk",
+          "https://github.com/modelcontextprotocol/typescript-sdk",
+          "https://github.com/zencoderai/slack-mcp-server"
+        ],
+        "title": "Model Context Protocol servers"
+      },
+      "mode": "100644",
+      "oid": "93219eea1b689f9214fd79876946042635ee7ab8",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20224,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "How the packages in this repository are versioned and published, and what to do when a publish fails.",
+        "title": "Releasing"
+      },
+      "mode": "100644",
+      "oid": "e8e69ba7a37d3d6776b081710b5d4eb04fce8fdb",
+      "path": "RELEASING.md",
+      "resource_id": "res-87d6a57a759f2386bf9c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4914,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Thank you for helping keep the Model Context Protocol and its ecosystem secure. This page says how to report a vulnerability in one of the servers in this repository, and where to send a report that belongs somewhere else.",
+        "title": "Security Policy"
+      },
+      "mode": "100644",
+      "oid": "f80d3c24e09fc60b7ea717b90a3e74176ed4fad7",
+      "path": "SECURITY.md",
+      "resource_id": "res-f6ed156e4bf5c7916806",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 58905,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Inventory of the MCP Inspector's agentic software factory, a verdict on how each part carries over to this repo, and the ordered sub-issues that build our own. Tracker: [#4858](https://github.com/modelcontextprotocol/servers/issues/4858). This doc: [#4859](https://github.com/modelcontextprotocol/servers/issues/4859).",
+        "title": "Agentic software factory: inception"
+      },
+      "mode": "100644",
+      "oid": "af0a64ac9ec65b492139171060ca81a71b603b99",
+      "path": "docs/agent-guidance-inception.md",
+      "resource_id": "res-afe7cebe540dc925e328",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16272,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document is the overview of how work gets done in this repository: the rules, the procedures, the gates and the scheduled automation that let a coding agent, driven by a maintainer, take an approved issue to a merged PR. It is written for someone who was not part of building it. It explains rather than rules:\u2026",
+        "title": "MCP reference servers: the AI software factory"
+      },
+      "mode": "100644",
+      "oid": "5df064e440eab9766b39b2daecfa21e8cde76b26",
+      "path": "docs/ai-software-factory.md",
+      "resource_id": "res-811502e6b87dc37ba039",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12883,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document records the repository's contribution model and the plan for the open backlog of outside pull requests it leaves behind. The policy itself is stated for contributors in [`CONTRIBUTING.md`](../CONTRIBUTING.md) and for agents in [`AGENTS.md`](../AGENTS.md) (Contributing); this document does not restate\u2026",
+        "title": "Contribution model: issues, not pull requests"
+      },
+      "mode": "100644",
+      "oid": "973da04fb631401d52bf512517ec90c72a83910a",
+      "path": "docs/contribution-model.md",
+      "resource_id": "res-a8aba6ab7ec6a6e072f7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 33130,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This is the reference for what is checked before code reaches `v2/main`: the stages of the pre-push gate, what GitHub CI runs and where, and how the two relate. The rule itself (run the gate before every push) is in [`AGENTS.md`](../AGENTS.md#before-pushing). Diagnosing a failing stage is the `pre-push-gate` skill.\u2026",
+        "title": "The quality gate"
+      },
+      "mode": "100644",
+      "oid": "556f270bc3adbd57d6ad8433f4b315b21fd03acf",
+      "path": "docs/quality-gate.md",
+      "resource_id": "res-f0a0699819cd4ad704fd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 36898,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The **rules** for skill maintenance \u2014 the four numbered requirements, the invocation-mode policy, the listing budget \u2014 are in [`AGENTS.md`](../AGENTS.md#maintaining-the-skills). This page is the _how_: what makes a description fire, what makes an eval case measure the right thing, and the loop for tuning both. It\u2026",
+        "title": "Writing a skill and its eval cases"
+      },
+      "mode": "100644",
+      "oid": "393d99af2514fde37b2b4a5d800aab6b9f83ac0a",
+      "path": "docs/skill-authoring.md",
+      "resource_id": "res-3484dfd1df81e3e65fe3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3968,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "88195dd67ceedf47dd71bcb460e6ad3cd3898a7e",
+      "path": "eslint.config.js",
+      "resource_id": "res-a32a0887ed9d1d707bbb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 187816,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "67e9b10819168389edd25c5b98316f5acc074557",
+      "path": "package-lock.json",
+      "resource_id": "res-053150b640a7ce75eff6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4350,
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "Model Context Protocol servers",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/servers",
+        "version": "0.6.2"
+      },
+      "mode": "100644",
+      "oid": "e668d157eb2371212946a83f5d035a576d2e8058",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6837,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "94e320bc080752550506d57a494befa3875265f6",
+      "path": "scripts/coverage-py.mjs",
+      "resource_id": "res-8f07a86362480ef6ba40",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5301,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2307575ba5b9d42f15d6fbf7e1d7e732395a9f7b",
+      "path": "scripts/coverage-py.test.mjs",
+      "resource_id": "res-0d45eef28f7ad36f7c24",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 58833,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b8f0f1b682d02ce08138a24cf53156cce7011aae",
+      "path": "scripts/dependabot-alerts.mjs",
+      "resource_id": "res-d787a0a507e708507fc5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 47686,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e48cf457ee1e123ec00286ce305cc45b08bd4848",
+      "path": "scripts/dependabot-alerts.test.mjs",
+      "resource_id": "res-cb2b85bf648c904728bd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24490,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5b63fb1ab363260de47dc2c579334275f29b2d0a",
+      "path": "scripts/dependency-refresh.mjs",
+      "resource_id": "res-c333c977c621d9e8d37d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19926,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "24721b088e02c9d5018191ba43b54c632bed76cc",
+      "path": "scripts/dependency-refresh.test.mjs",
+      "resource_id": "res-3b2308cb182d7d2037a2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 36793,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "7b31f6216996684d99f556ce402b2120e07ebbb4",
+      "path": "scripts/gate-lease.mjs",
+      "resource_id": "res-141d0456d8235cdd6725",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 35688,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2cb35b39b0b9424242404090a631eb8a1d7a5118",
+      "path": "scripts/gate-lease.test.mjs",
+      "resource_id": "res-3067176efd27150e31f9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6223,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "00bf25ec5cfd576d3ddf19726b51c87b38a2ad88",
+      "path": "scripts/gate-servers.mjs",
+      "resource_id": "res-c1b06a4fdae892445adb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5816,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e066c54faeeef3435413315bcf202213b9a94de0",
+      "path": "scripts/gate-servers.test.mjs",
+      "resource_id": "res-e4022e2d8dce91421c13",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24248,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d28b04b21bcfddf4bf3fb668092dec9c76dd09b5",
+      "path": "scripts/image-smoke.mjs",
+      "resource_id": "res-cbee4d0dab3a96ba289c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20740,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8049cd92b5c42d57710741ed7fb3a750d1d5b143",
+      "path": "scripts/image-smoke.test.mjs",
+      "resource_id": "res-b23226d09f548a32bfa9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24129,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d06b6c36992c455e36b2cb6a669f8aaa948f8122",
+      "path": "scripts/interface-diff.mjs",
+      "resource_id": "res-79e3f1c79811de62b005",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9522,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d9637c76a9a0b5c33b51c49a6de177dac1e50041",
+      "path": "scripts/interface-diff.test.mjs",
+      "resource_id": "res-6082f9857d4a5ef53ad3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2070,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b7e4caeb0dc3a1a86a6b4927f42eb36952f51126",
+      "path": "scripts/lib/action-refs.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1743,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7084731277c3d90bdb86af53181e5a0581f32849",
+      "path": "scripts/lib/action-refs.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3989,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "47287e2a1c3b381dff212294e33f5a2db0adca41",
+      "path": "scripts/lib/claude-cli.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3398,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "68460b3c1ea756a3de20bfcfb993df847b335377",
+      "path": "scripts/lib/claude-cli.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3823,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9bd9092caf5767644c9d94bef6a6528855ccfa41",
+      "path": "scripts/lib/gate-scope.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3714,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8ac8200d8d15f59337e5696690d586de83fb70a4",
+      "path": "scripts/lib/gate-scope.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7906,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a3abe13d51c78dd9f8d3b3c050fa85996c7b723c",
+      "path": "scripts/lib/interface-diff-servers.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6927,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5d2913943dc07e96bad7201912706563cb9fff6b",
+      "path": "scripts/lib/interface-diff-servers.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7801,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d0bc75c23410fc53b7559366a30746aba648672f",
+      "path": "scripts/lib/npm-scripts.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5020,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4271dce8392734e945fa264f832d01944038de83",
+      "path": "scripts/lib/npm-scripts.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8816,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f08b2ae07baa6004f3d96a8a6691c773cccd7052",
+      "path": "scripts/lib/pep440.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5475,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "535e0602e65bffaeb17e44d5ee3ecaf532be7786",
+      "path": "scripts/lib/pep440.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7413,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2ba4af3925181da5fa01cb001c39d8e42e38d3e9",
+      "path": "scripts/lib/py-coverage.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8157,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "78da52dd5d77d9ca2a4f6ab93f208f7f34d1a88a",
+      "path": "scripts/lib/py-coverage.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5835,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "810c2ae49afa2f5f94492e38bb4089de2b6b6830",
+      "path": "scripts/lib/resolve-node-bin.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8189,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4208373e176811f3d3a64ab14cefd32b0758ecce",
+      "path": "scripts/lib/resolve-node-bin.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 21841,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4b577ed886ef0253520c729683709b35c38469e7",
+      "path": "scripts/lib/skill-manifest.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 27477,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "64a995630d740fa98493b8ea3d8b251820d4d9de",
+      "path": "scripts/lib/skill-manifest.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15193,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9e380110a7981644be7bf89e1ebd10c751db7693",
+      "path": "scripts/lib/sweep.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12398,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0e8d7f60bbd05d14fefc34fc946dead0a63ac662",
+      "path": "scripts/lib/sweep.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13485,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "12404a70e0ecec6f2d9006747c8d5fab292e069b",
+      "path": "scripts/lib/tsc-program.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5157,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "efed37ba692244785ee8d202b3eb7a122bc4d9c5",
+      "path": "scripts/lib/tsc-program.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2091,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bb1a1a3d67c22bc091452edd4cd9fc3925fa265a",
+      "path": "scripts/lib/uv-lock.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2611,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5f1f3d434f0557f322be06f909d14cc72cfb8083",
+      "path": "scripts/lib/uv-lock.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3353,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "151ee87cab87b9e7ac4e2ddc441ffaf98264eeba",
+      "path": "scripts/lib/win-shell-args.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4018,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5794446cdf00b7d5fc506427abbee2ae6cd85e69",
+      "path": "scripts/lib/win-shell-args.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15386,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5dd77e1eb728cf1c5b24731ee95212c1c79b9e27",
+      "path": "scripts/lib/workflow-gate.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17222,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "99e579d4220db9942cd7c5f4def42444667f3201",
+      "path": "scripts/lib/workflow-gate.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7516,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "99d9a22f39b7df6c645291a1e6a8b6d01c114f7a",
+      "path": "scripts/lib/workspaces.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4678,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "74bbf2e59d7b3748a1cc47b1eafeb851adba6a57",
+      "path": "scripts/lib/workspaces.test.mjs",
+      "resource_id": "res-a3e5b0c952772d5628c9",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11344,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "71d07be141c0b6862426345891c2df8846c34c76",
+      "path": "scripts/mcp-registry-entries.mjs",
+      "resource_id": "res-1b7434da590de600c112",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15279,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "66f2a3e657f62ab74f6460f7321e3e5992aa0edc",
+      "path": "scripts/mcp-registry-entries.test.mjs",
+      "resource_id": "res-938ea971f2f38e717ccc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4388,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5687b1aef284b9fee6f5e5b2d5ab43b6f1c12a70",
+      "path": "scripts/npm-publish-guard.mjs",
+      "resource_id": "res-15f3c2656eab99c7edaa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4587,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b4559e471dc42b05e25eb5e2c2a87971fd4d8ad7",
+      "path": "scripts/npm-publish-guard.test.mjs",
+      "resource_id": "res-4f78d6fa589dd1616c0e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 17615,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "594575e9b711b49086d97101d4d50511f4598e09",
+      "path": "scripts/pack-and-verify.mjs",
+      "resource_id": "res-7fa5849cad0c589cadbd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10074,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e1b360cff8568be9c3cb416fbb90c9ec17cba676",
+      "path": "scripts/pack-and-verify.test.mjs",
+      "resource_id": "res-cac723f9e61617bccb91",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7912,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "27fa8cff4391206524b040b77d6da3aa4f35d5be",
+      "path": "scripts/prepare-python-release.mjs",
+      "resource_id": "res-3b3f0abb05b00c6eb012",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6947,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7fd45f1b16429d6c8c4700481b130e014d9d8757",
+      "path": "scripts/prepare-python-release.test.mjs",
+      "resource_id": "res-85bc7815a7c9166c2f68",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5394,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8736862e17af0357258b8e933008fe85261e0d1d",
+      "path": "scripts/release-dist-tag.test.mjs",
+      "resource_id": "res-fc0a550713fd536da78e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4225,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "db1c7c6aa44ce95870457e7cbe34458afc0491de",
+      "path": "scripts/release-manifest.mjs",
+      "resource_id": "res-ce4fbc4b74e2cab361b4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3255,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d855c8181ca1f26a5351e4644a3cefc3325c915b",
+      "path": "scripts/release-manifest.test.mjs",
+      "resource_id": "res-4efeefbf21e39c13ac07",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22159,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "443ec2e1a3528426bdd6b51ebd5c8725f0ddcd24",
+      "path": "scripts/release-mcp-registry.test.mjs",
+      "resource_id": "res-fc9bddd6fe83999aa39a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 36963,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ab7c34dfee661ff0dfcd5c6364f94eedcaf53cb7",
+      "path": "scripts/release-notes.mjs",
+      "resource_id": "res-57c1766a46e500cd0d7d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 42982,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c3333bba88e2427eb14bf0f79b873aa09ad3ee59",
+      "path": "scripts/release-notes.test.mjs",
+      "resource_id": "res-fe515fb34406e2149935",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6580,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e53822133a097f99c96abba871735a8ff526d313",
+      "path": "scripts/release-npm-floor.test.mjs",
+      "resource_id": "res-f6fc56824057f406072d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 33691,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "429fff1a486cf2ce09dbe7c47386f5919e765180",
+      "path": "scripts/sdk-watch.mjs",
+      "resource_id": "res-91d051b04a1f732ba68a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 39382,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5005b5cc514aaef5160ac0411751f6725686e90c",
+      "path": "scripts/sdk-watch.test.mjs",
+      "resource_id": "res-a0801dc1181a59036b8c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7177,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "14c20a3970a65a6a0c652fd1281b110d2ef1d37d",
+      "path": "scripts/session-instructions-check.mjs",
+      "resource_id": "res-f6e178edbb6b02a7569c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9260,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e647fa9f1d44f6078607769112dce4e507a2b016",
+      "path": "scripts/session-instructions-check.test.mjs",
+      "resource_id": "res-307e87ad7e8882ea40a1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 40619,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b298ad92fca9026d717d4dd2fe6f339e00b8bc22",
+      "path": "scripts/skill-eval.mjs",
+      "resource_id": "res-8bee49c894476b55e6b2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 38217,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "467583858c94e5540e4c205c2e8d1af6a13e73dd",
+      "path": "scripts/skill-eval.test.mjs",
+      "resource_id": "res-82f8d3669ab703c02bb1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22144,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "8212f9ee7c8d245375c0484decf3067e4b198d54",
+      "path": "scripts/smoke-servers.mjs",
+      "resource_id": "res-71b90a4de31501e45452",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5380,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f346b33109f7044fe9d9ffec7fe21315ec480537",
+      "path": "scripts/smoke-servers.test.mjs",
+      "resource_id": "res-e44ee21bd353e55843e0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7719,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "be1acd8d826c2c190d9d9e911a0e136814bf7a30",
+      "path": "scripts/validate-py.mjs",
+      "resource_id": "res-7bee91681df7ba28115b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6693,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e1ed29a074a3b934db2de0fa2feba83721a4d5a1",
+      "path": "scripts/validate-py.test.mjs",
+      "resource_id": "res-987dac713a5e7f2011f8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16004,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "da588c3f5d609e25ba8b00bef2c89e8d906e3449",
+      "path": "scripts/verify-action-pins.mjs",
+      "resource_id": "res-4bcb3f333b956232da90",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19664,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "acb15ccb76998c119966b9fec081b385b5ad7965",
+      "path": "scripts/verify-action-pins.test.mjs",
+      "resource_id": "res-c7a31833ba0c484ba439",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8096,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9c3f8c10801af0c84899ea44430a417398555fd3",
+      "path": "scripts/verify-dco.mjs",
+      "resource_id": "res-b94efef3fca8b029a47a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9250,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "addedcfcbbe4aac1494cb5ae75e8fb0ab44fb89a",
+      "path": "scripts/verify-dco.test.mjs",
+      "resource_id": "res-f70a63680f0c805727dd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5505,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2baeeae0b21b3f92955a40807941a3bc3235f8b1",
+      "path": "scripts/verify-dep-lockstep.mjs",
+      "resource_id": "res-5a17bf97067e4e283670",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5931,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8bb1469488af84e79296ca2fa0164bc7af49ef27",
+      "path": "scripts/verify-dep-lockstep.test.mjs",
+      "resource_id": "res-d4956764a076d6e638dc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7832,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6b623340fad13466b8d0580ba1e18ed88bff729f",
+      "path": "scripts/verify-format-coverage.main.test.mjs",
+      "resource_id": "res-03d88a94ec65bd7dc6c5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9256,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8a0e9b82f71e8403e957443e261b5599068cdf27",
+      "path": "scripts/verify-format-coverage.mjs",
+      "resource_id": "res-f4eaee1c08f7a644b0e9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10234,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "672444ca2bfb3e65a19fc80304abd3a77ef9f0df",
+      "path": "scripts/verify-install-fresh.mjs",
+      "resource_id": "res-c07cdcecffb4a69dee18",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7946,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5929abbccf6c5eba3f468e2c916e81dca9ba2978",
+      "path": "scripts/verify-install-fresh.test.mjs",
+      "resource_id": "res-4e0702b2037ff0726f07",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5023,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "280f16db1c8df261cfb41219c5d246810ba3f380",
+      "path": "scripts/verify-main-source.mjs",
+      "resource_id": "res-d3f7ec9cb84d481a1a6e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8206,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2f457a7c4caa180cc488cbb437f2de161eb60a90",
+      "path": "scripts/verify-main-source.test.mjs",
+      "resource_id": "res-fdab64a393eaadb428fa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8643,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "bfdac56fe1e635139c796bb55f66bb7b3720ea47",
+      "path": "scripts/verify-no-test-retries.mjs",
+      "resource_id": "res-dee8aaf7c75b11e40f1d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7498,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a400d1ef767d40d14d44c5836df037b7c34d4f91",
+      "path": "scripts/verify-no-test-retries.test.mjs",
+      "resource_id": "res-12741998d1ed31b93de6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4964,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "21e3034b334e740540eb8ed5d10c9328c96084df",
+      "path": "scripts/verify-skills-cli.mjs",
+      "resource_id": "res-abe8ead44c0ebd67c2a1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4257,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7f5d2024abd094b37bf73911cb84134f73e3a15a",
+      "path": "scripts/verify-skills-cli.test.mjs",
+      "resource_id": "res-c858e788152e7361f0e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 23935,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bb7a2bb5dde9c685f897c1dab2783c0ffe1ad9c9",
+      "path": "scripts/verify-skills.main.test.mjs",
+      "resource_id": "res-9189e0df5f6f32a23f34",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16245,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c747f17088c770d9404a83766979d0ad9debe0a5",
+      "path": "scripts/verify-skills.mjs",
+      "resource_id": "res-f8ce0f2c3b6d684cfedf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8036,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5acd2799148d452f1bda5d5353762a03ce68049c",
+      "path": "scripts/verify-typecheck-coverage.main.test.mjs",
+      "resource_id": "res-78967fbebb7e239bce7a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 30489,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9b1084b508d954ad4b53afe1643d8a59227b1af4",
+      "path": "scripts/verify-typecheck-coverage.mjs",
+      "resource_id": "res-a8a3f6bb38e373a20feb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11752,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "15b2d55dc3071bf87ea797b88643039432eb9b2b",
+      "path": "scripts/verify-typecheck-coverage.test.mjs",
+      "resource_id": "res-a3bccb56f0afef35174d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10615,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c8667c0f259e6b65d712f4570e93e828de0fb94c",
+      "path": "scripts/version-pr-ci.test.mjs",
+      "resource_id": "res-1cf134157d6b5ed29ecb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3046,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The repo-wide TypeScript, naming and MCP rules are in the root [`AGENTS.md`](../../AGENTS.md), which is loaded in every session. This file holds only what is specific to this server, and is loaded when a file in this directory is read. Beyond the root rules:",
+        "title": "MCP \"Everything\" Server - Development Guidelines"
+      },
+      "mode": "100644",
+      "oid": "cdf5449d4ae76233fd2e63d6e3961ee3c6d5feba",
+      "path": "src/everything/AGENTS.md",
+      "resource_id": "res-760917151a6370b5d44c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21101,
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-everything"
+      },
+      "mode": "100644",
+      "oid": "bbcc0bbd1a5a5a3dd594757946626730fd4f43ea",
+      "path": "src/everything/CHANGELOG.md",
+      "resource_id": "res-26938eb8eb1ff1c5259e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2752,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "76c9ec74a8f2d3714c9fc0ff4b1bcfe5b0d197c4",
+      "path": "src/everything/Dockerfile",
+      "resource_id": "res-46e598005a1b2b051e9d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 560,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "fc25d627495e5c4b1db944f4f1d6b024940e70e2",
+      "path": "src/everything/Dockerfile.dockerignore",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12227,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4a93985763241755401a10678395303de4e720ba",
+      "path": "src/everything/LICENSE",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13742,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This MCP server attempts to exercise all the features of the MCP protocol. It is not intended to be a useful server, but rather a test server for builders of MCP clients. It implements prompts, tools, resources, sampling, and more to showcase MCP capabilities.",
+        "title": "Everything MCP Server"
+      },
+      "mode": "100644",
+      "oid": "00e7da8c7617018e924c4c50cde0dbaa55c2a0cb",
+      "path": "src/everything/README.md",
+      "resource_id": "res-7e93812c60d75987a2f0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4647,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d06659d7113df62637d8064417507a69e5ebdd88",
+      "path": "src/everything/__tests__/collections.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5153,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c694be9a333adc238d6bbb4c5777f472494d4e87",
+      "path": "src/everything/__tests__/error-path-secret-hygiene.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 27349,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f2d3d3d129bea2256584d35c52aca7a13c663aee",
+      "path": "src/everything/__tests__/events.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2972,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ed6e06da76c509a17b6dde602fc9a35f1d3daf42",
+      "path": "src/everything/__tests__/gzip-address-classification.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3353,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b2c21f00c30bf1e7a6be2df35b88460c4a98a851",
+      "path": "src/everything/__tests__/gzip-fetch-buffering.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10379,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7f4c6032b2f67743304cf8408bd1d674d7318986",
+      "path": "src/everything/__tests__/gzip-file-as-resource.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5190,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5e6d50df4c7bc15d89c4dc713fbfb26710f5034c",
+      "path": "src/everything/__tests__/gzip-limits.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7574,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "80ded9872036bd83446a5cbf139badeb26310324",
+      "path": "src/everything/__tests__/gzip-private-addresses.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5892,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "95dcaca7f646f1541a91892ea9131b344159080d",
+      "path": "src/everything/__tests__/gzip-unusable-limits.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10675,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "461045dd0503122baab0aa2814391925104eb1a8",
+      "path": "src/everything/__tests__/harness.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6160,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f4b700bebf40bfe7c83c36f521582d8797d73c99",
+      "path": "src/everything/__tests__/icons.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5886,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b4729891effc29ba545cc96a19d813ff8a0f04ae",
+      "path": "src/everything/__tests__/idle-sessions.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3029,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1f65ac7be104e2a803dd9bbfda0e402416c0fe78",
+      "path": "src/everything/__tests__/in-memory-event-store.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4415,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cdcdbe5b796d7d7d821d366b8348f51c1a7fcd64",
+      "path": "src/everything/__tests__/index.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2786,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cf49043b548879287d91797c7b3f979a2c597b41",
+      "path": "src/everything/__tests__/input-descriptions.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6310,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "125a7a829c84f74278653a68b94d9fffb3b2edb7",
+      "path": "src/everything/__tests__/listen.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5464,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ac1fb49f01bda0d8012c4559970102ac8a3d66f3",
+      "path": "src/everything/__tests__/logging.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5116,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2ad5d3afd73154bbba9214de85b1647579eb566b",
+      "path": "src/everything/__tests__/long-running-cancel.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 26586,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "160c1a18adf04001ad1b88af9e165773a093461d",
+      "path": "src/everything/__tests__/modern.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 576,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c787b804628375ab41c3a59b6b8f8a193d74aaff",
+      "path": "src/everything/__tests__/private-ips-opted-in.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8734,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8606ee862610cd07170ad61e0537d9572488a256",
+      "path": "src/everything/__tests__/prompts.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17189,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "855eb7e704a0bbdf88fd7a450033f52879f7b910",
+      "path": "src/everything/__tests__/registrations.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9368,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d26b33b05d5cc3f79786c36ad4080e1ce0f3c0d1",
+      "path": "src/everything/__tests__/resources.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5702,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8cfd251ae996b9d13c714e21a100f0cf27931900",
+      "path": "src/everything/__tests__/roots.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19086,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c2cd38c74c2746dfa8124d6af7be35c9ca16a50d",
+      "path": "src/everything/__tests__/sampling-elicitation.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2483,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4335b8c524fc8a50b64d6abb5d4d4470906efd12",
+      "path": "src/everything/__tests__/server-version.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3242,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8fd6eef0f201768af95d33a22d77990d558eac38",
+      "path": "src/everything/__tests__/server.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11588,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "accaf5bddb04d350f4f8586784f42d6d0ede2104",
+      "path": "src/everything/__tests__/sse.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4640,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c51d7e047f7f0fbf9098eb45b6cf64fddacdb4e6",
+      "path": "src/everything/__tests__/static-files.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4764,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c746100b930548129183a50aee6a9ec04e2a0f54",
+      "path": "src/everything/__tests__/stdio.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 34322,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "61bd68f88332f1038c3da6fcebdfb59b6e240367",
+      "path": "src/everything/__tests__/streamable-http.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 31151,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "185abe0885d232466780fb11304095645b5b8e4d",
+      "path": "src/everything/__tests__/surface.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25657,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bf7eb0bbb43f2e834b8a8fa88d458bbe948675f2",
+      "path": "src/everything/__tests__/tasks.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13536,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6ad300c26ba476b2e657579e42781bd15a4b48a6",
+      "path": "src/everything/__tests__/tools.test.ts",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2032,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This documentation summarizes the current layout and runtime architecture of the `src/everything` package. It explains how the server starts, how transports are wired, where tools, prompts, and resources are registered, and how to extend the system.",
+        "title": "Everything Server \u2013 Architecture"
+      },
+      "mode": "100644",
+      "oid": "a371f83d859f665aaaa5eb9e06a0bc6b20adae42",
+      "path": "src/everything/docs/architecture.md",
+      "resource_id": "res-79c8f174234c6ad2455c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1860,
+      "kind": "document",
+      "metadata": {
+        "title": "Everything Server - Extension Points"
+      },
+      "mode": "100644",
+      "oid": "75109f53f5ae02c06c22c2c3d580dc186d0e1e2b",
+      "path": "src/everything/docs/extension.md",
+      "resource_id": "res-212adb979c3509bc7748",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22684,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The server serves two protocol eras from one process, over stdio and over Streamable HTTP. A client's first message picks its era:",
+        "title": "Everything Server - Features"
+      },
+      "mode": "100644",
+      "oid": "78047a5e9268f635721c6d9b871a2ba46c033bd0",
+      "path": "src/everything/docs/features.md",
+      "resource_id": "res-56295a5367231619cc5a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5877,
+      "kind": "document",
+      "metadata": {
+        "title": "Everything Server - How It Works"
+      },
+      "mode": "100644",
+      "oid": "fa4aafd46e1e013f61a0990ef118118e100d2df2",
+      "path": "src/everything/docs/how-it-works.md",
+      "resource_id": "res-a038fad4c4f17494a688",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3772,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Audience: These instructions are written for an LLM or autonomous agent integrating with the Everything MCP Server. Follow them to use, extend, and troubleshoot the server safely and effectively.",
+        "title": "Everything Server \u2013 Server Instructions"
+      },
+      "mode": "100644",
+      "oid": "68379ed1dbe7f02723a0c55f8f3175b1e169b4d6",
+      "path": "src/everything/docs/instructions.md",
+      "resource_id": "res-e50c8330c7d7da20a450",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5468,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Every piece of per-connection state lives on the server instance that serves the connection: there are no maps keyed by session id. On stdio and on a 2025-era session one instance serves the whole connection; on the 2026-07-28 HTTP path each request gets its own instance, so what must outlive a request (a task, a\u2026",
+        "title": "Everything Server - Startup Process"
+      },
+      "mode": "100644",
+      "oid": "f35f348b845d69d7e4c048f1d656368817a91406",
+      "path": "src/everything/docs/startup.md",
+      "resource_id": "res-824410e0ddf61762964e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18414,
+      "kind": "document",
+      "metadata": {
+        "title": "Everything Server - Project Structure"
+      },
+      "mode": "100644",
+      "oid": "370b21488a57ce109db51bdcb9faac5bccf867b6",
+      "path": "src/everything/docs/structure.md",
+      "resource_id": "res-98db2ba09c6d53836b08",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2792,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3fadb8ea5cd8a712a83d4261c2339cd0b8e72d10",
+      "path": "src/everything/index.ts",
+      "resource_id": "res-0ec7b23ec086d91a20b0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2042,
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server that exercises all the features of the MCP protocol",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-everything",
+        "version": "2.4.1"
+      },
+      "mode": "100644",
+      "oid": "bde3bd74a1a608fd5b59752de1db06f84e112d24",
+      "path": "src/everything/package.json",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1144,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b0f0a0837de3b8f590257dd41541f925f28bb757",
+      "path": "src/everything/prompts/args.ts",
+      "resource_id": "res-bf4b197747ab8788081f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2087,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f319ac0a72885b618f99abf3a8a8c3398588aed6",
+      "path": "src/everything/prompts/completions.ts",
+      "resource_id": "res-60d218ac4afa76ecc21e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 576,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "22d6a22baf89bfc6eaa6e88316fdd5b206c467b8",
+      "path": "src/everything/prompts/index.ts",
+      "resource_id": "res-459e34dfa7eabab37b5f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2654,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "10278ee92931da40ad0d42d28fe991780633b90d",
+      "path": "src/everything/prompts/resource.ts",
+      "resource_id": "res-c42fff6640ca0cae46a4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 724,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cea0363654d8e9ec1049a3d075159858a72c6120",
+      "path": "src/everything/prompts/simple.ts",
+      "resource_id": "res-4aeed4268b16ea1f8082",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5994,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c4c4398a1f4cdceac96889255bc4c49bc07c3377",
+      "path": "src/everything/resources/collections.ts",
+      "resource_id": "res-55cdb02002c73f83c2fe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3009,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c78b9a40b1dc5ba75c06524c1c271090225d7519",
+      "path": "src/everything/resources/files.ts",
+      "resource_id": "res-3e64b2b762973a0a531f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1637,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f4182f87bb7d55557492e174d337e06de9aa58c5",
+      "path": "src/everything/resources/index.ts",
+      "resource_id": "res-33341c00718ec4158658",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5295,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b9211a363c8980e1d4c3562a94a637b9f2da1a8c",
+      "path": "src/everything/resources/minted.ts",
+      "resource_id": "res-80d1a1baad1c2934213e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2998,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d3c7dbc05c34522819844a2b0a43e4669bf12aa7",
+      "path": "src/everything/resources/session.ts",
+      "resource_id": "res-a3a1c2749d4ab59552b6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3010,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f69f5308b213db4f967df4ac4ee29dcb719c354d",
+      "path": "src/everything/resources/subscriptions.ts",
+      "resource_id": "res-0065de4c8ad001308a18",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7898,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "71dad191af36c459e79fe00705226ca04fd9bd39",
+      "path": "src/everything/resources/templates.ts",
+      "resource_id": "res-fd574ef778a82fd53b1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 620,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "fb4fc8e1236ac9c2bd342d5dc61e764a7209b496",
+      "path": "src/everything/server.json",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3466,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "53acde054536dd8ded46e519f12f56511f79cb93",
+      "path": "src/everything/server/context.ts",
+      "resource_id": "res-d633202f41c329d13851",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 23309,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a94c91f6bd70275f8799f4dfb3be11ebedbf7495",
+      "path": "src/everything/server/events.ts",
+      "resource_id": "res-52c8717ad0c30a67c5f5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2979,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8c70a6573213fa47586681bd1922d2c189144538",
+      "path": "src/everything/server/icons.ts",
+      "resource_id": "res-c278af27ad5bda032125",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8545,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cfa3c157b437118a0475f820454053d30f031087",
+      "path": "src/everything/server/index.ts",
+      "resource_id": "res-bd2de63715d1cc59f30b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2403,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4c9002f1e8531a91c73252b195c8c81f5c7f0af5",
+      "path": "src/everything/server/logging.ts",
+      "resource_id": "res-f538ecf33c7ece66c15d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2335,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "24f5e5633deaeed7a644d4d2805b93c2eda2cf1e",
+      "path": "src/everything/server/roots.ts",
+      "resource_id": "res-ade87b7caa99d52c9c4d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16140,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "67da99581e76351f746ef3d337603a90f960c032",
+      "path": "src/everything/server/tasks.ts",
+      "resource_id": "res-e6e2951eeed886acccf5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1159,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a35528eb43b88c9c5ff74d5c32ef066ee6112f6a",
+      "path": "src/everything/tools/echo.ts",
+      "resource_id": "res-a3334a7366c57969cfc1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3338,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cd3c3b22deb6d77be26f7c8f1a1b0f759a78aad3",
+      "path": "src/everything/tools/get-annotated-message.ts",
+      "resource_id": "res-2f56803bf5f1eca971f8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4390,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1d625c39ad7decf53f9b137338d2146af08ffe7e",
+      "path": "src/everything/tools/get-env.ts",
+      "resource_id": "res-f0244f4e419d710bec92",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4168,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "03c5f6c34d4561e1863e169316210aafbd33ed30",
+      "path": "src/everything/tools/get-header-params.ts",
+      "resource_id": "res-e16c89ced216958b4386",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2680,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "67af21e2624a614e6868fca0e3268417e4e28c29",
+      "path": "src/everything/tools/get-resource-links.ts",
+      "resource_id": "res-22c148b707843136093b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3466,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "87b746640e59080f482a8d90c05e942a8d9d1c3f",
+      "path": "src/everything/tools/get-resource-reference.ts",
+      "resource_id": "res-0aa3959959b80cc47e51",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3549,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b3dd66891f9ddfae451195eb2a1fc2bdd6d6ea98",
+      "path": "src/everything/tools/get-roots-list.ts",
+      "resource_id": "res-881576405bbf49edea60",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2671,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "17fb6943b63f111904bc08e634ee971c2b974710",
+      "path": "src/everything/tools/get-structured-content.ts",
+      "resource_id": "res-9a97ee3ed0b5700e16c1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1683,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9a025d77e3bd07156a4c94301f8af4ffd0ac34d4",
+      "path": "src/everything/tools/get-sum.ts",
+      "resource_id": "res-fa61497cbba2b41b659a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3131,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0211d036a361eda3245c56fdac2786e9f8f4862a",
+      "path": "src/everything/tools/get-tiny-image.ts",
+      "resource_id": "res-a4721645fbf549d5d468",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21752,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c95afebbd36e418dca6428984e078d601c3b7bf9",
+      "path": "src/everything/tools/gzip-file-as-resource.ts",
+      "resource_id": "res-7a28366d7dc89e66b687",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5941,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "55b8d4c3610b8c6594ef25541334acfd9042a4ed",
+      "path": "src/everything/tools/index.ts",
+      "resource_id": "res-b9bf2b537badf1eb4acb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9984,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fc64cedeeaa7d4bec79a12296659e7284dbf876c",
+      "path": "src/everything/tools/simulate-research-query.ts",
+      "resource_id": "res-b8a2b1f976d9ffb801bb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2777,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c63649e3ef7f6a343c9717e30685fb9ac2716c25",
+      "path": "src/everything/tools/toggle-simulated-logging.ts",
+      "resource_id": "res-3b25bbb012a84ab747db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2764,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c771c0d71934e6a1f0f026eed5f00e70fb4638b7",
+      "path": "src/everything/tools/toggle-subscriber-updates.ts",
+      "resource_id": "res-92237eab716e2f8e4521",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5186,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5219e8cf3bac443791d832bf7d472137380b7a86",
+      "path": "src/everything/tools/trigger-elicitation-request-async.ts",
+      "resource_id": "res-fe9542f553eb5fbeab7d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8461,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2299bdaf337dfba95fabdcc6dc4af576a137bc66",
+      "path": "src/everything/tools/trigger-elicitation-request.ts",
+      "resource_id": "res-2ea26bbb230ce7f048a6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2955,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b3777b74c34accfc052aae9ed99831cdb5e0f814",
+      "path": "src/everything/tools/trigger-event.ts",
+      "resource_id": "res-3228d18029ae7a285a8c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2379,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "099a5878c49b64a595d73903a3eb11e89891f025",
+      "path": "src/everything/tools/trigger-list-changed.ts",
+      "resource_id": "res-75459ef94413b9cbeafe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2590,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7b962fb027f7d9dd5933502227ab250e8ecd5600",
+      "path": "src/everything/tools/trigger-log-messages.ts",
+      "resource_id": "res-9549935431f0a8cd1c4c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3421,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "571cb2826d512fc5ff81fed9bca5c6c9169167df",
+      "path": "src/everything/tools/trigger-long-running-operation.ts",
+      "resource_id": "res-5eb2a2e77be4a283f98d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5741,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fc132eb2cc59edaad009bc67f7d1fdf389cffac2",
+      "path": "src/everything/tools/trigger-multi-step-elicitation.ts",
+      "resource_id": "res-ac42b55cbc0832456bbb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2368,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e4b5ee92b47cef19b7e02aa4f95106b9137fa76f",
+      "path": "src/everything/tools/trigger-resource-update.ts",
+      "resource_id": "res-891cdf71c7b0dce4caaf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4928,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a0481c39a7b8b05d5f36f25129faac9f4690b029",
+      "path": "src/everything/tools/trigger-sampling-request-async.ts",
+      "resource_id": "res-3a1010ae6dd6f47205f8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3386,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "314943bc5519c7800de4ec821caadefb3a842b1a",
+      "path": "src/everything/tools/trigger-sampling-request.ts",
+      "resource_id": "res-3a4a3fc3d5e0c45acdc6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10656,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b68dd9befc4f1bf979a7bdac3c40d0363ae2d566",
+      "path": "src/everything/tools/trigger-url-elicitation.ts",
+      "resource_id": "res-a65475b5ae9fa4322f96",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4566,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "930455a61e17ed129bcafbb99227e0e0e5dae8c5",
+      "path": "src/everything/transports/idle-sessions.ts",
+      "resource_id": "res-0fa0e4a667d9a02485b1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2158,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "80a270c58f9109a00714376bcd29331e923dab04",
+      "path": "src/everything/transports/in-memory-event-store.ts",
+      "resource_id": "res-5dfa2b03eb1294bb43b9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2832,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "68b5becbabf0fc76973669bcc3cfcee114788268",
+      "path": "src/everything/transports/listen.ts",
+      "resource_id": "res-d558ac70e30be7579172",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5653,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9926d590b68e8ef4ffe85ac5dfcd7b7f5bd6a7d1",
+      "path": "src/everything/transports/sse.ts",
+      "resource_id": "res-bd0d8ac30f41b83f077e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3275,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8cfb56ca5868cf3fd95da3e2a81e0787e033596b",
+      "path": "src/everything/transports/stdio.ts",
+      "resource_id": "res-f50fbea3a6b5757d5c3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16054,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "003f4b9cae7c621d8b6b610b9a79431d7b2bd50d",
+      "path": "src/everything/transports/streamableHttp.ts",
+      "resource_id": "res-2ce70bdb8feb1852ac6f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 292,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "56d027dff8accc36cfabbe4cef2fb092cc51deb1",
+      "path": "src/everything/tsconfig.json",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 604,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "ff8e7e95dbdbf8a35fc93cc097fdbba01613ab66",
+      "path": "src/everything/tsconfig.test.json",
+      "resource_id": "res-6e94b62f9bcf255436c0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1378,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "94358d6a7b4a9ea79314add43e9c288062077225",
+      "path": "src/everything/version.ts",
+      "resource_id": "res-9177101c39fbf40ccfde",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 829,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2b123e9c63e52e97c412bd12b457716b407d3e80",
+      "path": "src/everything/vitest.config.ts",
+      "resource_id": "res-7605d76729602b3a2911",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 186,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "7e11853048ae5d3325936bac0320fbb08cd02cda",
+      "path": "src/fetch/.gitignore",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "2c0733315e415bfb5e5b353f9996ecd964d395b2",
+      "path": "src/fetch/.python-version",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2387,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2f8cc3de9778a84626c1d1e26a389733d2b519a3",
+      "path": "src/fetch/Dockerfile",
+      "resource_id": "res-be1ae08166549983b690",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1059,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "596ffeee6699eaa9760900bc18ca53ae82dc6278",
+      "path": "src/fetch/LICENSE",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 29723,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A Model Context Protocol server that provides web content fetching capabilities. This server enables LLMs to retrieve and process content from web pages, converting HTML to markdown for easier consumption.",
+        "references": [
+          "https://github.com/alan-turing-institute/ReadabiliPy"
+        ],
+        "title": "Fetch MCP Server"
+      },
+      "mode": "100644",
+      "oid": "b746af976e1e60c1963195d3c4642df60aa2a9d0",
+      "path": "src/fetch/README.md",
+      "resource_id": "res-e0b258c696d0d11fe5c0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1501,
+      "kind": "package",
+      "metadata": {
+        "description": "A Model Context Protocol server providing tools to fetch and convert web content for usage by LLMs",
+        "name": "mcp-server-fetch",
+        "version": "2026.12.11"
+      },
+      "mode": "100644",
+      "oid": "c1c8f21dff6d301756721c460e69fd3a263b07e9",
+      "path": "src/fetch/pyproject.toml",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 554,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "931d14a9d2036e25ec33a084ef258b79e4925785",
+      "path": "src/fetch/server.json",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3925,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a94ab8a3b04fe9e3eff4284eaf71fcfdd67cabfa",
+      "path": "src/fetch/src/mcp_server_fetch/__init__.py",
+      "resource_id": "res-50c2b3c42773a643b565",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 57,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "318a21e789617d2ef82097159704bad91d869ae1",
+      "path": "src/fetch/src/mcp_server_fetch/__main__.py",
+      "resource_id": "res-80ee723c942e33f57d0f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5491,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5a4bb7aa5276560a4b34e11e8612d80f6f8f4485",
+      "path": "src/fetch/src/mcp_server_fetch/allowlist.py",
+      "resource_id": "res-b7b94ae6bb55601ae529",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2414,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5c1af471a19aaded0710c62e6b02281ac7af3f9a",
+      "path": "src/fetch/src/mcp_server_fetch/concurrency.py",
+      "resource_id": "res-c643ff2a5551d935d741",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8627,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d0754febb6fef653362c50389f9caa7e185cad4e",
+      "path": "src/fetch/src/mcp_server_fetch/mathml.py",
+      "resource_id": "res-bb9db8c7b8d50afa4cdb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7408,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0e28a8561a17827cb77aad8c0d86cb82326dad44",
+      "path": "src/fetch/src/mcp_server_fetch/memory.py",
+      "resource_id": "res-fafa7a9811ca517bbe54",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10522,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "23b043e183c8a2a12575afd685f050729134c3fc",
+      "path": "src/fetch/src/mcp_server_fetch/pinning.py",
+      "resource_id": "res-8b18e1a8558a19fb71d1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19833,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "597a94c804c021195af57e30f221214698fe3b41",
+      "path": "src/fetch/src/mcp_server_fetch/readability_js.py",
+      "resource_id": "res-9c86e0b73524cd3ebd04",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 54642,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f4c3bfdd97283b36559ca6100d8d913b38752568",
+      "path": "src/fetch/src/mcp_server_fetch/server.py",
+      "resource_id": "res-8a48ec76795dce62f485",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16870,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "96209b2b265fcd3a785285e090c5071e8839857a",
+      "path": "src/fetch/src/mcp_server_fetch/simplify.py",
+      "resource_id": "res-69cf202568236cfbdd8b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2412,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b066949a6abf8dc9cad966ede8402dc749ebfd1a",
+      "path": "src/fetch/src/mcp_server_fetch/timeout.py",
+      "resource_id": "res-f323cf8fe4aa6c193916",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5943,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5ce0a37614fbae79783a6a1497e9b6564529b8ca",
+      "path": "src/fetch/src/mcp_server_fetch/title.py",
+      "resource_id": "res-30c7b81a927f495c76e5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3498,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "How the fetch server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by defau"
+      },
+      "mode": "100644",
+      "oid": "42de67ec484371653df305633465d4ead10325e3",
+      "path": "src/fetch/src/mcp_server_fetch/transport.py",
+      "resource_id": "res-5150e352bff788aaa1ae",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 0,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "path": "src/fetch/tests/__init__.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 562,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Expose the shared fixtures in harness.py to pytest. The fixtures live in harness.py beside the helpers the tests import from it (``connect``, ``FakeWeb``); pytest only discovers fixtures from conftest.py, so this file re-exports them."
+      },
+      "mode": "100644",
+      "oid": "69cdb3a82320cb54f15328b20bfa8cba7a9c636e",
+      "path": "src/fetch/tests/conftest.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11909,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Shared harness for the fetch server tests (conftest.py re-exports the fixtures). Two pieces: - ``connect(...)`` runs the real ``serve()`` in-process and yields an initialized ``ClientSession`` linked to it over in-memory streams, so tests go through the server's validation and error mapping exactly as a client would. -"
+      },
+      "mode": "100644",
+      "oid": "5b6dc577ebc39bcdb3119c4a2e5f77097921b10c",
+      "path": "src/fetch/tests/harness.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10483,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The operator-configured host allowlist, ``--allowed-hosts`` (#2317). Entry parsing and matching are unit-tested directly in ``allowlist``; the enforcement is driven through the real server over the MCP protocol (see ``harness.connect``), so every request path is covered as a client sees it: the tool's page, the prompt'"
+      },
+      "mode": "100644",
+      "oid": "220ae1317434a3df3ed02c64c77f6396aa46a9e0",
+      "path": "src/fetch/tests/test_allowed_hosts.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2901,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "``--allowed-hosts`` wildcards are for domain names, never addresses (#5521). ``*.0.0.1`` used to be accepted and then matched, as a suffix, every IPv4 literal ending ``.0.0.1``: 10.0.0.1 and 127.0.0.1 alike. These tests pin both halves of the fix: such an entry is refused when the list is read, and an IP-literal host i"
+      },
+      "mode": "100644",
+      "oid": "6a841cf90dec2ed079d46e225f55aae21658c58c",
+      "path": "src/fetch/tests/test_allowed_hosts_wildcard_ip.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4834,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d2931b59811e4cfb7ae1181d7a980316fb7d8c90",
+      "path": "src/fetch/tests/test_empty_tree.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4313,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for the command-line entry points: ``main()``, ``__main__`` and the console script. ``main()`` and ``__main__`` run in-process with ``serve`` patched, so coverage sees them; only the console-script smoke spawns a process, to prove the installed entry point boots and speaks MCP over real stdio."
+      },
+      "mode": "100644",
+      "oid": "dac809a8ed309cd1cba58f67b8b3f7c9809d6a89",
+      "path": "src/fetch/tests/test_entrypoints.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7698,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "463c00cb9a1ab7d69744dbdf069272fa59e3467b",
+      "path": "src/fetch/tests/test_eras.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15643,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for the limits on simplifying a page's HTML to Markdown. Simplification (the pure-Python extractor, the hidden-content check, the Markdown conversion and the title) runs in a worker process that is stopped when the page's deadline (``simplify.DEADLINE_SECONDS``) passes, and its Markdown is capped at ``simplify.OU"
+      },
+      "mode": "100644",
+      "oid": "afc2d544f74485dc18e09bc2a970626f687b5899",
+      "path": "src/fetch/tests/test_extraction_limits.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8864,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bcb3b4376c46d658ae0ab181d3c99e6fd2e9291c",
+      "path": "src/fetch/tests/test_hidden_ssr.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8735,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e80261a08894ef39d6df91a6d5121bdf7ca9c4ff",
+      "path": "src/fetch/tests/test_html_charset.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5660,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6992d59f07ef740a02e173e1bc7ba79fe195de4d",
+      "path": "src/fetch/tests/test_http.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5098,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "197a90bef7590dcf78536d1d1fdc2d613b51a463",
+      "path": "src/fetch/tests/test_markdown_negotiation.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11981,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4862012d54ba88cc7e70d6b5ef70c4b5d81355f0",
+      "path": "src/fetch/tests/test_mathml.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5600,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Protocol-level tests for responses served without a Content-Type (#5134). A missing Content-Type header used to make every body count as HTML, so JSON, plain text and other payloads were pushed through readability and came back altered or as a simplification error. Now a header-less body is simplified only when it itse"
+      },
+      "mode": "100644",
+      "oid": "a0a7308112c23ed69373fe065528416e9ea2409b",
+      "path": "src/fetch/tests/test_missing_content_type.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2848,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6af5384854c492448b9a0c261ef3b84d19219879",
+      "path": "src/fetch/tests/test_non_cp1252_pages.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 22481,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for the limits #5866 adds to simplifying a fetched page. The follow-up to GHSA-3xw7-4r9f-3qf8 left three gaps, each pinned here: - One deadline per page (``simplify.DEADLINE_SECONDS``) that every stage draws from: the wait for a slot, each Readability.js run and each worker run. Before, each stage had its own bud"
+      },
+      "mode": "100644",
+      "oid": "46a309f17779d8a44addbe79987da1e98ab3c554",
+      "path": "src/fetch/tests/test_page_limits.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8972,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "be4978a31b7436e18e11ad36c6d13a2910be3e0c",
+      "path": "src/fetch/tests/test_page_title.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 37873,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cafa11bcd85697729202803e73d3365c25cd49dc",
+      "path": "src/fetch/tests/test_pinning.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3781,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The `fetch` prompt rejects a malformed `url` as a bad argument (#4914). The tool's `url` is an AnyUrl, so pydantic rejects a malformed one before the tool runs. The prompt's `url` is a plain string (prompt arguments always are), and it used to go to httpx unchecked: `httpx.InvalidURL` is not an `HTTPError`, so it escap"
+      },
+      "mode": "100644",
+      "oid": "bc19088ccbb97a7352ba960f4cb2a98b93a18852",
+      "path": "src/fetch/tests/test_prompt_url.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 54888,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e618b6d5b1842eace2c7c38e102a122b09c85685",
+      "path": "src/fetch/tests/test_protocol.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2243,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3fb11f8132a2f493a9df2b1952a3f1d01662c116",
+      "path": "src/fetch/tests/test_raw_prefix_and_deps.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6105,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for ``--no-readability-js`` (#4199): an operator opt-out from Node.js. The server runs Mozilla's Readability.js under Node whenever Node is on PATH (and may first run ``npm install``, see ``readability_js``). A deployment that must not start them can opt out: with the flag the server uses readabilipy's pure-Pytho"
+      },
+      "mode": "100644",
+      "oid": "d330cbfa280d6d08853613e2f6a290fefb376282",
+      "path": "src/fetch/tests/test_readability_js_opt_out.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 26100,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for the server's own Readability.js runner (``readability_js``). It replaces readabilipy's Node.js wrapper, which had no timeout and blocked the event loop (#5306), wrote ``npm install`` output to stdout, the stdio JSON-RPC channel (#5310), and could not find ``npm.cmd`` on Windows (#5313). Most tests put fake ``"
+      },
+      "mode": "100644",
+      "oid": "dae2cb2a3df2dd75be2df81e5beecfdcacf9db22",
+      "path": "src/fetch/tests/test_readability_subprocess.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18231,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Protocol-level tests for the cap on how much of a response body is read (#5370). The server used to read a whole body into memory before converting or truncating anything, so a URL serving a very large or endless body made it buffer all of it. It now streams the body and stops at ``MAX_RESPONSE_BYTES``: a page whose Co"
+      },
+      "mode": "100644",
+      "oid": "94bbbc589ff7742bce2075af74bae4270bef8c48",
+      "path": "src/fetch/tests/test_response_size_cap.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3101,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Protocol-level tests for how a robots.txt server error gates a tool fetch (#5197). RFC 9309 section 2.3.1.4 says a robots.txt that is unreachable because of a server error (5xx) means complete disallow. The fetch tool used to fall through on a 5xx and parse the error page as rules, and an error page holds no rules, so "
+      },
+      "mode": "100644",
+      "oid": "6e5a4b6e561631bac11a820c105a219de32960ed",
+      "path": "src/fetch/tests/test_robots_status.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8389,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Protocol-level tests for how a fetched body is decoded and a robots.txt read. These cover three things a robots.txt or page body may carry: a byte order mark ahead of a robots.txt's first line, a header charset that names a Python codec which is not a web text encoding, and a robots.txt whose groups would cost the pars"
+      },
+      "mode": "100644",
+      "oid": "1c9b4b727051b9cb20c5d103348c82323b73cf0a",
+      "path": "src/fetch/tests/test_robots_txt_parsing.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4762,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Unit tests for the pure helpers in server.py. Behavior a client can observe is tested through the protocol in test_protocol.py."
+      },
+      "mode": "100644",
+      "oid": "4d00250e44a6f8d1264e3fc29ebaad0b6b6f41fc",
+      "path": "src/fetch/tests/test_server.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9906,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for the configurable HTTP request timeout (#4448). The timeout is set at three levels, the most specific winning: the ``fetch`` tool's ``timeout_ms`` argument, then ``--timeout-ms`` / ``FETCH_TIMEOUT_MS``, then the 30 s the server always used. Tool and prompt tests drive the real server through an MCP client (``h"
+      },
+      "mode": "100644",
+      "oid": "cdfff775028fad73e1e4965ec741a6a4c7390091",
+      "path": "src/fetch/tests/test_timeout.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5263,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The private-address guard on IPv6 forms that carry an IPv4 address (#5181). Three /96 prefixes embed an IPv4 in their low 32 bits, and Python's ``is_global`` reads each as global whatever that IPv4 is: - the well-known NAT64 prefix ``64:ff9b::/96`` (RFC 6052), which a NAT64 gateway forwards to the embedded IPv4, so the"
+      },
+      "mode": "100644",
+      "oid": "2a599caa320dfcf890f41e5a0adf8dd90fe5deb9",
+      "path": "src/fetch/tests/test_translated_addresses.py",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 344944,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "d7ca39cad7dbb5b279355af0b3df6f221961c42f",
+      "path": "src/fetch/uv.lock",
+      "resource_id": "res-9ebddfcba72039508888",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 40647,
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-filesystem"
+      },
+      "mode": "100644",
+      "oid": "58cd16077939cba83110d3a04d4adf03c9ed2e28",
+      "path": "src/filesystem/CHANGELOG.md",
+      "resource_id": "res-aed3ce87d8c0c76b868c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2381,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c3f7af3d3fb164627bfb40c7ffd1d7d2048fb2cc",
+      "path": "src/filesystem/Dockerfile",
+      "resource_id": "res-ee1c07127a4fb50e45fb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 560,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "c7a1d649c0cdbbbc68d90b715a4b5f356030ed72",
+      "path": "src/filesystem/Dockerfile.dockerignore",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12227,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4a93985763241755401a10678395303de4e720ba",
+      "path": "src/filesystem/LICENSE",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 45234,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Node.js server implementing Model Context Protocol (MCP) for filesystem operations.",
+        "title": "Filesystem MCP Server"
+      },
+      "mode": "100644",
+      "oid": "e68299c295ccaaf02ec97fb35c31a7e9751c23ca",
+      "path": "src/filesystem/README.md",
+      "resource_id": "res-62110ab5b73d21cd73b8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6619,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "59e376e317d042fb82bf9cce2c4d0b44d2944e12",
+      "path": "src/filesystem/__tests__/allowed-directories.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2205,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "217362b8af6e7250ce619796b6728d3b0eed4d2b",
+      "path": "src/filesystem/__tests__/alternate-data-streams-host.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6480,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ba9bce278245fad403d00d27db901f5f1edf649b",
+      "path": "src/filesystem/__tests__/alternate-data-streams.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11639,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b4ffdcfc32e725b95750e469229983abb96ab103",
+      "path": "src/filesystem/__tests__/append-file.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4758,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f394df192854f256924ad4aa901be0ac7c92c7a5",
+      "path": "src/filesystem/__tests__/bin-smoke.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10557,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "52aadda9acae75406f5b0420a442db1e55afe376",
+      "path": "src/filesystem/__tests__/bounded-walk.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9830,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "09f4748a5bbbac531aeccc80d2113e4c25a9fe0b",
+      "path": "src/filesystem/__tests__/confine-roots.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12297,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e2e587c8cd7d6f9d68726716e5a6fa8ccdd4c8a9",
+      "path": "src/filesystem/__tests__/copy-file.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5355,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1cb9ed92a3796208b1037ebe047df81ae396c878",
+      "path": "src/filesystem/__tests__/directory-tree-depth.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4881,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b37867a356e67e2a5e2420dd54280c39089f9d5b",
+      "path": "src/filesystem/__tests__/edit-file-concurrent.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8903,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "25ee424a2c1bcbd8a68d6c9ea572c1ed38867c24",
+      "path": "src/filesystem/__tests__/edit-file-mismatch.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10151,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ba392c71b620094490e3f4de58ce63c44481184c",
+      "path": "src/filesystem/__tests__/edit-mixed-line-endings.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2891,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7bc889a06c94459ea1c79618074e3984ad73f3c2",
+      "path": "src/filesystem/__tests__/edit-oldtext-description.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5227,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3a2c6e15f635451968b2a67242026a27c55c6c37",
+      "path": "src/filesystem/__tests__/edit-trailing-newline.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6848,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "90d6f43d4e9e969767fcd4729573edd8c002f03a",
+      "path": "src/filesystem/__tests__/eras.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7090,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "00c3d899eacb377910376bbfe1962e3dc462ec27",
+      "path": "src/filesystem/__tests__/exclude-glob-prunes-dir.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12946,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b680c80b22c16af2ee3fc8e87bdf3a81f912593a",
+      "path": "src/filesystem/__tests__/file-resources.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3227,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5e7d6afff25abd0afaee05eff9daaf9cd1004bfd",
+      "path": "src/filesystem/__tests__/helpers.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8319,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3c10a13e5e8b1fac0268475f024f0a1e7ddc5203",
+      "path": "src/filesystem/__tests__/http.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4552,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "295a4f0361911547a981aa611af4f25373a50def",
+      "path": "src/filesystem/__tests__/input-descriptions.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 52505,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "33b93a9437a294d439ce55dfe27b1ab21a4eac33",
+      "path": "src/filesystem/__tests__/lib.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6891,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "176977a7ed681a48954719321ab7a610b587f2b6",
+      "path": "src/filesystem/__tests__/list-anchored-windows.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6551,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6502e12182e628d3795892d5e0bc3ebb6f0709fb",
+      "path": "src/filesystem/__tests__/list-anchored.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2825,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3a4ff37c1dfe620adf975cbdcd8cf40ef18dfc2d",
+      "path": "src/filesystem/__tests__/list-directory-descriptions.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6326,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a2469ebf462ab5bd49f0ac7c8d56fcd49b47522c",
+      "path": "src/filesystem/__tests__/missing-parent-error.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7939,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1dd528d2ec9512316d3c0bf0bd4be7c9413a8764",
+      "path": "src/filesystem/__tests__/move-into-own-subtree.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16796,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "506a581c9c6c6f6ea827653b98961eaec0845598",
+      "path": "src/filesystem/__tests__/outside-path-errors.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16712,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "38a3330e9f6209deeaf2f8be3ee0458fcbc23d1d",
+      "path": "src/filesystem/__tests__/path-utils.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 48633,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "51a19101459bf4b927e06be9022a46dd43a44014",
+      "path": "src/filesystem/__tests__/path-validation.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 56048,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a85cd521a8b6ff92c1eeec071d515ce9a4253c49",
+      "path": "src/filesystem/__tests__/pinned-directory.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9154,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "592edd69c63f32d72bd26199123a337797c79b92",
+      "path": "src/filesystem/__tests__/read-anchored.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20813,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ffb3d6a1394d00615c8398a056701704a4be287e",
+      "path": "src/filesystem/__tests__/read-only-dirs.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19292,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7fa2f5e1283fc87e3f4e57b9c1c2d19ef83fe81a",
+      "path": "src/filesystem/__tests__/read-only-identity.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18886,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4108d85cad0cc5b1ef98115e1e7b62f4836848b2",
+      "path": "src/filesystem/__tests__/read-only-renamed-in.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7516,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "73fa2707fcfd8f717d0f6e1784d80e085f60723c",
+      "path": "src/filesystem/__tests__/read-only.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6487,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "862998173cef054d2fda859d07e600c60a48ac42",
+      "path": "src/filesystem/__tests__/roots-utils.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5860,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5ca132ccde70771afddda4c876e62329cf39ad9f",
+      "path": "src/filesystem/__tests__/search-exclude-patterns.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4224,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "589b93740cb796586026cf51caa67627436fb439",
+      "path": "src/filesystem/__tests__/search-files-description.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6584,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e987f7a4a2a90ff65477ea86cf4e68b1168f8d3d",
+      "path": "src/filesystem/__tests__/search-swapped-subdirectory.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6061,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4febd945284e6301651983755589b8db7e2a0884",
+      "path": "src/filesystem/__tests__/search-unreadable.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 22905,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "605c9efbce7e117b4e663a2cbc8e5123b0047150",
+      "path": "src/filesystem/__tests__/server-paths.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 31333,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "355231a1154d50f18fcad40a4debe216f88cb02f",
+      "path": "src/filesystem/__tests__/server-roots.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 80716,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5842e777faeb9fe8bb26eaec911c2b279aae48c1",
+      "path": "src/filesystem/__tests__/server-tools.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12996,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "74d6d11079efbfe40e13264e9807c4dc678f417d",
+      "path": "src/filesystem/__tests__/stdio.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2877,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fe768465de3eef3a674a91a39d4379dcf11d3666",
+      "path": "src/filesystem/__tests__/tool-annotations.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7295,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8eadbe10413b46988ac617c8a9139f4904192323",
+      "path": "src/filesystem/__tests__/unrepresentable-directory-args.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6531,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f801f9d63e3c0c2da63e2001f1d28683a9f18a5f",
+      "path": "src/filesystem/__tests__/unrepresentable-request-paths.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1497,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4953d3c01ff8e5f26f0e6e3e251f8d14152fbb06",
+      "path": "src/filesystem/__tests__/version.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4259,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "214dfeef38bbb00fbc20a4b65504d925764074c7",
+      "path": "src/filesystem/__tests__/win32-link-targets.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6210,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9fa9dc65c0624c5f286d1366db9663be6dd08ba",
+      "path": "src/filesystem/__tests__/win32.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2610,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0687c1b816927464450b78ba694aea1f6f508d88",
+      "path": "src/filesystem/__tests__/windows-reserved-names-host.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9769,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d1f2bf4e78c77610dbe0c77cb1cf8312b9ef2ccc",
+      "path": "src/filesystem/__tests__/windows-reserved-names.test.ts",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3787,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "45627d46b8294aa229af832ace0c8f260a4291a9",
+      "path": "src/filesystem/allowed-directories.ts",
+      "resource_id": "res-31b0e371234fde80a991",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9065,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5ff8ef76f74e5c0ba5c296a93b2838ccd66788e2",
+      "path": "src/filesystem/file-resources.ts",
+      "resource_id": "res-a129c561874d80ffd9cb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4488,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f4d6b0b79c397269927d55ad002a71887beacef0",
+      "path": "src/filesystem/http.ts",
+      "resource_id": "res-74fe85269d592ec8b210",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15552,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "41bac28dcd42b85a9e011bb083f36ff9de04ee3c",
+      "path": "src/filesystem/index.ts",
+      "resource_id": "res-aa601c5b57e1ae1d4df8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 69800,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3f1961484b329bbd5cace14ab8db2ea3b0612093",
+      "path": "src/filesystem/lib.ts",
+      "resource_id": "res-aa739ab454bd9612b585",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1766,
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server for filesystem access",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-filesystem",
+        "version": "2.4.3"
+      },
+      "mode": "100644",
+      "oid": "c2110ef0c9c971e5297c57a6069703b84a70dda2",
+      "path": "src/filesystem/package.json",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9736,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "82de87e02e5123723c09948f40a2b3a4af9ed417",
+      "path": "src/filesystem/path-utils.ts",
+      "resource_id": "res-2a968f5abcd2e0e56b27",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8905,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "47e4afb25cbcd0bf99b2295372c796b2276f7401",
+      "path": "src/filesystem/path-validation.ts",
+      "resource_id": "res-abb37d0f78b7f6a8fac1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 50837,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "30af6c20eca2bfc0b138911c89aa00f61193c805",
+      "path": "src/filesystem/pinned-directory.ts",
+      "resource_id": "res-1d65e84e627caa33cb46",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18122,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7e710ca8b3d06ab9bb021d4deecb93b68e2afb96",
+      "path": "src/filesystem/read-only-directories.ts",
+      "resource_id": "res-b7611c6841cf0123b697",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4175,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b97b35c817da7ac3b571ebb3f0d8e3b3e8162cda",
+      "path": "src/filesystem/roots-utils.ts",
+      "resource_id": "res-b7f5ef07e9a9c45d0034",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 950,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "32574b890852804e9310a4a2efd5d051911d1220",
+      "path": "src/filesystem/server.json",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 50663,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a3ebe352a75b2101eb0716b5e197ff5f4c0a2812",
+      "path": "src/filesystem/server.ts",
+      "resource_id": "res-1a6709bb8df2eb5be305",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 306,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c9436ba5a9ce27845670d403dbc33e4928e0bafb",
+      "path": "src/filesystem/tsconfig.json",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 546,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1876ccdb6fb703c10eeceaed8ecd21751aa41579",
+      "path": "src/filesystem/tsconfig.test.json",
+      "resource_id": "res-c843856b90ba629bccdd",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1378,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fe1e594525638dd0a8ab6bcbe2b4c666f142ac39",
+      "path": "src/filesystem/version.ts",
+      "resource_id": "res-2c9f5a89ad837b450975",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 825,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d1001675eb7dda137faba6a971a7267832c8ad8f",
+      "path": "src/filesystem/vitest.config.ts",
+      "resource_id": "res-de4ebf886b2f336018f0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 103,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "b9f2b256a66613cca0bb6bc6d8dceaa9ab1f9908",
+      "path": "src/git/.gitignore",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "c8cfe3959183f8e9a50f83f54cd723f2dc9c252d",
+      "path": "src/git/.python-version",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3028,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "986e45b21c748c1c76b93bea1f8f886feafa69af",
+      "path": "src/git/Dockerfile",
+      "resource_id": "res-196c631006cd2a5c1824",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1059,
+      "duplicate_of": "src/fetch/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "596ffeee6699eaa9760900bc18ca53ae82dc6278",
+      "path": "src/git/LICENSE",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 32835,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A Model Context Protocol server for Git repository interaction and automation. This server provides tools to read, search, and manipulate Git repositories via Large Language Models.",
+        "references": [
+          "https://github.com/zed-industries/zed"
+        ],
+        "title": "mcp-server-git: A git MCP server"
+      },
+      "mode": "100644",
+      "oid": "eee2a0486051fb32d506d4ac24e20ff379af43ce",
+      "path": "src/git/README.md",
+      "resource_id": "res-5d147d50ead3ef1486f3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1531,
+      "kind": "package",
+      "metadata": {
+        "description": "A Model Context Protocol server providing tools to read, search, and manipulate Git repositories programmatically via LLMs",
+        "name": "mcp-server-git",
+        "version": "2026.12.11"
+      },
+      "mode": "100644",
+      "oid": "d3b7db77a360a6b62010391d0d5d007583830074",
+      "path": "src/git/pyproject.toml",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 568,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8056b60a3926e10673bc764fb2f495613ba46cb9",
+      "path": "src/git/server.json",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1532,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "49ad5cb124e3d7a3bfec781986c6b3f9c8685624",
+      "path": "src/git/src/mcp_server_git/__init__.py",
+      "resource_id": "res-56c28c9a83c24e0302ea",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 55,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "beda6b0eab59994c118a91084d540f7663651fc7",
+      "path": "src/git/src/mcp_server_git/__main__.py",
+      "resource_id": "res-5b0894c3255a9c75011a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 0,
+      "duplicate_of": "src/fetch/tests/__init__.py",
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "path": "src/git/src/mcp_server_git/py.typed",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 75345,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "019e065e0562b917628266b8e02617e64b46d71d",
+      "path": "src/git/src/mcp_server_git/server.py",
+      "resource_id": "res-130b069792c5b5f936fb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3496,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "How the git server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by default"
+      },
+      "mode": "100644",
+      "oid": "0786cb5fcbb1649341575ed9dd4b6061d23ecc81",
+      "path": "src/git/src/mcp_server_git/transport.py",
+      "resource_id": "res-2c182bce1104a2085f69",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5629,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Shared fixtures: temporary repositories and an in-process MCP client. `connect()` drives the real `serve()` through the protocol without a subprocess: `stdio_server` is patched to hand `serve()` the server side of a pair of in-memory streams, and a `ClientSession` talks to the other side. Every assertion is then made o"
+      },
+      "mode": "100644",
+      "oid": "5ab5b6926db578084eccb169a92f796e849003c5",
+      "path": "src/git/tests/conftest.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14989,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "719d0115d44e0062f721ce222dcc06d3bee29534",
+      "path": "src/git/tests/snapshots/list_tools.json",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5347,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "How `git_commit` reads `GIT_AUTHOR_DATE` and `GIT_COMMITTER_DATE` (#5690). GitPython's `index.commit()` parses these variables with its own `parse_date()`, which rejected ISO-8601 forms `git commit` accepts, so a server started with `GIT_AUTHOR_DATE=2026-01-01T00:00:00Z` failed every commit. `git_commit` now has git pa"
+      },
+      "mode": "100644",
+      "oid": "43dd3f5571fcf5095736995862a7970e346a0aa5",
+      "path": "src/git/tests/test_commit_dates.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11200,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Startup paths: `serve()` before the protocol starts, `main()` and `-m`. Everything here runs in-process except one subprocess smoke of the `mcp-server-git` console script."
+      },
+      "mode": "100644",
+      "oid": "d77c96a47a8ac58732d4dd3381d69b1d4ba662fd",
+      "path": "src/git/tests/test_entrypoints.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10865,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "765caef5a90b8385279355b3fa95da8266056b7f",
+      "path": "src/git/tests/test_eras.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4125,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "A tool's `repo_path` is taken literally: no `$NAME` or `~` in it is expanded. GitPython's `Repo()` expands environment variables in the path it is given unless it is passed `expand_vars=False`, and expands a leading `~` (from `HOME`) in any relative path. A `$NAME`, `${NAME}` or `~` in `repo_path` must name a file whos"
+      },
+      "mode": "100644",
+      "oid": "6441245409e5273f62ae7f339cbd9565893f25c6",
+      "path": "src/git/tests/test_expand_vars.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6582,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cce6e525bc7da32e36772edf2da138de31acd5f4",
+      "path": "src/git/tests/test_http.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4302,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "92bd8d1cf19fa7f4150d271c1719a44fc6cc76f6",
+      "path": "src/git/tests/test_identity.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 22162,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Protocol-level tests for the git_merge tool (#659). git_merge merges a source into the current branch and either succeeds or leaves the repository exactly as it was: it refuses a dirty tree, a detached HEAD and a merge already in progress, allows only a fast-forward unless told otherwise, and aborts a merge that stops "
+      },
+      "mode": "100644",
+      "oid": "b453d22a3b52dbd05c7fd51914a0a51efb5bbfef",
+      "path": "src/git/tests/test_merge.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11113,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ab825ae3fd7816a0f9f93082895e891c88b0093b",
+      "path": "src/git/tests/test_prompts.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 71337,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9e5adbb8af6cba72c5756dbba7056692216755eb",
+      "path": "src/git/tests/test_protocol.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15196,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Tests for git_remote (#1611): listing remotes without leaking credentials. The tool's output goes to the model, and a remote URL can carry a credential (`https://user:token@host/...`), so most of these pin `redact_url`'s rule: the whole userinfo is redacted except an SSH username, which names an account and authenticat"
+      },
+      "mode": "100644",
+      "oid": "e2ee26d3a444a98f2f24f0a5b12be6b472de65c0",
+      "path": "src/git/tests/test_remote.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4253,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The `--repository` root is fixed when the server starts: its path and the directory at that path. Each call compares the path it is given against the root as resolved at startup, and refuses once that path is no longer the same directory: the root renamed away and a symbolic link, or another directory, put in its place"
+      },
+      "mode": "100644",
+      "oid": "1b020f77d6c55ba7d58e9be4e9d49acd8043538c",
+      "path": "src/git/tests/test_root_identity.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 45030,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "20fc1644a1d40c71f39de0fdae12f9d1f2db9fed",
+      "path": "src/git/tests/test_server.py",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 333633,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "9207b7c50db831d2ed547b3c999ae8600a4a46a6",
+      "path": "src/git/uv.lock",
+      "resource_id": "res-0258d4dd5dd89355c4fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20953,
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-memory"
+      },
+      "mode": "100644",
+      "oid": "6640dd59870ac7dcb2a58afd6f6e57e2ab6056b4",
+      "path": "src/memory/CHANGELOG.md",
+      "resource_id": "res-f99b73a3cbfa35000926",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3399,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b024edb0168565acac4ff27f24854a611e7eb63b",
+      "path": "src/memory/Dockerfile",
+      "resource_id": "res-c3c5f593091071e90afb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 540,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "f67194e0cfe4218a27a49b06037dcf1728d50659",
+      "path": "src/memory/Dockerfile.dockerignore",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12227,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4a93985763241755401a10678395303de4e720ba",
+      "path": "src/memory/LICENSE",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 28481,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A basic implementation of persistent memory using a local knowledge graph. This lets Claude remember information about the user across chats.",
+        "title": "Knowledge Graph Memory Server"
+      },
+      "mode": "100644",
+      "oid": "541ca3a22c9f0321d8b86f7c8a2a09a108a1f974",
+      "path": "src/memory/README.md",
+      "resource_id": "res-19d796b24145a78c0158",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6105,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4cd7d54ee954eee14a34817d28873d1eddaf5042",
+      "path": "src/memory/__tests__/atomic-save.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2841,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "700096cad74cd8baa6a6587ece846a45fd4a6259",
+      "path": "src/memory/__tests__/create-repeated-observations.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2990,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d3d9208119f5f10e0850e56395b7debb32bb4865",
+      "path": "src/memory/__tests__/create-reporting.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4811,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2dba5e8e20224227b675880b9d91066cb4683ba4",
+      "path": "src/memory/__tests__/entry-point.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7235,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3086ef8386a2934212fa69c2133a06c2fd9a6bac",
+      "path": "src/memory/__tests__/eras.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7986,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "20a3b3a70861b40f286204565004ee73a06b915a",
+      "path": "src/memory/__tests__/external-destruction.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8497,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7954533f6f5a7dbbd5f216bc55e7ca61c82d1938",
+      "path": "src/memory/__tests__/extra-fields.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 59203,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ff07a57761f86532590f6365371f56937e5eadc8",
+      "path": "src/memory/__tests__/file-lock.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11491,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8633ef3f5f2586d6ec74b82e6c2220affea0059b",
+      "path": "src/memory/__tests__/file-path.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5571,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "12b8aa5365b03c22a1dbfdc4a7d2fd737f675608",
+      "path": "src/memory/__tests__/graph-path-symlink-mode.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3536,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "37391e0730c45cf130c55eeb8e88147915f9f657",
+      "path": "src/memory/__tests__/graph-path-symlink.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5097,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "983ff42829eca24279528005bb7822b6fda79d1c",
+      "path": "src/memory/__tests__/guard-clearing.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2881,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0615304ea898e98d9c62b3a9ecb17fd4c4eaac31",
+      "path": "src/memory/__tests__/helpers.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12284,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "70af182f6ccfae54f9c2b8d75025c8e3279f17b2",
+      "path": "src/memory/__tests__/http.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2407,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dae7c8aa917d9fb8832671bc7d9e5d2c3daccb9e",
+      "path": "src/memory/__tests__/input-descriptions.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9609,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4d01dd9912ca1c1c9b5ee7c3dad24088988eae0d",
+      "path": "src/memory/__tests__/invalid-record-removal.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 32863,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d8ad963070e8a8f0c3b9d389ab37efc3d801647b",
+      "path": "src/memory/__tests__/knowledge-graph.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7699,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5060b2e56df21cf02072ee0bd1f4540bbe12653f",
+      "path": "src/memory/__tests__/lock-refresh-symlink.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6489,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1c3f2de6bdb54e1f8b91e9afc32d478180bd0c16",
+      "path": "src/memory/__tests__/missing-directory.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20141,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ffadf11287a57e52753d904ffaa60b2512619a18",
+      "path": "src/memory/__tests__/persistence.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8321,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ec0435bf3811f71640b1d1baa2bd5d49e24ba838",
+      "path": "src/memory/__tests__/read-options.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7922,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0e9d119177622b54ceede9d85906fae8ff655af7",
+      "path": "src/memory/__tests__/resource.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5440,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3a59fbe1d881eff937bc35788343b318a66a22b2",
+      "path": "src/memory/__tests__/scale-round-trip.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2207,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "26f1b2cb62a9b8d453c206da19abc6c941546900",
+      "path": "src/memory/__tests__/server-version.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4477,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f1b78422871f090e7eb8c178d19714ad7f3cf6f1",
+      "path": "src/memory/__tests__/sibling-faces.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2411,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "81cecdf2cf53d692b37e21c0c743d8172565f8d5",
+      "path": "src/memory/__tests__/stdio-smoke.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4056,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "40224cb3e247788cf22604b4a06ca030e580d593",
+      "path": "src/memory/__tests__/tool-descriptions.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 43043,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "47256a19d1efcc159d8f16a4497eb7fac0343c8b",
+      "path": "src/memory/__tests__/tools.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13723,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9ea86705dea81348c7ad22b4e2c62dfd9c03cae",
+      "path": "src/memory/__tests__/write-limits.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15270,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a43b2da1f6f2ec8330184e1500bc61a8acf8f16b",
+      "path": "src/memory/__tests__/write-lookups.test.ts",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5001,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7d4846d2ae3dedbc398238d0e3ddef94076dc096",
+      "path": "src/memory/http.ts",
+      "resource_id": "res-3d2e9f5b5dee1ffa18a7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 98203,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ee0b00e9e2740382d924ad5fd8b3898e3e46b6a0",
+      "path": "src/memory/index.ts",
+      "resource_id": "res-cca3638bb34132b76f64",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1676,
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server for enabling memory for Claude through a knowledge graph",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-memory",
+        "version": "2.2.3"
+      },
+      "mode": "100644",
+      "oid": "2f0be925835ff6edd8c98f6efa954762d9b8f983",
+      "path": "src/memory/package.json",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 598,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "400b34e3fae8293668035aa3643a19e72b6ebb28",
+      "path": "src/memory/server.json",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 232,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "2e306867345b455388688c24ad78f4d571aa1e7f",
+      "path": "src/memory/tsconfig.json",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 546,
+      "duplicate_of": "src/filesystem/tsconfig.test.json",
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1876ccdb6fb703c10eeceaed8ecd21751aa41579",
+      "path": "src/memory/tsconfig.test.json",
+      "resource_id": "res-83a5116b5b4df477fd8b",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 970,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9bcaa48318044f5b295d271cca6d7e0823c8fcdd",
+      "path": "src/memory/version.ts",
+      "resource_id": "res-0b7ba527f084d9ccef71",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 697,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "aefb5003331be9dd8c1894a4c25409de970eaf62",
+      "path": "src/memory/vitest.config.ts",
+      "resource_id": "res-75a87246cf90cff43a56",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10472,
+      "kind": "document",
+      "metadata": {
+        "title": "@modelcontextprotocol/server-sequential-thinking"
+      },
+      "mode": "100644",
+      "oid": "4253b814394af849454540f8d12d628b178b57dc",
+      "path": "src/sequentialthinking/CHANGELOG.md",
+      "resource_id": "res-e98e2cd3dcac098a306b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2191,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d366405e8ff86ceee2e68017744757a64c5ba11d",
+      "path": "src/sequentialthinking/Dockerfile",
+      "resource_id": "res-ee21c42a5e4d5b4247f3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 600,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "5f37b17527bdcc700a327c8f29e5c498c76c0804",
+      "path": "src/sequentialthinking/Dockerfile.dockerignore",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12227,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4a93985763241755401a10678395303de4e720ba",
+      "path": "src/sequentialthinking/LICENSE",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10721,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "An MCP server implementation that provides a tool for dynamic and reflective problem-solving through a structured thinking process.",
+        "title": "Sequential Thinking MCP Server"
+      },
+      "mode": "100644",
+      "oid": "c2ac961443178fecbad4bffdcc4fa1c06ad192d2",
+      "path": "src/sequentialthinking/README.md",
+      "resource_id": "res-7bd7bc5e701a2ed3150e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3645,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "96407c6329a0bfbc91f4fc5e2a00b21e04092975",
+      "path": "src/sequentialthinking/__tests__/entry-point.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6811,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "aeb0c701a9d42a870a22d24788b1a617740002f7",
+      "path": "src/sequentialthinking/__tests__/eras.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3717,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d36f8e45e741074e55643b23cb0cf4dae0fec74c",
+      "path": "src/sequentialthinking/__tests__/helpers.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8959,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9148e687d8c185e1202c4eaab92ed2936381369c",
+      "path": "src/sequentialthinking/__tests__/http.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2264,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8aab897865e1f79445044174a8500f8b01801ecb",
+      "path": "src/sequentialthinking/__tests__/input-descriptions.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5935,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8df78f6a4e390f2b96848b839ee3f94cbb0be49a",
+      "path": "src/sequentialthinking/__tests__/input-schema.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2848,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0319cb3332c1fcdcc42c7fd503efe452bb85e43d",
+      "path": "src/sequentialthinking/__tests__/item-size.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2579,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "38d832a3347cd3825f134872ee6cd4cf45b5f633",
+      "path": "src/sequentialthinking/__tests__/server-version.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5326,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "70e91ca93d93e9d207668a96e97be4fd5c09c2a0",
+      "path": "src/sequentialthinking/__tests__/stdio-smoke.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17684,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5410ebb284aa9fec03e99b89d58176207e4a3f35",
+      "path": "src/sequentialthinking/__tests__/thinking.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17692,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dda69ba0972335e4616320c6747d9b3c4fda7ce1",
+      "path": "src/sequentialthinking/__tests__/thought-logging.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7453,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1f621760642c9723d493f59d7c371fd2f5d5ecdf",
+      "path": "src/sequentialthinking/__tests__/tools-list.test.ts",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4578,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "81c81f782f784a0077dc78cd2658815e84cc9202",
+      "path": "src/sequentialthinking/http.ts",
+      "resource_id": "res-d94932e22a4ed23dd678",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10029,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5f2bf98d53012bb55fd85b8bac3a65ad1d673ce6",
+      "path": "src/sequentialthinking/index.ts",
+      "resource_id": "res-a82c6228d78600aa4445",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11510,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cc13c50840f2a34463dde3a37357072b87c49f5b",
+      "path": "src/sequentialthinking/lib.ts",
+      "resource_id": "res-c0eee4641c92fe786c6e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1725,
+      "kind": "package",
+      "metadata": {
+        "author": "Model Context Protocol a Series of LF Projects, LLC.",
+        "description": "MCP server for sequential thinking and problem solving",
+        "homepage": "https://modelcontextprotocol.io",
+        "license": "SEE LICENSE IN LICENSE",
+        "name": "@modelcontextprotocol/server-sequential-thinking",
+        "version": "2.2.1"
+      },
+      "mode": "100644",
+      "oid": "dc0e9196189385878ea2ccfd70d41799dead73ed",
+      "path": "src/sequentialthinking/package.json",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 652,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "961f0f96766df0834d7219e97a524ba713d26d53",
+      "path": "src/sequentialthinking/server.json",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 232,
+      "duplicate_of": "src/memory/tsconfig.json",
+      "kind": "data",
+      "mode": "100644",
+      "oid": "2e306867345b455388688c24ad78f4d571aa1e7f",
+      "path": "src/sequentialthinking/tsconfig.json",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 546,
+      "duplicate_of": "src/filesystem/tsconfig.test.json",
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1876ccdb6fb703c10eeceaed8ecd21751aa41579",
+      "path": "src/sequentialthinking/tsconfig.test.json",
+      "resource_id": "res-dd1755bce04c379b06ac",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1002,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4f7a2338eb5bdd808f42292eb0caacfd3cd58740",
+      "path": "src/sequentialthinking/version.ts",
+      "resource_id": "res-6f893baba00d1a25505c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 656,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a0211ed4154a3223fb48d28507ff99d2d0d30f86",
+      "path": "src/sequentialthinking/vitest.config.ts",
+      "resource_id": "res-27f8074b1dfbebd05a59",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 161,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "316f0c58792a02884dba23ac6bcc1ea392b97f3a",
+      "path": "src/time/.gitignore",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5,
+      "duplicate_of": "src/git/.python-version",
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "c8cfe3959183f8e9a50f83f54cd723f2dc9c252d",
+      "path": "src/time/.python-version",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2893,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "70189ddf18b1da355aa50ae74bdcae4dec668251",
+      "path": "src/time/Dockerfile",
+      "resource_id": "res-e53bd5f1d67ab1be0317",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14525,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A Model Context Protocol server that provides time and timezone conversion capabilities. This server enables LLMs to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.",
+        "title": "Time MCP Server"
+      },
+      "mode": "100644",
+      "oid": "f9547ddd0b66f98dced14f7a503116125a9d913b",
+      "path": "src/time/README.md",
+      "resource_id": "res-c1a80897fc4408321394",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1380,
+      "kind": "package",
+      "metadata": {
+        "description": "A Model Context Protocol server providing tools for time queries and timezone conversions for LLMs",
+        "name": "mcp-server-time",
+        "version": "2026.12.5"
+      },
+      "mode": "100644",
+      "oid": "20770b24fc38669a896461cd0790fcda7785bc22",
+      "path": "src/time/pyproject.toml",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 541,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "878d020b3607ca002ae193d333e708f7a7350f2e",
+      "path": "src/time/server.json",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1032,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "70d6ff6551e0b515c5b61412a78cc8e811422bcf",
+      "path": "src/time/src/mcp_server_time/__init__.py",
+      "resource_id": "res-2f403708207329539e51",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 41,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "27adff28bdc1878718ea62a5ca0a3f25c3872194",
+      "path": "src/time/src/mcp_server_time/__main__.py",
+      "resource_id": "res-926530a318eefe990708",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19470,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "195835f53b24a73210cccbb90e30f5adeeda648c",
+      "path": "src/time/src/mcp_server_time/server.py",
+      "resource_id": "res-5501d8e7e48bca6dc557",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3497,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "How the time server is reached: stdio (the default) or Streamable HTTP (#576). `--transport streamable-http` serves the same server on one `/mcp` endpoint through the SDK's Streamable HTTP app, which answers 2026-07-28 and 2025-era clients alike. It listens on `HOST`:`PORT` from the environment, loopback:3001 by defaul"
+      },
+      "mode": "100644",
+      "oid": "a1d7064e4375a297339fece02f8a06815a1518ca",
+      "path": "src/time/src/mcp_server_time/transport.py",
+      "resource_id": "res-fc4c92fd52d4eef0656b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5345,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a16157c7a7e6986102c0df80e6e3cc02b37cf4d3",
+      "path": "src/time/tests/test_entrypoints.py",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7205,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "60ad14d396e42cb9b85a83c88fde0387eb9d0d48",
+      "path": "src/time/tests/test_eras.py",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5960,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b23866dcac0425cc55ad44341380a29a26bc20df",
+      "path": "src/time/tests/test_http.py",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 60396,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e6504ffdad8cb012943c52f9b6f3474664a0f73a",
+      "path": "src/time/tests/test_protocol.py",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 19383,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dcb9a5e9d2bacde861724199251cf564a9fa1f85",
+      "path": "src/time/tests/test_server.py",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 337218,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "b31200db9788c0bd3ca112d03b1d0991d4010b71",
+      "path": "src/time/uv.lock",
+      "resource_id": "res-6463bc847e7a4a1c35b8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 322,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "208ca01e412ce8718fbcfc9ab10f63abb1f6c588",
+      "path": "tsconfig.json",
+      "resource_id": "res-b55cdbef4907b7045f32",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+    "tree": "fd71024647509f99ef31d3e900ad2909c69df741"
+  }
+}

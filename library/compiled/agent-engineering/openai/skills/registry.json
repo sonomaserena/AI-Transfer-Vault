@@ -1,0 +1,2434 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 1,
+        "configuration": 1,
+        "document": 13,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 17,
+      "fingerprint": "1aace2d225c194b9914ea3817e4b09d1868d1701c26936970d2439bc5fb1b456",
+      "id": "res-81b30ee0a6bae1f7e282",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. Use when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs, controller-based Web APIs, SignalR, gRPC, middleware, dependency injection, configuration, authentication, authorization, testing, performance, deployment, or ASP.NET Core upgrades.",
+        "name": "aspnet-core",
+        "title": "ASP.NET Core"
+      },
+      "path": "skills/.curated/aspnet-core/SKILL.md",
+      "status": "review",
+      "summary": "Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. Use when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs, controller-based Web APIs, SignalR, gRPC, middleware, dependency injection, configuration, authentication, authorization, testing, performance, deployment, or ASP.NET Core upgrades.",
+      "title": "aspnet-core"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "code": 1,
+        "configuration": 1,
+        "document": 7,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 11,
+      "fingerprint": "dc034312b46600eebfaa9cac2a95e77b67b3cf44c22366d030536f0160cd1e94",
+      "id": "res-299add47755ec3baf619",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use when Codex needs to design tools, register UI resources, wire the MCP Apps bridge or ChatGPT compatibility APIs, apply Apps SDK metadata or CSP or domain settings, or produce a docs-aligned project scaffold. Prefer a docs-first workflow by invoking the openai-docs skill or OpenAI developer docs MCP tools before generating code.",
+        "name": "chatgpt-apps",
+        "title": "ChatGPT Apps"
+      },
+      "path": "skills/.curated/chatgpt-apps/SKILL.md",
+      "status": "review",
+      "summary": "Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use when Codex needs to design tools, register UI resources, wire the MCP Apps bridge or ChatGPT compatibility APIs, apply Apps SDK metadata or CSP or domain settings, or produce a docs-aligned project scaffold. Prefer a docs-first workflow by invoking the openai-docs skill or OpenAI developer docs MCP tools before generating code.",
+      "title": "chatgpt-apps"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1,
+        "document": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 4,
+      "fingerprint": "9e917f2f21fe25a795934711c8e7386e27f68c463ff43fbf3a5e85450e7b6297",
+      "id": "res-a84839a9d280ba3f9b88",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. Use when the user wants Codex to create a command-line tool that can run from any repo, expose composable read/write commands, return stable JSON, manage auth, and pair with a companion skill.",
+        "name": "cli-creator",
+        "title": "CLI Creator"
+      },
+      "path": "skills/.curated/cli-creator/SKILL.md",
+      "status": "review",
+      "summary": "Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. Use when the user wants Codex to create a command-line tool that can run from any repo, expose composable read/write commands, return stable JSON, manage auth, and pair with a companion skill.",
+      "title": "cli-creator"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 5,
+      "fingerprint": "878919f7a8759048f16718f13d47cc5142cc60c97d2885186e909ca10397da3f",
+      "id": "res-bcf8b7dae9f9a4128948",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+        "name": "cloudflare-deploy",
+        "title": "Cloudflare Deploy"
+      },
+      "path": "skills/.curated/cloudflare-deploy/SKILL.md",
+      "status": "review",
+      "summary": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+      "title": "cloudflare-deploy"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "9a1a8330754dcba8ed43e93899582b31b12158bb6bee8fa01d0f1a183c9efcd8",
+      "id": "res-31d55c44358c7813556e",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Cloudflare Agents SDK enables building AI-powered agents on Durable Objects with state, WebSockets, SQL, scheduling, and AI integration.",
+        "title": "Cloudflare Agents SDK"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/agents-sdk/README.md",
+      "status": "extracted",
+      "summary": "Cloudflare Agents SDK enables building AI-powered agents on Durable Objects with state, WebSockets, SQL, scheduling, and AI integration.",
+      "title": "Cloudflare Agents SDK"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 5,
+        "guide": 1
+      },
+      "files": 6,
+      "fingerprint": "b1efa12afb0d1a1ff50f0de5e998aee50d0b29c486d4dd33e16537acf4ab07ed",
+      "id": "res-b9d8f42c341d18ba905d",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for implementing Cloudflare AI Gateway - a universal gateway for AI model providers with analytics, caching, rate limiting, and routing capabilities.",
+        "title": "Cloudflare AI Gateway"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/ai-gateway/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for implementing Cloudflare AI Gateway - a universal gateway for AI model providers with analytics, caching, rate limiting, and routing capabilities.",
+      "title": "Cloudflare AI Gateway"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "c0bd2969a35ee1a7249928bbb8e1c444ccd3a1777b9f645d746187b106cb7793",
+      "id": "res-6d8732104791b4a14ce0",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for implementing Cloudflare AI Search (formerly AutoRAG), Cloudflare's managed semantic search and RAG service.",
+        "title": "Cloudflare AI Search Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/ai-search/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for implementing Cloudflare AI Search (formerly AutoRAG), Cloudflare's managed semantic search and RAG service.",
+      "title": "Cloudflare AI Search Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "69a22057ef9adab6998aedea6e32d58ed81e7b42c8c50357b9bd2f677806947d",
+      "id": "res-9d20a1a5753397ff2478",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for implementing unlimited-cardinality analytics at scale using Cloudflare Workers Analytics Engine.",
+        "title": "Cloudflare Workers Analytics Engine Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/analytics-engine/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for implementing unlimited-cardinality analytics at scale using Cloudflare Workers Analytics Engine.",
+      "title": "Cloudflare Workers Analytics Engine Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "10bed15e1c0f77149db56e762ea02009c600bf432ce61df436bd11da793464ac",
+      "id": "res-e1341f8b63290bf73f59",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for API Shield - comprehensive API security suite for discovery, protection, and monitoring.",
+        "title": "Cloudflare API Shield Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/api-shield/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for API Shield - comprehensive API security suite for discovery, protection, and monitoring.",
+      "title": "Cloudflare API Shield Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "80cb92cb8de8a8733dd67da674a61f87be4507a8707bad34606cbb6f2dd24850",
+      "id": "res-af4858faf50226407da2",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Guide for working with Cloudflare's REST API - authentication, SDK usage, common patterns, and troubleshooting.",
+        "title": "Cloudflare API Integration"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/api/README.md",
+      "status": "extracted",
+      "summary": "Guide for working with Cloudflare's REST API - authentication, SDK usage, common patterns, and troubleshooting.",
+      "title": "Cloudflare API Integration"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "56d6b88760c82c76e31d46bc3a46c8ec81b398fcdad92b43b31b3f1af0668256",
+      "id": "res-e109c88cca207ea75ed5",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Cloudflare Argo Smart Routing is a performance optimization service that detects real-time network issues and routes web traffic across the most efficient network path. It continuously monitors network conditions and intelligently routes traffic through the fastest, most reliable routes in Cloudflare's network.",
+        "title": "Cloudflare Argo Smart Routing Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/argo-smart-routing/README.md",
+      "status": "extracted",
+      "summary": "Cloudflare Argo Smart Routing is a performance optimization service that detects real-time network issues and routes web traffic across the most efficient network path. It continuously monitors network conditions and intelligently routes traffic through the fastest, most reliable routes in Cloudflare's network.",
+      "title": "Cloudflare Argo Smart Routing Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "fb563da20f7b3a6aa60ba689925d24cb7f6a823913379823dc101f47e3522cc5",
+      "id": "res-28b834755c07cc610af5",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance on Cloudflare Workers Bindings - the runtime APIs that connect Workers to Cloudflare platform resources.",
+        "title": "Cloudflare Bindings Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/bindings/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance on Cloudflare Workers Bindings - the runtime APIs that connect Workers to Cloudflare platform resources.",
+      "title": "Cloudflare Bindings Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "3e618d6465d561eb1733bd02c55786cbfea0f842053301e32147a3d545257c16",
+      "id": "res-1697ba725eaa8fba7c7f",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Enterprise-grade bot detection, protection, and mitigation using ML/heuristics, bot scores, JavaScript detections, and verified bot handling.",
+        "title": "Cloudflare Bot Management"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/bot-management/README.md",
+      "status": "extracted",
+      "summary": "Enterprise-grade bot detection, protection, and mitigation using ML/heuristics, bot scores, JavaScript detections, and verified bot handling.",
+      "title": "Cloudflare Bot Management"
+    },
+    {
+      "basis": "structure only",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "e47c772b920610723a9b01a29519b548fed6a1b434caf2de0d89b30f071ec48d",
+      "id": "res-21a6917d95d669f28540",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "guide",
+      "metadata": {
+        "title": "Cloudflare Browser Rendering Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/browser-rendering/README.md",
+      "status": "review",
+      "summary": "",
+      "title": "Cloudflare Browser Rendering Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "15e911a967ae5fedc5a468024f85fcfda34ecceea61157be05c1d79fc1c60ab0",
+      "id": "res-01c3868127f2ca1ffc84",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Official CLI for scaffolding Cloudflare Workers and Pages projects with templates, TypeScript, and instant deployment.",
+        "title": "C3 (create-cloudflare)"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/c3/README.md",
+      "status": "extracted",
+      "summary": "Official CLI for scaffolding Cloudflare Workers and Pages projects with templates, TypeScript, and instant deployment.",
+      "title": "C3 (create-cloudflare)"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "3627d19760dde7e068c1197fd9181799f2ab92c941fd4779688006cd0c2d29ee",
+      "id": "res-5edc646c38e8c9b2f90a",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Cache Reserve is part of **Smart Shield**, Cloudflare's comprehensive security and performance suite:",
+        "title": "Cloudflare Cache Reserve"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/cache-reserve/README.md",
+      "status": "extracted",
+      "summary": "Cache Reserve is part of **Smart Shield**, Cloudflare's comprehensive security and performance suite:",
+      "title": "Cloudflare Cache Reserve"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "18020a8be035408ea9646ec562bb0d7aa28f3415d0d5499c1aa6f5b7eda5c12c",
+      "id": "res-4a33fa697f71962ca4e4",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Use when working with Cloudflare Containers: deploying containerized apps on Workers platform, configuring container-enabled Durable Objects, managing container lifecycle, or implementing stateful/stateless container patterns.",
+        "title": "Cloudflare Containers Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/containers/README.md",
+      "status": "extracted",
+      "summary": "Use when working with Cloudflare Containers: deploying containerized apps on Workers platform, configuring container-enabled Durable Objects, managing container lifecycle, or implementing stateful/stateless container patterns.",
+      "title": "Cloudflare Containers Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "63921421a4aab39f5a5729eac54f37153da343d733d57a25064e9c4ec4df4a37",
+      "id": "res-c7d9bd04a0f6227b0e8c",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Schedule Workers execution using cron expressions. Runs on Cloudflare's global network during underutilized periods.",
+        "title": "Cloudflare Cron Triggers"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/cron-triggers/README.md",
+      "status": "extracted",
+      "summary": "Schedule Workers execution using cron expressions. Runs on Cloudflare's global network during underutilized periods.",
+      "title": "Cloudflare Cron Triggers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "8cc847c7ea4cb445eb91ecc7ba8f8638c05cb34d0b4b83cc78aca4fa309d7da1",
+      "id": "res-ef59a95b1f1c3a1ff8ae",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for Cloudflare D1, a serverless SQLite database designed for horizontal scale-out across multiple databases.",
+        "title": "Cloudflare D1 Database"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/d1/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for Cloudflare D1, a serverless SQLite database designed for horizontal scale-out across multiple databases.",
+      "title": "Cloudflare D1 Database"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "531c98ac4fae9f5aaa9856086e18b0182a991ac6a14c7575349f0df9c0ead593",
+      "id": "res-5205f864d70819490512",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Autonomous, always-on protection against DDoS attacks across L3/4 and L7.",
+        "title": "Cloudflare DDoS Protection"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/ddos/README.md",
+      "status": "extracted",
+      "summary": "Autonomous, always-on protection against DDoS attacks across L3/4 and L7.",
+      "title": "Cloudflare DDoS Protection"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 5,
+        "guide": 1
+      },
+      "files": 6,
+      "fingerprint": "d7bd06770dcf37b9c8815757c585e6a55f87686dfaf9ce1126528d54f9a9a69c",
+      "id": "res-b3578716de5bfaba34aa",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Persistent storage API for Durable Objects with SQLite and KV backends, PITR, and automatic concurrency control.",
+        "title": "Cloudflare Durable Objects Storage"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/do-storage/README.md",
+      "status": "extracted",
+      "summary": "Persistent storage API for Durable Objects with SQLite and KV backends, PITR, and automatic concurrency control.",
+      "title": "Cloudflare Durable Objects Storage"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "ba597348e7ea51ca3e94c22a09e69cb20a5b9405fbd189fd0f11580923e567fe",
+      "id": "res-7d6e46d4ed853fcdd5d8",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for building stateful applications with Cloudflare Durable Objects.",
+        "title": "Cloudflare Durable Objects"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/durable-objects/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for building stateful applications with Cloudflare Durable Objects.",
+      "title": "Cloudflare Durable Objects"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "d76f35a302e0be7a2efe416b06b3f61c30ef55754d2412abf1cb4ae2d34531e5",
+      "id": "res-84024873f14caadbde70",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Cloudflare Email Routing enables custom email addresses for your domain that route to verified destination addresses. It's free, privacy-focused (no storage/access), and includes Email Workers for programmatic email processing.",
+        "title": "Cloudflare Email Routing Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/email-routing/README.md",
+      "status": "extracted",
+      "summary": "Cloudflare Email Routing enables custom email addresses for your domain that route to verified destination addresses. It's free, privacy-focused (no storage/access), and includes Email Workers for programmatic email processing.",
+      "title": "Cloudflare Email Routing Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "7749df893d8f1af6cbe352d64943ffa458ad0eb685c1810f073157584d8c1a5f",
+      "id": "res-02228901ec2bf2c0cef5",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Process incoming emails programmatically using Cloudflare Workers runtime.",
+        "title": "Cloudflare Email Workers"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/email-workers/README.md",
+      "status": "extracted",
+      "summary": "Process incoming emails programmatically using Cloudflare Workers runtime.",
+      "title": "Cloudflare Email Workers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "1a4823600ccee2c54eeb7ab5005649fd3d38bea6eadb96cb84925946c3307cd3",
+      "id": "res-20e30b62a3e4daaba3d9",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Accelerates database queries from Workers via connection pooling, edge setup, query caching.",
+        "title": "Hyperdrive"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/hyperdrive/README.md",
+      "status": "extracted",
+      "summary": "Accelerates database queries from Workers via connection pooling, edge setup, query caching.",
+      "title": "Hyperdrive"
+    },
+    {
+      "basis": "structure only",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "ea8910a9c0a05f10a3cc094636373c001878abc9b4d71487b9b41e6f7fa59c3b",
+      "id": "res-3b4a31c4921c25cd0f70",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "guide",
+      "metadata": {
+        "title": "Cloudflare Images Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/images/README.md",
+      "status": "review",
+      "summary": "",
+      "title": "Cloudflare Images Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "b6654d7886102314842631e8600ec092503ce7099535c3c7518e652beb92fb09",
+      "id": "res-08e6b7389b87cc5ef7a2",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Globally-distributed, eventually-consistent key-value store optimized for high read volume and low latency.",
+        "title": "Cloudflare Workers KV"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/kv/README.md",
+      "status": "extracted",
+      "summary": "Globally-distributed, eventually-consistent key-value store optimized for high read volume and low latency.",
+      "title": "Cloudflare Workers KV"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "53a49920d117d77ff91798c7c50067a78dcafc84cf0aa143097d452410c93fd6",
+      "id": "res-f570a2f9dc9796dcdef2",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Local simulator for Cloudflare Workers development/testing. Runs Workers in workerd sandbox implementing runtime APIs - no internet required.",
+        "title": "Miniflare"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/miniflare/README.md",
+      "status": "extracted",
+      "summary": "Local simulator for Cloudflare Workers development/testing. Runs Workers in workerd sandbox implementing runtime APIs - no internet required.",
+      "title": "Miniflare"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "42de9419b75603004ca16dd6415cf61189aaab7db41c99dd3468651f5416eabd",
+      "id": "res-6d8c157a5d1ce1c92684",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Private, high-performance connectivity to Cloudflare's network. **Enterprise-only**.",
+        "title": "Cloudflare Network Interconnect (CNI)"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/network-interconnect/README.md",
+      "status": "extracted",
+      "summary": "Private, high-performance connectivity to Cloudflare's network. **Enterprise-only**.",
+      "title": "Cloudflare Network Interconnect (CNI)"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "14c50187692d853459ecd29060dbf832d7002c5889cf0d0f70f361c6de0f428f",
+      "id": "res-8db9f316b341f00b1fbd",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Use this to route to the correct file without loading all content:",
+        "title": "Cloudflare Observability Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/observability/README.md",
+      "status": "extracted",
+      "summary": "Use this to route to the correct file without loading all content:",
+      "title": "Cloudflare Observability Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "d75b1bdabc787622346a041b0c58fd1d686e184f82d5ff7902b48a60b139b1ad",
+      "id": "res-2a61a9ddab0375afe526",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Serverless functions on Cloudflare Pages using Workers runtime. Full-stack dev with file-based routing.",
+        "title": "Cloudflare Pages Functions"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/pages-functions/README.md",
+      "status": "extracted",
+      "summary": "Serverless functions on Cloudflare Pages using Workers runtime. Full-stack dev with file-based routing.",
+      "title": "Cloudflare Pages Functions"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "1f268890126a8e2fc58232e2af165a1d0e84261c526041329f2a770804c40528",
+      "id": "res-da95a8502c0bb9b36158",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "JAMstack platform for full-stack apps on Cloudflare's global network.",
+        "title": "Cloudflare Pages"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/pages/README.md",
+      "status": "extracted",
+      "summary": "JAMstack platform for full-stack apps on Cloudflare's global network.",
+      "title": "Cloudflare Pages"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "a91d31bf1f8684ce996f751ae1fcd9a7b5811ad4cc0a083964170c6a5f124657",
+      "id": "res-37d4334c002d6cceb8b6",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "ETL streaming platform for ingesting, transforming, and loading data into R2 with SQL transformations.",
+        "title": "Cloudflare Pipelines"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/pipelines/README.md",
+      "status": "extracted",
+      "summary": "ETL streaming platform for ingesting, transforming, and loading data into R2 with SQL transformations.",
+      "title": "Cloudflare Pipelines"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "d6d332763da76921afc93ce2f679295c8205268301a675434948d2865226cd24",
+      "id": "res-23d2403972d4254fce8e",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for Cloudflare Pulumi Provider (@pulumi/cloudflare).",
+        "title": "Cloudflare Pulumi Provider"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/pulumi/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for Cloudflare Pulumi Provider (@pulumi/cloudflare).",
+      "title": "Cloudflare Pulumi Provider"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "e3a40edfc49871b2d279f787095a4a69e80b9c54d409b0b544c2c5623754a8cd",
+      "id": "res-3c3c62c49791f6d19ce4",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Flexible message queuing for async task processing with guaranteed at-least-once delivery and configurable batching.",
+        "title": "Cloudflare Queues"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/queues/README.md",
+      "status": "extracted",
+      "summary": "Flexible message queuing for async task processing with guaranteed at-least-once delivery and configurable batching.",
+      "title": "Cloudflare Queues"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "583562b9cb8cb48503c940bbc841b56ed6359d4bfac84662f455edd2e854957d",
+      "id": "res-de20ec60be9a6001c7a9",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for Cloudflare R2 Data Catalog - Apache Iceberg catalog built into R2 buckets.",
+        "title": "Cloudflare R2 Data Catalog Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/r2-data-catalog/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for Cloudflare R2 Data Catalog - Apache Iceberg catalog built into R2 buckets.",
+      "title": "Cloudflare R2 Data Catalog Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "860aea2d4f88387e3e38a64378fa1cb4e3c87dbac731647b9cb81dee367e93e4",
+      "id": "res-0178c5f150fa1b5f4eb0",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for Cloudflare R2 SQL - serverless distributed query engine for Apache Iceberg tables.",
+        "title": "Cloudflare R2 SQL Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/r2-sql/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for Cloudflare R2 SQL - serverless distributed query engine for Apache Iceberg tables.",
+      "title": "Cloudflare R2 SQL Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "9078cced0efd3ff99ed34bfd65e25105b6295ae254ccea1fe9a2a8177972e0ca",
+      "id": "res-845879140902ab9c7a60",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "S3-compatible object storage with zero egress fees, optimized for large file storage and delivery.",
+        "title": "Cloudflare R2 Object Storage"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/r2/README.md",
+      "status": "extracted",
+      "summary": "S3-compatible object storage with zero egress fees, optimized for large file storage and delivery.",
+      "title": "Cloudflare R2 Object Storage"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "4c59008139aba060611da8cac4f69894bd0fcd8d461d20a5a3302bbe80a37d88",
+      "id": "res-69b75076928c19ea423a",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for building real-time audio/video/data applications using Cloudflare Realtime SFU (Selective Forwarding Unit).",
+        "references": [
+          "https://github.com/cloudflare/calls-examples",
+          "https://github.com/cloudflare/orange"
+        ],
+        "title": "Cloudflare Realtime SFU Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/realtime-sfu/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for building real-time audio/video/data applications using Cloudflare Realtime SFU (Selective Forwarding Unit).",
+      "title": "Cloudflare Realtime SFU Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "bf13195b6de81eadd7a5ee02361e7e3b8bb2b1b13caa7f61fbb50ac2359c7965",
+      "id": "res-aa2ee67d013f3257bfbc",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for building real-time video and audio applications using **Cloudflare RealtimeKit** - a comprehensive SDK suite for adding customizable live video and voice to web or mobile applications.",
+        "title": "Cloudflare RealtimeKit"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/realtimekit/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for building real-time video and audio applications using **Cloudflare RealtimeKit** - a comprehensive SDK suite for adding customizable live video and voice to web or mobile applications.",
+      "title": "Cloudflare RealtimeKit"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "a11e3063a7d55893b9c00f5c569b2ea320bfb88b81d0c1e2a6c67a0700c464f7",
+      "id": "res-a70d968120d3947d3b4d",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Secure isolated code execution in containers on Cloudflare's edge. Run untrusted code, manage files, expose services, integrate with AI agents.",
+        "title": "Cloudflare Sandbox SDK"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/sandbox/README.md",
+      "status": "extracted",
+      "summary": "Secure isolated code execution in containers on Cloudflare's edge. Run untrusted code, manage files, expose services, integrate with AI agents.",
+      "title": "Cloudflare Sandbox SDK"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "e30402d57d49646570504f40cea4504336d1890b174c7a6d45424e2d3638ddd4",
+      "id": "res-b153813c55d46768439d",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Account-level encrypted secret management for Workers and AI Gateway.",
+        "title": "Cloudflare Secrets Store"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/secrets-store/README.md",
+      "status": "extracted",
+      "summary": "Account-level encrypted secret management for Workers and AI Gateway.",
+      "title": "Cloudflare Secrets Store"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "8f45478ad791c9781f6c46133fff6ab858dafdb964722e2ab7876d573ee320f3",
+      "id": "res-317dc137ffae57b1a546",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Automatic workload placement optimization to minimize latency by running Workers closer to backend infrastructure rather than end users.",
+        "title": "Cloudflare Workers Smart Placement"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/smart-placement/README.md",
+      "status": "extracted",
+      "summary": "Automatic workload placement optimization to minimize latency by running Workers closer to backend infrastructure rather than end users.",
+      "title": "Cloudflare Workers Smart Placement"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "996eba23bba08ebeaebd17772f533786813129f701956fecfd8a18e70dc48145",
+      "id": "res-23f429a17406cc1f00a0",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Snippets execute synchronously in the request path - performance is critical.",
+        "title": "Cloudflare Snippets Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/snippets/README.md",
+      "status": "extracted",
+      "summary": "Snippets execute synchronously in the request path - performance is critical.",
+      "title": "Cloudflare Snippets Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "c5af8896e677a85e384435c33f95e0e57b5faa9fb688d44151125181df1bb6a6",
+      "id": "res-857991e349ef88335c0b",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Cloudflare Spectrum provides security and acceleration for ANY TCP or UDP-based application. It's a global Layer 4 (L4) reverse proxy running on Cloudflare's edge nodes that routes MQTT, email, file transfer, version control, games, and more through Cloudflare to mask origins and protect from DDoS attacks.",
+        "title": "Cloudflare Spectrum Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/spectrum/README.md",
+      "status": "extracted",
+      "summary": "Cloudflare Spectrum provides security and acceleration for ANY TCP or UDP-based application. It's a global Layer 4 (L4) reverse proxy running on Cloudflare's edge nodes that routes MQTT, email, file transfer, version control, games, and more through Cloudflare to mask origins and protect from DDoS attacks.",
+      "title": "Cloudflare Spectrum Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "e0ff89fad9d14132485749b7cb31f01361c21afc42b51e1e9ab068567ebc3282",
+      "id": "res-8611fc9000f21632b791",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for deploying and configuring static assets with Cloudflare Workers. This skill covers configuration patterns, routing architectures, asset binding usage, and best practices for SPAs, SSG sites, and full-stack applications.",
+        "title": "Cloudflare Static Assets Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/static-assets/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for deploying and configuring static assets with Cloudflare Workers. This skill covers configuration patterns, routing architectures, asset binding usage, and best practices for SPAs, SSG sites, and full-stack applications.",
+      "title": "Cloudflare Static Assets Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 5,
+        "guide": 1
+      },
+      "files": 6,
+      "fingerprint": "b4d29689268f95b24a8abb5e2a3055bae7ceabd7e1085539ff77da82d37b81c7",
+      "id": "res-997496ceac0056686c23",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Serverless live and on-demand video streaming platform with one API.",
+        "title": "Cloudflare Stream"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/stream/README.md",
+      "status": "extracted",
+      "summary": "Serverless live and on-demand video streaming platform with one API.",
+      "title": "Cloudflare Stream"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "d83a0a470f7893e03a1f97ddc3574a248a8f0f6a2d4fc7e798afc3b36ac3bdc9",
+      "id": "res-16714e42cf2f9419b6b9",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Specialized Workers that consume execution events from producer Workers for logging, debugging, analytics, and observability.",
+        "title": "Cloudflare Tail Workers"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/tail-workers/README.md",
+      "status": "extracted",
+      "summary": "Specialized Workers that consume execution events from producer Workers for logging, debugging, analytics, and observability.",
+      "title": "Cloudflare Tail Workers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "b8f71d2ca1574cc8d45538d9b15373085a798bd21f8aede58db791cc805a917d",
+      "id": "res-655356c87ce043220170",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "provider \"cloudflare\" { api_token = var.cloudflare_api_token # or CLOUDFLARE_API_TOKEN env var } ```",
+        "title": "Cloudflare Terraform Provider"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/terraform/README.md",
+      "status": "extracted",
+      "summary": "provider \"cloudflare\" { api_token = var.cloudflare_api_token # or CLOUDFLARE_API_TOKEN env var } ```",
+      "title": "Cloudflare Terraform Provider"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 5,
+        "guide": 1
+      },
+      "files": 6,
+      "fingerprint": "cc07e36316f5215c257a8df15ab1a0c8642870718483c0ed286fe08a38dc8686",
+      "id": "res-b529249e84d1c1dc7c8f",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Secure outbound-only connections between infrastructure and Cloudflare's global network.",
+        "title": "Cloudflare Tunnel"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/tunnel/README.md",
+      "status": "extracted",
+      "summary": "Secure outbound-only connections between infrastructure and Cloudflare's global network.",
+      "title": "Cloudflare Tunnel"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "fdcd73de884b4da22560166b730cf8e7453c87da5d1bc35f492ecabd8c662640",
+      "id": "res-6312e1cb85f645bec3bd",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for implementing Cloudflare TURN Service in WebRTC applications.",
+        "references": [
+          "https://github.com/cloudflare/orange"
+        ],
+        "title": "Cloudflare TURN Service"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/turn/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for implementing Cloudflare TURN Service in WebRTC applications.",
+      "title": "Cloudflare TURN Service"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "ddd50c876f51d95f59a8842840c4e1d02ff3863eb3117b7f09571a370ea0b129",
+      "id": "res-ba67581169a3582b4032",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for implementing Cloudflare Turnstile - a smart CAPTCHA alternative that protects websites from bots without showing traditional CAPTCHA puzzles.",
+        "title": "Cloudflare Turnstile Implementation Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/turnstile/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for implementing Cloudflare Turnstile - a smart CAPTCHA alternative that protects websites from bots without showing traditional CAPTCHA puzzles.",
+      "title": "Cloudflare Turnstile Implementation Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "91e0d6f77607df03e19216bfdfa1755074124eab74c0429bead3e7386c0ad45a",
+      "id": "res-ba844e2844cde72370f4",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Globally distributed vector database for AI applications. Store and query vector embeddings for semantic search, recommendations, RAG, and classification.",
+        "title": "Cloudflare Vectorize"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/vectorize/README.md",
+      "status": "extracted",
+      "summary": "Globally distributed vector database for AI applications. Store and query vector embeddings for semantic search, recommendations, RAG, and classification.",
+      "title": "Cloudflare Vectorize"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "bb8ff54253e5183f59407519e450c44dcfbdbf2ca410b4274f8ecfbf07dc07dd",
+      "id": "res-ec78bc72d80243702f2d",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Cloudflare WAF protects web applications from attacks through managed rulesets and custom rules.",
+        "title": "Cloudflare WAF Expert Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/waf/README.md",
+      "status": "extracted",
+      "summary": "Cloudflare WAF protects web applications from attacks through managed rulesets and custom rules.",
+      "title": "Cloudflare WAF Expert Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "212f7fa7d66ad16642204342ad1c6ead976ecaeb04ed43396978b9623f709dd3",
+      "id": "res-ff508329e8f114903749",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Privacy-first web analytics providing Core Web Vitals, traffic metrics, and user insights without compromising visitor privacy.",
+        "title": "Cloudflare Web Analytics"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/web-analytics/README.md",
+      "status": "extracted",
+      "summary": "Privacy-first web analytics providing Core Web Vitals, traffic metrics, and user insights without compromising visitor privacy.",
+      "title": "Cloudflare Web Analytics"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "bc419fc5c3c961f7c257a6e088eef600f2e220a4989de5d6efe932c7d688dd05",
+      "id": "res-8cd6d45d9fce7ee8f85c",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "V8-based JS/Wasm runtime powering Cloudflare Workers. Use as app server, dev tool, or HTTP proxy.",
+        "title": "Workerd Runtime"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/workerd/README.md",
+      "status": "extracted",
+      "summary": "V8-based JS/Wasm runtime powering Cloudflare Workers. Use as app server, dev tool, or HTTP proxy.",
+      "title": "Workerd Runtime"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "1054e1a7394b57529c965663980f501478b11c5aecba20dc5f45b685be91c69f",
+      "id": "res-c7f9540d07f28399c55d",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for Cloudflare Workers AI - serverless GPU-powered AI inference at the edge.",
+        "title": "Cloudflare Workers AI"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/workers-ai/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for Cloudflare Workers AI - serverless GPU-powered AI inference at the edge.",
+      "title": "Cloudflare Workers AI"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "ca9bd763d7be035aac8b431564303164292530f9c903fdbccebacce787fd518a",
+      "id": "res-575ead4bad995d08d1ce",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Multi-tenant platform with isolated customer code execution at scale.",
+        "references": [
+          "https://github.com/cloudflare/workers-for-platforms-example"
+        ],
+        "title": "Cloudflare Workers for Platforms"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/workers-for-platforms/README.md",
+      "status": "extracted",
+      "summary": "Multi-tenant platform with isolated customer code execution at scale.",
+      "title": "Cloudflare Workers for Platforms"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "a304503421b870bf854e1dbb3ca5988e7b37f86c2132692067f3642df7023a8f",
+      "id": "res-7f7655202c8368931ce9",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Cloudflare Workers Playground is a browser-based sandbox for instantly experimenting with, testing, and deploying Cloudflare Workers without authentication or setup. This skill provides patterns, APIs, and best practices specifically for Workers Playground development.",
+        "title": "Cloudflare Workers Playground Skill Reference"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/workers-playground/README.md",
+      "status": "extracted",
+      "summary": "Cloudflare Workers Playground is a browser-based sandbox for instantly experimenting with, testing, and deploying Cloudflare Workers without authentication or setup. This skill provides patterns, APIs, and best practices specifically for Workers Playground development.",
+      "title": "Cloudflare Workers Playground Skill Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "e074288c061ab098cb53f502dd0caba07d546fa2eb27412b0a99b5f622928ee4",
+      "id": "res-81b45cc5d61e13af6191",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Connect Cloudflare Workers to private networks and internal infrastructure using TCP Sockets.",
+        "title": "Workers VPC Connectivity"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/workers-vpc/README.md",
+      "status": "extracted",
+      "summary": "Connect Cloudflare Workers to private networks and internal infrastructure using TCP Sockets.",
+      "title": "Workers VPC Connectivity"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 5,
+        "guide": 1
+      },
+      "files": 6,
+      "fingerprint": "9f74f6425a9115f085ce22a4a308c444014bcc0f6dd0cbb51dbd558094ec7220",
+      "id": "res-3e40d15f28411a4066bf",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for building, deploying, and optimizing Cloudflare Workers applications.",
+        "title": "Cloudflare Workers"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/workers/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for building, deploying, and optimizing Cloudflare Workers applications.",
+      "title": "Cloudflare Workers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 4,
+        "guide": 1
+      },
+      "files": 5,
+      "fingerprint": "140a702bda98fc14dfe396fa864472a28b8be16472ae2ca3ed3a65aa3b559551",
+      "id": "res-b24f31af914fdf12d56e",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Durable multi-step applications with automatic retries, state persistence, and long-running execution.",
+        "title": "Cloudflare Workflows"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/workflows/README.md",
+      "status": "extracted",
+      "summary": "Durable multi-step applications with automatic retries, state persistence, and long-running execution.",
+      "title": "Cloudflare Workflows"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 5,
+        "guide": 1
+      },
+      "files": 6,
+      "fingerprint": "b3f464ed9e8e68a1b163b5ff9ed87eb2ca5bce73f6c54618eafc265ceabd5a23",
+      "id": "res-5463dfe1e9b68e1bf9db",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Official CLI for Cloudflare Workers - develop, manage, and deploy Workers from the command line.",
+        "title": "Cloudflare Wrangler"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/wrangler/README.md",
+      "status": "extracted",
+      "summary": "Official CLI for Cloudflare Workers - develop, manage, and deploy Workers from the command line.",
+      "title": "Cloudflare Wrangler"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "document": 5,
+        "guide": 1
+      },
+      "files": 6,
+      "fingerprint": "d9f0079cb75c25e10e867f8e21a911cd574651f813ff70eb5569a67278da396a",
+      "id": "res-ed07a0e44f4231fac9cc",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Expert guidance for Cloudflare Zaraz - server-side tag manager for loading third-party tools at the edge.",
+        "title": "Cloudflare Zaraz"
+      },
+      "path": "skills/.curated/cloudflare-deploy/references/zaraz/README.md",
+      "status": "extracted",
+      "summary": "Expert guidance for Cloudflare Zaraz - server-side tag manager for loading third-party tools at the edge.",
+      "title": "Cloudflare Zaraz"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 3,
+      "fingerprint": "6c0ce03ba3d0c12dd88dbb3aa91210964efcfc3f2b3616ae5f418e8605f7a40e",
+      "id": "res-a489d9168c61982ccfdb",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success criteria, or turn a fuzzy intention into a quantitative outcome. Use this skill for goal creation and goal refinement only; it does not manage durable snapshots, decision logs, or long-running execution artifacts.",
+        "name": "define-goal",
+        "title": "Define Goal"
+      },
+      "path": "skills/.curated/define-goal/SKILL.md",
+      "status": "review",
+      "summary": "Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success criteria, or turn a fuzzy intention into a quantitative outcome. Use this skill for goal creation and goal refinement only; it does not manage durable snapshots, decision logs, or long-running execution artifacts.",
+      "title": "define-goal"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 1,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 6,
+      "fingerprint": "1fdbd511856ad3a776e3cca53212df9f44f281426cb35560534bd64d865643db",
+      "id": "res-290432c4cffb0a9d795d",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.",
+        "name": "gh-address-comments",
+        "title": "PR Comment Handler"
+      },
+      "path": "skills/.curated/gh-address-comments/SKILL.md",
+      "status": "review",
+      "summary": "Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.",
+      "title": "gh-address-comments"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 1,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 6,
+      "fingerprint": "d0b43721e8f58133e2acfb8bb3b56a0f6c79cdf343b019aa2318c13b0f15ea25",
+      "id": "res-55c1665deb2afadce937",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. Treat external providers (for example Buildkite) as out of scope and report only the details URL.",
+        "name": "gh-fix-ci",
+        "title": "Gh Pr Checks Plan Fix"
+      },
+      "path": "skills/.curated/gh-fix-ci/SKILL.md",
+      "status": "review",
+      "summary": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. Treat external providers (for example Buildkite) as out of scope and report only the details URL.",
+      "title": "gh-fix-ci"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "code": 8,
+        "configuration": 1,
+        "document": 3,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 14,
+      "fingerprint": "8f6fbd3816dc28ad8a7505e08dd6a813de347e5e4e87efb2f320bbddf749950c",
+      "id": "res-0b24cd639b3617933fd2",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use when a user wants a lightweight-worker Codex pet workflow, a non-pixel custom pet style, a prospect or company mascot pet, or a full 8x9 animated pet atlas with transparent unused cells, QA contact sheets, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.",
+        "name": "hatch-pet",
+        "title": "Hatch Pet"
+      },
+      "path": "skills/.curated/hatch-pet/SKILL.md",
+      "status": "review",
+      "summary": "Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use when a user wants a lightweight-worker Codex pet workflow, a non-pixel custom pet style, a prospect or company mascot pet, or a full 8x9 animated pet atlas with transparent unused cells, QA contact sheets, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.",
+      "title": "hatch-pet"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 3,
+        "configuration": 1,
+        "document": 4,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 12,
+      "fingerprint": "84fd27aa8d2486ec59fa1aa7c2ec016985cc96df3f6bef543fd34245327b5962",
+      "id": "res-b0e2e43c43696fa1a188",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.",
+        "name": "jupyter-notebook",
+        "title": "Jupyter Notebook Skill"
+      },
+      "path": "skills/.curated/jupyter-notebook/SKILL.md",
+      "status": "review",
+      "summary": "Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.",
+      "title": "jupyter-notebook"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 5,
+      "fingerprint": "94c2e531c7909189041a2935315e65522b82565a93501a276feb3999495c2239",
+      "id": "res-a7e0cb27fe4c85226f4a",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear.",
+        "name": "linear",
+        "title": "Linear"
+      },
+      "path": "skills/.curated/linear/SKILL.md",
+      "status": "review",
+      "summary": "Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear.",
+      "title": "linear"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "code": 15,
+        "configuration": 1,
+        "document": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 19,
+      "fingerprint": "8686b520f1487948f89a2a122b45f2cd7bab902c4f13da786f286eca60c21622",
+      "id": "res-fc3ab27b8fe6dad37024",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.",
+        "name": "migrate-to-codex",
+        "title": "Migrate to Codex"
+      },
+      "path": "skills/.curated/migrate-to-codex/SKILL.md",
+      "status": "review",
+      "summary": "Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.",
+      "title": "migrate-to-codex"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "document": 3,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 8,
+      "fingerprint": "85932cdd940ea11016c7d78de03f46e91100f9b3c372c4af20273b632f01dba2",
+      "id": "res-d6279aa6308e9865365d",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+        "name": "netlify-deploy",
+        "title": "Netlify Deployment Skill"
+      },
+      "path": "skills/.curated/netlify-deploy/SKILL.md",
+      "status": "review",
+      "summary": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+      "title": "netlify-deploy"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "document": 10,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 15,
+      "fingerprint": "8229162197ccc2997e4499b34a0b0c4ff49b6ad84501e85f2ae5197ec8e0c30e",
+      "id": "res-c5ff36eeaa06861222c1",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
+        "name": "notion-knowledge-capture",
+        "title": "Knowledge Capture"
+      },
+      "path": "skills/.curated/notion-knowledge-capture/SKILL.md",
+      "status": "review",
+      "summary": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
+      "title": "notion-knowledge-capture"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "data": 2,
+        "guide": 1
+      },
+      "files": 3,
+      "fingerprint": "a51c99aa0d922f91f5febe27905250eb0c737975cfd7f6fc0b731a8be90e7ff9",
+      "id": "res-d50b3bb1c82698b063bd",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Evaluation scenarios for testing the Knowledge Capture skill across different Codex models.",
+        "title": "Knowledge Capture Skill Evaluations"
+      },
+      "path": "skills/.curated/notion-knowledge-capture/evaluations/README.md",
+      "status": "extracted",
+      "summary": "Evaluation scenarios for testing the Knowledge Capture skill across different Codex models.",
+      "title": "Knowledge Capture Skill Evaluations"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "document": 11,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 16,
+      "fingerprint": "378a04f4b941ebaae2901f47e115d7e5cb02a52570b743222aec310f2d117f67",
+      "id": "res-6a9b4db597f3419919c2",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.",
+        "name": "notion-meeting-intelligence",
+        "title": "Meeting Intelligence"
+      },
+      "path": "skills/.curated/notion-meeting-intelligence/SKILL.md",
+      "status": "review",
+      "summary": "Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.",
+      "title": "notion-meeting-intelligence"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "data": 2,
+        "guide": 1
+      },
+      "files": 3,
+      "fingerprint": "ff1c106675cda2c047d46805db4d98f181874f9e31eb8cebb41a96e10fa10da2",
+      "id": "res-3b22079de85e75ef24f1",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Evaluation scenarios for testing the Meeting Intelligence skill across different Codex models.",
+        "title": "Meeting Intelligence Skill Evaluations"
+      },
+      "path": "skills/.curated/notion-meeting-intelligence/evaluations/README.md",
+      "status": "extracted",
+      "summary": "Evaluation scenarios for testing the Meeting Intelligence skill across different Codex models.",
+      "title": "Meeting Intelligence Skill Evaluations"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "document": 15,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 20,
+      "fingerprint": "2108ad2cbbe0264543396aa2eb3230a04b9b53d08fef3ce7491f304fad688dfe",
+      "id": "res-780ef92d73636f43468a",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+        "name": "notion-research-documentation",
+        "title": "Research & Documentation"
+      },
+      "path": "skills/.curated/notion-research-documentation/SKILL.md",
+      "status": "review",
+      "summary": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+      "title": "notion-research-documentation"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "data": 2,
+        "guide": 1
+      },
+      "files": 3,
+      "fingerprint": "71c458cdfd5bf6af3285731b5407e96faba5276f01c0edb464d25d6bd9c95e15",
+      "id": "res-3651d7f1180d76b17f01",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Evaluation scenarios for testing the Research & Documentation skill across different Codex models.",
+        "title": "Research & Documentation Skill Evaluations"
+      },
+      "path": "skills/.curated/notion-research-documentation/evaluations/README.md",
+      "status": "extracted",
+      "summary": "Evaluation scenarios for testing the Research & Documentation skill across different Codex models.",
+      "title": "Research & Documentation Skill Evaluations"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "document": 11,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 16,
+      "fingerprint": "6fb43e54b80bd8a4ff85c85be73f3b083bd3556b88c168cb50ad370ec319a3e1",
+      "id": "res-221c3e0794f7afae043f",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.",
+        "name": "notion-spec-to-implementation",
+        "title": "Spec to Implementation"
+      },
+      "path": "skills/.curated/notion-spec-to-implementation/SKILL.md",
+      "status": "review",
+      "summary": "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.",
+      "title": "notion-spec-to-implementation"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "data": 2,
+        "guide": 1
+      },
+      "files": 3,
+      "fingerprint": "0ad68fada7e289f332c0632e33e9442d9c1435ce737213e1db6a845eed3bdb38",
+      "id": "res-156c926e9c5a438753b4",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Evaluation scenarios for testing the Spec to Implementation skill across different Codex models.",
+        "title": "Spec to Implementation Skill Evaluations"
+      },
+      "path": "skills/.curated/notion-spec-to-implementation/evaluations/README.md",
+      "status": "extracted",
+      "summary": "Evaluation scenarios for testing the Spec to Implementation skill across different Codex models.",
+      "title": "Spec to Implementation Skill Evaluations"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 2,
+        "configuration": 1,
+        "document": 3,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 10,
+      "fingerprint": "2c036c09423bc3229ed76f8f7a1d310ab8fb4767202e0d104de02fc4209d097b",
+      "id": "res-8e4ba24ece2a88d18e38",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+        "name": "openai-docs",
+        "title": "OpenAI Docs"
+      },
+      "path": "skills/.curated/openai-docs/SKILL.md",
+      "status": "review",
+      "summary": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+      "title": "openai-docs"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 1,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 4,
+      "fingerprint": "74a103067cbd9a086cd5179fc5b5d50ef3ab517cdfe0ece13cadf54b9ecf1412",
+      "id": "res-a49e7302f5ebc6da18a7",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.",
+        "name": "pdf",
+        "title": "PDF Skill"
+      },
+      "path": "skills/.curated/pdf/SKILL.md",
+      "status": "review",
+      "summary": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.",
+      "title": "pdf"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "rights": 2,
+        "skill": 1
+      },
+      "files": 6,
+      "fingerprint": "cb17a24e54698942cb259ecc1d64634f09ec01dda18bb64606a78c17e134125a",
+      "id": "res-6c7beffbdd000d30f618",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.",
+        "name": "playwright-interactive",
+        "title": "Playwright Interactive Skill"
+      },
+      "path": "skills/.curated/playwright-interactive/SKILL.md",
+      "status": "review",
+      "summary": "Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.",
+      "title": "playwright-interactive"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 1,
+        "configuration": 1,
+        "document": 2,
+        "rights": 2,
+        "skill": 1
+      },
+      "files": 9,
+      "fingerprint": "1eeb547c27d9a22b453e55d97a9706a92a5b3d13d1c45c3ec89999731915e42a",
+      "id": "res-209806134ebb6de6d5be",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.",
+        "name": "playwright",
+        "title": "Playwright CLI Skill"
+      },
+      "path": "skills/.curated/playwright/SKILL.md",
+      "status": "review",
+      "summary": "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.",
+      "title": "playwright"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 7,
+        "document": 10,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 21,
+      "fingerprint": "02a15f8a63f8d5caa323bc716095ffff6c9c408d439bf5ac51208a8a235d3bde",
+      "id": "res-3460c6f485c57282b909",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform.",
+        "name": "render-deploy",
+        "title": "Deploy to Render"
+      },
+      "path": "skills/.curated/render-deploy/SKILL.md",
+      "status": "review",
+      "summary": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform.",
+      "title": "render-deploy"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 6,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 11,
+      "fingerprint": "aac488343234a0c447db2843b8f3e803df629879eaa63c9cfdb65e6440e4b927",
+      "id": "res-07a8cf1af747c3758ae8",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed.",
+        "name": "screenshot",
+        "title": "Screenshot Capture"
+      },
+      "path": "skills/.curated/screenshot/SKILL.md",
+      "status": "review",
+      "summary": "Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed.",
+      "title": "screenshot"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1,
+        "document": 10,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 13,
+      "fingerprint": "f21ab934892924efc2780f8ee2fc2fe81efbe7ad0096cc9b86c7012c59f649f9",
+      "id": "res-85859721c624191b51cc",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
+        "name": "security-best-practices",
+        "title": "Security Best Practices"
+      },
+      "path": "skills/.curated/security-best-practices/SKILL.md",
+      "status": "review",
+      "summary": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
+      "title": "security-best-practices"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "code": 4,
+        "configuration": 1,
+        "document": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 8,
+      "fingerprint": "7b6ea5dab26fb3e87c59cc6462c0a652e6c209fc4bb5094c9725ed8d203314a3",
+      "id": "res-15537a728db1f1b81951",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph databases and visualization. Trigger only when the user explicitly wants a security-oriented ownership or bus-factor analysis grounded in git history (for example: orphaned sensitive code, security maintainers, CODEOWNERS reality checks for risk, sensitive hotspots, or ownership clusters). Do not trigger for general maintainer lists or non-security ownership questions.",
+        "name": "security-ownership-map",
+        "title": "Security Ownership Map"
+      },
+      "path": "skills/.curated/security-ownership-map/SKILL.md",
+      "status": "review",
+      "summary": "Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph databases and visualization. Trigger only when the user explicitly wants a security-oriented ownership or bus-factor analysis grounded in git history (for example: orphaned sensitive code, security maintainers, CODEOWNERS reality checks for risk, sensitive hotspots, or ownership clusters). Do not trigger for general maintainer lists or non-security ownership questions.",
+      "title": "security-ownership-map"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1,
+        "document": 2,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 5,
+      "fingerprint": "322063fa83caebbc06daa4df308e4fde55fa5673de828e6ac3e8fe0b8f18ef92",
+      "id": "res-a248ee51f7248883f4f2",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Do not trigger for general architecture summaries, code review, or non-security design work.",
+        "name": "security-threat-model",
+        "title": "Threat Model Source Code Repo"
+      },
+      "path": "skills/.curated/security-threat-model/SKILL.md",
+      "status": "review",
+      "summary": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Do not trigger for general architecture summaries, code review, or non-security design work.",
+      "title": "security-threat-model"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 5,
+      "fingerprint": "2783ba4ddfa1579ae513192b9413720c91946ab531709bb26e6dc914b9f42e54",
+      "id": "res-cf7d290c9f9854574fd1",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry CLI; perform read-only queries using the `sentry` command.",
+        "name": "sentry",
+        "title": "Sentry (Read-only Observability)"
+      },
+      "path": "skills/.curated/sentry/SKILL.md",
+      "status": "review",
+      "summary": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry CLI; perform read-only queries using the `sentry` command.",
+      "title": "sentry"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 1,
+        "configuration": 1,
+        "document": 10,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 16,
+      "fingerprint": "a85ae5220849f3ceb4452ccfb9adde0e6896882509ebd3efffb2e1beec808258",
+      "id": "res-38d32f2b69889a2eef07",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation via the OpenAI Audio API; run the bundled CLI (`scripts/text_to_speech.py`) with built-in voices and require `OPENAI_API_KEY` for live calls. Custom voice creation is out of scope.",
+        "name": "speech",
+        "title": "Speech Generation Skill"
+      },
+      "path": "skills/.curated/speech/SKILL.md",
+      "status": "review",
+      "summary": "Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation via the OpenAI Audio API; run the bundled CLI (`scripts/text_to_speech.py`) with built-in voices and require `OPENAI_API_KEY` for live calls. Custom voice creation is out of scope.",
+      "title": "speech"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 1,
+        "configuration": 1,
+        "document": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 7,
+      "fingerprint": "ab558a1815d4bcbc66ffc2a9903fd1f64a4dc0799582c5379110e48fce95a539",
+      "id": "res-dc09c408525b8648d20e",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.",
+        "name": "transcribe",
+        "title": "Audio Transcribe"
+      },
+      "path": "skills/.curated/transcribe/SKILL.md",
+      "status": "review",
+      "summary": "Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.",
+      "title": "transcribe"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 1,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 6,
+      "fingerprint": "b47b63bf0238570f4c7b1e90646fcffbbe369a2083c4d7ab614731a42c7b16ea",
+      "id": "res-eb1912d5ec11a8088fd7",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+        "name": "vercel-deploy",
+        "title": "Vercel Deploy"
+      },
+      "path": "skills/.curated/vercel-deploy/SKILL.md",
+      "status": "review",
+      "summary": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+      "title": "vercel-deploy"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 1,
+        "configuration": 2,
+        "document": 16,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 21,
+      "fingerprint": "2eb8b649aef3563e00716f9c0510507ff7550447077d3b71fe6db6b2bf2b3c29",
+      "id": "res-4fb010b3b78cd4712b05",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and the Windows App SDK using official Microsoft guidance, WinUI Gallery patterns, Windows App SDK samples, and CommunityToolkit components. Use when creating a brand new app, preparing a machine for WinUI, reviewing, refactoring, planning, troubleshooting, environment-checking, or setting up WinUI 3 XAML, controls, navigation, windowing, theming, accessibility, responsiveness, performance, deployment, or related Windows app design and development work.",
+        "name": "winui-app",
+        "title": "WinUI App"
+      },
+      "path": "skills/.curated/winui-app/SKILL.md",
+      "status": "review",
+      "summary": "Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and the Windows App SDK using official Microsoft guidance, WinUI Gallery patterns, Windows App SDK samples, and CommunityToolkit components. Use when creating a brand new app, preparing a machine for WinUI, reviewing, refactoring, planning, troubleshooting, environment-checking, or setting up WinUI 3 XAML, controls, navigation, windowing, theming, accessibility, responsiveness, performance, deployment, or related Windows app design and development work.",
+      "title": "winui-app"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 5,
+      "fingerprint": "d953511871f5b9827e3d2db19c0d531df32d3a1920410572797feea0ab45595a",
+      "id": "res-91c0b8870ec0f2e7a8ca",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`).",
+        "name": "yeet"
+      },
+      "path": "skills/.curated/yeet/SKILL.md",
+      "status": "review",
+      "summary": "Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`).",
+      "title": "yeet"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 1,
+        "configuration": 1,
+        "document": 5,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 11,
+      "fingerprint": "85d904c7b27ac457722602e7a2cbcd274aaac7fa16d6e7b1196d1bd01f1ad0ce",
+      "id": "res-e68f40318f309b0a0290",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
+        "name": "imagegen",
+        "title": "Image Generation Skill"
+      },
+      "path": "skills/.system/imagegen/SKILL.md",
+      "status": "review",
+      "summary": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
+      "title": "imagegen"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 2,
+        "configuration": 1,
+        "document": 3,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 10,
+      "fingerprint": "db781ad06d09842c926d792346635a9d5715bdc91b85a2a4510ac9260256d82a",
+      "id": "res-82db85d3c92e13000d75",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+        "name": "openai-docs",
+        "title": "OpenAI Docs"
+      },
+      "path": "skills/.system/openai-docs/SKILL.md",
+      "status": "review",
+      "summary": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+      "title": "openai-docs"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "code": 1,
+        "configuration": 1,
+        "document": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 5,
+      "fingerprint": "3a244f6eb49cfb71f6785953b5c476d194dd31cf81860467bc41b1dae8eeef62",
+      "id": "res-378147f77726b24ee03a",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, and baseline placeholders you can edit before publishing or testing. Use when Codex needs to create a new local plugin, add optional plugin structure, or generate or update repo-root `.agents/plugins/marketplace.json` entries for plugin ordering and availability metadata.",
+        "name": "plugin-creator",
+        "title": "Plugin Creator"
+      },
+      "path": "skills/.system/plugin-creator/SKILL.md",
+      "status": "review",
+      "summary": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, and baseline placeholders you can edit before publishing or testing. Use when Codex needs to create a new local plugin, add optional plugin structure, or generate or update repo-root `.agents/plugins/marketplace.json` entries for plugin ordering and availability metadata.",
+      "title": "plugin-creator"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "code": 3,
+        "configuration": 1,
+        "document": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 7,
+      "fingerprint": "38491e972897ffddbc5a094f2d356c86f31f5439fc6d8ac14026ddb4110bae7d",
+      "id": "res-cea073e635ff641aa87c",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.",
+        "name": "skill-creator",
+        "title": "Skill Creator"
+      },
+      "path": "skills/.system/skill-creator/SKILL.md",
+      "status": "review",
+      "summary": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "title": "skill-creator"
+    },
+    {
+      "basis": "source metadata",
+      "category": "skill",
+      "collection": null,
+      "file_kinds": {
+        "asset": 2,
+        "code": 3,
+        "configuration": 1,
+        "rights": 1,
+        "skill": 1
+      },
+      "files": 8,
+      "fingerprint": "584f7630eb5af11881f8bb198d2f6091d05d6a549fea04e883770f0cb047e234",
+      "id": "res-7d79a1a0e759ae3e5d74",
+      "issues": [
+        "unreviewed skill role"
+      ],
+      "kind": "skill",
+      "metadata": {
+        "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+        "name": "skill-installer",
+        "title": "Skill Installer"
+      },
+      "path": "skills/.system/skill-installer/SKILL.md",
+      "status": "review",
+      "summary": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+      "title": "skill-installer"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "c5c210cfad1c438fc9874df457d1d545b6737538",
+    "tree": "4db872e910791a314f6e626991b76014a51e47cb"
+  },
+  "version": 1
+}

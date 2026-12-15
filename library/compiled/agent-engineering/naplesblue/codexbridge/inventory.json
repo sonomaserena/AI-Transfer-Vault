@@ -1,0 +1,729 @@
+{
+  "directories": {
+    ".github": "a0a0784814af4758ad8a056b113ecce48f94b2ba",
+    ".github/workflows": "525b973f8b0097d848b46aaa7f411e3978e4960b",
+    "docs": "35839a15beabadc796c89e84ef3f7612939db3da",
+    "docs/superpowers": "7d9a8f179940a9d6ebd1f5cbd1ef6471dd78ee9e",
+    "docs/superpowers/plans": "c2222076a6cf749d9fd303006be0f446ce824932",
+    "docs/superpowers/specs": "1964aba0297f227d79c09e6c584aef451a717e8d",
+    "scripts": "9fe425ef4b6a504efa172efc8b0e3d910abb7707",
+    "src": "50c155879864d1082fe81dfec3cd6729fa23c00a"
+  },
+  "entries": [
+    {
+      "bytes": 515,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "87b0c3880212251403b106beec6f44d44a6de25a",
+      "path": ".github/workflows/ci.yml",
+      "resource_id": "res-b803fcb7f17ed9235f1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 180,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "cfef0e782d2762cc9ebd0027caa215a042544f0e",
+      "path": ".gitignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 42,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "41b03cfc3e7e7b49fe0d0ca8bf50f24e77a48fee",
+      "path": ".npmignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 576,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repo is connected through CodexPro.",
+        "title": "AGENTS.md example"
+      },
+      "mode": "100644",
+      "oid": "5fb9cc93d956057f82ec227c5ed33f690c68e461",
+      "path": "AGENTS.example.md",
+      "resource_id": "res-7531888819e049ae6d87",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16735,
+      "kind": "document",
+      "metadata": {
+        "title": "Changelog"
+      },
+      "mode": "100644",
+      "oid": "ef1b68976b5091eea6686064ae0988f9d0cacff0",
+      "path": "CHANGELOG.md",
+      "resource_id": "res-06572a96a58dc510037d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 638,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Call server_config first, then open_current_workspace with include_tree=false. Do not call open_workspace after open_current_workspace unless I ask you to switch roots. Call codexbridge_inventory only when you need local skill or MCP server names."
+      },
+      "mode": "100644",
+      "oid": "0845037c003f2b1d5817d65705815d6dba95a299",
+      "path": "CHATGPT_PROMPT.md",
+      "resource_id": "res-c36a0009d0913e481143",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 443,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Read .ai-bridge/current-plan.md and execute it in small, reviewable steps."
+      },
+      "mode": "100644",
+      "oid": "9b8b605f7cedcbe4918667e91e0b381678c9546f",
+      "path": "CODEX_PROMPT.md",
+      "resource_id": "res-0b0902f7686e6cdb169e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1219,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "CodexPro is early. Good contributions make it safer, faster, and easier to explain.",
+        "title": "Contributing"
+      },
+      "mode": "100644",
+      "oid": "a6f490bc48a878f4263adc6ecd3f6d70063c046f",
+      "path": "CONTRIBUTING.md",
+      "resource_id": "res-eca12c0a30e25b4b4652",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8243,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide explains how to use a Namecheap domain, Cloudflare, or ngrok so CodexPro can keep a stable ChatGPT connector URL.",
+        "title": "CodexPro Domain Setup"
+      },
+      "mode": "100644",
+      "oid": "828654639375994a105cf74d42bf5c7175b6a716",
+      "path": "DOMAIN_SETUP.md",
+      "resource_id": "res-e433fb7efe1165ee31d3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7819,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use ChatGPT Plus or Pro with Apps / Developer Mode access.",
+        "title": "CodexBridge FAQ"
+      },
+      "mode": "100644",
+      "oid": "4be45d3e85e1953ad0fdf8ee7b38f4fd473f48ab",
+      "path": "FAQ.md",
+      "resource_id": "res-c7bd425fd98aad1f9fef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8647,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "\u4f7f\u7528 ChatGPT Plus \u6216 Pro\uff0c\u5e76\u786e\u4fdd\u8d26\u53f7\u80fd\u8bbf\u95ee Apps / Developer Mode\u3002",
+        "title": "CodexBridge \u4e2d\u6587 FAQ"
+      },
+      "mode": "100644",
+      "oid": "5b91e835ddbb826c00951df43d5ce5436224ea12",
+      "path": "FAQ_ZH.md",
+      "resource_id": "res-b7e2cbfb7bd59ee8b7ac",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1078,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "86861e280de962550b40567592450b00345d4831",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3047,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "CodexPro is a local developer bridge. Treat public launch readiness as two separate gates:",
+        "title": "Public Launch Checklist"
+      },
+      "mode": "100644",
+      "oid": "716f9eee2fbd95c0ccbc06a8759c29eda4d40562",
+      "path": "PUBLIC_LAUNCH_CHECKLIST.md",
+      "resource_id": "res-ad6ce1edcbc12c039876",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 52776,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "CodexBridge requires Node.js 20+ and a ChatGPT Plus or Pro account with Apps / Developer Mode access."
+      },
+      "mode": "100644",
+      "oid": "70ae5ffb85b776b0bb079e36777f539c7d12807e",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19790,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "CodexBridge \u9700\u8981 Node.js 20+\uff0c\u4ee5\u53ca\u80fd\u4f7f\u7528 Apps / Developer Mode \u7684 ChatGPT Plus \u6216 Pro \u8d26\u53f7\u3002"
+      },
+      "mode": "100644",
+      "oid": "7dfb50cf1b3774cf0454a13e3b32cc583e52e2ec",
+      "path": "README_ZH.md",
+      "resource_id": "res-e8764f49c916f94863b7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6489,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "CodexBridge exposes a local workspace to an MCP client. Treat it like a developer tool with access to your source tree, not like a hosted SaaS app.",
+        "title": "Security Policy"
+      },
+      "mode": "100644",
+      "oid": "9b388521fc25cc17c18ca8cf3a2254dbc5bf2b5c",
+      "path": "SECURITY.md",
+      "resource_id": "res-f6ed156e4bf5c7916806",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1808,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "a36dd41b05bfd46749f72eaab055a1269c9bb7f6",
+      "path": "config.example.env",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 307,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "5eb7148376a07b2ae6216c76c1679dc0956d2ec8",
+      "path": "docs/favicon.svg",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 29223,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "5e28b5db50dc8134dd7bc9b7ffcb692d735c6cee",
+      "path": "docs/index.html",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4890,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "29ff9e2ce87ac3edce3399d0fdd54bdfa6c7c78b",
+      "path": "docs/og.svg",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1044,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2ab6fabd14d60f300f11d5e967d52cbaf788b7cf",
+      "path": "docs/script.js",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 724,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "b848009cbeeb71966ee607cff040630330946381",
+      "path": "docs/star.svg",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18587,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "387a5c24dbae76cadfc738ea4bdaedaf6c277bf1",
+      "path": "docs/styles.css",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3159,
+      "kind": "document",
+      "metadata": {
+        "title": "CodexBridge Independence Implementation Plan"
+      },
+      "mode": "100644",
+      "oid": "adabd969879fafa05e102ccbbada06e2770f51be",
+      "path": "docs/superpowers/plans/2026-06-22-codexbridge-independence.md",
+      "resource_id": "res-411451b5a929c497e686",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2694,
+      "kind": "document",
+      "metadata": {
+        "title": "CodexBridge First-Phase Localization Implementation Plan"
+      },
+      "mode": "100644",
+      "oid": "39df21cf8c246dc18c35d1f5bfadfaca82445746",
+      "path": "docs/superpowers/plans/2026-06-22-codexbridge-localization.md",
+      "resource_id": "res-bee16726c0b097efcde0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8517,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Add checks to `scripts/smoke.mjs` after the existing tool list validation:",
+        "title": "Policy Changeset Journal Implementation Plan"
+      },
+      "mode": "100644",
+      "oid": "90fe77115c0820102da5866dd6a0ae3434372644",
+      "path": "docs/superpowers/plans/2026-06-22-policy-changeset-journal.md",
+      "resource_id": "res-63c3ca05bf063d76f7e8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2786,
+      "kind": "document",
+      "metadata": {
+        "title": "SSH Remote Ops Implementation Plan"
+      },
+      "mode": "100644",
+      "oid": "f43a14a1aefaef85992f08b0032d9232c81869ca",
+      "path": "docs/superpowers/plans/2026-06-22-ssh-remote-ops.md",
+      "resource_id": "res-a9591068c3cb725f6d23",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 29696,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Find the main smoke client's task-workflow assertions (search `task_report` near the journal checks). After them, insert:",
+        "title": "Task Resume Layer (Phase 4) Implementation Plan"
+      },
+      "mode": "100644",
+      "oid": "bf6955cff07262d223dd836b1f5fcaf10f062f26",
+      "path": "docs/superpowers/plans/2026-06-22-task-resume.md",
+      "resource_id": "res-ba1e47f920f28fdddfd0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8134,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "CodexBridge exists so that, when OpenAI's Codex quota runs out mid-task, ChatGPT can continue the work as a lightweight local coding agent. The roadmap's Phase 4 (\"task-level journal / resume\") was deferred behind SSH (Phase 5) and Computer Use (Phase 6), both now shipped. Phase 4 is the highest-ROI remaining item\u2026",
+        "title": "Task Resume Layer (Phase 4) \u2014 Design"
+      },
+      "mode": "100644",
+      "oid": "a43f6312c426f181bce6d449efc218dca49af01d",
+      "path": "docs/superpowers/specs/2026-06-22-task-resume-design.md",
+      "resource_id": "res-58273f5bfc24f1a67b4c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20548,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "e6cdb454f0444d3fcea4e7347b36435124618e1d",
+      "path": "docs/zh.html",
+      "resource_id": "res-756dcfcddff993c7fd6c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 63391,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "9b8ff26457fff0eeeb0a202faae310c446964096",
+      "path": "package-lock.json",
+      "resource_id": "res-053150b640a7ce75eff6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2676,
+      "kind": "package",
+      "metadata": {
+        "description": "A local MCP/App SDK-style bridge that lets ChatGPT inspect, edit, verify, and hand off work inside a local dev workspace.",
+        "homepage": "https://github.com/naplesblue/codexbridge#readme",
+        "license": "MIT",
+        "name": "@naplesblue/codexbridge",
+        "version": "0.28.5"
+      },
+      "mode": "100644",
+      "oid": "7dcc24da875cd916f607cc99b6ef91a39af0038e",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 114266,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "8e2065856e1d9bf81535eff7de23462eebf1971f",
+      "path": "scripts/codexbridge.mjs",
+      "resource_id": "res-75181884b51ba9bd2066",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1478,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ff69480e699071704015d9301222eba6747d2686",
+      "path": "scripts/doctor-smoke.mjs",
+      "resource_id": "res-270d998e73c89d396d46",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6979,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "441b41820fe080868e0cb648da1923251c93e9ac",
+      "path": "scripts/execute-handoff-smoke.mjs",
+      "resource_id": "res-e5f0c4d288d1b285cce0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18371,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "663431948ad44dece003d6f0d94c4638db017037",
+      "path": "scripts/http-smoke.mjs",
+      "resource_id": "res-07e44df0b1edfa743458",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4764,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3238cc0efc08ff2b00ff73697e115d8844b647a5",
+      "path": "scripts/pro-apply.mjs",
+      "resource_id": "res-3be62588d4717a784529",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4409,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e798864a7b674803d332704f9404782b28170ab6",
+      "path": "scripts/pro-bundle.mjs",
+      "resource_id": "res-784be9f4036971498087",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2573,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "096d78da15f52755174b2e066ab49865d3fda937",
+      "path": "scripts/pro-smoke.mjs",
+      "resource_id": "res-8853251ccc9405855be5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5324,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "30f7aa29b3ffcbe2353682698ad2431a7c91ef07",
+      "path": "scripts/settings-smoke.mjs",
+      "resource_id": "res-ca7663030055cea4f757",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 52531,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "78f35f8d3a5a61afc437481ceebe71c7b00b7756",
+      "path": "scripts/smoke.mjs",
+      "resource_id": "res-f7caf6037be098ffc5ef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4722,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c9ce37c8639fd1b2b7bb7f1eec1b77dd5adc136d",
+      "path": "src/bashOps.ts",
+      "resource_id": "res-25d5aa534f733d9c47d4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11316,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6b4f847ec49daca022351a489cd6e0b01002251e",
+      "path": "src/capabilitiesOps.ts",
+      "resource_id": "res-cc13a132e84acdc6cf17",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11079,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "14de7e4ac1f6543717900c6f03a698727fdbec61",
+      "path": "src/changeSet.ts",
+      "resource_id": "res-c52aaf344c692ae6acd9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15133,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8a535437e64b2d3281f02b49f1dd61facaa4325d",
+      "path": "src/codexSessions.ts",
+      "resource_id": "res-aaa5a3c7295b2ab4e5d8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13760,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "66705998070b79de5e2d55dc5b2c39c7370dbf26",
+      "path": "src/config.ts",
+      "resource_id": "res-c3095d5010e65c52737a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14152,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1dcdaa914e18b270efb1f81cdd0467be97bb0840",
+      "path": "src/fsOps.ts",
+      "resource_id": "res-ea88577770e219a581ff",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2195,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9dfd4a6b25ac96e02161302f5da880759bf01d7",
+      "path": "src/gitOps.ts",
+      "resource_id": "res-f39dd80c001106120bef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6403,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f8fca5509ccc7fbf67e8292030a249582c6d0235",
+      "path": "src/guard.ts",
+      "resource_id": "res-4980e811b0c50e77753f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 61631,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "99369bde9682c1e805f2502c2418953b9ea5f336",
+      "path": "src/http.ts",
+      "resource_id": "res-d12299d8c4ec4ce4401d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3504,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "97fc2cef37d9ab7e6de89cde0e1af88a66fb1a78",
+      "path": "src/journal.ts",
+      "resource_id": "res-4e1684747847d1b0370d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8289,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9dd64d333d6cdaa32ee853c895a896619c4fc86d",
+      "path": "src/policy.ts",
+      "resource_id": "res-3b792dd110b6dadb37b5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10996,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ebe4f36f9fea8e1a7a5bc0fe9a4dde0a0b114f5c",
+      "path": "src/proContext.ts",
+      "resource_id": "res-a18d65bd7313394f5503",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4515,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d92415826e90446bb0ad41be91d70b6981e00af7",
+      "path": "src/profileStore.ts",
+      "resource_id": "res-16c28cff34e859106309",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2175,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b77c55c73d5af8f01c738df2515c501e3b812b76",
+      "path": "src/redact.ts",
+      "resource_id": "res-699aea40118202b23a22",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5794,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c8417ace8b19dc6ed43fc94b115d7da87b08d09a",
+      "path": "src/searchOps.ts",
+      "resource_id": "res-04ec1df12b0a24fcb125",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 106032,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d25507ab6db3e2df0a4e6d04b32f5e288432df9f",
+      "path": "src/server.ts",
+      "resource_id": "res-8a8ae07582c9d433ec8c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6516,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "aa6cd472e44d6069e0108fa299facc293172e838",
+      "path": "src/sshOps.ts",
+      "resource_id": "res-ea3548f4a28bc489101b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 543,
+      "kind": "code",
+      "mode": "100755",
+      "oid": "ea6b744cdebca61a2a1029be87f324d9226b806e",
+      "path": "src/stdio.ts",
+      "resource_id": "res-3cb3bfd6ecd54a7873e9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12133,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5abee04a95f078f213709717fe2bae0d392a04d3",
+      "path": "src/taskOps.ts",
+      "resource_id": "res-4ad8f7b0edfac08a6d8b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5142,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b257f7fbf68b5941e5c2283280a30e843970ca9d",
+      "path": "src/taskStore.ts",
+      "resource_id": "res-34d85a64d19420b82b8d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 37724,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "294b038b351968d4e950cec5dbef86c6064a76e8",
+      "path": "src/toolCardWidget.ts",
+      "resource_id": "res-791cdb331c2c90f0fa13",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10324,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "86c511bf44614a85f79c5c1bb7e7e870c0fc6ae5",
+      "path": "src/workspaceOps.ts",
+      "resource_id": "res-6ba0c59f897e5acd15b0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 334,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "dd35547633ff393e6857848dfd1fbfb3851e29b4",
+      "path": "tsconfig.json",
+      "resource_id": "res-b55cdbef4907b7045f32",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "fbe4fc72c172155ad70757fd8826bd1501649ad9",
+    "tree": "64132548c7598ae24ebc8ce46b94cb5827dc0d29"
+  }
+}

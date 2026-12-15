@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "res-dacac2ebf9792f0d23c0",
+    "path": "tests/README.md",
+    "status": "extracted",
+    "summary": "Use `uv` for test commands. Run `make sync` for a fresh checkout, changed dependencies, or a dependency-resolution failure; do not repeat setup before every check.",
+    "title": "Tests"
+  },
+  {
+    "collection": null,
+    "id": "res-fbde87ccb81541090f32",
+    "path": "tests/fixtures/run_state/README.md",
+    "status": "extracted",
+    "summary": "Use `minimal/` to check earlier schema versions and `features/` to check the behavior introduced by each version. For schema `1.22`, check the links between pending approvals and model responses in parent and nested runs. The `resume/` fixture records an actual pending function-tool approval emitted by the v0.19.4\u2026",
+    "title": "RunState compatibility corpus"
+  },
+  {
+    "collection": null,
+    "id": "res-5c146d3a3dbe44b1ba11",
+    "path": "tests/realtime/README.md",
+    "status": "extracted",
+    "summary": "Run a behavior group directly from the repository root:",
+    "title": "Realtime session test groups"
+  }
+]

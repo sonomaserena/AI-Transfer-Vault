@@ -1,0 +1,38 @@
+{
+  "res-19d796b24145a78c0158": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "src/memory/README.md",
+    "fingerprint": "04e4b322ada96fd7572ba3c3a320e7bcc66440a4a2205576424dd87e9566c055",
+    "summary": "Reference MCP server that gives persistent memory as a local knowledge graph of entities, relations and observations."
+  },
+  "res-5d147d50ead3ef1486f3": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "src/git/README.md",
+    "fingerprint": "c62e7d9d915b92ce04bd9fcf0b3175a9aed2f61dca247438313ef1efd03577e9",
+    "summary": "Reference MCP server with tools to read, search and manipulate Git repositories."
+  },
+  "res-7bd7bc5e701a2ed3150e": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "src/sequentialthinking/README.md",
+    "fingerprint": "ea895b7ad7387a2c53f81239827ac66ade9e3186dba63ce9522c6180a033cebd",
+    "summary": "Reference MCP server with a tool for step-by-step, revisable problem solving."
+  },
+  "res-7e93812c60d75987a2f0": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "src/everything/README.md",
+    "fingerprint": "541b0bff094359150942e0f88e7cd19c51ba8096fa96b151caa1dee6b355ec67",
+    "summary": "Test server that exercises every MCP feature, with prompts, resources and tools, documented by architecture, structure and startup notes."
+  },
+  "res-b335630551682c19a781": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "README.md",
+    "fingerprint": "036b4b5977ebfff3c4868423f85412cabe8c58bfdc14fe9c5cae61f4da2464a9",
+    "summary": "The Model Context Protocol's reference servers (Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time), offered as educational examples of MCP features and the official SDKs rather than production services."
+  },
+  "res-e0b258c696d0d11fe5c0": {
+    "by": "Claude \u00b7 A Common Place acquisition review, 2026-12-15",
+    "evidence": "src/fetch/README.md",
+    "fingerprint": "aff6fdda0993ef0e85da275187f9802dde3ef0bb1cc2a490b8d4189c5f930674",
+    "summary": "Reference MCP server that fetches web pages and converts HTML to Markdown for a model to read."
+  }
+}

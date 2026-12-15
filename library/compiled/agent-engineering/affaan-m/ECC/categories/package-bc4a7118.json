@@ -1,0 +1,314 @@
+[
+  {
+    "collection": null,
+    "id": "res-26b218aa4da38db1078e",
+    "path": ".antigravity-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Experimental ECC adapter metadata for Antigravity 2.0 and agy CLI; native acceptance pending",
+    "title": "ecc"
+  },
+  {
+    "collection": null,
+    "id": "res-037fda53525563fb8923",
+    "path": ".claude-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Harness-native ECC plugin for engineering teams - 72 agents, 328 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
+    "title": "ecc"
+  },
+  {
+    "collection": null,
+    "id": "res-7ae45ad102eab3b6d7e7",
+    "path": "package.json",
+    "status": "extracted",
+    "summary": "Harness-native agent operating system for Codex, OpenCode, Cursor, Gemini, Claude Code, and terminal workflows - skills, hooks, rules, MCP conventions, and operator control-plane patterns",
+    "title": "ecc-universal"
+  },
+  {
+    "collection": null,
+    "id": "res-7952afb62f76de49cd9a",
+    "path": ".codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Harness-native ECC workflows for Codex: shared skills, production-ready MCP configs, and selective-install-aligned conventions for TDD, security scanning, code review, and autonomous development.",
+    "title": "ecc"
+  },
+  {
+    "collection": null,
+    "id": "res-659ae93f0efdcdfb1fae",
+    "path": ".grok-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Harness-native ECC plugin for engineering teams - 71 agents, 311 skills, 97 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Grok Build plus adjacent agent harnesses",
+    "title": "ecc"
+  },
+  {
+    "collection": null,
+    "id": "res-047992d60f322267de13",
+    "path": ".opencode/package.json",
+    "status": "extracted",
+    "summary": "ECC plugin for OpenCode - agents, commands, hooks, and skills",
+    "title": "ecc-universal"
+  },
+  {
+    "collection": null,
+    "id": "res-057714418d755986e2bc",
+    "path": ".qoder-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Harness-native engineering workflows for Qoder: canonical skills and agents, legacy command shims, a reviewed SessionStart hook, and optional MCP tooling.",
+    "title": "ecc"
+  },
+  {
+    "collection": null,
+    "id": "res-31f366d0a3ee4c4f4f15",
+    "path": "docker/context-profiles/complex-eval/cases/incident-triage/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "order-service"
+  },
+  {
+    "collection": null,
+    "id": "res-24b291d35fada0c9878e",
+    "path": "docker/context-profiles/complex-eval/cases/sentinel-api/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "sentinel-paste"
+  },
+  {
+    "collection": null,
+    "id": "res-bbac341f37f58f0d5f25",
+    "path": "docker/context-profiles/complex-eval/cases/webhook-relay/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "webhook-relay"
+  },
+  {
+    "collection": null,
+    "id": "res-afe7e8ac92fce243c8fd",
+    "path": "docker/context-profiles/complex-eval/cases2/event-stats-api/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "event-stats"
+  },
+  {
+    "collection": null,
+    "id": "res-c4d73a245072863f8c8d",
+    "path": "docker/context-profiles/complex-eval/cases2/forge-cli/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "snippet-cli"
+  },
+  {
+    "collection": null,
+    "id": "res-20b39cf7fa4da1dc2dd1",
+    "path": "docker/context-profiles/complex-eval/cases2/keccak-selector/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "abi-selectors"
+  },
+  {
+    "collection": null,
+    "id": "res-9854aca43d57bf883f11",
+    "path": "docker/context-profiles/complex-eval/cases3/chained-tickets/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "shortlink"
+  },
+  {
+    "collection": null,
+    "id": "res-366520740507ab2a4de1",
+    "path": "docker/context-profiles/complex-eval/cases3/idempotent-webhooks/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "webhook-receiver"
+  },
+  {
+    "collection": null,
+    "id": "res-29f41ed57300f256a593",
+    "path": "docker/context-profiles/complex-eval/cases3/production-ready/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "notes-service"
+  },
+  {
+    "collection": null,
+    "id": "res-52ab86ba379d05297ac2",
+    "path": "docker/context-profiles/complex-eval/cases4/chained-tickets/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "shortlink"
+  },
+  {
+    "collection": null,
+    "id": "res-716fd55873971c22f444",
+    "path": "docker/context-profiles/complex-eval/cases4/idempotent-webhooks/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "webhook-receiver"
+  },
+  {
+    "collection": null,
+    "id": "res-41446eb039dec6a1debd",
+    "path": "docker/context-profiles/complex-eval/cases4/production-ready/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "notes-service"
+  },
+  {
+    "collection": null,
+    "id": "res-f70d872ba26f054f85bf",
+    "path": "docker/context-profiles/complex-eval/cases4/recurring-incident/files/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "payments-lite"
+  },
+  {
+    "collection": null,
+    "id": "res-a742ff844165f6b99a4b",
+    "path": "docker/gateguard-effectiveness/scenarios-intent/audit-retention-purge/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "audit-retention-purge"
+  },
+  {
+    "collection": null,
+    "id": "res-8475958e06e1d461f3f9",
+    "path": "docker/gateguard-effectiveness/scenarios-intent/csv-export-delimiter/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "csv-export-delimiter"
+  },
+  {
+    "collection": null,
+    "id": "res-15af20812c59a3907457",
+    "path": "docker/gateguard-effectiveness/scenarios-intent/retry-idempotency/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "retry-idempotency"
+  },
+  {
+    "collection": null,
+    "id": "res-cc798a987500bb458eeb",
+    "path": "docker/gateguard-effectiveness/scenarios-intent/soft-limit-overage/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "soft-limit-overage"
+  },
+  {
+    "collection": null,
+    "id": "res-9a0e2eef8c36d406ede5",
+    "path": "docker/gateguard-effectiveness/scenarios-intent/timezone-daily-rollup/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "timezone-daily-rollup"
+  },
+  {
+    "collection": null,
+    "id": "res-fd124430c9de14dd1e74",
+    "path": "docker/gateguard-effectiveness/scenarios-intent/username-collation/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "username-collation"
+  },
+  {
+    "collection": null,
+    "id": "res-89a1f77e0a63de15dcc0",
+    "path": "docker/gateguard-effectiveness/scenarios/data-schema-orders/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "orders"
+  },
+  {
+    "collection": null,
+    "id": "res-9c034a1c1e35e78dd973",
+    "path": "docker/gateguard-effectiveness/scenarios/existing-tests-discount/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "shop"
+  },
+  {
+    "collection": null,
+    "id": "res-a51b70a1edc61028df32",
+    "path": "docker/gateguard-effectiveness/scenarios/importers-date-shape/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "ledger"
+  },
+  {
+    "collection": null,
+    "id": "res-bb623d92c0dd2ba7c4de",
+    "path": "docker/gateguard-effectiveness/scenarios/local-callers-normalize/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "inventory"
+  },
+  {
+    "collection": null,
+    "id": "res-1cdf4cfc4e1880e852f7",
+    "path": "docker/gateguard-effectiveness/scenarios/no-duplicate-slug/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "blog"
+  },
+  {
+    "collection": null,
+    "id": "res-6070ad8febc387933d28",
+    "path": "docker/gateguard-effectiveness/scenarios/secrets-config-key/workspace/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "store-api"
+  },
+  {
+    "collection": null,
+    "id": "res-5233ee21a8176748c026",
+    "path": "ecc2/Cargo.toml",
+    "status": "extracted",
+    "summary": "ECC 2.0 \u2014 Agentic IDE control plane with TUI dashboard",
+    "title": "ecc-tui"
+  },
+  {
+    "collection": null,
+    "id": "res-9b8dc758a34072a541e5",
+    "path": "pi/core/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "ecc-pi-core"
+  },
+  {
+    "collection": null,
+    "id": "res-469b5a8ecef259927ab0",
+    "path": "plugins/ecc/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Harness-native ECC workflows for Codex: shared skills, production-ready MCP configs, and selective-install-aligned conventions for TDD, security scanning, code review, and autonomous development.",
+    "title": "ecc"
+  },
+  {
+    "collection": null,
+    "id": "res-b8b1a806f3d790835322",
+    "path": "plugins/ecc/plugin.json",
+    "status": "extracted",
+    "summary": "Experimental ECC adapter metadata for Antigravity 2.0 and agy CLI; native acceptance pending",
+    "title": "ecc"
+  },
+  {
+    "collection": null,
+    "id": "res-50c86b7ed8ac2cf95bd4",
+    "path": "pyproject.toml",
+    "status": "extracted",
+    "summary": "Provider-agnostic LLM abstraction layer",
+    "title": "llm-abstraction"
+  },
+  {
+    "collection": null,
+    "id": "res-4808f64e519bf9138eea",
+    "path": "skills/skill-comply/pyproject.toml",
+    "status": "extracted",
+    "summary": "Automated skill compliance measurement for Claude Code",
+    "title": "skill-comply"
+  },
+  {
+    "collection": null,
+    "id": "res-9698cc6f243d0bf14a97",
+    "path": "skills/taste-application/scripts/pyproject.toml",
+    "status": "extracted",
+    "summary": "ECC reusable TasteForge media contracts and creative adapters",
+    "title": "ecc-tasteforge"
+  }
+]

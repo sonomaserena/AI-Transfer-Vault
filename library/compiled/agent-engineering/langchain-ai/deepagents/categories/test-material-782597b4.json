@@ -1,0 +1,34 @@
+[
+  {
+    "collection": null,
+    "id": "res-42af7570426fc266a6be",
+    "path": "libs/code/tests/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "Deep Agents Code Tests"
+  },
+  {
+    "collection": null,
+    "id": "res-fb42eb3bdb44bb5bf04d",
+    "path": "libs/deepagents/tests/README.md",
+    "status": "extracted",
+    "summary": "Shared test utilities are in `utils.py`:",
+    "title": "Deep Agents SDK Tests"
+  },
+  {
+    "collection": null,
+    "id": "res-905b19c9870b6f42ead9",
+    "path": "libs/deepagents/tests/unit_tests/smoke_tests/snapshots/README.md",
+    "status": "extracted",
+    "summary": "These files are golden snapshots for the prompts and tool schemas produced by `tests/unit_tests/smoke_tests/test_system_prompt.py`.",
+    "title": "System prompt smoke snapshots"
+  },
+  {
+    "collection": null,
+    "id": "res-e186e53343bc55f2e59c",
+    "path": "libs/evals/tests/evals/README.md",
+    "status": "extracted",
+    "summary": "Eval test suites for the Deep Agents SDK. See the [root README](../../README.md) for architecture, assertion model, how to write evals, and running instructions.",
+    "title": "tests/evals/"
+  }
+]

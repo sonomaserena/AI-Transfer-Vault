@@ -1,0 +1,224 @@
+{
+  "skills/academy-guide/LICENSE.txt": [
+    "skills/algorithmic-art/LICENSE.txt",
+    "skills/brand-guidelines/LICENSE.txt",
+    "skills/canvas-design/LICENSE.txt",
+    "skills/claude-api/LICENSE.txt",
+    "skills/discernment-nudge/LICENSE.txt",
+    "skills/internal-comms/LICENSE.txt",
+    "skills/mcp-builder/LICENSE.txt",
+    "skills/skill-creator/LICENSE.txt",
+    "skills/slack-gif-creator/LICENSE.txt",
+    "skills/theme-factory/LICENSE.txt",
+    "skills/web-artifacts-builder/LICENSE.txt",
+    "skills/webapp-testing/LICENSE.txt"
+  ],
+  "skills/docx/LICENSE.txt": [
+    "skills/pdf/LICENSE.txt",
+    "skills/pptx/LICENSE.txt",
+    "skills/xlsx/LICENSE.txt"
+  ],
+  "skills/docx/scripts/office/helpers/__init__.py": [
+    "skills/pptx/scripts/office/helpers/__init__.py",
+    "skills/xlsx/scripts/office/helpers/__init__.py"
+  ],
+  "skills/docx/scripts/office/helpers/pptx_chart.py": [
+    "skills/pptx/scripts/office/helpers/pptx_chart.py",
+    "skills/xlsx/scripts/office/helpers/pptx_chart.py"
+  ],
+  "skills/docx/scripts/office/helpers/pptx_slide.py": [
+    "skills/pptx/scripts/office/helpers/pptx_slide.py",
+    "skills/xlsx/scripts/office/helpers/pptx_slide.py"
+  ],
+  "skills/docx/scripts/office/helpers/pptx_theme.py": [
+    "skills/pptx/scripts/office/helpers/pptx_theme.py",
+    "skills/xlsx/scripts/office/helpers/pptx_theme.py"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd": [
+    "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+    "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd": [
+    "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd": [
+    "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd": [
+    "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+    "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd": [
+    "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/mce/mc.xsd": [
+    "skills/pptx/scripts/office/schemas/mce/mc.xsd",
+    "skills/xlsx/scripts/office/schemas/mce/mc.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/microsoft/wml-2010.xsd": [
+    "skills/pptx/scripts/office/schemas/microsoft/wml-2010.xsd",
+    "skills/xlsx/scripts/office/schemas/microsoft/wml-2010.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/microsoft/wml-2012.xsd": [
+    "skills/pptx/scripts/office/schemas/microsoft/wml-2012.xsd",
+    "skills/xlsx/scripts/office/schemas/microsoft/wml-2012.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/microsoft/wml-2018.xsd": [
+    "skills/pptx/scripts/office/schemas/microsoft/wml-2018.xsd",
+    "skills/xlsx/scripts/office/schemas/microsoft/wml-2018.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/microsoft/wml-cex-2018.xsd": [
+    "skills/pptx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+    "skills/xlsx/scripts/office/schemas/microsoft/wml-cex-2018.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/microsoft/wml-cid-2016.xsd": [
+    "skills/pptx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+    "skills/xlsx/scripts/office/schemas/microsoft/wml-cid-2016.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd": [
+    "skills/pptx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+    "skills/xlsx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd"
+  ],
+  "skills/docx/scripts/office/schemas/microsoft/wml-symex-2015.xsd": [
+    "skills/pptx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+    "skills/xlsx/scripts/office/schemas/microsoft/wml-symex-2015.xsd"
+  ],
+  "skills/docx/scripts/office/soffice.py": [
+    "skills/pptx/scripts/office/soffice.py",
+    "skills/xlsx/scripts/office/soffice.py"
+  ],
+  "skills/docx/scripts/office/validate.py": [
+    "skills/pptx/scripts/office/validate.py",
+    "skills/xlsx/scripts/office/validate.py"
+  ],
+  "skills/docx/scripts/office/validators/__init__.py": [
+    "skills/pptx/scripts/office/validators/__init__.py",
+    "skills/xlsx/scripts/office/validators/__init__.py"
+  ],
+  "skills/docx/scripts/office/validators/base.py": [
+    "skills/pptx/scripts/office/validators/base.py",
+    "skills/xlsx/scripts/office/validators/base.py"
+  ],
+  "skills/docx/scripts/office/validators/docx.py": [
+    "skills/pptx/scripts/office/validators/docx.py",
+    "skills/xlsx/scripts/office/validators/docx.py"
+  ],
+  "skills/docx/scripts/office/validators/pptx.py": [
+    "skills/pptx/scripts/office/validators/pptx.py",
+    "skills/xlsx/scripts/office/validators/pptx.py"
+  ],
+  "skills/docx/scripts/office/validators/redlining.py": [
+    "skills/pptx/scripts/office/validators/redlining.py",
+    "skills/xlsx/scripts/office/validators/redlining.py"
+  ],
+  "skills/pptx/scripts/__init__.py": [
+    "skills/skill-creator/scripts/__init__.py"
+  ]
+}

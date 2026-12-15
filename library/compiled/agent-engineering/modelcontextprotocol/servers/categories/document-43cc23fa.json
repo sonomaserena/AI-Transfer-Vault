@@ -1,0 +1,194 @@
+[
+  {
+    "collection": null,
+    "id": "res-b2496e80299b8c3150b1",
+    "path": ".github/pull_request_template.md",
+    "status": "review",
+    "summary": "",
+    "title": "pull_request_template.md"
+  },
+  {
+    "collection": null,
+    "id": "res-bec5ccf260538c9d1646",
+    "path": "ADDITIONAL.md",
+    "status": "extracted",
+    "summary": "This is a curated collection of community-built frameworks and resources that simplify building MCP servers and clients, along with other useful tools, libraries, and references for working with MCP.",
+    "title": "Additional links"
+  },
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "extracted",
+    "summary": "This repository holds the official Model Context Protocol reference servers: seven standalone packages under `src/`, four in TypeScript (published to npm) and three in Python (published to PyPI). They are reference implementations, meant to show how each part of the protocol is used, not general-purpose products.",
+    "title": "MCP reference servers"
+  },
+  {
+    "collection": null,
+    "id": "res-ffdbe3a1e7ee93cacfc0",
+    "path": "CODE_OF_CONDUCT.md",
+    "status": "extracted",
+    "summary": "We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status,\u2026",
+    "title": "Contributor Covenant Code of Conduct"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "Thank you for your interest in improving the MCP reference servers. Contributors are genuinely valued, and this document explains how to get your input into a form the maintainers can act on quickly and consistently.",
+    "title": "Contributing to MCP Servers"
+  },
+  {
+    "collection": null,
+    "id": "res-87d6a57a759f2386bf9c",
+    "path": "RELEASING.md",
+    "status": "extracted",
+    "summary": "How the packages in this repository are versioned and published, and what to do when a publish fails.",
+    "title": "Releasing"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ed156e4bf5c7916806",
+    "path": "SECURITY.md",
+    "status": "extracted",
+    "summary": "Thank you for helping keep the Model Context Protocol and its ecosystem secure. This page says how to report a vulnerability in one of the servers in this repository, and where to send a report that belongs somewhere else.",
+    "title": "Security Policy"
+  },
+  {
+    "collection": null,
+    "id": "res-afe7cebe540dc925e328",
+    "path": "docs/agent-guidance-inception.md",
+    "status": "extracted",
+    "summary": "Inventory of the MCP Inspector's agentic software factory, a verdict on how each part carries over to this repo, and the ordered sub-issues that build our own. Tracker: [#4858](https://github.com/modelcontextprotocol/servers/issues/4858). This doc: [#4859](https://github.com/modelcontextprotocol/servers/issues/4859).",
+    "title": "Agentic software factory: inception"
+  },
+  {
+    "collection": null,
+    "id": "res-811502e6b87dc37ba039",
+    "path": "docs/ai-software-factory.md",
+    "status": "extracted",
+    "summary": "This document is the overview of how work gets done in this repository: the rules, the procedures, the gates and the scheduled automation that let a coding agent, driven by a maintainer, take an approved issue to a merged PR. It is written for someone who was not part of building it. It explains rather than rules:\u2026",
+    "title": "MCP reference servers: the AI software factory"
+  },
+  {
+    "collection": null,
+    "id": "res-a8aba6ab7ec6a6e072f7",
+    "path": "docs/contribution-model.md",
+    "status": "extracted",
+    "summary": "This document records the repository's contribution model and the plan for the open backlog of outside pull requests it leaves behind. The policy itself is stated for contributors in [`CONTRIBUTING.md`](../CONTRIBUTING.md) and for agents in [`AGENTS.md`](../AGENTS.md) (Contributing); this document does not restate\u2026",
+    "title": "Contribution model: issues, not pull requests"
+  },
+  {
+    "collection": null,
+    "id": "res-f0a0699819cd4ad704fd",
+    "path": "docs/quality-gate.md",
+    "status": "extracted",
+    "summary": "This is the reference for what is checked before code reaches `v2/main`: the stages of the pre-push gate, what GitHub CI runs and where, and how the two relate. The rule itself (run the gate before every push) is in [`AGENTS.md`](../AGENTS.md#before-pushing). Diagnosing a failing stage is the `pre-push-gate` skill.\u2026",
+    "title": "The quality gate"
+  },
+  {
+    "collection": null,
+    "id": "res-3484dfd1df81e3e65fe3",
+    "path": "docs/skill-authoring.md",
+    "status": "extracted",
+    "summary": "The **rules** for skill maintenance \u2014 the four numbered requirements, the invocation-mode policy, the listing budget \u2014 are in [`AGENTS.md`](../AGENTS.md#maintaining-the-skills). This page is the _how_: what makes a description fire, what makes an eval case measure the right thing, and the loop for tuning both. It\u2026",
+    "title": "Writing a skill and its eval cases"
+  },
+  {
+    "collection": null,
+    "id": "res-760917151a6370b5d44c",
+    "path": "src/everything/AGENTS.md",
+    "status": "extracted",
+    "summary": "The repo-wide TypeScript, naming and MCP rules are in the root [`AGENTS.md`](../../AGENTS.md), which is loaded in every session. This file holds only what is specific to this server, and is loaded when a file in this directory is read. Beyond the root rules:",
+    "title": "MCP \"Everything\" Server - Development Guidelines"
+  },
+  {
+    "collection": null,
+    "id": "res-26938eb8eb1ff1c5259e",
+    "path": "src/everything/CHANGELOG.md",
+    "status": "review",
+    "summary": "",
+    "title": "@modelcontextprotocol/server-everything"
+  },
+  {
+    "collection": null,
+    "id": "res-79c8f174234c6ad2455c",
+    "path": "src/everything/docs/architecture.md",
+    "status": "extracted",
+    "summary": "This documentation summarizes the current layout and runtime architecture of the `src/everything` package. It explains how the server starts, how transports are wired, where tools, prompts, and resources are registered, and how to extend the system.",
+    "title": "Everything Server \u2013 Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-212adb979c3509bc7748",
+    "path": "src/everything/docs/extension.md",
+    "status": "review",
+    "summary": "",
+    "title": "Everything Server - Extension Points"
+  },
+  {
+    "collection": null,
+    "id": "res-56295a5367231619cc5a",
+    "path": "src/everything/docs/features.md",
+    "status": "extracted",
+    "summary": "The server serves two protocol eras from one process, over stdio and over Streamable HTTP. A client's first message picks its era:",
+    "title": "Everything Server - Features"
+  },
+  {
+    "collection": null,
+    "id": "res-a038fad4c4f17494a688",
+    "path": "src/everything/docs/how-it-works.md",
+    "status": "review",
+    "summary": "",
+    "title": "Everything Server - How It Works"
+  },
+  {
+    "collection": null,
+    "id": "res-e50c8330c7d7da20a450",
+    "path": "src/everything/docs/instructions.md",
+    "status": "extracted",
+    "summary": "Audience: These instructions are written for an LLM or autonomous agent integrating with the Everything MCP Server. Follow them to use, extend, and troubleshoot the server safely and effectively.",
+    "title": "Everything Server \u2013 Server Instructions"
+  },
+  {
+    "collection": null,
+    "id": "res-824410e0ddf61762964e",
+    "path": "src/everything/docs/startup.md",
+    "status": "extracted",
+    "summary": "Every piece of per-connection state lives on the server instance that serves the connection: there are no maps keyed by session id. On stdio and on a 2025-era session one instance serves the whole connection; on the 2026-07-28 HTTP path each request gets its own instance, so what must outlive a request (a task, a\u2026",
+    "title": "Everything Server - Startup Process"
+  },
+  {
+    "collection": null,
+    "id": "res-98db2ba09c6d53836b08",
+    "path": "src/everything/docs/structure.md",
+    "status": "review",
+    "summary": "",
+    "title": "Everything Server - Project Structure"
+  },
+  {
+    "collection": null,
+    "id": "res-aed3ce87d8c0c76b868c",
+    "path": "src/filesystem/CHANGELOG.md",
+    "status": "review",
+    "summary": "",
+    "title": "@modelcontextprotocol/server-filesystem"
+  },
+  {
+    "collection": null,
+    "id": "res-f99b73a3cbfa35000926",
+    "path": "src/memory/CHANGELOG.md",
+    "status": "review",
+    "summary": "",
+    "title": "@modelcontextprotocol/server-memory"
+  },
+  {
+    "collection": null,
+    "id": "res-e98e2cd3dcac098a306b",
+    "path": "src/sequentialthinking/CHANGELOG.md",
+    "status": "review",
+    "summary": "",
+    "title": "@modelcontextprotocol/server-sequential-thinking"
+  }
+]

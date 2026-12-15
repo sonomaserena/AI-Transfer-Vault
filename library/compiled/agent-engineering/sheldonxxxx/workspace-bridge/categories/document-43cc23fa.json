@@ -1,0 +1,146 @@
+[
+  {
+    "collection": null,
+    "id": "res-ac3050733d58345444c2",
+    "path": ".github/SECURITY.md",
+    "status": "extracted",
+    "summary": "Hashi connects a remote model to files and agents on your machine, so we treat security reports as the highest priority.",
+    "title": "Security policy"
+  },
+  {
+    "collection": null,
+    "id": "res-a54ff182c7e8acf56acf",
+    "path": "AGENTS.md",
+    "status": "extracted",
+    "summary": "Instructions for AI/coding agents contributing to this repository. For installing or configuring Hashi on behalf of a user, follow [docs/AGENT_SETUP.md](docs/AGENT_SETUP.md). For human contributor detail, see [CONTRIBUTING.md](CONTRIBUTING.md).",
+    "title": "AGENTS.md"
+  },
+  {
+    "collection": null,
+    "id": "res-06572a96a58dc510037d",
+    "path": "CHANGELOG.md",
+    "status": "review",
+    "summary": "",
+    "title": "Changelog"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "Human contributor guide for Hashi. Agents contributing to this repository follow [AGENTS.md](AGENTS.md) plus the relevant sections below. End-user installation is covered by [docs/SETUP.md](docs/SETUP.md), not here.",
+    "title": "Contributing"
+  },
+  {
+    "collection": null,
+    "id": "res-08ed73dd6a1db0a253f6",
+    "path": "docs/AGENT_SETUP.md",
+    "status": "extracted",
+    "summary": "Use this runbook when a user asks an AI/coding agent to install or configure Hashi. [Setup](SETUP.md) is the canonical human guide; [Contributing](../CONTRIBUTING.md) covers repository development.",
+    "title": "Agent setup runbook"
+  },
+  {
+    "collection": null,
+    "id": "res-ff21b6b9a3a33e9d9056",
+    "path": "docs/ARCHITECTURE.md",
+    "status": "extracted",
+    "summary": "Source-accurate reference for Hashi: Bridge control plane plus local Manager, authoritative Nodes, Node-supervised agent plugins (Claude Code, Codex, OpenCode, Pi), exact workspace routes, Agent Protocol v2, optional secure MCP tunnel, native services on macOS and Linux, manual package updates, and bounded logs.",
+    "title": "Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-fd3a4b4ff41f41a8f780",
+    "path": "docs/EVENTS.md",
+    "status": "extracted",
+    "summary": "Hashi implements the webhook contract documented in [OpenAI MCP Events](https://developers.openai.com/plugins/build/mcp-events). ChatGPT can monitor run completion and pending interactions in Work chats on ChatGPT web, Work chats with Cloud selected in the desktop app, and dots. Workspace plugin and event-task\u2026",
+    "title": "MCP run events for ChatGPT"
+  },
+  {
+    "collection": null,
+    "id": "res-48035b931d949a1f1aa2",
+    "path": "docs/FILE_ACCESS.md",
+    "status": "extracted",
+    "summary": "All paths are relative to the selected workspace, for example `path=\"src/main.py\"`. Handoffs are kept in Bridge state, not in the workspace; read them with `list_handoffs`. Image uploads are kept in Node state, not in the workspace.",
+    "title": "General file tools and write policy"
+  },
+  {
+    "collection": null,
+    "id": "res-94a83988f059300af779",
+    "path": "docs/HANDOFF_PROTOCOL.md",
+    "status": "extracted",
+    "summary": "ChatGPT owns understanding, technical decisions, scoped instructions, acceptance criteria and code review. The local agent implements and runs checks. After publishing or dispatching a handoff, ChatGPT reports the handoff id and next step directly to the user; it does not need to watch implementation. For manual\u2026",
+    "title": "Handoff protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-59ec411268af0fdaa1c7",
+    "path": "docs/IMAGE_SUPPORT.md",
+    "status": "extracted",
+    "summary": "No separate image reader or tunnel. `representation` defaults to `auto`: supported raster bytes yield an image; other files keep the existing UTF-8 text behavior. Use `text` to explicitly select text or `image` to require a supported raster. Omit `offset` and `limit` for images; non-default text pagination is\u2026",
+    "title": "Image support"
+  },
+  {
+    "collection": null,
+    "id": "res-5d13ebe4a737c4999162",
+    "path": "docs/MCP_TOOLS.md",
+    "status": "extracted",
+    "summary": "One endpoint: `/mcp`, served by the official MCP Python SDK in stateless JSON mode. It answers the 2025 protocol versions and 2026-07-28; the `MCP-Protocol-Version` header selects the era. Header: `X-Bridge-Token`. This header belongs in the local tunnel configuration/environment, not tool arguments. A request\u2026",
+    "title": "MCP tool reference"
+  },
+  {
+    "collection": null,
+    "id": "res-3b441db82a6aa05a4005",
+    "path": "docs/OPERATIONS.md",
+    "status": "extracted",
+    "summary": "Public operator guide for Hashi: state, services, manual upgrades, release identity, logging, notifications, recovery, and troubleshooting. For installation see [Setup](SETUP.md); for architecture see [Architecture](ARCHITECTURE.md).",
+    "title": "Operations"
+  },
+  {
+    "collection": null,
+    "id": "res-5be709ec12fa74ec7d5b",
+    "path": "docs/PLUGIN_SKILL_PACKAGING.md",
+    "status": "extracted",
+    "summary": "Use this workflow for a private, local, or workspace plugin that combines one self-contained skill with an already registered MCP app. Normal builds resolve the app's technical ID from dedicated configuration, environment, or CLI, without a downloaded plugin ZIP. The builder does not call OpenAI APIs, upload\u2026",
+    "title": "Package a skill with an existing ChatGPT MCP app"
+  },
+  {
+    "collection": null,
+    "id": "res-8d461432b25b3fd68dad",
+    "path": "docs/REFERENCES.md",
+    "status": "extracted",
+    "summary": "References establish external interfaces, not proof of a real deployment.",
+    "title": "Primary references"
+  },
+  {
+    "collection": null,
+    "id": "res-38724995128c296843f8",
+    "path": "docs/RUNTIMES.md",
+    "status": "extracted",
+    "summary": "Consolidated Pi, Codex, Claude Code, and OpenCode runtime notes for Hashi `1.1.0`. For the wire contract see [Runtime Protocol](RUNTIME_PROTOCOL.md); for service commands see [Setup](SETUP.md) and [Operations](OPERATIONS.md).",
+    "title": "Runtimes"
+  },
+  {
+    "collection": null,
+    "id": "res-756c457c330ac2330823",
+    "path": "docs/RUNTIME_PROTOCOL.md",
+    "status": "extracted",
+    "summary": "Hashi owns workspace authorization, handoffs, model policy, run records, and audit. An authoritative Node owns the workspace filesystem/Git/ handoff data plane and supervises its agent plugins. An agent plugin owns its native process or SDK, session files, model syntax, and security enforcement. Pi, Codex, Claude\u2026",
+    "title": "Runtime protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-2605206b7e64be69186f",
+    "path": "docs/SECURITY.md",
+    "status": "extracted",
+    "summary": "Restrict a remote ChatGPT tool connection to explicitly enabled project mappings, with no arbitrary command execution and read-only access by default. Only local administrators may explicitly enable bounded source-text writes, name the checks ChatGPT may run, and, separately, opt in to Runtime Protocol agent\u2026",
+    "title": "Security model"
+  },
+  {
+    "collection": null,
+    "id": "res-22495e73839073b1b84e",
+    "path": "docs/SETUP.md",
+    "status": "extracted",
+    "summary": "Single canonical human installation and configuration guide for Hashi. Follow it top to bottom. For daily operation see [Operations](OPERATIONS.md); for Pi/Codex/Claude Code specifics see [Runtimes](RUNTIMES.md).",
+    "title": "Setup"
+  }
+]

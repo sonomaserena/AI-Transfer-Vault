@@ -1,0 +1,768 @@
+[
+  {
+    "fingerprint": "acf9e116fe6dc0f37c035c12f81fb748a489a4a4f36e146cf8e63005091cc7aa",
+    "id": "res-94df20a272b459fd0ed5",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".agents/",
+    "title": ".agents"
+  },
+  {
+    "fingerprint": "87c4f59322dd2cad59813bd5f27cfc9a13f3f117d61c3c22ffbdc3ef9fa5ce94",
+    "id": "res-dbee63d83d3fce3bd787",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/",
+    "title": ".github"
+  },
+  {
+    "fingerprint": "2d7e31bc09ee98e0d0205c45112bbf4bce755585fc8774c38b862b5ac735b60e",
+    "id": "res-b1ce9ee15bfb9233a3b5",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/scripts/rehearse_releases.mjs",
+    "title": "rehearse_releases.mjs"
+  },
+  {
+    "fingerprint": "8ca435f69b10ab8119b4a050ce06c0bbb1c4af88adfbe6b0dd8100c14936d37f",
+    "id": "res-3ea54af4839eb75404d7",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/checks.yml",
+    "title": "checks.yml"
+  },
+  {
+    "fingerprint": "85940d23e5acca53be8672c506adcc2f4ab1d96bb165b99323aeaf628e204994",
+    "id": "res-b803fcb7f17ed9235f1e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/ci.yml",
+    "title": "ci.yml"
+  },
+  {
+    "fingerprint": "6171a7a781fab6a26feed39a18b2531531e086c75a71a8eeb70b8ca2a18bee8a",
+    "id": "res-87db21a973eed4fef5f3",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release.yml",
+    "title": "release.yml"
+  },
+  {
+    "fingerprint": "c0c0f4662b7c96653eb5f5f851392208b056f66cc2987f25f46f2137c1d230d8",
+    "id": "res-7ae45ad102eab3b6d7e7",
+    "issues": [
+      "needs description"
+    ],
+    "path": "package.json",
+    "title": "mcp-extensions-workspace"
+  },
+  {
+    "fingerprint": "90b39a281b18a183d0922a25e0fc463adaa6ec618bf98f51dca1ad2c76ac2869",
+    "id": "res-b640b344ee7f3f03d2a4",
+    "issues": [
+      "needs description",
+      "unclassified file format"
+    ],
+    "path": ".prettierignore",
+    "title": ".prettierignore"
+  },
+  {
+    "fingerprint": "efbe4b82230e042b43fb06cb29de53e44eb94d14ff27449e398585a6c6c78864",
+    "id": "res-e38bb01e41ed5baa3c9e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".release-please-manifest.json",
+    "title": ".release-please-manifest.json"
+  },
+  {
+    "fingerprint": "7c2a2ba5216fb0223e6697fa69d54bcdd74bf457fcdc4adb9aad99d3d9190f6c",
+    "id": "res-756dcfcddff993c7fd6c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "docs/",
+    "title": "docs"
+  },
+  {
+    "fingerprint": "372633b6dabe198befb86ce9e3e97a6dd9681c01507ed87ebbfde9837dae2335",
+    "id": "res-9601a8f6c734c2001be3",
+    "issues": [
+      "needs description"
+    ],
+    "path": "eslint.config.mjs",
+    "title": "eslint.config.mjs"
+  },
+  {
+    "fingerprint": "6e2b23f2f6610dfd5888199dd25321df382191f6c40dd4be615865c7f15c02ee",
+    "id": "res-51d37d0bc155aba1e093",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/pyproject.toml",
+    "title": "bits-and-bolts"
+  },
+  {
+    "fingerprint": "60993aab694704880482b7c63395f6b57d1f8be45a8025b5b3c4b4b7653412a3",
+    "id": "res-822b99c8ff5130a8c70a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/scripts/build-app.mjs",
+    "title": "build-app.mjs"
+  },
+  {
+    "fingerprint": "d057bb2f69c587e085bcbb2ab0e817cc73a0504914c49ea0f02dea9b1777484d",
+    "id": "res-df22d3a925034d9917c0",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/scripts/build-remote.mjs",
+    "title": "build-remote.mjs"
+  },
+  {
+    "fingerprint": "844cf462c494446b180197fa2e4028e5e26f9b27bf20d910fac8ecabccb9b4c0",
+    "id": "res-85a1aac42a4a43a070d0",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/scripts/build.mjs",
+    "title": "build.mjs"
+  },
+  {
+    "fingerprint": "815c2554b4f9b7ee1de64fb0ff7148ecfd40f1b776f895c7da24387ddcc00032",
+    "id": "res-5d56ee17d238cf222dc6",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/scripts/dev.mjs",
+    "title": "dev.mjs"
+  },
+  {
+    "fingerprint": "484618e1fb0922a4f9cb3ec8a2b1b9af982dab3767bd6260d5536877d0a547c7",
+    "id": "res-94b63c9df900f1d9c114",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/scripts/test.mjs",
+    "title": "test.mjs"
+  },
+  {
+    "fingerprint": "b925cfd3ba7005cf3da930805e888765b29d6c8c9314068590daa73c86000a8b",
+    "id": "res-8cc8888cd3f4e90b4473",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
+    "title": "bits-and-bolts"
+  },
+  {
+    "fingerprint": "c083ded19e2da0b5f37552b2dd44209f6bb1d7144558182b25e9f0d5c71244ea",
+    "id": "res-56970d77fdd706da24df",
+    "issues": [
+      "unreviewed skill role"
+    ],
+    "path": "plugins/bits-and-bolts/skills/onboarding/SKILL.md",
+    "title": "onboarding"
+  },
+  {
+    "fingerprint": "4567850f559742a4b3f6533945c8e29bc2a06f0c3c2d2e8f87633bf38ace4b59",
+    "id": "res-1b47d74bac131f3b2cef",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/controller.ts",
+    "title": "controller.ts"
+  },
+  {
+    "fingerprint": "fc04cd85c1dd74009f857ad49e6216a2bb8a2d9b2b3b562f8f60768b02a831ea",
+    "id": "res-3a06fec97dfb7224e8a4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/extensions-walkthrough.ts",
+    "title": "extensions-walkthrough.ts"
+  },
+  {
+    "fingerprint": "359525bf07bb27fa8e8f77adbf2c2ae1400a4ddcc76b4146a15000a8447a4414",
+    "id": "res-fe644e23a464541a1ee0",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "625bd574b4d9994eb9fffe102d02516201397f87b3f9bdf2dec02f61195abbb7",
+    "id": "res-1c42f04e2426c1fc215e",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/library-cache.ts",
+    "title": "library-cache.ts"
+  },
+  {
+    "fingerprint": "8d8c653ada138525b2602fd87e19cd4caa57206cbceda31ca685e93f93cea217",
+    "id": "res-6169fbcd911d6aced3e9",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/library.ts",
+    "title": "library.ts"
+  },
+  {
+    "fingerprint": "9992d4ed2a2049298c9b86f0e9f9249afccb369e0d5ed11c31aaf4839b363296",
+    "id": "res-871dd2d26fbc026f4bb1",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/microphone.ts",
+    "title": "microphone.ts"
+  },
+  {
+    "fingerprint": "44c46c04ebcab8853a726ced3fa5a878308cabc883892664d8bac7549353c2a7",
+    "id": "res-9b1e5560895550f55b8d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/renderers/three.ts",
+    "title": "three.ts"
+  },
+  {
+    "fingerprint": "731a312d1ffde0790093065c1c0b752fb80e0ec0800d68c5ba6206a841b47765",
+    "id": "res-5657f1d785fa2e218eb3",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/renderers/types.ts",
+    "title": "types.ts"
+  },
+  {
+    "fingerprint": "57e8a209702bd2390194f8f7f8168138802b78cce0065c8cfe04421311393a08",
+    "id": "res-a73a4c9b155a5a92f7d4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/shared/lighting.ts",
+    "title": "lighting.ts"
+  },
+  {
+    "fingerprint": "0a040d1946e3dc080b2a00eb1b789e31387667ec502a5bd687cc7eb03001fc70",
+    "id": "res-239fced4ee9e70417b1c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/shared/model.ts",
+    "title": "model.ts"
+  },
+  {
+    "fingerprint": "99c0330e9b8034d01b787832b55418c165cc46eb000cf2a21ec13a90e7f50532",
+    "id": "res-cb7023e490288fac1a82",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/shared/preview.ts",
+    "title": "preview.ts"
+  },
+  {
+    "fingerprint": "5eb6f6cb14978658963bceffece99807d3e88f769654b0f5943dbc74ef4c08d0",
+    "id": "res-9e58324c5bc4c2537faa",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/shared/stl.ts",
+    "title": "stl.ts"
+  },
+  {
+    "fingerprint": "f473d33b66f177d0f72d6e775979dcb79738319797f90f6eb07592467320f567",
+    "id": "res-39bcf76a45bd3c671a50",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/viewer/inspection.test.ts",
+    "title": "inspection.test.ts"
+  },
+  {
+    "fingerprint": "c6c9038e9f7aeb60c8ea8b0aab00c2a3a736cc5111687edfc608461cf5eac462",
+    "id": "res-635d0faae7b43494987a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/viewer/inspection.ts",
+    "title": "inspection.ts"
+  },
+  {
+    "fingerprint": "690dad85fb4a6df790dee26721192583cdaeb1785d4ef82af25d7a819469e2df",
+    "id": "res-772b1ef88452961a6c6c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/viewer/model.ts",
+    "title": "model.ts"
+  },
+  {
+    "fingerprint": "514999cfec8ff2c7517ed92dfbbe91a71336bb87a7a23b49e0bd79ce1193659b",
+    "id": "res-bfa6b4086d5a474def84",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/viewer/occt-import-js.d.ts",
+    "title": "occt-import-js.d.ts"
+  },
+  {
+    "fingerprint": "1bdf2f4278c7d5e5a005a78a08cab4fff24d0756b5b33d86ce49210890faa26a",
+    "id": "res-45f5ee8f900b69923b29",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/viewer/scene.ts",
+    "title": "scene.ts"
+  },
+  {
+    "fingerprint": "e9eb6dfa4e639118cd87cc9a1ebc01cc5c955ce85127591dcca591642cd77307",
+    "id": "res-2c67c4eaf459e7e71695",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/app/viewer/step-worker.ts",
+    "title": "step-worker.ts"
+  },
+  {
+    "fingerprint": "54cf1e52ee5735e9d23dd431fd0f36ca46804fe4916feb4e65348b2f6609c52d",
+    "id": "res-fd07a18b87650eec8524",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/catalog-import.test.ts",
+    "title": "catalog-import.test.ts"
+  },
+  {
+    "fingerprint": "b7e12d14746adec778df67ed30e1da2eb2a1896ebe983f4efa52c8226f7a96e8",
+    "id": "res-772eb108655067da35b2",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/catalog.test.ts",
+    "title": "catalog.test.ts"
+  },
+  {
+    "fingerprint": "32ab9f53b9b978942168c2e5369a32f9d117ffacbd12a2ee28062dc9697a2ce4",
+    "id": "res-3ac0c9f222781d8e55e4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/catalog.ts",
+    "title": "catalog.ts"
+  },
+  {
+    "fingerprint": "69406e8a0d6f8d11b43884a052e3011ebc62c68e54923e1522287869666776a6",
+    "id": "res-080d9fcaa807f4d10813",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/forms.ts",
+    "title": "forms.ts"
+  },
+  {
+    "fingerprint": "177c966cd90e8821c836051be75da91ec94f016b5c1b89c96b097a3effeb46da",
+    "id": "res-e9c290c7c8aefff16bf1",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "784ee51551d8b1195911234183b11c09ba975584a27d738b2c465a507efeb0f3",
+    "id": "res-29cd4f111cd6e1c9c024",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/local-store.ts",
+    "title": "local-store.ts"
+  },
+  {
+    "fingerprint": "658137c042936dd35ba18adb736c4009fe2a56474d591dafc79e0ab25b7108d5",
+    "id": "res-80ae09e4cdf858b4bd86",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/register.ts",
+    "title": "register.ts"
+  },
+  {
+    "fingerprint": "d78aa8b9d07e77b56d2b98908f1fb7ebf1b71fa492b0aeecf879056afe4abc61",
+    "id": "res-efe8a284bd2efbc6308e",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/remote/auth.ts",
+    "title": "auth.ts"
+  },
+  {
+    "fingerprint": "7d5ac5ebe34da3be62340a917b78e5bc67cf089a47a8c48a2c713125680ea0ac",
+    "id": "res-e1d5ccad9be6fe525eee",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/remote/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "6891195f7550df2feb246385caa6b8143b0f23a42b73675b97a05cef2f23d0c9",
+    "id": "res-1d3edee9b1110c72f7e2",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/remote/memory-store.ts",
+    "title": "memory-store.ts"
+  },
+  {
+    "fingerprint": "9b69895c8e297043705c4273a0236ea04804a96cdf29a71d2f374f276406cbe8",
+    "id": "res-cfbbed62e445ec8383cc",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/server/store.ts",
+    "title": "store.ts"
+  },
+  {
+    "fingerprint": "d84c89579178a426f6798598998f46dd6eab91b6773633411432f4682af669ad",
+    "id": "res-0cd9403665fb61696992",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/shared/contracts.ts",
+    "title": "contracts.ts"
+  },
+  {
+    "fingerprint": "3b7ec0ab854f5d41a8a62ae15d814a261b59e7b25ba9ec5ee904a96296607952",
+    "id": "res-6560a25331cf226c27ec",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/shared/part-links.ts",
+    "title": "part-links.ts"
+  },
+  {
+    "fingerprint": "c316c00a186a5cd3aa267cf924f9f94d2e6e50331586f67019e238cfa19668b6",
+    "id": "res-602be61d321b9fc24cff",
+    "issues": [
+      "needs description"
+    ],
+    "path": "plugins/bits-and-bolts/src/vite-env.d.ts",
+    "title": "vite-env.d.ts"
+  },
+  {
+    "fingerprint": "791a3c3848ad8dfbb5beb58a80949956bb9733b3d341ebe1fadf755b150fb814",
+    "id": "res-ec4c5578407c77f1ffe1",
+    "issues": [
+      "needs description"
+    ],
+    "path": "python/src/openai_mcp_extensions/form/_mrtr.py",
+    "title": "_mrtr.py"
+  },
+  {
+    "fingerprint": "c295d3eae7a0a93e13eb7a688ca26fed828401be6e2cbe05f3dd9a576476fe42",
+    "id": "res-c55d4dcb68c348b2c06d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "release-please-config.json",
+    "title": "release-please-config.json"
+  },
+  {
+    "fingerprint": "6ca3bd6c0b6e05fd4095b2927a02a75d16b01ac63d20f9e6d6f0bb453347858b",
+    "id": "res-8e2bec4cb214ffb14f71",
+    "issues": [
+      "needs description"
+    ],
+    "path": "resources/",
+    "title": "resources"
+  },
+  {
+    "fingerprint": "fa1bb60a0750d55caf5de94ec47e4dda5c71a8d646e5c4e66d3c1e7931bc0069",
+    "id": "res-0b280a445be167f54cd9",
+    "issues": [
+      "needs description"
+    ],
+    "path": "tsconfig.base.json",
+    "title": "tsconfig.base.json"
+  },
+  {
+    "fingerprint": "a7bb49cae86a7249ddb85aa9df2e4badf061c68b8d9c9eca16b5277ca8a243ef",
+    "id": "res-645429174da471bd6654",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/scripts/package-smoke.mjs",
+    "title": "package-smoke.mjs"
+  },
+  {
+    "fingerprint": "1f8fd6dcbb8138bbf4fe258da58c051bab4a90d79250db1b58fbc70cafef7908",
+    "id": "res-2a6040c133efcec5aab2",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/scripts/package.mjs",
+    "title": "package.mjs"
+  },
+  {
+    "fingerprint": "dc3ef1b8ce5664a32a7f77bca4ae8f14cbd376fc0939fbaa17c5b9b96f7000cb",
+    "id": "res-28b03b8bf3783ea8c278",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/annotations.ts",
+    "title": "annotations.ts"
+  },
+  {
+    "fingerprint": "f187e61a3d281b97cb9940257b37a0abd620e2eca646eef33e93765c75312a67",
+    "id": "res-3c0e2f00e17d422a0d25",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/deep-link.ts",
+    "title": "deep-link.ts"
+  },
+  {
+    "fingerprint": "d10488f37b668826928e14ae20c3c1c1527ba731c5401cf3979b4cec84ec0dce",
+    "id": "res-35d90aa63edb8b509f29",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/extensions.ts",
+    "title": "extensions.ts"
+  },
+  {
+    "fingerprint": "b79f58a5a111e330a32914016e69f31de56042fdf164e791caaac38bb55aaeed",
+    "id": "res-1a61a3ee14a3fe6c5ce3",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/files.ts",
+    "title": "files.ts"
+  },
+  {
+    "fingerprint": "48b01f18c40b3e018dd7a7e6dfe33112dee999cecf4f463686b9d676eb502498",
+    "id": "res-9fb69e1d1904b1d12fa0",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "52f418a178d936dbb98f1411b1e25c2c87f75db39ee5e8fc5d4f3217cd20d49e",
+    "id": "res-8695e211fb44af0a6715",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/message.ts",
+    "title": "message.ts"
+  },
+  {
+    "fingerprint": "1e5fa25fcae5adcf74c38b142fe55c160503fd027612c259039b7bc7c086d2ed",
+    "id": "res-1188f7aa096653af9b56",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/model-context.ts",
+    "title": "model-context.ts"
+  },
+  {
+    "fingerprint": "84cd1d38f39e985ac0063aa6895bbb6fec33f6cf70dbfd70affd91639e630051",
+    "id": "res-18782e56829d514c9f13",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/protocol.ts",
+    "title": "protocol.ts"
+  },
+  {
+    "fingerprint": "1e5facb542aa74748b1d63e95412217d7aabf23e87de38155a55e52f34cfd3e7",
+    "id": "res-b8f367a14feab48be00a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/resources.ts",
+    "title": "resources.ts"
+  },
+  {
+    "fingerprint": "b21d9524d5e13927555eb7bf37cad4498cc560f2f03179e5667fb07c8a82eb06",
+    "id": "res-858c280c6d2d23224021",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/app/tool-call-logger.ts",
+    "title": "tool-call-logger.ts"
+  },
+  {
+    "fingerprint": "f83749ee68dddd1175e0f2a0203227f7259d6bfd7733416d7b07ab1c16cb9fec",
+    "id": "res-95dcb9955cc8dc220ba5",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "5e69d45f3c0652e91cfc6d171e4133cb3e55615792c7e26c1e4c0ae605a9df89",
+    "id": "res-3e5329a7d4ebfd2a2b21",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/server/extensions.ts",
+    "title": "extensions.ts"
+  },
+  {
+    "fingerprint": "e957ce3ae18144d6a5212aeb46747553a377b110b5f18c8f3a056eb795a24995",
+    "id": "res-a86c4a3596a268881b3d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/server/forms/elicitation.ts",
+    "title": "elicitation.ts"
+  },
+  {
+    "fingerprint": "21c34f2a258c83506001126b7a6c725aee8c966226fa74a119dd9df6300d4f81",
+    "id": "res-188ca7077c3996844b1e",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/server/forms/mrtr.ts",
+    "title": "mrtr.ts"
+  },
+  {
+    "fingerprint": "477a69b5bf38b2bc1177f87f6fdb6b798f4cec754b50db00049acc0dadee3315",
+    "id": "res-547b02c17726398b4ce7",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/server/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "49b53f2dee2c6866654bd1287a8acc6b7b1052bcff108e1971b80e51b93bc1ff",
+    "id": "res-4e067198aa6b81cea2e9",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/server/mentions.ts",
+    "title": "mentions.ts"
+  },
+  {
+    "fingerprint": "6456302f35a2703978ecac9e23b75634b637f5e3b33e6a08e74995e2817c401a",
+    "id": "res-701ea7b836b4e04dbc5c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/server/settings.ts",
+    "title": "settings.ts"
+  },
+  {
+    "fingerprint": "c39fe1a63f8380692176be35afe94e4b63ffc6ab2e4b276973eeb888b707cbf1",
+    "id": "res-19575fd2063141a40604",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/deep-link-entrypoint.ts",
+    "title": "deep-link-entrypoint.ts"
+  },
+  {
+    "fingerprint": "32632955e4c818af34d9583cbd407331ffbd4f8f5c7e8eadeb584b76259a9557",
+    "id": "res-e581b33d114260a6a778",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/file-entrypoint.ts",
+    "title": "file-entrypoint.ts"
+  },
+  {
+    "fingerprint": "df57955637ba47df7a677ddead68fb6eb142aa4570b84021910a3b44f8a439e8",
+    "id": "res-de740cb1fe5cf3b61b6c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/forms/fields.ts",
+    "title": "fields.ts"
+  },
+  {
+    "fingerprint": "44fdd6f5c69acd9f95906e94b5d695f961a9693116df69256424062592bc01f3",
+    "id": "res-f0f6dba48481b9008931",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/forms/resource-picker.ts",
+    "title": "resource-picker.ts"
+  },
+  {
+    "fingerprint": "42d1830d9ac67003cbcb82b065d3881d6a402d29b6d6df57eb17923e14ab1581",
+    "id": "res-0a9d5b5a3390e69b4885",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/forms/schema.ts",
+    "title": "schema.ts"
+  },
+  {
+    "fingerprint": "c3e931d382bd50e4606629c50db2760c21e7ec263065f47696968c932a117d01",
+    "id": "res-7e225f2d6a319701173b",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/mentions.ts",
+    "title": "mentions.ts"
+  },
+  {
+    "fingerprint": "9bac94ffb3fa8b701517c160dbdbc8cb88e3b619bf07a519e957e26db9b02272",
+    "id": "res-c980f427022c66e835c4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/preview-target.ts",
+    "title": "preview-target.ts"
+  },
+  {
+    "fingerprint": "83e2e35aa1a44a8a51865202d6a19cd80d3dce7fc7fcced4dbc139c9193beb5f",
+    "id": "res-a394e86dc53692164542",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/resources.ts",
+    "title": "resources.ts"
+  },
+  {
+    "fingerprint": "d28d09cc5024104d36315d10726a0432bf2ed1955c32c225ff1c25810b71f4ca",
+    "id": "res-35df943f5996bfef34f9",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/settings.ts",
+    "title": "settings.ts"
+  },
+  {
+    "fingerprint": "fce075565172a094789b8b5db745bc5812ec92d90e7b0f0f3f6a82ae47221e6d",
+    "id": "res-05e3e15294a54a1d3fba",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/strings.ts",
+    "title": "strings.ts"
+  },
+  {
+    "fingerprint": "370a3ccef5e8bd6a66c295359cf598d0884f1643027dd7dac2199bb60fb9e16a",
+    "id": "res-f4ee8568922dac6c1d80",
+    "issues": [
+      "needs description"
+    ],
+    "path": "typescript/src/shared/ui.ts",
+    "title": "ui.ts"
+  }
+]

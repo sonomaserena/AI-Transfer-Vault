@@ -1,0 +1,890 @@
+collections: []
+resources:
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: 8e30fb07c03e462e6163d732883986b28e87b32012f29bd34bb69ce8cc7cec84
+  id: res-b803fcb7f17ed9235f1e
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/ci.yml
+  status: review
+  summary: ''
+  title: ci.yml
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    configuration: 3
+    package: 1
+    rights: 1
+  files: 5
+  fingerprint: a98fd10cce0796756d84686b4688c60fdf3ad7157a8e20816576708542188ae9
+  id: res-7ae45ad102eab3b6d7e7
+  issues: []
+  kind: package
+  metadata:
+    description: A local MCP/App SDK-style bridge that lets ChatGPT inspect, edit, verify, and hand off
+      work inside a local dev workspace.
+    homepage: https://github.com/naplesblue/codexbridge#readme
+    license: MIT
+    name: '@naplesblue/codexbridge'
+    version: 0.28.5
+  path: package.json
+  status: extracted
+  summary: A local MCP/App SDK-style bridge that lets ChatGPT inspect, edit, verify, and hand off work
+    inside a local dev workspace.
+  title: '@naplesblue/codexbridge'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cd51f97463af36353ff4cfef47e81d1a50331b0a9d1577e20bfeea02d15b7179
+  id: res-7531888819e049ae6d87
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This repo is connected through CodexPro.
+    title: AGENTS.md example
+  path: AGENTS.example.md
+  status: extracted
+  summary: This repo is connected through CodexPro.
+  title: AGENTS.md example
+- basis: structure only
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1348f19ca8f26ea4d5adf7cf6a09ecc250d087491b0cbd0e527e5410238f331a
+  id: res-06572a96a58dc510037d
+  issues:
+  - needs description
+  kind: document
+  metadata:
+    title: Changelog
+  path: CHANGELOG.md
+  status: review
+  summary: ''
+  title: Changelog
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5d7902d2692d74e8fa251ad64ec65e6bf9db8ef3c9fb2a9c1060b1ecb642334b
+  id: res-c36a0009d0913e481143
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Call server_config first, then open_current_workspace with include_tree=false. Do not call
+      open_workspace after open_current_workspace unless I ask you to switch roots. Call codexbridge_inventory
+      only when you need local skill or MCP server names.
+  path: CHATGPT_PROMPT.md
+  status: extracted
+  summary: Call server_config first, then open_current_workspace with include_tree=false. Do not call
+    open_workspace after open_current_workspace unless I ask you to switch roots. Call codexbridge_inventory
+    only when you need local skill or MCP server names.
+  title: CHATGPT_PROMPT.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 81c5f12ba6251a8e38679d5483d24c2ae1a82e279aad777f077b676627b59efd
+  id: res-0b0902f7686e6cdb169e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Read .ai-bridge/current-plan.md and execute it in small, reviewable steps.
+  path: CODEX_PROMPT.md
+  status: extracted
+  summary: Read .ai-bridge/current-plan.md and execute it in small, reviewable steps.
+  title: CODEX_PROMPT.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4174558685eeff326bcf6ddbe2d4a6241a7591f9db1b6cda8824f182b63f699d
+  id: res-eca12c0a30e25b4b4652
+  issues: []
+  kind: document
+  metadata:
+    excerpt: CodexPro is early. Good contributions make it safer, faster, and easier to explain.
+    title: Contributing
+  path: CONTRIBUTING.md
+  status: extracted
+  summary: CodexPro is early. Good contributions make it safer, faster, and easier to explain.
+  title: Contributing
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: bf712c497dae005fbb8ad06f9cd1aa8014c9f8b02bf57b7de37346929b8198b4
+  id: res-e433fb7efe1165ee31d3
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide explains how to use a Namecheap domain, Cloudflare, or ngrok so CodexPro can keep
+      a stable ChatGPT connector URL.
+    title: CodexPro Domain Setup
+  path: DOMAIN_SETUP.md
+  status: extracted
+  summary: This guide explains how to use a Namecheap domain, Cloudflare, or ngrok so CodexPro can keep
+    a stable ChatGPT connector URL.
+  title: CodexPro Domain Setup
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4a59758c4054bad25cd8bd0237714e5dad15ad5458711f82abdc5b5797bc06b2
+  id: res-c7bd425fd98aad1f9fef
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Use ChatGPT Plus or Pro with Apps / Developer Mode access.
+    title: CodexBridge FAQ
+  path: FAQ.md
+  status: extracted
+  summary: Use ChatGPT Plus or Pro with Apps / Developer Mode access.
+  title: CodexBridge FAQ
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f1208f63e7738611db7e2aef62a568e2cbac7e80839a76c14a8b7d348b809d3e
+  id: res-b7e2cbfb7bd59ee8b7ac
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "\u4F7F\u7528 ChatGPT Plus \u6216 Pro\uFF0C\u5E76\u786E\u4FDD\u8D26\u53F7\u80FD\u8BBF\u95EE
+      Apps / Developer Mode\u3002"
+    title: "CodexBridge \u4E2D\u6587 FAQ"
+  path: FAQ_ZH.md
+  status: extracted
+  summary: "\u4F7F\u7528 ChatGPT Plus \u6216 Pro\uFF0C\u5E76\u786E\u4FDD\u8D26\u53F7\u80FD\u8BBF\u95EE
+    Apps / Developer Mode\u3002"
+  title: "CodexBridge \u4E2D\u6587 FAQ"
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4531d1aaa6713954e53b5c6ecbaf1f375ea2478ee7bcb853297a58f99e87daf0
+  id: res-ad6ce1edcbc12c039876
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'CodexPro is a local developer bridge. Treat public launch readiness as two separate gates:'
+    title: Public Launch Checklist
+  path: PUBLIC_LAUNCH_CHECKLIST.md
+  status: extracted
+  summary: 'CodexPro is a local developer bridge. Treat public launch readiness as two separate gates:'
+  title: Public Launch Checklist
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: README.md
+    fingerprint: 32711155f1f18de5d21f7c6a1424615430817fd6d86959b2a614a2fc4832cdb3
+    summary: 'CodexBridge: a Node.js CLI that exposes a local repository and its Codex-style context to
+      ChatGPT on the web through a custom app connector, so ChatGPT can work like a local coding agent;
+      needs Node 20 and a ChatGPT plan with developer mode.'
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 32711155f1f18de5d21f7c6a1424615430817fd6d86959b2a614a2fc4832cdb3
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: CodexBridge requires Node.js 20+ and a ChatGPT Plus or Pro account with Apps / Developer
+      Mode access.
+  path: README.md
+  status: described
+  summary: 'CodexBridge: a Node.js CLI that exposes a local repository and its Codex-style context to
+    ChatGPT on the web through a custom app connector, so ChatGPT can work like a local coding agent;
+    needs Node 20 and a ChatGPT plan with developer mode.'
+  title: README.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 40ff8d6bae071de59af4f78e7ca65cfe1e675c0461ff83ff6c7e7b5f382ef7aa
+  id: res-e8764f49c916f94863b7
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "CodexBridge \u9700\u8981 Node.js 20+\uFF0C\u4EE5\u53CA\u80FD\u4F7F\u7528 Apps / Developer
+      Mode \u7684 ChatGPT Plus \u6216 Pro \u8D26\u53F7\u3002"
+  path: README_ZH.md
+  status: extracted
+  summary: "CodexBridge \u9700\u8981 Node.js 20+\uFF0C\u4EE5\u53CA\u80FD\u4F7F\u7528 Apps / Developer
+    Mode \u7684 ChatGPT Plus \u6216 Pro \u8D26\u53F7\u3002"
+  title: README_ZH.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 891dfc53e6a50eb8844592dfbb295a98b78a73a9f94b1f9e66ef6aa4215863fc
+  id: res-f6ed156e4bf5c7916806
+  issues: []
+  kind: document
+  metadata:
+    excerpt: CodexBridge exposes a local workspace to an MCP client. Treat it like a developer tool with
+      access to your source tree, not like a hosted SaaS app.
+    title: Security Policy
+  path: SECURITY.md
+  status: extracted
+  summary: CodexBridge exposes a local workspace to an MCP client. Treat it like a developer tool with
+    access to your source tree, not like a hosted SaaS app.
+  title: Security Policy
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    asset: 3
+    code: 2
+    document: 2
+  files: 7
+  fingerprint: 56c8f837e1c6580334a59005ca6e505a8f1e67c90b0d9e54990503460a6f7e1f
+  id: res-756dcfcddff993c7fd6c
+  issues:
+  - needs description
+  kind: support-set
+  path: docs/
+  status: review
+  summary: ''
+  title: docs
+- basis: structure only
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5dd46280ed9653ea6ee79d7335141b91792707876bfe8530180285c0d360a05b
+  id: res-411451b5a929c497e686
+  issues:
+  - needs description
+  kind: document
+  metadata:
+    title: CodexBridge Independence Implementation Plan
+  path: docs/superpowers/plans/2026-06-22-codexbridge-independence.md
+  status: review
+  summary: ''
+  title: CodexBridge Independence Implementation Plan
+- basis: structure only
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cbb74b13c037452b287164a150ea9f5e6a53a174172f8bf2618fd408551621da
+  id: res-bee16726c0b097efcde0
+  issues:
+  - needs description
+  kind: document
+  metadata:
+    title: CodexBridge First-Phase Localization Implementation Plan
+  path: docs/superpowers/plans/2026-06-22-codexbridge-localization.md
+  status: review
+  summary: ''
+  title: CodexBridge First-Phase Localization Implementation Plan
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f0c81959385e27392761daeb66ee1e467f738622b6880ef2fb5edf1e7a0810dc
+  id: res-63c3ca05bf063d76f7e8
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Add checks to `scripts/smoke.mjs` after the existing tool list validation:'
+    title: Policy Changeset Journal Implementation Plan
+  path: docs/superpowers/plans/2026-06-22-policy-changeset-journal.md
+  status: extracted
+  summary: 'Add checks to `scripts/smoke.mjs` after the existing tool list validation:'
+  title: Policy Changeset Journal Implementation Plan
+- basis: structure only
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 527ac4a743f771afabc201c572f04d09b22678d07e82df36dacb8f8f716df616
+  id: res-a9591068c3cb725f6d23
+  issues:
+  - needs description
+  kind: document
+  metadata:
+    title: SSH Remote Ops Implementation Plan
+  path: docs/superpowers/plans/2026-06-22-ssh-remote-ops.md
+  status: review
+  summary: ''
+  title: SSH Remote Ops Implementation Plan
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7cb89ff6117d879f662402d50a7670e8449b94fa65f240d51ace02f1434581e3
+  id: res-ba1e47f920f28fdddfd0
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Find the main smoke client''s task-workflow assertions (search `task_report` near the journal
+      checks). After them, insert:'
+    title: Task Resume Layer (Phase 4) Implementation Plan
+  path: docs/superpowers/plans/2026-06-22-task-resume.md
+  status: extracted
+  summary: 'Find the main smoke client''s task-workflow assertions (search `task_report` near the journal
+    checks). After them, insert:'
+  title: Task Resume Layer (Phase 4) Implementation Plan
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9b3dc4ac660fb430fd9ae66f9c0f334fb41a94c93d6ad7139ad7ad5f9c40a059
+  id: res-58273f5bfc24f1a67b4c
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "CodexBridge exists so that, when OpenAI's Codex quota runs out mid-task, ChatGPT can continue
+      the work as a lightweight local coding agent. The roadmap's Phase 4 (\"task-level journal / resume\")
+      was deferred behind SSH (Phase 5) and Computer Use (Phase 6), both now shipped. Phase 4 is the highest-ROI
+      remaining item\u2026"
+    title: "Task Resume Layer (Phase 4) \u2014 Design"
+  path: docs/superpowers/specs/2026-06-22-task-resume-design.md
+  status: extracted
+  summary: "CodexBridge exists so that, when OpenAI's Codex quota runs out mid-task, ChatGPT can continue
+    the work as a lightweight local coding agent. The roadmap's Phase 4 (\"task-level journal / resume\")
+    was deferred behind SSH (Phase 5) and Computer Use (Phase 6), both now shipped. Phase 4 is the highest-ROI
+    remaining item\u2026"
+  title: "Task Resume Layer (Phase 4) \u2014 Design"
+- basis: structure only
+  category: data
+  collection: null
+  file_kinds:
+    data: 1
+  files: 1
+  fingerprint: 5c8f9ee160ac7013bc63f29ec673b1cdcfe594db4e280362b6eb692af3caee23
+  id: res-053150b640a7ce75eff6
+  issues:
+  - needs description
+  kind: data
+  path: package-lock.json
+  status: review
+  summary: ''
+  title: package-lock.json
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 16e132f3e4cebc7a82989429bbceedd6e15825ce752aead17d2e39989e0d5542
+  id: res-75181884b51ba9bd2066
+  issues:
+  - needs description
+  kind: code
+  path: scripts/codexbridge.mjs
+  status: review
+  summary: ''
+  title: codexbridge.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 933815f2748c97b72aa2ca10a87d4266c66de3bc8157a2ac596646d7bf8b51b6
+  id: res-270d998e73c89d396d46
+  issues:
+  - needs description
+  kind: code
+  path: scripts/doctor-smoke.mjs
+  status: review
+  summary: ''
+  title: doctor-smoke.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7e26472b85769ac27643bfa28f83fcbc1ba7a68c6a0d259b8934322bae05f98d
+  id: res-e5f0c4d288d1b285cce0
+  issues:
+  - needs description
+  kind: code
+  path: scripts/execute-handoff-smoke.mjs
+  status: review
+  summary: ''
+  title: execute-handoff-smoke.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3907d7b84ce993b252cd2aedd9fc2026c2e637d82a09b3d704c1239609ab41ad
+  id: res-07e44df0b1edfa743458
+  issues:
+  - needs description
+  kind: code
+  path: scripts/http-smoke.mjs
+  status: review
+  summary: ''
+  title: http-smoke.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d77827ce1d3c8b5a72c95b43a04770acbc136c2adb283ea1b80279459e8d9211
+  id: res-3be62588d4717a784529
+  issues:
+  - needs description
+  kind: code
+  path: scripts/pro-apply.mjs
+  status: review
+  summary: ''
+  title: pro-apply.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: aab235382069a3497db7db0b0ab8a1d200b051783db1da96bb967088f7e93147
+  id: res-784be9f4036971498087
+  issues:
+  - needs description
+  kind: code
+  path: scripts/pro-bundle.mjs
+  status: review
+  summary: ''
+  title: pro-bundle.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 665323d97affa63305892d029aedf176ef663ceb925b2825548d1ea0807c76c5
+  id: res-8853251ccc9405855be5
+  issues:
+  - needs description
+  kind: code
+  path: scripts/pro-smoke.mjs
+  status: review
+  summary: ''
+  title: pro-smoke.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 925ed9e60a403d097870232ccee7387d95139e95b5c8c9ac014d8a1b63d18aad
+  id: res-ca7663030055cea4f757
+  issues:
+  - needs description
+  kind: code
+  path: scripts/settings-smoke.mjs
+  status: review
+  summary: ''
+  title: settings-smoke.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 2afadbe0a9b33be61fd2e0ada9db5e6a4e0ab3c17dad60e521aa7fd303720646
+  id: res-f7caf6037be098ffc5ef
+  issues:
+  - needs description
+  kind: code
+  path: scripts/smoke.mjs
+  status: review
+  summary: ''
+  title: smoke.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1ace84649237d7ece49e9891fff5e3d5873cd93ba4ac523fdefeb0367d1a9eca
+  id: res-25d5aa534f733d9c47d4
+  issues:
+  - needs description
+  kind: code
+  path: src/bashOps.ts
+  status: review
+  summary: ''
+  title: bashOps.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: b7eca28a1b355447daf59558576138895c8467b4a73ac543d43384bce7ab9e19
+  id: res-cc13a132e84acdc6cf17
+  issues:
+  - needs description
+  kind: code
+  path: src/capabilitiesOps.ts
+  status: review
+  summary: ''
+  title: capabilitiesOps.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 217219e46d05cdaa303e914ee4ab25b52cf67ca367947a39f3885537a90d09ae
+  id: res-c52aaf344c692ae6acd9
+  issues:
+  - needs description
+  kind: code
+  path: src/changeSet.ts
+  status: review
+  summary: ''
+  title: changeSet.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 8a8b6c718444f4cfbeea805ef7d009a00a5d00d9fd8bb1c7c63e3ce1af2d1c57
+  id: res-aaa5a3c7295b2ab4e5d8
+  issues:
+  - needs description
+  kind: code
+  path: src/codexSessions.ts
+  status: review
+  summary: ''
+  title: codexSessions.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: bb374e4a282f33019df4900c5773675d63dd5da4055ec458772b4cfe7acd7155
+  id: res-c3095d5010e65c52737a
+  issues:
+  - needs description
+  kind: code
+  path: src/config.ts
+  status: review
+  summary: ''
+  title: config.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 238eac79b98294584f5c9111a99f5df463e06af57b495bfe597eac9e014fdb47
+  id: res-ea88577770e219a581ff
+  issues:
+  - needs description
+  kind: code
+  path: src/fsOps.ts
+  status: review
+  summary: ''
+  title: fsOps.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: a6060b8e1c883371faab9b96bea83d58e7938859b5bc2aa478a4a9e9ab544fb4
+  id: res-f39dd80c001106120bef
+  issues:
+  - needs description
+  kind: code
+  path: src/gitOps.ts
+  status: review
+  summary: ''
+  title: gitOps.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d80660a239a6d3aeb6f4f093fff9cb1fbc72c96db75f1ee76855dcc9737a6d5b
+  id: res-4980e811b0c50e77753f
+  issues:
+  - needs description
+  kind: code
+  path: src/guard.ts
+  status: review
+  summary: ''
+  title: guard.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1b883a476293b4f25dd4d856103682af12b59b017f1d0ad1316c13ff6ec8338f
+  id: res-d12299d8c4ec4ce4401d
+  issues:
+  - needs description
+  kind: code
+  path: src/http.ts
+  status: review
+  summary: ''
+  title: http.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 2c180c648a0d8245fe0f10fd4092ad8542e15716570280a314210997e42b1bbb
+  id: res-4e1684747847d1b0370d
+  issues:
+  - needs description
+  kind: code
+  path: src/journal.ts
+  status: review
+  summary: ''
+  title: journal.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 78ae94b2f272ba8a39c9bce993aedd7b5851d56f9b4636091ad4d97264b058c0
+  id: res-3b792dd110b6dadb37b5
+  issues:
+  - needs description
+  kind: code
+  path: src/policy.ts
+  status: review
+  summary: ''
+  title: policy.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: aa49fccb5e7f4d4645eaa45e2dfb1edc407e1e1a60fe579ab961420808080b16
+  id: res-a18d65bd7313394f5503
+  issues:
+  - needs description
+  kind: code
+  path: src/proContext.ts
+  status: review
+  summary: ''
+  title: proContext.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 2de99e94ce63ad7f449a9b7f2e5757afee7db44f8b393a42fcbc706f22175706
+  id: res-16c28cff34e859106309
+  issues:
+  - needs description
+  kind: code
+  path: src/profileStore.ts
+  status: review
+  summary: ''
+  title: profileStore.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: b5c13bc92573c3bea955a23a2683733a8ee6d8e61d8faf18130551e3af6da52d
+  id: res-699aea40118202b23a22
+  issues:
+  - needs description
+  kind: code
+  path: src/redact.ts
+  status: review
+  summary: ''
+  title: redact.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 291456b98959dc81c341e8dfd194c995f63b2313734a79bccac18513d277b7eb
+  id: res-04ec1df12b0a24fcb125
+  issues:
+  - needs description
+  kind: code
+  path: src/searchOps.ts
+  status: review
+  summary: ''
+  title: searchOps.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5474b6802b53a4812ba9d0eba6ba09a6f0890ff47bfd3ef1ac9b5e9cce4b793a
+  id: res-8a8ae07582c9d433ec8c
+  issues:
+  - needs description
+  kind: code
+  path: src/server.ts
+  status: review
+  summary: ''
+  title: server.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: b30972e8196a644c282e96de6acf8ed812b9f8ac7c8d5ce5fa274b937082055f
+  id: res-ea3548f4a28bc489101b
+  issues:
+  - needs description
+  kind: code
+  path: src/sshOps.ts
+  status: review
+  summary: ''
+  title: sshOps.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7ae80b4b45d8f1752d8e4857f42e1cb4e7861f44a0e6bc82581e118a45d12563
+  id: res-3cb3bfd6ecd54a7873e9
+  issues:
+  - needs description
+  kind: code
+  path: src/stdio.ts
+  status: review
+  summary: ''
+  title: stdio.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c33f21d9762bffc920d0e442a6fdf7871edebdb95d5acc742f3a25a399d707bc
+  id: res-4ad8f7b0edfac08a6d8b
+  issues:
+  - needs description
+  kind: code
+  path: src/taskOps.ts
+  status: review
+  summary: ''
+  title: taskOps.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1616cb3c3df70e779070a35a1859786c81fbe5963ac37017a917e950d6d3cf23
+  id: res-34d85a64d19420b82b8d
+  issues:
+  - needs description
+  kind: code
+  path: src/taskStore.ts
+  status: review
+  summary: ''
+  title: taskStore.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5e6dad7218bec0ff0dad8ce2b433346a2bc6474e11a8154087c0bc69915ffbc6
+  id: res-791cdb331c2c90f0fa13
+  issues:
+  - needs description
+  kind: code
+  path: src/toolCardWidget.ts
+  status: review
+  summary: ''
+  title: toolCardWidget.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c7e6630ec246c1f0d35b6c1c117d07c38c2207a18857862e138e6fa0471cb8b6
+  id: res-6ba0c59f897e5acd15b0
+  issues:
+  - needs description
+  kind: code
+  path: src/workspaceOps.ts
+  status: review
+  summary: ''
+  title: workspaceOps.ts
+- basis: structure only
+  category: data
+  collection: null
+  file_kinds:
+    data: 1
+  files: 1
+  fingerprint: 51d63fc7c9b93deb08f8f5634292ef243297c904899c622e6fd54b5d7764c58e
+  id: res-b55cdbef4907b7045f32
+  issues:
+  - needs description
+  kind: data
+  path: tsconfig.json
+  status: review
+  summary: ''
+  title: tsconfig.json
+snapshots: {}
+source:
+  commit: fbe4fc72c172155ad70757fd8826bd1501649ad9
+  tree: 64132548c7598ae24ebc8ce46b94cb5827dc0d29
+version: 1

@@ -1,0 +1,42 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "described",
+    "summary": "Ranked, curated list of agent harnesses, orchestration frameworks and harness techniques, with landscape charts, picks by use case, comparison pages and an MCP server that recommends a harness for a given model and task.",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-80ec9f41ff856af706ce",
+    "path": "agents/README.md",
+    "status": "described",
+    "summary": "Index of copyable skeleton agents that run inside an existing agent tool, such as harness-scout, which recommends a harness with two alternatives and checks a list of abandoned projects.",
+    "title": "Agent skeletons"
+  },
+  {
+    "collection": null,
+    "id": "res-bbc432cf1e07824fdbc9",
+    "path": "mcp/README.md",
+    "status": "extracted",
+    "summary": "The [best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) list as an MCP server, so agents can recommend harnesses instead of you reading 100+ table rows.",
+    "title": "agent-harnesses MCP server"
+  },
+  {
+    "collection": null,
+    "id": "res-4d647326e823e7202ff1",
+    "path": "skills/README.md",
+    "status": "extracted",
+    "summary": "A skill is a folder your coding agent loads when a task calls for it: a `SKILL.md` file that tells the agent what to do, plus the scripts it runs. The ten skills here check your own agent setup and hand back a result with a number in it that you can verify: what your agent can reach, which of its \"tests pass\"\u2026",
+    "title": "Skills for agent harnesses"
+  },
+  {
+    "collection": null,
+    "id": "res-911fbeb6cd20298854ed",
+    "path": "skills/evals/README.md",
+    "status": "extracted",
+    "summary": "Every skill in this folder passes four automated checks, and CI runs them on every push. A fifth set, the behavior cases, is written for a fresh agent to run. The test files live here, next to the skills rather than inside them, so when you install a skill you get only the files it needs to run.",
+    "title": "How the skills are tested"
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "collection": null,
+    "id": "res-dbee63d83d3fce3bd787",
+    "path": ".github/",
+    "status": "review",
+    "summary": "",
+    "title": ".github"
+  },
+  {
+    "collection": null,
+    "id": "res-192eaf582643b7e07958",
+    "path": ".github/scripts/prepare_local_dataset.py",
+    "status": "review",
+    "summary": "",
+    "title": "prepare_local_dataset.py"
+  },
+  {
+    "collection": null,
+    "id": "res-1b84b007a504baf8e68a",
+    "path": ".github/scripts/test_prepare_local_dataset.py",
+    "status": "extracted",
+    "summary": "Tests for the local-dataset populate dispatcher.",
+    "title": "test_prepare_local_dataset.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3a7e099a857ad57969ef",
+    "path": "libs/code/scripts/check_imports.py",
+    "status": "extracted",
+    "summary": "Check imports script. Quickly verify that a list of Python files can be loaded by the Python interpreter without raising any errors. Ran before running more expensive tests. Useful in Makefiles. If loading a file fails, the script prints the problematic filename and the detailed error traceback.",
+    "title": "check_imports.py"
+  },
+  {
+    "collection": null,
+    "id": "res-67485e4373d3d0bf907a",
+    "path": "libs/code/scripts/check_process_cwd.py",
+    "status": "review",
+    "summary": "",
+    "title": "check_process_cwd.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ea07ca223996705c4102",
+    "path": "libs/code/scripts/debug_server.sh",
+    "status": "review",
+    "summary": "",
+    "title": "debug_server.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-f658418891b660bbe0d7",
+    "path": "libs/code/scripts/generate_commands_catalog.py",
+    "status": "extracted",
+    "summary": "Generate `COMMANDS.md` from the slash-command registry. Usage: python scripts/generate_commands_catalog.py # writes COMMANDS.md python scripts/generate_commands_catalog.py --check # exits 1 if stale",
+    "title": "generate_commands_catalog.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ef7d408df225dbf76a5f",
+    "path": "libs/code/scripts/install.sh",
+    "status": "review",
+    "summary": "",
+    "title": "install.sh"
+  },
+  {
+    "collection": null,
+    "id": "res-79935d70342b8b9ed02b",
+    "path": "libs/code/scripts/update_shard_weights.py",
+    "status": "extracted",
+    "summary": "Write `tests/unit_tests/shard_weights.json` from a pytest durations report. Reads `pytest --durations=0 --durations-min=0` output on stdin, sums setup, call, and teardown time per test file, and writes the per-file totals that `tests/unit_tests/_sharding.py` packs CI shards by. Only relative sizes matter, but record on",
+    "title": "update_shard_weights.py"
+  },
+  {
+    "collection": null,
+    "id": "res-4f7d7d7242bb655282d3",
+    "path": "libs/deepagents/scripts/check_imports.py",
+    "status": "extracted",
+    "summary": "Check imports script. Quickly verify that a list of Python files can be loaded by the Python interpreter without raising any errors. Ran before running more expensive tests. Useful in Makefiles. If loading a file fails, the script prints the problematic filename and the detailed error traceback.",
+    "title": "check_imports.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d4a2e37104b81006075c",
+    "path": "libs/evals/scripts/analyze.py",
+    "status": "extracted",
+    "summary": "Analyze job trials from a jobs directory. Scans through trial directories, extracts trajectory data and success metrics.",
+    "title": "analyze.py"
+  },
+  {
+    "collection": null,
+    "id": "res-18d8c12925e578e4f85d",
+    "path": "libs/evals/scripts/composite_radar.py",
+    "status": "review",
+    "summary": "",
+    "title": "composite_radar.py"
+  },
+  {
+    "collection": null,
+    "id": "res-96bfbb1f2fb2ede4f659",
+    "path": "libs/evals/scripts/generate_eval_catalog.py",
+    "status": "extracted",
+    "summary": "Generate `EVAL_CATALOG.md` from eval test files and `categories.json`. Usage: python scripts/generate_eval_catalog.py # writes EVAL_CATALOG.md python scripts/generate_eval_catalog.py --check # exits 1 if file is stale",
+    "title": "generate_eval_catalog.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7ad70b24f884fb84dd28",
+    "path": "libs/evals/scripts/generate_model_groups.py",
+    "status": "extracted",
+    "summary": "Generate MODEL_GROUPS.md from the canonical model registry. Usage: python scripts/generate_model_groups.py # writes MODEL_GROUPS.md python scripts/generate_model_groups.py --check # exits 1 if file is stale",
+    "title": "generate_model_groups.py"
+  },
+  {
+    "collection": null,
+    "id": "res-138d7cefddc54bba2f17",
+    "path": "libs/evals/scripts/generate_radar.py",
+    "status": "review",
+    "summary": "",
+    "title": "generate_radar.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9e4742e73e055588bb85",
+    "path": "libs/evals/scripts/harbor_langsmith.py",
+    "status": "extracted",
+    "summary": "CLI for LangSmith integration with Harbor. Thin CLI wrapper around `deepagents_harbor.langsmith`. All business logic lives in that module; this script only handles argument parsing.",
+    "title": "harbor_langsmith.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6adb85bbae57ebd28b88",
+    "path": "libs/evals/scripts/run_trials.py",
+    "status": "extracted",
+    "summary": "Run the eval suite N times for the same model/config and aggregate stats. Each trial invokes `pytest tests/evals` with the same flags as `make evals`, writes its own per-trial report to `--out-dir`, and creates its own LangSmith experiment. After all trials complete, per-metric mean / median / stdev / min / max are com",
+    "title": "run_trials.py"
+  }
+]

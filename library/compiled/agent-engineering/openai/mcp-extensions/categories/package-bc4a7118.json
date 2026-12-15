@@ -1,0 +1,50 @@
+[
+  {
+    "collection": null,
+    "id": "res-7ae45ad102eab3b6d7e7",
+    "path": "package.json",
+    "status": "review",
+    "summary": "",
+    "title": "mcp-extensions-workspace"
+  },
+  {
+    "collection": null,
+    "id": "res-50fe1af2bc17be1fbcdf",
+    "path": "plugins/bits-and-bolts/.codex-plugin/plugin.json",
+    "status": "extracted",
+    "summary": "Browse, import, inspect, and pick reusable CAD parts in Codex.",
+    "title": "bits-and-bolts"
+  },
+  {
+    "collection": null,
+    "id": "res-76d7702697a3bdcba20a",
+    "path": "plugins/bits-and-bolts/package.json",
+    "status": "extracted",
+    "summary": "A CAD library plugin for OpenAI MCP app and server extensions.",
+    "title": "bits-and-bolts"
+  },
+  {
+    "collection": null,
+    "id": "res-51d37d0bc155aba1e093",
+    "path": "plugins/bits-and-bolts/pyproject.toml",
+    "status": "review",
+    "summary": "",
+    "title": "bits-and-bolts"
+  },
+  {
+    "collection": null,
+    "id": "res-1a45bd938160f7761769",
+    "path": "python/pyproject.toml",
+    "status": "extracted",
+    "summary": "OpenAI extensions for MCP Python servers.",
+    "title": "openai-mcp-extensions"
+  },
+  {
+    "collection": null,
+    "id": "res-cf5fccf96a15ae53f237",
+    "path": "typescript/package.json",
+    "status": "extracted",
+    "summary": "OpenAI extensions for MCP servers and apps.",
+    "title": "@openai/mcp-extensions"
+  }
+]

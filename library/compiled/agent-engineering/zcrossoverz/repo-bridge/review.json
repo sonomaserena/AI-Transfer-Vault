@@ -1,0 +1,434 @@
+[
+  {
+    "fingerprint": "d72b323003415a7c9b173b9cbcf52ec7942bd1d5f2c904f740e8e1850899cda8",
+    "id": "res-a3046da0d15a27e89f2a",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".env.example",
+    "title": ".env.example"
+  },
+  {
+    "fingerprint": "5e870532180fdad0040b67e51388baa0acc814bc64341ac2664286fc53866cb9",
+    "id": "res-b803fcb7f17ed9235f1e",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/ci.yml",
+    "title": "ci.yml"
+  },
+  {
+    "fingerprint": "a369325b629538fced675335d62bb30cf9ca10df34ac1789d519923c3b42e6f3",
+    "id": "res-87db21a973eed4fef5f3",
+    "issues": [
+      "needs description"
+    ],
+    "path": ".github/workflows/release.yml",
+    "title": "release.yml"
+  },
+  {
+    "fingerprint": "cc9f15c437e0119a4af76d5a848c2fde87837a6664917e1c34738220689a4f8e",
+    "id": "res-dd2c0eb6ea5cfc6c4bd4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "Dockerfile",
+    "title": "Dockerfile"
+  },
+  {
+    "fingerprint": "d5044e1fef304d71f5b1b7ab645b2b0645b2824517b9b7490798d75d67b33a38",
+    "id": "res-053150b640a7ce75eff6",
+    "issues": [
+      "needs description"
+    ],
+    "path": "package-lock.json",
+    "title": "package-lock.json"
+  },
+  {
+    "fingerprint": "44b17eac652323726a2d44a7938b1232dbbe3933338fe8bf64d3a6e5774c1e6c",
+    "id": "res-61271ac781b12948932e",
+    "issues": [
+      "needs description"
+    ],
+    "path": "scripts/e2e.mjs",
+    "title": "e2e.mjs"
+  },
+  {
+    "fingerprint": "30d3a45df0de91bbe67e45717035b3f09c4199f668029f7bb86cd87f711179d5",
+    "id": "res-397a575f2c61c1de8f91",
+    "issues": [
+      "needs description"
+    ],
+    "path": "scripts/http-check.mjs",
+    "title": "http-check.mjs"
+  },
+  {
+    "fingerprint": "f943343601a14870a5078ebc66bae78191780aafcc1915f79ed5f2b1d129d911",
+    "id": "res-de62021571c060f2d2be",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/auth/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "6abc60300658e9e162014fd84a5d41f036e68abeec6f1162116820c584cb575b",
+    "id": "res-a8d56050345d0e7484d3",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/auth/oauth-server.ts",
+    "title": "oauth-server.ts"
+  },
+  {
+    "fingerprint": "bc00dc81515a7d6640491d1d61ea03fbeb9ddad70a06a512817eb515aa362d99",
+    "id": "res-890060ebc73ce97adf9f",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/auth/oauth-store.ts",
+    "title": "oauth-store.ts"
+  },
+  {
+    "fingerprint": "fe5aa7fc06b795242643c15e353149af2bc0557f7a3170d0d4865055f5befdd8",
+    "id": "res-fa8d4e24d8399e8350f1",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/cli.ts",
+    "title": "cli.ts"
+  },
+  {
+    "fingerprint": "00da0e414bfd7f5039a110cc2d94c5b7bcf6283a1565fa3e55337e1f49963153",
+    "id": "res-c3095d5010e65c52737a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/config.ts",
+    "title": "config.ts"
+  },
+  {
+    "fingerprint": "a182bebbb60c0a0e7cdc371ec4e28a815b119bf988a300c332dad801274e6880",
+    "id": "res-0cd594dddd6a9f2e3e26",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/context.ts",
+    "title": "context.ts"
+  },
+  {
+    "fingerprint": "e3c9595c9f0d008b2123faec3b97fc68b25561a62ddbf587c6234d2c2db4bb22",
+    "id": "res-55db69e02ff5714d444d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/errors.ts",
+    "title": "errors.ts"
+  },
+  {
+    "fingerprint": "b71ac9ed94f435bd6a0a4f9dc5a792432eb658445a5bdc3208630dcc80191d3d",
+    "id": "res-3cb6b98ee38154889482",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/exec/runner.ts",
+    "title": "runner.ts"
+  },
+  {
+    "fingerprint": "c78c0635c9d00f70a63f236d5ed612ef5a9edea4cdc8c4f10e7cd11f7f0b3a5d",
+    "id": "res-db5f961202c757472c4a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/forge/forge.ts",
+    "title": "forge.ts"
+  },
+  {
+    "fingerprint": "326e7370285a4150f086aa666f775adfc8989b5931402aa5509d07b6d834a87f",
+    "id": "res-71d59f9cb530e58575c4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/forge/remote.ts",
+    "title": "remote.ts"
+  },
+  {
+    "fingerprint": "5f5565e07bf7ad4a86a541701586414550838db04ad900b57ad7b544f9f8697a",
+    "id": "res-bf0f373012813e44b2e8",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/fs/atomic.ts",
+    "title": "atomic.ts"
+  },
+  {
+    "fingerprint": "aeea40dcbb773f8893c3f356173814a560b4299ea9fa54a1ca4f77016f110a2e",
+    "id": "res-f645da5c6e7c32c82d0a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/fs/gitignore.ts",
+    "title": "gitignore.ts"
+  },
+  {
+    "fingerprint": "a787b71021ca894a2b46208454af26c08654bf5c242063e0c84a00db01652609",
+    "id": "res-e2ab52c14c353c80a6db",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/fs/glob.ts",
+    "title": "glob.ts"
+  },
+  {
+    "fingerprint": "41ae29e4d8ea15bb7fa58ac50af0ef303cf5045e2e8a0bbd9982a5053ec877b5",
+    "id": "res-af1ad3e2414eedbba5bc",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/fs/lock.ts",
+    "title": "lock.ts"
+  },
+  {
+    "fingerprint": "6b53b7d8ff0c2912442a5fdcf49e7d19e747e61b558f97e9d0364a6bafb1488c",
+    "id": "res-621ae0352c48c51ac6b9",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/fs/ops.ts",
+    "title": "ops.ts"
+  },
+  {
+    "fingerprint": "5906433befa9792d3909a0682811c1e8c838edebc8e65cc01100bf8b52355d0c",
+    "id": "res-1770b75a1632c6bb2354",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/fs/search.ts",
+    "title": "search.ts"
+  },
+  {
+    "fingerprint": "1db5524db69505f7d617b30bea6b5296e1096e8f56fafec18a390b251cba572e",
+    "id": "res-4a2bad33877d0c396401",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/git/git.ts",
+    "title": "git.ts"
+  },
+  {
+    "fingerprint": "cbcbd6ae64db3664f0f52f091e9b0ed3d5cab9aad720120101be8872598bbebf",
+    "id": "res-a2a171449d862fe29692",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "bb07c0e39ea57be3d1327775f45705f58ec0f53b190376d2275427a4cf0da2b0",
+    "id": "res-7bc1140e724e284ae220",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/logger.ts",
+    "title": "logger.ts"
+  },
+  {
+    "fingerprint": "b0a8dc9bb512524bce015d97d98f9c8d5c9ae4b286e592a49aab2036c927d816",
+    "id": "res-19f97da8baabd5e14933",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/security/commands.ts",
+    "title": "commands.ts"
+  },
+  {
+    "fingerprint": "33e5237f2373ee907eb597de528bb2901e8cb98337146816489508a526e2d9af",
+    "id": "res-09fb0ab49f42ca441559",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/security/paths.ts",
+    "title": "paths.ts"
+  },
+  {
+    "fingerprint": "0433b188b4f42d0b747bec2751b20bd107664a84438641a16d2dbf915eb73a00",
+    "id": "res-edf682ea62d303d1341d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/security/permissions.ts",
+    "title": "permissions.ts"
+  },
+  {
+    "fingerprint": "54d527bbef26ee77b7bd87dd3f22ebacdf21808bbe37e3f44256c06f8ce0d96f",
+    "id": "res-1237421cbbb97e570e3c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/security/secrets.ts",
+    "title": "secrets.ts"
+  },
+  {
+    "fingerprint": "e9b6afa48dcf24ef87f1c6b6a2ef0ba4559e64a481f2ef77d4cc91102f1bdb6f",
+    "id": "res-9191f2e955dac048e564",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/server/http.ts",
+    "title": "http.ts"
+  },
+  {
+    "fingerprint": "c89d4dd4462bec926fbb807b1aa965cd2ad14ac7b0e933dd5472ceef2d7de58c",
+    "id": "res-5495ef2ec286b5b9b87d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/server/mcp.ts",
+    "title": "mcp.ts"
+  },
+  {
+    "fingerprint": "50f4b013050da47f58acbeefe8d197c2e2e423d04b50e80582b02761a82cea4f",
+    "id": "res-e88f707fcae6f35251af",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/",
+    "title": "src"
+  },
+  {
+    "fingerprint": "acbdc68b4149ac1fca8b4eb61893da872813a9fb7f84fd4129151eb9b60a4627",
+    "id": "res-f4e7edf079083226113f",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/exec-tools.ts",
+    "title": "exec-tools.ts"
+  },
+  {
+    "fingerprint": "5be35e66c3365f291593ed26a881bdd9fb0556df5b7ce2eaf6a98110654f3fcb",
+    "id": "res-aadee057e86eca24fe18",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/file-tools.ts",
+    "title": "file-tools.ts"
+  },
+  {
+    "fingerprint": "5d59acc873c697145e6a47c99618fe8fb42c23401bc69d09000f91e04eb89f19",
+    "id": "res-8bd750f2543b0f47a2f1",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/forge-tools.ts",
+    "title": "forge-tools.ts"
+  },
+  {
+    "fingerprint": "3d7899f79dfc8b3c9118e705f06ac3268ad2cbb79ac0c2e0dac0aea5b5df0167",
+    "id": "res-a7d389192ac4979cfb2d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/git-tools.ts",
+    "title": "git-tools.ts"
+  },
+  {
+    "fingerprint": "872b90d26059d427db57202f32ea7bfc4cbf36df44fbd766ac2f679f63f44994",
+    "id": "res-a7cc19a6bb39b048b05c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/index.ts",
+    "title": "index.ts"
+  },
+  {
+    "fingerprint": "a2ad44faa71df0af321e603798ec970600d2fe858b70cf65ce1a8472d879d235",
+    "id": "res-a539ebb245abf2c49dff",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/status-tools.ts",
+    "title": "status-tools.ts"
+  },
+  {
+    "fingerprint": "36dcd694dc28fdbe36e87b965a1cbe93f2effc1ea5846fb328c1b3dd2d215743",
+    "id": "res-65924072dc861ea63f4e",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/types.ts",
+    "title": "types.ts"
+  },
+  {
+    "fingerprint": "830207873e54772d5c70c4ad1af412419842a8b5dc4d1825cf53a82954b3cd56",
+    "id": "res-4025b1b6dd7867de81f2",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/tools/workspace-tools.ts",
+    "title": "workspace-tools.ts"
+  },
+  {
+    "fingerprint": "a52022a560a20fa32786698be8bebd6012a8cf8c8ef3c5278eb39a08ff470678",
+    "id": "res-413a98cce89449386f14",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/version.ts",
+    "title": "version.ts"
+  },
+  {
+    "fingerprint": "39980451450a892ebc49c5e338c53030ea76e6af5901291b078550749fc3ee6b",
+    "id": "res-6a3e066451a8bb094157",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/workspace/brief.ts",
+    "title": "brief.ts"
+  },
+  {
+    "fingerprint": "62c548e5d826ffddc50f6fe7d4d2d96b65d7c3ff37974288c79ab51034109a98",
+    "id": "res-c5a60084547411644b9a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/workspace/detect.ts",
+    "title": "detect.ts"
+  },
+  {
+    "fingerprint": "be6bb9e30f553d96e3a9eba47a12715426e5d41729d047862cf94939971371fe",
+    "id": "res-865cf0ff64aa4bac7cfe",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/workspace/instructions.ts",
+    "title": "instructions.ts"
+  },
+  {
+    "fingerprint": "f9af956282b800614caf81e73442fcd08fdef47639431a900fe52d65cae0374c",
+    "id": "res-2c9fa3fe00a070c2c3c4",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/workspace/registry.ts",
+    "title": "registry.ts"
+  },
+  {
+    "fingerprint": "bf2e83fa133b5b3eb5f074967a523660e5d30b8c691983850b4a115a055b4760",
+    "id": "res-b55cdbef4907b7045f32",
+    "issues": [
+      "needs description"
+    ],
+    "path": "tsconfig.json",
+    "title": "tsconfig.json"
+  },
+  {
+    "fingerprint": "8c30d0523889e0582ab590f324ae7451643c5b3f5e021e4177f97cefdb2b212d",
+    "id": "ref-cbbbc0ee0e720d1390f1",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/BurntSushi/ripgrep",
+    "title": "https://github.com/BurntSushi/ripgrep"
+  }
+]

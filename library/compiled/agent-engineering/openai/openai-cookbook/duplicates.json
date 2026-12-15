@@ -1,0 +1,316 @@
+{
+  "examples/agents_api/apps/data_analyst/__init__.py": [
+    "examples/agents_api/apps/document_review/__init__.py",
+    "examples/agents_api/apps/github_issues/__init__.py",
+    "examples/agents_api/apps/sev_bot/__init__.py",
+    "examples/agents_api/apps/slack_bot/__init__.py",
+    "examples/agents_api/sandboxes/databricks/application_managed/__init__.py",
+    "examples/agents_api/sandboxes/docker/application_managed/__init__.py",
+    "examples/data/papers/.gitkeep",
+    "examples/gpt-5/prompt-optimization-cookbook/scripts/__init__.py",
+    "examples/partners/harness_aware_plugin_evals/__init__.py",
+    "examples/vector_databases/pinecone/images/.gitignore"
+  ],
+  "examples/agents_api/apps/sev_bot/.dockerignore": [
+    "examples/agents_api/sandboxes/cloudflare/.dockerignore"
+  ],
+  "examples/agents_api/sandboxes/__init__.py": [
+    "examples/agents_api/sandboxes/modal/application_managed/__init__.py",
+    "examples/agents_sdk/sandboxed-code-migration/outputs/.gitkeep",
+    "examples/agents_sdk/sandboxed-code-migration/repo_fixtures/case_summary_service/tests/__init__.py",
+    "examples/agents_sdk/sandboxed-code-migration/repo_fixtures/support_reply_service/tests/__init__.py",
+    "examples/chatgpt/rag-quickstart/azure/.funcignore"
+  ],
+  "examples/agents_api/sandboxes/blaxel/webhook_managed/client.py": [
+    "examples/agents_api/sandboxes/cloudflare/webhook_managed/client.py",
+    "examples/agents_api/sandboxes/daytona/webhook_managed/client.py",
+    "examples/agents_api/sandboxes/digitalocean/webhook_managed/client.py",
+    "examples/agents_api/sandboxes/e2b/webhook_managed/client.py",
+    "examples/agents_api/sandboxes/modal/webhook_managed/client.py",
+    "examples/agents_api/sandboxes/vercel/webhook_managed/client.py"
+  ],
+  "examples/agents_api/sandboxes/docker/application_managed/sample_report.txt": [
+    "examples/agents_api/sandboxes/modal/application_managed/sample_report.txt"
+  ],
+  "examples/audio/diarization/assets/is1009a-worked-example.wav": [
+    "examples/audio/diarization/sample/samples/ami/IS1009a-06m59s-07m15s.wav"
+  ],
+  "examples/audio/duplex_voice_agent_evaluation/assistants/client/prompts/backend.txt": [
+    "examples/audio/duplex_voice_agent_evaluation/assistants/responses/prompts/backend.txt"
+  ],
+  "examples/audio/duplex_voice_agent_evaluation/assistants/client/tools/definitions.json": [
+    "examples/audio/duplex_voice_agent_evaluation/assistants/responses/tools/definitions.json"
+  ],
+  "examples/audio/duplex_voice_agent_evaluation/assistants/client/tools/restaurant_facts.json": [
+    "examples/audio/duplex_voice_agent_evaluation/assistants/responses/tools/restaurant_facts.json"
+  ],
+  "examples/audio/duplex_voice_agent_evaluation/crawl_harness/config.toml": [
+    "examples/audio/duplex_voice_agent_evaluation/walk_harness/config.toml"
+  ],
+  "examples/audio/duplex_voice_agent_evaluation/recorded-example/inputs/config.toml": [
+    "examples/audio/duplex_voice_agent_evaluation/run_harness/config.toml"
+  ],
+  "examples/audio/duplex_voice_agent_evaluation/walk_harness/data/audio/conditioned/restaurant_001_clean.wav": [
+    "examples/audio/duplex_voice_agent_evaluation/walk_harness/data/audio/restaurant_001.wav"
+  ],
+  "examples/codex/images/add_label.png": [
+    "images/add_label.png"
+  ],
+  "examples/codex/images/ci-codex-workflow.png": [
+    "images/ci-codex-workflow.png"
+  ],
+  "examples/codex/images/codex-pr.png": [
+    "images/codex-pr.png"
+  ],
+  "examples/codex/images/codex-workflow.png": [
+    "images/codex-workflow.png"
+  ],
+  "examples/codex/images/codex_action.png": [
+    "images/codex_action copy.png",
+    "images/codex_action.png"
+  ],
+  "examples/codex/images/failing-workflow.png": [
+    "images/failing-workflow.png"
+  ],
+  "examples/codex/images/game_example_1.png": [
+    "images/game_example_1.png"
+  ],
+  "examples/codex/images/game_example_2.png": [
+    "images/game_example_2.png"
+  ],
+  "examples/codex/images/github-pr-settings.png": [
+    "images/github-pr-settings copy.png",
+    "images/github-pr-settings.png"
+  ],
+  "examples/codex/images/jira_comment.png": [
+    "images/jira_comment.png"
+  ],
+  "examples/codex/images/jira_rule.png": [
+    "images/jira_rule.png"
+  ],
+  "examples/codex/images/jira_status_change.png": [
+    "images/jira_status_change.png"
+  ],
+  "examples/codex/images/multi_agent_codex_workflow.png": [
+    "images/multi_agent_codex_workflow.png"
+  ],
+  "examples/codex/images/multi_agent_trace.png": [
+    "images/multi_agent_trace.png"
+  ],
+  "examples/codex/images/multi_agent_trace_details.png": [
+    "images/multi_agent_trace_details.png"
+  ],
+  "examples/multimodal/images/sample_hotel_invoice.png": [
+    "images/sample_hotel_invoice.png"
+  ],
+  "examples/partners/eval_driven_system_design/data/train/Supplies_20240322_220858_Raven_Scan_3_jpeg.rf.50852940734939c8838819d7795e1756.jpg": [
+    "images/Supplies_20240322_220858_Raven_Scan_3_jpeg.rf.50852940734939c8838819d7795e1756.jpg"
+  ],
+  "examples/partners/model_selection_guide/images/2.2_model_evolution.png": [
+    "images/2.2_model_evolution.png"
+  ],
+  "examples/partners/model_selection_guide/images/3A_rag_hierarchical_router.png": [
+    "images/3A_rag_hierarchical_router.png"
+  ],
+  "examples/partners/model_selection_guide/images/3A_rag_task_card.png": [
+    "images/3A_rag_task_card.png"
+  ],
+  "examples/partners/model_selection_guide/images/3B_coscientist_architecture.png": [
+    "images/3B_coscientist_architecture.png"
+  ],
+  "examples/partners/model_selection_guide/images/3B_reasoning_task_card.png": [
+    "images/3B_reasoning_task_card.png"
+  ],
+  "examples/partners/model_selection_guide/images/3C_insurance_architecture.png": [
+    "images/3C_insurance_architecture.png"
+  ],
+  "examples/partners/model_selection_guide/images/3C_insurance_form.png": [
+    "images/3C_insurance_form.png"
+  ],
+  "examples/partners/model_selection_guide/images/3C_insurance_task_card.png": [
+    "images/3C_insurance_task_card.png"
+  ],
+  "examples/partners/model_selection_guide/images/3D_model_selection_flowchart.png": [
+    "images/3D_model_selection_flowchart.png"
+  ],
+  "examples/vector_databases/redis/redisjson/docker-compose.yml": [
+    "examples/vector_databases/redis/redisqna/docker-compose.yml"
+  ],
+  "images/base_woman.png": [
+    "images/input_images/base_woman.png"
+  ],
+  "images/billboard.png": [
+    "images/output_images/billboard.png"
+  ],
+  "images/billboard_gpt-image-2.png": [
+    "images/output_images/billboard_gpt-image-2.png"
+  ],
+  "images/billboard_winter.png": [
+    "images/output_images/billboard_winter.png"
+  ],
+  "images/billboard_winter_gpt-image-2.png": [
+    "images/output_images/billboard_winter_gpt-image-2.png"
+  ],
+  "images/boots copy.png": [
+    "images/boots.png",
+    "images/input_images/boots.png",
+    "images/output_images/boots.png"
+  ],
+  "images/carbon_cycle_technical_diagram.png": [
+    "images/output_images/carbon_cycle_technical_diagram.png"
+  ],
+  "images/childrens_book_illustration_1_gpt-image-2.png": [
+    "images/output_images/childrens_book_illustration_1_gpt-image-2.png"
+  ],
+  "images/childrens_book_illustration_2_gpt-image-2.png": [
+    "images/output_images/childrens_book_illustration_2_gpt-image-2.png"
+  ],
+  "images/christmas_collectible_toy_airplane_gpt-image-2.png": [
+    "images/output_images/christmas_collectible_toy_airplane_gpt-image-2.png"
+  ],
+  "images/christmas_holiday_card_teddy_gpt-image-2.png": [
+    "images/output_images/christmas_holiday_card_teddy_gpt-image-2.png"
+  ],
+  "images/comic-reel.png": [
+    "images/output_images/comic-reel.png"
+  ],
+  "images/comic_reel-gpt-image-2.png": [
+    "images/output_images/comic_reel-gpt-image-2.png"
+  ],
+  "images/drawings copy.png": [
+    "images/output_images/drawings.png"
+  ],
+  "images/drawings.png": [
+    "images/input_images/drawings.png"
+  ],
+  "images/extract_product_gpt-image-2.png": [
+    "images/output_images/extract_product_gpt-image-2.png"
+  ],
+  "images/infographic_coffee_machine copy.png": [
+    "images/infographic_coffee_machine.png",
+    "images/output_images/infographic_coffee_machine.png"
+  ],
+  "images/infographic_coffee_machine_gpt-image-2.png": [
+    "images/output_images/infographic_coffee_machine_gpt-image-2.png"
+  ],
+  "images/infographic_coffee_machine_it.png": [
+    "images/output_images/infographic_coffee_machine_it.png"
+  ],
+  "images/infographic_coffee_machine_sp.png": [
+    "images/output_images/infographic_coffee_machine_sp.png"
+  ],
+  "images/infographic_coffee_machine_sp_gpt-image-2.png": [
+    "images/output_images/infographic_coffee_machine_sp_gpt-image-2.png"
+  ],
+  "images/input_images/jacket.png": [
+    "images/jacket.png"
+  ],
+  "images/input_images/pixels.png": [
+    "images/output_images/pixels.png",
+    "images/pixels copy.png"
+  ],
+  "images/input_images/tank_top.png": [
+    "images/output_images/tank_top.png",
+    "images/tank_top copy.png",
+    "images/tank_top.png"
+  ],
+  "images/input_images/woman_in_museum.png": [
+    "images/output_images/woman_in_museum.png",
+    "images/woman_in_museum copy.png",
+    "images/woman_in_museum.png"
+  ],
+  "images/kitchen-chairs.png": [
+    "images/output_images/kitchen-chairs.png"
+  ],
+  "images/kitchen-chairs_gpt-image-2.png": [
+    "images/output_images/kitchen-chairs_gpt-image-2.png"
+  ],
+  "images/logo_generation_1.png": [
+    "images/output_images/logo_generation_1.png"
+  ],
+  "images/logo_generation_1_gpt-image-2.png": [
+    "images/output_images/logo_generation_1_gpt-image-2.png"
+  ],
+  "images/logo_generation_2.png": [
+    "images/output_images/logo_generation_2.png"
+  ],
+  "images/logo_generation_2_gpt-image-2.png": [
+    "images/output_images/logo_generation_2_gpt-image-2.png"
+  ],
+  "images/logo_generation_3.png": [
+    "images/output_images/logo_generation_3.png"
+  ],
+  "images/logo_generation_3_gpt-image-2.png": [
+    "images/output_images/logo_generation_3_gpt-image-2.png"
+  ],
+  "images/logo_generation_4.png": [
+    "images/output_images/logo_generation_4.png"
+  ],
+  "images/logo_generation_4_gpt-image-2.png": [
+    "images/output_images/logo_generation_4_gpt-image-2.png"
+  ],
+  "images/man_with_blue_hat.png": [
+    "images/output_images/man_with_blue_hat.png"
+  ],
+  "images/man_with_flower.png": [
+    "images/output_images/man_with_flower.png"
+  ],
+  "images/man_with_flower_no_stripes.png": [
+    "images/output_images/man_with_flower_no_stripes.png"
+  ],
+  "images/man_with_no_flower_gpt-image-2.png": [
+    "images/output_images/man_with_no_flower_gpt-image-2.png"
+  ],
+  "images/market_opportunity_slide_gpt-image-2.png": [
+    "images/output_images/market_opportunity_slide_gpt-image-2.png"
+  ],
+  "images/motorcycle_gpt-image-2.png": [
+    "images/output_images/motorcycle_gpt-image-2.png"
+  ],
+  "images/outfit.png": [
+    "images/output_images/outfit.png"
+  ],
+  "images/outfit_gpt-image-2.png": [
+    "images/output_images/outfit_gpt-image-2.png"
+  ],
+  "images/output_images/photorealism-gpt-image-2.png": [
+    "images/photorealism-gpt-image-2.png"
+  ],
+  "images/output_images/realistic_valley.png": [
+    "images/realistic_valley.png"
+  ],
+  "images/output_images/realistic_valley_gpt-image-2.png": [
+    "images/realistic_valley_gpt-image-2.png"
+  ],
+  "images/output_images/scene_gpt-image-2.png": [
+    "images/scene_gpt-image-2.png"
+  ],
+  "images/output_images/scientific_educational_cellular_respiration_gpt-image-2.png": [
+    "images/scientific_educational_cellular_respiration_gpt-image-2.png"
+  ],
+  "images/output_images/test_woman.png": [
+    "images/test_woman.png"
+  ],
+  "images/output_images/test_woman_2.png": [
+    "images/test_woman_2 copy.png",
+    "images/test_woman_2.png"
+  ],
+  "images/output_images/test_woman_with_dog.png": [
+    "images/test_woman_with_dog.png"
+  ],
+  "images/output_images/test_woman_with_dog_gpt-image-2.png": [
+    "images/test_woman_with_dog_gpt-image-2.png"
+  ],
+  "images/output_images/thread_ad_gpt-image-2.png": [
+    "images/thread_ad_gpt-image-2.png"
+  ],
+  "images/output_images/ui_farmers_market_gpt-image-2.png": [
+    "images/ui_farmers_market_gpt-image-2.png"
+  ],
+  "images/output_images/web_search_infographic.png": [
+    "images/web_search_infographic.png"
+  ],
+  "images/output_images/world_knowledge-gpt-image-2.png": [
+    "images/world_knowledge-gpt-image-2.png"
+  ]
+}

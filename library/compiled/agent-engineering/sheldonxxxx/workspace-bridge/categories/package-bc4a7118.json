@@ -1,0 +1,42 @@
+[
+  {
+    "collection": null,
+    "id": "res-50c86b7ed8ac2cf95bd4",
+    "path": "pyproject.toml",
+    "status": "extracted",
+    "summary": "Plan in ChatGPT, build with your local agents: a safe MCP bridge to your workspace and Claude Code, Codex, OpenCode v2, or Pi",
+    "title": "hashi-app"
+  },
+  {
+    "collection": null,
+    "id": "res-7cd7cd594d6643d164b9",
+    "path": "hashi/opencode_permission_plugin/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "hashi-opencode-permissions"
+  },
+  {
+    "collection": null,
+    "id": "res-82f514593e5fe14c53bb",
+    "path": "packaging/chatgpt/plugin.json",
+    "status": "extracted",
+    "summary": "Plan in ChatGPT, build with local agents, and review real workspace evidence.",
+    "title": "hashi"
+  },
+  {
+    "collection": null,
+    "id": "res-7f0125b514268295ea8e",
+    "path": "runtime/pi-host-adapter/package.json",
+    "status": "extracted",
+    "summary": "Pi runtime adapter for Hashi: let ChatGPT plan and review while Pi builds on your machine.",
+    "title": "hashi-pi-host-adapter"
+  },
+  {
+    "collection": null,
+    "id": "res-b861012a5dd72b8a9f32",
+    "path": "web/package.json",
+    "status": "review",
+    "summary": "",
+    "title": "web"
+  }
+]

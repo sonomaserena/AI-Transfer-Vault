@@ -1,0 +1,114 @@
+[
+  {
+    "collection": null,
+    "id": "res-8f02e23f55f1b79c78c4",
+    "path": ".agents/skills/code-change-verification/SKILL.md",
+    "status": "review",
+    "summary": "Run the required final formatting, lint, type, and test checks after eligible SDK changes pass review.",
+    "title": "code-change-verification"
+  },
+  {
+    "collection": null,
+    "id": "res-7e6e2affb8096c07b1ff",
+    "path": ".agents/skills/docs-sync/SKILL.md",
+    "status": "review",
+    "summary": "Audit or update English SDK documentation against the requested implementation scope.",
+    "title": "docs-sync"
+  },
+  {
+    "collection": null,
+    "id": "res-bb5e87c984d99f2e88e2",
+    "path": ".agents/skills/examples-run-analysis/SKILL.md",
+    "status": "review",
+    "summary": "Analyze logs and source from a completed manual examples run. Never execute or control examples.",
+    "title": "examples-run-analysis"
+  },
+  {
+    "collection": null,
+    "id": "res-d06202d2e1e73e01bbe0",
+    "path": ".agents/skills/final-release-review/SKILL.md",
+    "status": "review",
+    "summary": "Assess a Python SDK release candidate or release plan against the previous release and recommend ship or block.",
+    "title": "final-release-review"
+  },
+  {
+    "collection": null,
+    "id": "res-a088171509105ef70e96",
+    "path": ".agents/skills/implementation-final-review/SKILL.md",
+    "status": "review",
+    "summary": "Review completed implementation changes before final verification. Use when repository policy requires independent review or the user explicitly requests it.",
+    "title": "implementation-final-review"
+  },
+  {
+    "collection": null,
+    "id": "res-586e75613ab31ec7779f",
+    "path": ".agents/skills/implementation-kickoff/SKILL.md",
+    "status": "review",
+    "summary": "Carry implementation through an isolated worktree and local handoff. Use only when this skill is explicitly invoked.",
+    "title": "implementation-kickoff"
+  },
+  {
+    "collection": null,
+    "id": "res-2bc83cfc128540ba68f0",
+    "path": ".agents/skills/implementation-strategy/SKILL.md",
+    "status": "review",
+    "summary": "Choose supported scope and compatibility boundaries for SDK behavior changes; revisit when feedback changes the design.",
+    "title": "implementation-strategy"
+  },
+  {
+    "collection": null,
+    "id": "res-74b31ea97b8d18f01b31",
+    "path": ".agents/skills/maintainer-review/SKILL.md",
+    "status": "review",
+    "summary": "Assess a GitHub issue or PR for demonstrated need, supported alternatives, correctness, and maintainer action. Desk review only.",
+    "title": "maintainer-review"
+  },
+  {
+    "collection": null,
+    "id": "res-f1055ea304d6a218c746",
+    "path": ".agents/skills/openai-knowledge/SKILL.md",
+    "status": "review",
+    "summary": "Retrieve authoritative OpenAI API and platform documentation when an integration or claim needs current external evidence.",
+    "title": "openai-knowledge"
+  },
+  {
+    "collection": null,
+    "id": "res-1c98b3d9af58c9bd4c5e",
+    "path": ".agents/skills/pr-draft-summary/SKILL.md",
+    "status": "review",
+    "summary": "Prepare the required local PR title, description, and branch suggestion after eligible implementation work is complete.",
+    "title": "pr-draft-summary"
+  },
+  {
+    "collection": null,
+    "id": "res-c429c1f447ef1b6e2f28",
+    "path": ".agents/skills/release-candidate-prep/SKILL.md",
+    "status": "review",
+    "summary": "Prepare a local Python SDK release candidate in a dedicated worktree. Use only when explicitly invoked with a version.",
+    "title": "release-candidate-prep"
+  },
+  {
+    "collection": null,
+    "id": "res-6813c4b9c5deb1ea8031",
+    "path": ".agents/skills/runtime-behavior-probe/SKILL.md",
+    "status": "review",
+    "summary": "Plan controlled runtime probes when explicitly invoked; execute only after the required probe approval.",
+    "title": "runtime-behavior-probe"
+  },
+  {
+    "collection": null,
+    "id": "res-1e4a33e3a8a308f042ab",
+    "path": ".agents/skills/sensitive-logging-audit/SKILL.md",
+    "status": "review",
+    "summary": "Audit or fix sensitive-data exposure in Python SDK diagnostics, exceptions, logging, and telemetry.",
+    "title": "sensitive-logging-audit"
+  },
+  {
+    "collection": null,
+    "id": "res-032f090b4e61f3036c7c",
+    "path": ".agents/skills/test-coverage-improver/SKILL.md",
+    "status": "review",
+    "summary": "Measure Python SDK coverage or address measured coverage gaps. Use for coverage audits and metric regressions, not routine test additions.",
+    "title": "test-coverage-improver"
+  }
+]

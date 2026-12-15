@@ -1,0 +1,732 @@
+{
+  "directories": {
+    ".github": "b027fea85f168826eb8ace0e2eee74b615484e74",
+    ".github/workflows": "94fb2fe174047d288d48cee61a9e52736ccd30cd",
+    "docs": "3573eab5761d712214e6983cb8ba7bf5feda6b17",
+    "scripts": "0094bdf52087d2554ae7c8cc479b87f575de8b69",
+    "src": "d1b0916f7fb694e678da58b8111046939107636e",
+    "src/auth": "85cc372d740295e8f02d5362fe9f07374f33c496",
+    "src/exec": "761a0719175af5b401f708e295ec6dca6db1725d",
+    "src/forge": "e331321a796a4188186b1177085db2165c3e1411",
+    "src/fs": "7bd27ecc9e9a86a1e0b14bf6f895c87d2b469416",
+    "src/git": "f04ffcfcaca32a80a957b6962a18bc0607c3b6bd",
+    "src/security": "c417d6c7922961ccdc401f475aceef6a0325cc28",
+    "src/server": "6900130660c3afbcca1abaa9130e35e9a714fa58",
+    "src/test": "b9f90c16db1336a0495ef837c8c078265800e7bf",
+    "src/tools": "5bc4b08097f6e82abe53df34607dd048aefe3cd1",
+    "src/workspace": "a331bd457c89d6ab1c61c14e6a26576390b12a50"
+  },
+  "entries": [
+    {
+      "bytes": 55,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "a12e3ffc4738e07b93f4b7b163c3a0b3add6d29c",
+      "path": ".dockerignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5727,
+      "kind": "template",
+      "mode": "100644",
+      "oid": "2464bcec51833fbab0f4306b9e4c00a47722f939",
+      "path": ".env.example",
+      "resource_id": "res-a3046da0d15a27e89f2a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 699,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "db53f3fddb2638035bb9c46357c708ee4a06b105",
+      "path": ".gitattributes",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2297,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "fa98e88a230cca354729c9ff226cac8d0fb81bcd",
+      "path": ".github/workflows/ci.yml",
+      "resource_id": "res-b803fcb7f17ed9235f1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2561,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "283d964f9924a7c37efa87a53f5c68a7381049f2",
+      "path": ".github/workflows/release.yml",
+      "resource_id": "res-87db21a973eed4fef5f3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 77,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "dad1ec24f695233b112ef407e306ed411b44b382",
+      "path": ".gitignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6775,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).",
+        "title": "Changelog"
+      },
+      "mode": "100644",
+      "oid": "fa2124683aa0f217dcce9cf23d73ca67a06257a3",
+      "path": "CHANGELOG.md",
+      "resource_id": "res-06572a96a58dc510037d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2251,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "db5c43d20b225f2beaf4975de19fac6081590de2",
+      "path": "Dockerfile",
+      "resource_id": "res-dd2c0eb6ea5cfc6c4bd4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1068,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "18c3d418edf5de6697edcbbd39f504d2a6fba9c8",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 15832,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "repo-bridge is an [MCP](https://modelcontextprotocol.io) server that gives ChatGPT \u2014 or Claude Code, Cursor, or any MCP client \u2014 real access to your codebase: read and search files, edit them, run builds and tests, drive git, push branches, open pull requests.",
+        "references": [
+          "https://github.com/BurntSushi/ripgrep"
+        ],
+        "title": "repo-bridge"
+      },
+      "mode": "100644",
+      "oid": "986c49c86d31e2836defac17b6e6f25dcfab2ecb",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3829,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "repo-bridge reads and writes files, executes commands, and drives git on a real machine. Its boundaries are the product. A way around one of them is a real vulnerability, not a feature request.",
+        "title": "Security Policy"
+      },
+      "mode": "100644",
+      "oid": "d8429899533134951276f2e2175394997f1d0884",
+      "path": "SECURITY.md",
+      "resource_id": "res-f6ed156e4bf5c7916806",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1675,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "d629d85db7822f7e3f783fd7a9ef869d295438dc",
+      "path": "docker-compose.yml",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7907,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "ChatGPT reaches the bridge over HTTPS and authenticates with **OAuth**. The repository stays on your machine (or your VPS); only MCP tool calls cross the network.",
+        "title": "Connecting ChatGPT Web"
+      },
+      "mode": "100644",
+      "oid": "9dd465d496860ac2c7d24c244379dacfd9cd7852",
+      "path": "docs/CHATGPT.md",
+      "resource_id": "res-84c4ccb106e3aa84fe16",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6565,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Three shapes, in increasing order of independence from your desktop.",
+        "title": "Deployment"
+      },
+      "mode": "100644",
+      "oid": "3ef2872b6cb875d853e6fe630a0ccbdcaee8e3f3",
+      "path": "docs/DEPLOYMENT.md",
+      "resource_id": "res-ea9864292e6e392d0c8e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6436,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Dependencies point downward: `tools/` uses everything, `security/` and `exec/` depend on nothing but `config` and `errors`. Keep it that way \u2014 the security layer must stay trivially auditable.",
+        "title": "Extending the bridge"
+      },
+      "mode": "100644",
+      "oid": "dafa1111f02e028365b80710182296e3070c254c",
+      "path": "docs/EXTENDING.md",
+      "resource_id": "res-f6bf133635e5b0d7191c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10704,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The bridge gives a language model the ability to read files, write files, and execute programs. It is designed on the assumption that the model will occasionally be wrong, and that content inside a repository may be actively hostile.",
+        "title": "Security model"
+      },
+      "mode": "100644",
+      "oid": "604207a3ba86f3bf9e8a522799e6d5dd5f77f35a",
+      "path": "docs/SECURITY.md",
+      "resource_id": "res-2605206b7e64be69186f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9420,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "30 tools at `full` permission. The **Needs** column is the permission level required; tools above the configured level are not advertised to the model at all.",
+        "title": "Tool reference"
+      },
+      "mode": "100644",
+      "oid": "43e5192c0cdcdceadc54c33e22de902e10bf6d77",
+      "path": "docs/TOOLS.md",
+      "resource_id": "res-e134ca8852cd63964f22",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9925,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Start here: `bridge_status` reports the permission level, the active workspace, allowed executables, timeouts, and whether forge tokens are configured. Most confusion resolves in one call.",
+        "title": "Troubleshooting"
+      },
+      "mode": "100644",
+      "oid": "1a5df27b2e94c555c47cb96af344f2ea999c089d",
+      "path": "docs/TROUBLESHOOTING.md",
+      "resource_id": "res-96160ca341eafe20466f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 42912,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "aa4de0e68db39d9a21a19c61533ea93c05be1ff2",
+      "path": "package-lock.json",
+      "resource_id": "res-053150b640a7ce75eff6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1935,
+      "kind": "package",
+      "metadata": {
+        "author": "zcrossoverz",
+        "description": "MCP server that turns ChatGPT Web into a real coding agent on your own repositories: read, search, edit, build, test, git, pull requests. OAuth 2.1. No OpenAI API key.",
+        "homepage": "https://github.com/zcrossoverz/repo-bridge#readme",
+        "license": "MIT",
+        "name": "repo-bridge-mcp",
+        "version": "1.0.1"
+      },
+      "mode": "100644",
+      "oid": "966094464a1404acdf65cb7870172df577ee5c13",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15501,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8be9ec9edc8d3056355727bb24bd7579fa47014e",
+      "path": "scripts/e2e.mjs",
+      "resource_id": "res-61271ac781b12948932e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 25181,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "656181f4afa70ac6c0d4da3f585b77c946af42e8",
+      "path": "scripts/http-check.mjs",
+      "resource_id": "res-397a575f2c61c1de8f91",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4534,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fe780390b61a2036f681b9a486af8b994bccfff3",
+      "path": "src/auth/index.ts",
+      "resource_id": "res-de62021571c060f2d2be",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 27338,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e7b30ef92566e1de67bd00e4e7104e816604e764",
+      "path": "src/auth/oauth-server.ts",
+      "resource_id": "res-a8d56050345d0e7484d3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16049,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cfb2eb4f64453bbddc4da42167b6d5117162925b",
+      "path": "src/auth/oauth-store.ts",
+      "resource_id": "res-890060ebc73ce97adf9f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6327,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b2a00a8528ced0fa189221930870cb7dc4348fa2",
+      "path": "src/cli.ts",
+      "resource_id": "res-fa8d4e24d8399e8350f1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12283,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8a18fa3e7b95add87ddac93a4b73f2f736cf5fa8",
+      "path": "src/config.ts",
+      "resource_id": "res-c3095d5010e65c52737a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1192,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4685abc7875ce872d305480866f1b422cede0f51",
+      "path": "src/context.ts",
+      "resource_id": "res-0cd594dddd6a9f2e3e26",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1440,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "47fe8b0c9adf5df0c21aa35f621b57a18e87aa72",
+      "path": "src/errors.ts",
+      "resource_id": "res-55db69e02ff5714d444d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10134,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "10370ad141def83716d44deed9e7bfd8b4a79d8b",
+      "path": "src/exec/runner.ts",
+      "resource_id": "res-3cb6b98ee38154889482",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8518,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2e10076a864b14a3e98785e58114d79a7824c22b",
+      "path": "src/forge/forge.ts",
+      "resource_id": "res-db5f961202c757472c4a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3792,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4a976bde7ee7a8fd90c6c0400789bb3d5bd3a809",
+      "path": "src/forge/remote.ts",
+      "resource_id": "res-71d59f9cb530e58575c4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2118,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5bb557407b4f7208ffc0589c0d4f45043db40e60",
+      "path": "src/fs/atomic.ts",
+      "resource_id": "res-bf0f373012813e44b2e8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3661,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2c23613ebdfe98fe9eb3c7d442051540903663b2",
+      "path": "src/fs/gitignore.ts",
+      "resource_id": "res-f645da5c6e7c32c82d0a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2611,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2e6ee18388bc7b55e30ed9f64909b6158a6a3f37",
+      "path": "src/fs/glob.ts",
+      "resource_id": "res-e2ab52c14c353c80a6db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2301,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a72016d3ba48188a5057ce5458915e6c3fd93b23",
+      "path": "src/fs/lock.ts",
+      "resource_id": "res-af1ad3e2414eedbba5bc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13331,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "66e6a43b6629d102554cd1bfb29defc778a4fa42",
+      "path": "src/fs/ops.ts",
+      "resource_id": "res-621ae0352c48c51ac6b9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11628,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fae2ce232c05d0d2ae832faeefe4a667868819ea",
+      "path": "src/fs/search.ts",
+      "resource_id": "res-1770b75a1632c6bb2354",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11241,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2b3cac8c4b719f1f6e2eb03a28ac53dcec50db49",
+      "path": "src/git/git.ts",
+      "resource_id": "res-4a2bad33877d0c396401",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3431,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "46676bb2adeeb722dc9db0a3ae67a1d92b2f9892",
+      "path": "src/index.ts",
+      "resource_id": "res-a2a171449d862fe29692",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2725,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d4eaf3d3ab5a90eeffc8e920651ae86bd5be2317",
+      "path": "src/logger.ts",
+      "resource_id": "res-7bc1140e724e284ae220",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11460,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c6e0947ab09e4fa760d4dd42d248e5b0c907470a",
+      "path": "src/security/commands.ts",
+      "resource_id": "res-19f97da8baabd5e14933",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5404,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3c9fcfafc98c211a4646075e9193082b9d878852",
+      "path": "src/security/paths.ts",
+      "resource_id": "res-09fb0ab49f42ca441559",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1785,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cec0c0959fac2b0273e9dca01d1bab0c2ebc0667",
+      "path": "src/security/permissions.ts",
+      "resource_id": "res-edf682ea62d303d1341d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5960,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "261efac78a406032e3b874f7c18622f8f7325987",
+      "path": "src/security/secrets.ts",
+      "resource_id": "res-1237421cbbb97e570e3c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7216,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9f6c12baaed8a17ccec2e4bc58aabd57eae91313",
+      "path": "src/server/http.ts",
+      "resource_id": "res-9191f2e955dac048e564",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1189,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9b27b73cc890f72373409f35c84aa917a66c4adc",
+      "path": "src/server/mcp.ts",
+      "resource_id": "res-5495ef2ec286b5b9b87d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16651,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6c55718e6683e0fbd27793df96b86ea6c6a91c8c",
+      "path": "src/test/auth.test.ts",
+      "resource_id": "res-e88f707fcae6f35251af",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16039,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f28b85a2d524e0fc48fe20ba7c612348a4f3ca06",
+      "path": "src/test/files.test.ts",
+      "resource_id": "res-e88f707fcae6f35251af",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5815,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "63c418d7296cad6d4b6bf7acca1ccf0860f033e7",
+      "path": "src/test/lock.test.ts",
+      "resource_id": "res-e88f707fcae6f35251af",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10977,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "16c8e34199843adbd6e773e5f8e1038a07ddb6e2",
+      "path": "src/test/security.test.ts",
+      "resource_id": "res-e88f707fcae6f35251af",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7810,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "56c6a69a007119419bff92555219056484cdfa12",
+      "path": "src/test/workspace.test.ts",
+      "resource_id": "res-e88f707fcae6f35251af",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8622,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f5f74d0b80e2fb07842a2e20e757964b5a84a366",
+      "path": "src/tools/exec-tools.ts",
+      "resource_id": "res-f4e7edf079083226113f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15379,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4e6b0dd6ea48c8a5e908d5e5302e20245c6c335a",
+      "path": "src/tools/file-tools.ts",
+      "resource_id": "res-aadee057e86eca24fe18",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4885,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cb459da3963d0f6f3d8bb13b4fb9777c63f5249d",
+      "path": "src/tools/forge-tools.ts",
+      "resource_id": "res-8bd750f2543b0f47a2f1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18736,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f94989ca3095974143603793ff63dee4eaf4ba74",
+      "path": "src/tools/git-tools.ts",
+      "resource_id": "res-a7d389192ac4979cfb2d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5488,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "333a41ee419bd196583762e81988e24d191baf36",
+      "path": "src/tools/index.ts",
+      "resource_id": "res-a7cc19a6bb39b048b05c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7255,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dd4784dea2898bfffd2c5c1a4b10be387674caa3",
+      "path": "src/tools/status-tools.ts",
+      "resource_id": "res-a539ebb245abf2c49dff",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4807,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0099262579cffc06125c3ee20401c5084c11ad85",
+      "path": "src/tools/types.ts",
+      "resource_id": "res-65924072dc861ea63f4e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9618,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f4cf226936de739e3203118979632e2b53ff7425",
+      "path": "src/tools/workspace-tools.ts",
+      "resource_id": "res-4025b1b6dd7867de81f2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 849,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "934d3263e9cb8a5f30330b5334c951081421079d",
+      "path": "src/version.ts",
+      "resource_id": "res-413a98cce89449386f14",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5972,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8e2cd9972f5acc3a09e4b5602dca61e3f30b4d73",
+      "path": "src/workspace/brief.ts",
+      "resource_id": "res-6a3e066451a8bb094157",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14526,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5515f4222661ccd76bac1f9b1bcc824f0ecac55b",
+      "path": "src/workspace/detect.ts",
+      "resource_id": "res-c5a60084547411644b9a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3812,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "17cc2634a505cdb049b01e9f2ab056ffd2957931",
+      "path": "src/workspace/instructions.ts",
+      "resource_id": "res-865cf0ff64aa4bac7cfe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16126,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a1eed5b421169b890e35b912e0992fe5218bc8e2",
+      "path": "src/workspace/registry.ts",
+      "resource_id": "res-2c9fa3fe00a070c2c3c4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 515,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "3f4e8acdf7ceceeef88f4cb0b6444e4aab1030bc",
+      "path": "tsconfig.json",
+      "resource_id": "res-b55cdbef4907b7045f32",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "e8177df1c5aa01e95d723a9824a152fa6298e6a8",
+    "tree": "9a949cb7fb61beeee5b77390dd29bf376c8ff530"
+  }
+}

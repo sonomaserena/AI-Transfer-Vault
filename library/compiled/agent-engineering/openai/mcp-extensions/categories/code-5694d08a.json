@@ -1,0 +1,730 @@
+[
+  {
+    "collection": null,
+    "id": "res-23ebd5f09f9549658c55",
+    "path": ".github/scripts/check_packages.py",
+    "status": "extracted",
+    "summary": "Validate the actual release archives, including version and exported files.",
+    "title": "check_packages.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f99e2277f246b12dead8",
+    "path": ".github/scripts/package_marketplace.py",
+    "status": "extracted",
+    "summary": "Package the built marketplace without source dependencies.",
+    "title": "package_marketplace.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b1ce9ee15bfb9233a3b5",
+    "path": ".github/scripts/rehearse_releases.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "rehearse_releases.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-56e75c231c8f8b31c784",
+    "path": ".github/scripts/test_check_packages.py",
+    "status": "extracted",
+    "summary": "Regression checks for package identity, independent versions, and release tags.",
+    "title": "test_check_packages.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9601a8f6c734c2001be3",
+    "path": "eslint.config.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "eslint.config.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-822b99c8ff5130a8c70a",
+    "path": "plugins/bits-and-bolts/scripts/build-app.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "build-app.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-532bc2f891d59041753f",
+    "path": "plugins/bits-and-bolts/scripts/build-models.py",
+    "status": "extracted",
+    "summary": "Rebuild the photo-referenced Codex Micro meshes with Blender 5.2. Run Blender --background --python scripts/build-models.py from the plugin. Dimensions are estimates, not manufacturing specifications. See assets/models/README.md.",
+    "title": "build-models.py"
+  },
+  {
+    "collection": null,
+    "id": "res-df22d3a925034d9917c0",
+    "path": "plugins/bits-and-bolts/scripts/build-remote.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "build-remote.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-85a1aac42a4a43a070d0",
+    "path": "plugins/bits-and-bolts/scripts/build.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "build.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-5d56ee17d238cf222dc6",
+    "path": "plugins/bits-and-bolts/scripts/dev.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "dev.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-16dd39e21bb07677f8df",
+    "path": "plugins/bits-and-bolts/scripts/model_gltf.py",
+    "status": "extracted",
+    "summary": "Portable display companions with baked, shared manufacturing finishes.",
+    "title": "model_gltf.py"
+  },
+  {
+    "collection": null,
+    "id": "res-e234babc1b8685cf2c30",
+    "path": "plugins/bits-and-bolts/scripts/model_studio.py",
+    "status": "extracted",
+    "summary": "Editable surface finishes and product lighting for the Codex Micro scene.",
+    "title": "model_studio.py"
+  },
+  {
+    "collection": null,
+    "id": "res-73214738a69264a2f289",
+    "path": "plugins/bits-and-bolts/scripts/prepare-legends.py",
+    "status": "extracted",
+    "summary": "Convert the source SVG fills and strokes into non-overlapping planar meshes. Use the Python environment described in assets/models/README.md.",
+    "title": "prepare-legends.py"
+  },
+  {
+    "collection": null,
+    "id": "res-94b63c9df900f1d9c114",
+    "path": "plugins/bits-and-bolts/scripts/test.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "test.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-1b47d74bac131f3b2cef",
+    "path": "plugins/bits-and-bolts/src/app/controller.ts",
+    "status": "review",
+    "summary": "",
+    "title": "controller.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3a06fec97dfb7224e8a4",
+    "path": "plugins/bits-and-bolts/src/app/extensions-walkthrough.ts",
+    "status": "review",
+    "summary": "",
+    "title": "extensions-walkthrough.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fe644e23a464541a1ee0",
+    "path": "plugins/bits-and-bolts/src/app/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1c42f04e2426c1fc215e",
+    "path": "plugins/bits-and-bolts/src/app/library-cache.ts",
+    "status": "review",
+    "summary": "",
+    "title": "library-cache.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6169fbcd911d6aced3e9",
+    "path": "plugins/bits-and-bolts/src/app/library.ts",
+    "status": "review",
+    "summary": "",
+    "title": "library.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-871dd2d26fbc026f4bb1",
+    "path": "plugins/bits-and-bolts/src/app/microphone.ts",
+    "status": "review",
+    "summary": "",
+    "title": "microphone.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9b1e5560895550f55b8d",
+    "path": "plugins/bits-and-bolts/src/app/renderers/three.ts",
+    "status": "review",
+    "summary": "",
+    "title": "three.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-5657f1d785fa2e218eb3",
+    "path": "plugins/bits-and-bolts/src/app/renderers/types.ts",
+    "status": "review",
+    "summary": "",
+    "title": "types.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a73a4c9b155a5a92f7d4",
+    "path": "plugins/bits-and-bolts/src/app/shared/lighting.ts",
+    "status": "review",
+    "summary": "",
+    "title": "lighting.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-239fced4ee9e70417b1c",
+    "path": "plugins/bits-and-bolts/src/app/shared/model.ts",
+    "status": "review",
+    "summary": "",
+    "title": "model.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-cb7023e490288fac1a82",
+    "path": "plugins/bits-and-bolts/src/app/shared/preview.ts",
+    "status": "review",
+    "summary": "",
+    "title": "preview.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9e58324c5bc4c2537faa",
+    "path": "plugins/bits-and-bolts/src/app/shared/stl.ts",
+    "status": "review",
+    "summary": "",
+    "title": "stl.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-39bcf76a45bd3c671a50",
+    "path": "plugins/bits-and-bolts/src/app/viewer/inspection.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "inspection.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-635d0faae7b43494987a",
+    "path": "plugins/bits-and-bolts/src/app/viewer/inspection.ts",
+    "status": "review",
+    "summary": "",
+    "title": "inspection.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-772b1ef88452961a6c6c",
+    "path": "plugins/bits-and-bolts/src/app/viewer/model.ts",
+    "status": "review",
+    "summary": "",
+    "title": "model.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-bfa6b4086d5a474def84",
+    "path": "plugins/bits-and-bolts/src/app/viewer/occt-import-js.d.ts",
+    "status": "review",
+    "summary": "",
+    "title": "occt-import-js.d.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-45f5ee8f900b69923b29",
+    "path": "plugins/bits-and-bolts/src/app/viewer/scene.ts",
+    "status": "review",
+    "summary": "",
+    "title": "scene.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-2c67c4eaf459e7e71695",
+    "path": "plugins/bits-and-bolts/src/app/viewer/step-worker.ts",
+    "status": "review",
+    "summary": "",
+    "title": "step-worker.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fd07a18b87650eec8524",
+    "path": "plugins/bits-and-bolts/src/server/catalog-import.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "catalog-import.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-772eb108655067da35b2",
+    "path": "plugins/bits-and-bolts/src/server/catalog.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "catalog.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3ac0c9f222781d8e55e4",
+    "path": "plugins/bits-and-bolts/src/server/catalog.ts",
+    "status": "review",
+    "summary": "",
+    "title": "catalog.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-080d9fcaa807f4d10813",
+    "path": "plugins/bits-and-bolts/src/server/forms.ts",
+    "status": "review",
+    "summary": "",
+    "title": "forms.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e9c290c7c8aefff16bf1",
+    "path": "plugins/bits-and-bolts/src/server/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-29cd4f111cd6e1c9c024",
+    "path": "plugins/bits-and-bolts/src/server/local-store.ts",
+    "status": "review",
+    "summary": "",
+    "title": "local-store.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-80ae09e4cdf858b4bd86",
+    "path": "plugins/bits-and-bolts/src/server/register.ts",
+    "status": "review",
+    "summary": "",
+    "title": "register.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-efe8a284bd2efbc6308e",
+    "path": "plugins/bits-and-bolts/src/server/remote/auth.ts",
+    "status": "review",
+    "summary": "",
+    "title": "auth.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e1d5ccad9be6fe525eee",
+    "path": "plugins/bits-and-bolts/src/server/remote/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1d3edee9b1110c72f7e2",
+    "path": "plugins/bits-and-bolts/src/server/remote/memory-store.ts",
+    "status": "review",
+    "summary": "",
+    "title": "memory-store.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-cfbbed62e445ec8383cc",
+    "path": "plugins/bits-and-bolts/src/server/store.ts",
+    "status": "review",
+    "summary": "",
+    "title": "store.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0cd9403665fb61696992",
+    "path": "plugins/bits-and-bolts/src/shared/contracts.ts",
+    "status": "review",
+    "summary": "",
+    "title": "contracts.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6560a25331cf226c27ec",
+    "path": "plugins/bits-and-bolts/src/shared/part-links.ts",
+    "status": "review",
+    "summary": "",
+    "title": "part-links.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-602be61d321b9fc24cff",
+    "path": "plugins/bits-and-bolts/src/vite-env.d.ts",
+    "status": "review",
+    "summary": "",
+    "title": "vite-env.d.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0e5122abf1356a381e18",
+    "path": "python/scripts/package_smoke.py",
+    "status": "extracted",
+    "summary": "Build the distribution and import its installed public packages.",
+    "title": "package_smoke.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5eb9e2c46789a3a64349",
+    "path": "python/src/openai_mcp_extensions/__init__.py",
+    "status": "extracted",
+    "summary": "OpenAI-specific extensions for MCP Python servers.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-03139da5541662e94e3e",
+    "path": "python/src/openai_mcp_extensions/_middleware.py",
+    "status": "extracted",
+    "summary": "Shared middleware for OpenAI server extensions.",
+    "title": "_middleware.py"
+  },
+  {
+    "collection": null,
+    "id": "res-5d24677a173346a40b5a",
+    "path": "python/src/openai_mcp_extensions/_models.py",
+    "status": "extracted",
+    "summary": "Shared Pydantic models and string validation.",
+    "title": "_models.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cf93424c43952fdb951d",
+    "path": "python/src/openai_mcp_extensions/extensions.py",
+    "status": "extracted",
+    "summary": "Native MCP Python SDK integration for OpenAI server extensions.",
+    "title": "extensions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b5e072d314e5c76e1c89",
+    "path": "python/src/openai_mcp_extensions/form/__init__.py",
+    "status": "extracted",
+    "summary": "OpenAI form elicitation with validated MCP responses.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3c1745996dd11d8ae4b4",
+    "path": "python/src/openai_mcp_extensions/form/_elicitation.py",
+    "status": "extracted",
+    "summary": "OpenAI form elicitation with validated MCP responses.",
+    "title": "_elicitation.py"
+  },
+  {
+    "collection": null,
+    "id": "res-ec4c5578407c77f1ffe1",
+    "path": "python/src/openai_mcp_extensions/form/_mrtr.py",
+    "status": "review",
+    "summary": "",
+    "title": "_mrtr.py"
+  },
+  {
+    "collection": null,
+    "id": "res-8749b4eed11ffa1787e4",
+    "path": "python/src/openai_mcp_extensions/form/_resource_picker.py",
+    "status": "extracted",
+    "summary": "Resource-picker metadata for Pydantic fields.",
+    "title": "_resource_picker.py"
+  },
+  {
+    "collection": null,
+    "id": "res-9acc8125d148bfb801db",
+    "path": "python/src/openai_mcp_extensions/form/_schema.py",
+    "status": "extracted",
+    "summary": "Schema generation and validation for OpenAI forms.",
+    "title": "_schema.py"
+  },
+  {
+    "collection": null,
+    "id": "res-72bd71c0b3e6aa0ff27e",
+    "path": "python/src/openai_mcp_extensions/mentions.py",
+    "status": "extracted",
+    "summary": "Composer mention search.",
+    "title": "mentions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-0ee7af6e5e71716d3b62",
+    "path": "python/src/openai_mcp_extensions/resources.py",
+    "status": "extracted",
+    "summary": "Host-owned file entrypoint and resource metadata.",
+    "title": "resources.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7313d0962df4561f12f1",
+    "path": "python/src/openai_mcp_extensions/settings.py",
+    "status": "extracted",
+    "summary": "Structured settings over ordinary MCP tools.",
+    "title": "settings.py"
+  },
+  {
+    "collection": null,
+    "id": "res-a45eda2046dd895578c3",
+    "path": "python/src/openai_mcp_extensions/ui.py",
+    "status": "extracted",
+    "summary": "OpenAI MCP App entrypoint and display metadata.",
+    "title": "ui.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7f0db54261bf9f99270b",
+    "path": "python/src/openai_mcp_form_protocol/__init__.py",
+    "status": "extracted",
+    "summary": "Shared OpenAI form schemas and validation of unchanged JSON answers.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-645429174da471bd6654",
+    "path": "typescript/scripts/package-smoke.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "package-smoke.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-2a6040c133efcec5aab2",
+    "path": "typescript/scripts/package.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "package.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-28b03b8bf3783ea8c278",
+    "path": "typescript/src/app/annotations.ts",
+    "status": "review",
+    "summary": "",
+    "title": "annotations.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3c0e2f00e17d422a0d25",
+    "path": "typescript/src/app/deep-link.ts",
+    "status": "review",
+    "summary": "",
+    "title": "deep-link.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-35d90aa63edb8b509f29",
+    "path": "typescript/src/app/extensions.ts",
+    "status": "review",
+    "summary": "",
+    "title": "extensions.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1a61a3ee14a3fe6c5ce3",
+    "path": "typescript/src/app/files.ts",
+    "status": "review",
+    "summary": "",
+    "title": "files.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9fb69e1d1904b1d12fa0",
+    "path": "typescript/src/app/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8695e211fb44af0a6715",
+    "path": "typescript/src/app/message.ts",
+    "status": "review",
+    "summary": "",
+    "title": "message.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1188f7aa096653af9b56",
+    "path": "typescript/src/app/model-context.ts",
+    "status": "review",
+    "summary": "",
+    "title": "model-context.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-18782e56829d514c9f13",
+    "path": "typescript/src/app/protocol.ts",
+    "status": "review",
+    "summary": "",
+    "title": "protocol.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-b8f367a14feab48be00a",
+    "path": "typescript/src/app/resources.ts",
+    "status": "review",
+    "summary": "",
+    "title": "resources.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-858c280c6d2d23224021",
+    "path": "typescript/src/app/tool-call-logger.ts",
+    "status": "review",
+    "summary": "",
+    "title": "tool-call-logger.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-95dcb9955cc8dc220ba5",
+    "path": "typescript/src/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3e5329a7d4ebfd2a2b21",
+    "path": "typescript/src/server/extensions.ts",
+    "status": "review",
+    "summary": "",
+    "title": "extensions.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a86c4a3596a268881b3d",
+    "path": "typescript/src/server/forms/elicitation.ts",
+    "status": "review",
+    "summary": "",
+    "title": "elicitation.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-188ca7077c3996844b1e",
+    "path": "typescript/src/server/forms/mrtr.ts",
+    "status": "review",
+    "summary": "",
+    "title": "mrtr.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-547b02c17726398b4ce7",
+    "path": "typescript/src/server/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-4e067198aa6b81cea2e9",
+    "path": "typescript/src/server/mentions.ts",
+    "status": "review",
+    "summary": "",
+    "title": "mentions.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-701ea7b836b4e04dbc5c",
+    "path": "typescript/src/server/settings.ts",
+    "status": "review",
+    "summary": "",
+    "title": "settings.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-19575fd2063141a40604",
+    "path": "typescript/src/shared/deep-link-entrypoint.ts",
+    "status": "review",
+    "summary": "",
+    "title": "deep-link-entrypoint.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e581b33d114260a6a778",
+    "path": "typescript/src/shared/file-entrypoint.ts",
+    "status": "review",
+    "summary": "",
+    "title": "file-entrypoint.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-de740cb1fe5cf3b61b6c",
+    "path": "typescript/src/shared/forms/fields.ts",
+    "status": "review",
+    "summary": "",
+    "title": "fields.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f0f6dba48481b9008931",
+    "path": "typescript/src/shared/forms/resource-picker.ts",
+    "status": "review",
+    "summary": "",
+    "title": "resource-picker.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0a9d5b5a3390e69b4885",
+    "path": "typescript/src/shared/forms/schema.ts",
+    "status": "review",
+    "summary": "",
+    "title": "schema.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-7e225f2d6a319701173b",
+    "path": "typescript/src/shared/mentions.ts",
+    "status": "review",
+    "summary": "",
+    "title": "mentions.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c980f427022c66e835c4",
+    "path": "typescript/src/shared/preview-target.ts",
+    "status": "review",
+    "summary": "",
+    "title": "preview-target.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a394e86dc53692164542",
+    "path": "typescript/src/shared/resources.ts",
+    "status": "review",
+    "summary": "",
+    "title": "resources.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-35df943f5996bfef34f9",
+    "path": "typescript/src/shared/settings.ts",
+    "status": "review",
+    "summary": "",
+    "title": "settings.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-05e3e15294a54a1d3fba",
+    "path": "typescript/src/shared/strings.ts",
+    "status": "review",
+    "summary": "",
+    "title": "strings.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f4ee8568922dac6c1d80",
+    "path": "typescript/src/shared/ui.ts",
+    "status": "review",
+    "summary": "",
+    "title": "ui.ts"
+  }
+]

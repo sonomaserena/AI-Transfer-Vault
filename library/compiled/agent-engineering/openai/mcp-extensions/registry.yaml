@@ -1,0 +1,1962 @@
+collections: []
+resources:
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    data: 1
+  files: 1
+  fingerprint: acf9e116fe6dc0f37c035c12f81fb748a489a4a4f36e146cf8e63005091cc7aa
+  id: res-94df20a272b459fd0ed5
+  issues:
+  - needs description
+  kind: support-set
+  path: .agents/
+  status: review
+  summary: ''
+  title: .agents
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    configuration: 3
+  files: 3
+  fingerprint: 87c4f59322dd2cad59813bd5f27cfc9a13f3f117d61c3c22ffbdc3ef9fa5ce94
+  id: res-dbee63d83d3fce3bd787
+  issues:
+  - needs description
+  kind: support-set
+  path: .github/
+  status: review
+  summary: ''
+  title: .github
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d651a26af119da504dadc2a53e0a39cef4f6bf85c7d652420382393ca9818e89
+  id: res-23ebd5f09f9549658c55
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Validate the actual release archives, including version and exported files.
+  path: .github/scripts/check_packages.py
+  status: extracted
+  summary: Validate the actual release archives, including version and exported files.
+  title: check_packages.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 05292713a47413f7e4dea9c36ee646d4854d02942e1e97daeae4fc7ce31e4469
+  id: res-f99e2277f246b12dead8
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Package the built marketplace without source dependencies.
+  path: .github/scripts/package_marketplace.py
+  status: extracted
+  summary: Package the built marketplace without source dependencies.
+  title: package_marketplace.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 2d7e31bc09ee98e0d0205c45112bbf4bce755585fc8774c38b862b5ac735b60e
+  id: res-b1ce9ee15bfb9233a3b5
+  issues:
+  - needs description
+  kind: code
+  path: .github/scripts/rehearse_releases.mjs
+  status: review
+  summary: ''
+  title: rehearse_releases.mjs
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 56f060a9cabf94156c4e9687219e3e1cdd37a1949ba8b5ae56dfffe5fb7422ec
+  id: res-56e75c231c8f8b31c784
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Regression checks for package identity, independent versions, and release tags.
+  path: .github/scripts/test_check_packages.py
+  status: extracted
+  summary: Regression checks for package identity, independent versions, and release tags.
+  title: test_check_packages.py
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: 8ca435f69b10ab8119b4a050ce06c0bbb1c4af88adfbe6b0dd8100c14936d37f
+  id: res-3ea54af4839eb75404d7
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/checks.yml
+  status: review
+  summary: ''
+  title: checks.yml
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: 85940d23e5acca53be8672c506adcc2f4ab1d96bb165b99323aeaf628e204994
+  id: res-b803fcb7f17ed9235f1e
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/ci.yml
+  status: review
+  summary: ''
+  title: ci.yml
+- basis: structure only
+  category: configuration
+  collection: null
+  file_kinds:
+    configuration: 1
+  files: 1
+  fingerprint: 6171a7a781fab6a26feed39a18b2531531e086c75a71a8eeb70b8ca2a18bee8a
+  id: res-87db21a973eed4fef5f3
+  issues:
+  - needs description
+  kind: configuration
+  path: .github/workflows/release.yml
+  status: review
+  summary: ''
+  title: release.yml
+- basis: structure only
+  category: package
+  collection: null
+  file_kinds:
+    configuration: 3
+    package: 1
+    rights: 1
+  files: 5
+  fingerprint: c0c0f4662b7c96653eb5f5f851392208b056f66cc2987f25f46f2137c1d230d8
+  id: res-7ae45ad102eab3b6d7e7
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: mcp-extensions-workspace
+  path: package.json
+  status: review
+  summary: ''
+  title: mcp-extensions-workspace
+- basis: structure only
+  category: unknown
+  collection: null
+  file_kinds:
+    unknown: 1
+  files: 1
+  fingerprint: 90b39a281b18a183d0922a25e0fc463adaa6ec618bf98f51dca1ad2c76ac2869
+  id: res-b640b344ee7f3f03d2a4
+  issues:
+  - needs description
+  - unclassified file format
+  kind: unknown
+  path: .prettierignore
+  status: review
+  summary: ''
+  title: .prettierignore
+- basis: structure only
+  category: data
+  collection: null
+  file_kinds:
+    data: 1
+  files: 1
+  fingerprint: efbe4b82230e042b43fb06cb29de53e44eb94d14ff27449e398585a6c6c78864
+  id: res-e38bb01e41ed5baa3c9e
+  issues:
+  - needs description
+  kind: data
+  path: .release-please-manifest.json
+  status: review
+  summary: ''
+  title: .release-please-manifest.json
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 19d0b60aa5d68a91639820282d120235cae1254be3bb6952dee6c4eb19848a10
+  id: res-a54ff182c7e8acf56acf
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Use this repository as a reference when building MCP apps and servers.
+    title: Building with MCP Extensions
+  path: AGENTS.md
+  status: extracted
+  summary: Use this repository as a reference when building MCP apps and servers.
+  title: Building with MCP Extensions
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c0444e3049c493a987c6d1213af27b8500770d846eeca9e64561132597d8c1f2
+  id: res-06572a96a58dc510037d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This update covers named context groups, mobile message drafts, and app mentions in the Work
+      browser. It also clarifies numeric form answers and marks legacy aliases deprecated.
+    title: Changelog
+  path: CHANGELOG.md
+  status: extracted
+  summary: This update covers named context groups, mobile message drafts, and app mentions in the Work
+    browser. It also clarifies numeric form answers and marks legacy aliases deprecated.
+  title: Changelog
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: README.md
+    fingerprint: 0dc200b5de0f0ec24c7e8cf42777866458e6732fbfa2bb7ced8117d5202880c4
+    summary: OpenAI's extensions to MCP for ChatGPT plugins, covering sidebar entry points, file-extension
+      viewers, composer mentions and richer form elicitation, demonstrated by the Bits & Bolts sample
+      plugin.
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 0dc200b5de0f0ec24c7e8cf42777866458e6732fbfa2bb7ced8117d5202880c4
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: OpenAI MCP Extensions adds ChatGPT-specific capabilities to MCP so developers can build plugins
+      that feel like native, first-class features.
+    title: OpenAI MCP Extensions
+  path: README.md
+  status: described
+  summary: OpenAI's extensions to MCP for ChatGPT plugins, covering sidebar entry points, file-extension
+    viewers, composer mentions and richer form elicitation, demonstrated by the Bits & Bolts sample plugin.
+  title: OpenAI MCP Extensions
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 93f0950ca81621adf76284e03ec7a315e18bd89c25375258b17f689028ee58ab
+  id: res-f6ed156e4bf5c7916806
+  issues: []
+  kind: document
+  metadata:
+    excerpt: For a more in-depth look at our security policy, please review OpenAI's [Coordinated Vulnerability
+      Disclosure Policy](https://openai.com/security/disclosure/).
+    title: Security Policy
+  path: SECURITY.md
+  status: extracted
+  summary: For a more in-depth look at our security policy, please review OpenAI's [Coordinated Vulnerability
+    Disclosure Policy](https://openai.com/security/disclosure/).
+  title: Security Policy
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 19ba510e3d405a9e1afda44da088bac6c489933d980e2ab7e6332de74b2023c2
+  id: res-2fa50811d36e1646c823
+  issues: []
+  kind: document
+  metadata:
+    excerpt: These patterns complement [spec.md](spec.md) with optional guidance for building Extensions
+      that provide a good user experience.
+    title: Patterns
+  path: docs/patterns.md
+  status: extracted
+  summary: These patterns complement [spec.md](spec.md) with optional guidance for building Extensions
+    that provide a good user experience.
+  title: Patterns
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 42505b88ab6759bbd0c0236a065d01ec88c9d9c2bb367c2ebca27dade88f5c4b
+  id: res-84dbb1073803b21c4bad
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Python (`openai-mcp-extensions`) and Node (`@openai/mcp-extensions`) have **independent
+      versions and release PRs**. A Python change does not require a Node release, or vice versa. The
+      Early-Access repository's `v0.1.0` GitHub release is historical and is not imported into the fresh
+      destination; new tags are\u2026"
+    title: Releasing the Python and Node packages
+  path: docs/publishing.md
+  status: extracted
+  summary: "Python (`openai-mcp-extensions`) and Node (`@openai/mcp-extensions`) have **independent versions
+    and release PRs**. A Python change does not require a Node release, or vice versa. The Early-Access
+    repository's `v0.1.0` GitHub release is historical and is not imported into the fresh destination;
+    new tags are\u2026"
+  title: Releasing the Python and Node packages
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    asset: 17
+  files: 17
+  fingerprint: 7c2a2ba5216fb0223e6697fa69d54bcdd74bf457fcdc4adb9aad99d3d9190f6c
+  id: res-756dcfcddff993c7fd6c
+  issues:
+  - needs description
+  kind: support-set
+  path: docs/
+  status: review
+  summary: ''
+  title: docs
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 0a2f7e492a20ee95b21713ad7d7ec3a0939f2d6ec877e6f96d4d4a8d9c2b8c06
+  id: res-d7d183da3129291ef121
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "This spec reflects each client\u2019s latest release. Deprecated APIs remain supported.
+      New APIs may require an update."
+    title: OpenAI MCP Extensions Specification
+  path: docs/spec.md
+  status: extracted
+  summary: "This spec reflects each client\u2019s latest release. Deprecated APIs remain supported. New
+    APIs may require an update."
+  title: OpenAI MCP Extensions Specification
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 372633b6dabe198befb86ce9e3e97a6dd9681c01507ed87ebbfde9837dae2335
+  id: res-9601a8f6c734c2001be3
+  issues:
+  - needs description
+  kind: code
+  path: eslint.config.mjs
+  status: review
+  summary: ''
+  title: eslint.config.mjs
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: fd0aa01dae2dbe98483c7a3ab8e3fb8234341be185b6182f987e71f9492dad21
+  id: res-50fe1af2bc17be1fbcdf
+  issues: []
+  kind: package
+  metadata:
+    description: Browse, import, inspect, and pick reusable CAD parts in Codex.
+    name: bits-and-bolts
+    version: 0.1.11
+  path: plugins/bits-and-bolts/.codex-plugin/plugin.json
+  status: extracted
+  summary: Browse, import, inspect, and pick reusable CAD parts in Codex.
+  title: bits-and-bolts
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    asset: 34
+    code: 1
+    configuration: 1
+    data: 33
+    document: 1
+    package: 1
+  files: 71
+  fingerprint: 8d5d0dc0e57c79864995dfa04b4ff3e74f400faa43810b856c9761b876ca05ac
+  id: res-76d7702697a3bdcba20a
+  issues: []
+  kind: package
+  metadata:
+    description: A CAD library plugin for OpenAI MCP app and server extensions.
+    license: Apache-2.0
+    name: bits-and-bolts
+    version: 0.1.0
+  path: plugins/bits-and-bolts/package.json
+  status: extracted
+  summary: A CAD library plugin for OpenAI MCP app and server extensions.
+  title: bits-and-bolts
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 62f91983b30dbfdeb956101e0baa1fd6c93781865cdceee2bc1445e7490f0945
+  id: res-ca847519076d5f739e69
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Bits & Bolts is a kitchen sink showcasing the major MCP extensions. Open its sidebar entry,
+      then choose **Extensions walkthrough** to explore each demo.
+    title: Bits & Bolts
+  path: plugins/bits-and-bolts/README.md
+  status: extracted
+  summary: Bits & Bolts is a kitchen sink showcasing the major MCP extensions. Open its sidebar entry,
+    then choose **Extensions walkthrough** to explore each demo.
+  title: Bits & Bolts
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    asset: 76
+    data: 2
+    guide: 1
+  files: 79
+  fingerprint: 7408d4774d6ba131db532e6eb82d25af8c85d3a8dff7152178518379c452c7ec
+  id: res-cd922360355b8d3ba830
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: These meshes are visual replicas, not manufacturing CAD. Do not use their dimensions to verify
+      fit or order replacement parts.
+    title: Codex Micro reference models
+  path: plugins/bits-and-bolts/assets/models/README.md
+  status: extracted
+  summary: These meshes are visual replicas, not manufacturing CAD. Do not use their dimensions to verify
+    fit or order replacement parts.
+  title: Codex Micro reference models
+- basis: structure only
+  category: package
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: 6e2b23f2f6610dfd5888199dd25321df382191f6c40dd4be615865c7f15c02ee
+  id: res-51d37d0bc155aba1e093
+  issues:
+  - needs description
+  kind: package
+  metadata:
+    name: bits-and-bolts
+    version: 0.1.0
+  path: plugins/bits-and-bolts/pyproject.toml
+  status: review
+  summary: ''
+  title: bits-and-bolts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 60993aab694704880482b7c63395f6b57d1f8be45a8025b5b3c4b4b7653412a3
+  id: res-822b99c8ff5130a8c70a
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/scripts/build-app.mjs
+  status: review
+  summary: ''
+  title: build-app.mjs
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 6f6a039250b5ad2df92bb6a10ed58c3e7600e691702f87e9bd61de8491d3218d
+  id: res-532bc2f891d59041753f
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Rebuild the photo-referenced Codex Micro meshes with Blender 5.2. Run Blender --background
+      --python scripts/build-models.py from the plugin. Dimensions are estimates, not manufacturing specifications.
+      See assets/models/README.md.
+  path: plugins/bits-and-bolts/scripts/build-models.py
+  status: extracted
+  summary: Rebuild the photo-referenced Codex Micro meshes with Blender 5.2. Run Blender --background
+    --python scripts/build-models.py from the plugin. Dimensions are estimates, not manufacturing specifications.
+    See assets/models/README.md.
+  title: build-models.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d057bb2f69c587e085bcbb2ab0e817cc73a0504914c49ea0f02dea9b1777484d
+  id: res-df22d3a925034d9917c0
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/scripts/build-remote.mjs
+  status: review
+  summary: ''
+  title: build-remote.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 844cf462c494446b180197fa2e4028e5e26f9b27bf20d910fac8ecabccb9b4c0
+  id: res-85a1aac42a4a43a070d0
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/scripts/build.mjs
+  status: review
+  summary: ''
+  title: build.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 815c2554b4f9b7ee1de64fb0ff7148ecfd40f1b776f895c7da24387ddcc00032
+  id: res-5d56ee17d238cf222dc6
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/scripts/dev.mjs
+  status: review
+  summary: ''
+  title: dev.mjs
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 99a552ba239d6381ef80e78691ee4bab74d04a7f6477fff53a9e63ea25985153
+  id: res-16dd39e21bb07677f8df
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Portable display companions with baked, shared manufacturing finishes.
+  path: plugins/bits-and-bolts/scripts/model_gltf.py
+  status: extracted
+  summary: Portable display companions with baked, shared manufacturing finishes.
+  title: model_gltf.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5ee435c50dab8e9b7e21a22dd1e5ec8b8b28db237810d269778c1ba956183c38
+  id: res-e234babc1b8685cf2c30
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Editable surface finishes and product lighting for the Codex Micro scene.
+  path: plugins/bits-and-bolts/scripts/model_studio.py
+  status: extracted
+  summary: Editable surface finishes and product lighting for the Codex Micro scene.
+  title: model_studio.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 560242842747c56a97c3b76a327c53c7ae1b008a2319641d1ad42154cf7230fa
+  id: res-73214738a69264a2f289
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Convert the source SVG fills and strokes into non-overlapping planar meshes. Use the Python
+      environment described in assets/models/README.md.
+  path: plugins/bits-and-bolts/scripts/prepare-legends.py
+  status: extracted
+  summary: Convert the source SVG fills and strokes into non-overlapping planar meshes. Use the Python
+    environment described in assets/models/README.md.
+  title: prepare-legends.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 484618e1fb0922a4f9cb3ec8a2b1b9af982dab3767bd6260d5536877d0a547c7
+  id: res-94b63c9df900f1d9c114
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/scripts/test.mjs
+  status: review
+  summary: ''
+  title: test.mjs
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    skill: 1
+  files: 1
+  fingerprint: b925cfd3ba7005cf3da930805e888765b29d6c8c9314068590daa73c86000a8b
+  id: res-8cc8888cd3f4e90b4473
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Browse, inspect, and pick reusable CAD parts with the Bits & Bolts plugin.
+    name: bits-and-bolts
+    title: Bits & Bolts
+  path: plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md
+  status: review
+  summary: Browse, inspect, and pick reusable CAD parts with the Bits & Bolts plugin.
+  title: bits-and-bolts
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    skill: 1
+  files: 1
+  fingerprint: c083ded19e2da0b5f37552b2dd44209f6bb1d7144558182b25e9f0d5c71244ea
+  id: res-56970d77fdd706da24df
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Set measurement units and grid preferences, then open the Parts Library when the user
+      chooses Set up for Bits & Bolts or asks for onboarding.
+    name: onboarding
+    title: Set up Bits & Bolts
+  path: plugins/bits-and-bolts/skills/onboarding/SKILL.md
+  status: review
+  summary: Set measurement units and grid preferences, then open the Parts Library when the user chooses
+    Set up for Bits & Bolts or asks for onboarding.
+  title: onboarding
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4567850f559742a4b3f6533945c8e29bc2a06f0c3c2d2e8f87633bf38ace4b59
+  id: res-1b47d74bac131f3b2cef
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/controller.ts
+  status: review
+  summary: ''
+  title: controller.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: fc04cd85c1dd74009f857ad49e6216a2bb8a2d9b2b3b562f8f60768b02a831ea
+  id: res-3a06fec97dfb7224e8a4
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/extensions-walkthrough.ts
+  status: review
+  summary: ''
+  title: extensions-walkthrough.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 359525bf07bb27fa8e8f77adbf2c2ae1400a4ddcc76b4146a15000a8447a4414
+  id: res-fe644e23a464541a1ee0
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 625bd574b4d9994eb9fffe102d02516201397f87b3f9bdf2dec02f61195abbb7
+  id: res-1c42f04e2426c1fc215e
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/library-cache.ts
+  status: review
+  summary: ''
+  title: library-cache.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 8d8c653ada138525b2602fd87e19cd4caa57206cbceda31ca685e93f93cea217
+  id: res-6169fbcd911d6aced3e9
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/library.ts
+  status: review
+  summary: ''
+  title: library.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 9992d4ed2a2049298c9b86f0e9f9249afccb369e0d5ed11c31aaf4839b363296
+  id: res-871dd2d26fbc026f4bb1
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/microphone.ts
+  status: review
+  summary: ''
+  title: microphone.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 44c46c04ebcab8853a726ced3fa5a878308cabc883892664d8bac7549353c2a7
+  id: res-9b1e5560895550f55b8d
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/renderers/three.ts
+  status: review
+  summary: ''
+  title: three.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 731a312d1ffde0790093065c1c0b752fb80e0ec0800d68c5ba6206a841b47765
+  id: res-5657f1d785fa2e218eb3
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/renderers/types.ts
+  status: review
+  summary: ''
+  title: types.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 57e8a209702bd2390194f8f7f8168138802b78cce0065c8cfe04421311393a08
+  id: res-a73a4c9b155a5a92f7d4
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/shared/lighting.ts
+  status: review
+  summary: ''
+  title: lighting.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 0a040d1946e3dc080b2a00eb1b789e31387667ec502a5bd687cc7eb03001fc70
+  id: res-239fced4ee9e70417b1c
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/shared/model.ts
+  status: review
+  summary: ''
+  title: model.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 99c0330e9b8034d01b787832b55418c165cc46eb000cf2a21ec13a90e7f50532
+  id: res-cb7023e490288fac1a82
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/shared/preview.ts
+  status: review
+  summary: ''
+  title: preview.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5eb6f6cb14978658963bceffece99807d3e88f769654b0f5943dbc74ef4c08d0
+  id: res-9e58324c5bc4c2537faa
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/shared/stl.ts
+  status: review
+  summary: ''
+  title: stl.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: f473d33b66f177d0f72d6e775979dcb79738319797f90f6eb07592467320f567
+  id: res-39bcf76a45bd3c671a50
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/viewer/inspection.test.ts
+  status: review
+  summary: ''
+  title: inspection.test.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c6c9038e9f7aeb60c8ea8b0aab00c2a3a736cc5111687edfc608461cf5eac462
+  id: res-635d0faae7b43494987a
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/viewer/inspection.ts
+  status: review
+  summary: ''
+  title: inspection.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 690dad85fb4a6df790dee26721192583cdaeb1785d4ef82af25d7a819469e2df
+  id: res-772b1ef88452961a6c6c
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/viewer/model.ts
+  status: review
+  summary: ''
+  title: model.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 514999cfec8ff2c7517ed92dfbbe91a71336bb87a7a23b49e0bd79ce1193659b
+  id: res-bfa6b4086d5a474def84
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/viewer/occt-import-js.d.ts
+  status: review
+  summary: ''
+  title: occt-import-js.d.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1bdf2f4278c7d5e5a005a78a08cab4fff24d0756b5b33d86ce49210890faa26a
+  id: res-45f5ee8f900b69923b29
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/viewer/scene.ts
+  status: review
+  summary: ''
+  title: scene.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e9eb6dfa4e639118cd87cc9a1ebc01cc5c955ce85127591dcca591642cd77307
+  id: res-2c67c4eaf459e7e71695
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/app/viewer/step-worker.ts
+  status: review
+  summary: ''
+  title: step-worker.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 54cf1e52ee5735e9d23dd431fd0f36ca46804fe4916feb4e65348b2f6609c52d
+  id: res-fd07a18b87650eec8524
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/catalog-import.test.ts
+  status: review
+  summary: ''
+  title: catalog-import.test.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: b7e12d14746adec778df67ed30e1da2eb2a1896ebe983f4efa52c8226f7a96e8
+  id: res-772eb108655067da35b2
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/catalog.test.ts
+  status: review
+  summary: ''
+  title: catalog.test.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 32ab9f53b9b978942168c2e5369a32f9d117ffacbd12a2ee28062dc9697a2ce4
+  id: res-3ac0c9f222781d8e55e4
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/catalog.ts
+  status: review
+  summary: ''
+  title: catalog.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 69406e8a0d6f8d11b43884a052e3011ebc62c68e54923e1522287869666776a6
+  id: res-080d9fcaa807f4d10813
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/forms.ts
+  status: review
+  summary: ''
+  title: forms.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 177c966cd90e8821c836051be75da91ec94f016b5c1b89c96b097a3effeb46da
+  id: res-e9c290c7c8aefff16bf1
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 784ee51551d8b1195911234183b11c09ba975584a27d738b2c465a507efeb0f3
+  id: res-29cd4f111cd6e1c9c024
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/local-store.ts
+  status: review
+  summary: ''
+  title: local-store.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 658137c042936dd35ba18adb736c4009fe2a56474d591dafc79e0ab25b7108d5
+  id: res-80ae09e4cdf858b4bd86
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/register.ts
+  status: review
+  summary: ''
+  title: register.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d78aa8b9d07e77b56d2b98908f1fb7ebf1b71fa492b0aeecf879056afe4abc61
+  id: res-efe8a284bd2efbc6308e
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/remote/auth.ts
+  status: review
+  summary: ''
+  title: auth.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7d5ac5ebe34da3be62340a917b78e5bc67cf089a47a8c48a2c713125680ea0ac
+  id: res-e1d5ccad9be6fe525eee
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/remote/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 6891195f7550df2feb246385caa6b8143b0f23a42b73675b97a05cef2f23d0c9
+  id: res-1d3edee9b1110c72f7e2
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/remote/memory-store.ts
+  status: review
+  summary: ''
+  title: memory-store.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 9b69895c8e297043705c4273a0236ea04804a96cdf29a71d2f374f276406cbe8
+  id: res-cfbbed62e445ec8383cc
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/server/store.ts
+  status: review
+  summary: ''
+  title: store.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d84c89579178a426f6798598998f46dd6eab91b6773633411432f4682af669ad
+  id: res-0cd9403665fb61696992
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/shared/contracts.ts
+  status: review
+  summary: ''
+  title: contracts.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3b7ec0ab854f5d41a8a62ae15d814a261b59e7b25ba9ec5ee904a96296607952
+  id: res-6560a25331cf226c27ec
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/shared/part-links.ts
+  status: review
+  summary: ''
+  title: part-links.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c316c00a186a5cd3aa267cf924f9f94d2e6e50331586f67019e238cfa19668b6
+  id: res-602be61d321b9fc24cff
+  issues:
+  - needs description
+  kind: code
+  path: plugins/bits-and-bolts/src/vite-env.d.ts
+  status: review
+  summary: ''
+  title: vite-env.d.ts
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    code: 8
+    configuration: 2
+    package: 1
+    rights: 1
+  files: 12
+  fingerprint: c306ee7ea70140b33f569101de53db37fad877dbf8a00a5b03f7922842c369b5
+  id: res-1a45bd938160f7761769
+  issues: []
+  kind: package
+  metadata:
+    description: OpenAI extensions for MCP Python servers.
+    license: Apache-2.0
+    name: openai-mcp-extensions
+    version: 0.3.0
+  path: python/pyproject.toml
+  status: extracted
+  summary: OpenAI extensions for MCP Python servers.
+  title: openai-mcp-extensions
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: python/README.md
+    fingerprint: c64763ab754eb24eb26eba144dd2202bdbe6f600b67f0da47de65846ed230016
+    summary: Python package openai-mcp-extensions for adding the ChatGPT extensions to an MCP server;
+      requires Python 3.10 or later and MCP SDK 2.x.
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: c64763ab754eb24eb26eba144dd2202bdbe6f600b67f0da47de65846ed230016
+  id: res-217ed82f87b78b399e30
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Requires Python 3.10+ and MCP SDK 2.x.
+    title: OpenAI MCP Extensions for Python
+  path: python/README.md
+  status: described
+  summary: Python package openai-mcp-extensions for adding the ChatGPT extensions to an MCP server; requires
+    Python 3.10 or later and MCP SDK 2.x.
+  title: OpenAI MCP Extensions for Python
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 934f92b1a43be63833c159c3afba79098b1dca5cd0c5e2f9e9115961f5ceb7a9
+  id: res-0e5122abf1356a381e18
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Build the distribution and import its installed public packages.
+  path: python/scripts/package_smoke.py
+  status: extracted
+  summary: Build the distribution and import its installed public packages.
+  title: package_smoke.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 51ac3bf6da3a5c916078fde3cd1be9e27e2743d3b56bf92c74a3f8442a1cf356
+  id: res-5eb9e2c46789a3a64349
+  issues: []
+  kind: code
+  metadata:
+    excerpt: OpenAI-specific extensions for MCP Python servers.
+  path: python/src/openai_mcp_extensions/__init__.py
+  status: extracted
+  summary: OpenAI-specific extensions for MCP Python servers.
+  title: __init__.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: fa6d746b62c3fa3379c4b92af0fc8fd3f678d01059daa1798f0e6b6b4cb8920f
+  id: res-03139da5541662e94e3e
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Shared middleware for OpenAI server extensions.
+  path: python/src/openai_mcp_extensions/_middleware.py
+  status: extracted
+  summary: Shared middleware for OpenAI server extensions.
+  title: _middleware.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 2a2a828117cda39e1ae5b8d341df77af66568f304a381e92d4fd473c5e2e7aba
+  id: res-5d24677a173346a40b5a
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Shared Pydantic models and string validation.
+  path: python/src/openai_mcp_extensions/_models.py
+  status: extracted
+  summary: Shared Pydantic models and string validation.
+  title: _models.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 43d00c2332b5a244d6f0096c9d3e05ea513d031fc1462aa1b9cb0f54c3146e86
+  id: res-cf93424c43952fdb951d
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Native MCP Python SDK integration for OpenAI server extensions.
+  path: python/src/openai_mcp_extensions/extensions.py
+  status: extracted
+  summary: Native MCP Python SDK integration for OpenAI server extensions.
+  title: extensions.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c2d78817528ceac1ba7c5d08b1b390cdae08a5f23453f2ce57e0d614a6a3dd78
+  id: res-b5e072d314e5c76e1c89
+  issues: []
+  kind: code
+  metadata:
+    excerpt: OpenAI form elicitation with validated MCP responses.
+  path: python/src/openai_mcp_extensions/form/__init__.py
+  status: extracted
+  summary: OpenAI form elicitation with validated MCP responses.
+  title: __init__.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ca01eff6c7799c330dc1003d9b2263cae36ad1a9c093f44c16f3175f5517506d
+  id: res-3c1745996dd11d8ae4b4
+  issues: []
+  kind: code
+  metadata:
+    excerpt: OpenAI form elicitation with validated MCP responses.
+  path: python/src/openai_mcp_extensions/form/_elicitation.py
+  status: extracted
+  summary: OpenAI form elicitation with validated MCP responses.
+  title: _elicitation.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 791a3c3848ad8dfbb5beb58a80949956bb9733b3d341ebe1fadf755b150fb814
+  id: res-ec4c5578407c77f1ffe1
+  issues:
+  - needs description
+  kind: code
+  path: python/src/openai_mcp_extensions/form/_mrtr.py
+  status: review
+  summary: ''
+  title: _mrtr.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: bfb8999b84a6fae5066c17de8e8ee33c40f16d421364bca9b8c8a4a5af992997
+  id: res-8749b4eed11ffa1787e4
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Resource-picker metadata for Pydantic fields.
+  path: python/src/openai_mcp_extensions/form/_resource_picker.py
+  status: extracted
+  summary: Resource-picker metadata for Pydantic fields.
+  title: _resource_picker.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ab9e6b290464e54464307df2539340ef51c453646b6b1dcce005bce4a2c85dba
+  id: res-9acc8125d148bfb801db
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Schema generation and validation for OpenAI forms.
+  path: python/src/openai_mcp_extensions/form/_schema.py
+  status: extracted
+  summary: Schema generation and validation for OpenAI forms.
+  title: _schema.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 668a00e1dcda14438e84647c91940c05ae30b0518e5ead865dbc041c0dc4f875
+  id: res-72bd71c0b3e6aa0ff27e
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Composer mention search.
+  path: python/src/openai_mcp_extensions/mentions.py
+  status: extracted
+  summary: Composer mention search.
+  title: mentions.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5fd81cb173de3c7314be58b7ae3571f9ddcc15019048275abfee40d4b0e982e2
+  id: res-0ee7af6e5e71716d3b62
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Host-owned file entrypoint and resource metadata.
+  path: python/src/openai_mcp_extensions/resources.py
+  status: extracted
+  summary: Host-owned file entrypoint and resource metadata.
+  title: resources.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7fdd266ba20c128136e77ff290dde1f380634cac300f58eaa9d8f3ad1d546127
+  id: res-7313d0962df4561f12f1
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Structured settings over ordinary MCP tools.
+  path: python/src/openai_mcp_extensions/settings.py
+  status: extracted
+  summary: Structured settings over ordinary MCP tools.
+  title: settings.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c2414ab98c0ffb1a542b5679c6e159313a74c1becd54f4c592707c80ed2d8595
+  id: res-a45eda2046dd895578c3
+  issues: []
+  kind: code
+  metadata:
+    excerpt: OpenAI MCP App entrypoint and display metadata.
+  path: python/src/openai_mcp_extensions/ui.py
+  status: extracted
+  summary: OpenAI MCP App entrypoint and display metadata.
+  title: ui.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 6d3cccd715c345731e0215488168ac96dc4d850728f13b8181541ad99dfbf0f3
+  id: res-7f0db54261bf9f99270b
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Shared OpenAI form schemas and validation of unchanged JSON answers.
+  path: python/src/openai_mcp_form_protocol/__init__.py
+  status: extracted
+  summary: Shared OpenAI form schemas and validation of unchanged JSON answers.
+  title: __init__.py
+- basis: structure only
+  category: data
+  collection: null
+  file_kinds:
+    data: 1
+  files: 1
+  fingerprint: c295d3eae7a0a93e13eb7a688ca26fed828401be6e2cbe05f3dd9a576476fe42
+  id: res-c55d4dcb68c348b2c06d
+  issues:
+  - needs description
+  kind: data
+  path: release-please-config.json
+  status: review
+  summary: ''
+  title: release-please-config.json
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    asset: 8
+  files: 8
+  fingerprint: 6ca3bd6c0b6e05fd4095b2927a02a75d16b01ac63d20f9e6d6f0bb453347858b
+  id: res-8e2bec4cb214ffb14f71
+  issues:
+  - needs description
+  kind: support-set
+  path: resources/
+  status: review
+  summary: ''
+  title: resources
+- basis: structure only
+  category: data
+  collection: null
+  file_kinds:
+    data: 1
+  files: 1
+  fingerprint: fa1bb60a0750d55caf5de94ec47e4dda5c71a8d646e5c4e66d3c1e7931bc0069
+  id: res-0b280a445be167f54cd9
+  issues:
+  - needs description
+  kind: data
+  path: tsconfig.base.json
+  status: review
+  summary: ''
+  title: tsconfig.base.json
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    code: 9
+    data: 3
+    package: 1
+    rights: 1
+  files: 14
+  fingerprint: 26d1e4fa671c703095bff3a4eb4f4ec3a20b6329aadc1375990aab7c05933a9f
+  id: res-cf5fccf96a15ae53f237
+  issues: []
+  kind: package
+  metadata:
+    description: OpenAI extensions for MCP servers and apps.
+    license: Apache-2.0
+    name: '@openai/mcp-extensions'
+    version: 0.3.0
+  path: typescript/package.json
+  status: extracted
+  summary: OpenAI extensions for MCP servers and apps.
+  title: '@openai/mcp-extensions'
+- basis: enrichment
+  category: guide
+  collection: null
+  enrichment:
+    by: "Claude \xB7 A Common Place acquisition review, 2026-12-15"
+    evidence: typescript/README.md
+    fingerprint: 5628920713ba9cfdd5c209e4f7ddb1f28d346b0dae880850be8539cf7fdaabd0
+    summary: TypeScript package @openai/mcp-extensions, used with zod and the MCP server SDK 2.x, for
+      adding the ChatGPT extensions to an MCP server.
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 5628920713ba9cfdd5c209e4f7ddb1f28d346b0dae880850be8539cf7fdaabd0
+  id: res-65d4f0efeab8ea5a4ef1
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Build the `_meta` for a tool that opens a notes app from the sidebar.
+    title: OpenAI MCP Extensions for TypeScript and JavaScript
+  path: typescript/README.md
+  status: described
+  summary: TypeScript package @openai/mcp-extensions, used with zod and the MCP server SDK 2.x, for adding
+    the ChatGPT extensions to an MCP server.
+  title: OpenAI MCP Extensions for TypeScript and JavaScript
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: a7bb49cae86a7249ddb85aa9df2e4badf061c68b8d9c9eca16b5277ca8a243ef
+  id: res-645429174da471bd6654
+  issues:
+  - needs description
+  kind: code
+  path: typescript/scripts/package-smoke.mjs
+  status: review
+  summary: ''
+  title: package-smoke.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1f8fd6dcbb8138bbf4fe258da58c051bab4a90d79250db1b58fbc70cafef7908
+  id: res-2a6040c133efcec5aab2
+  issues:
+  - needs description
+  kind: code
+  path: typescript/scripts/package.mjs
+  status: review
+  summary: ''
+  title: package.mjs
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: dc3ef1b8ce5664a32a7f77bca4ae8f14cbd376fc0939fbaa17c5b9b96f7000cb
+  id: res-28b03b8bf3783ea8c278
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/annotations.ts
+  status: review
+  summary: ''
+  title: annotations.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: f187e61a3d281b97cb9940257b37a0abd620e2eca646eef33e93765c75312a67
+  id: res-3c0e2f00e17d422a0d25
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/deep-link.ts
+  status: review
+  summary: ''
+  title: deep-link.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d10488f37b668826928e14ae20c3c1c1527ba731c5401cf3979b4cec84ec0dce
+  id: res-35d90aa63edb8b509f29
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/extensions.ts
+  status: review
+  summary: ''
+  title: extensions.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: b79f58a5a111e330a32914016e69f31de56042fdf164e791caaac38bb55aaeed
+  id: res-1a61a3ee14a3fe6c5ce3
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/files.ts
+  status: review
+  summary: ''
+  title: files.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 48b01f18c40b3e018dd7a7e6dfe33112dee999cecf4f463686b9d676eb502498
+  id: res-9fb69e1d1904b1d12fa0
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 52f418a178d936dbb98f1411b1e25c2c87f75db39ee5e8fc5d4f3217cd20d49e
+  id: res-8695e211fb44af0a6715
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/message.ts
+  status: review
+  summary: ''
+  title: message.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1e5fa25fcae5adcf74c38b142fe55c160503fd027612c259039b7bc7c086d2ed
+  id: res-1188f7aa096653af9b56
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/model-context.ts
+  status: review
+  summary: ''
+  title: model-context.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 84cd1d38f39e985ac0063aa6895bbb6fec33f6cf70dbfd70affd91639e630051
+  id: res-18782e56829d514c9f13
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/protocol.ts
+  status: review
+  summary: ''
+  title: protocol.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1e5facb542aa74748b1d63e95412217d7aabf23e87de38155a55e52f34cfd3e7
+  id: res-b8f367a14feab48be00a
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/resources.ts
+  status: review
+  summary: ''
+  title: resources.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: b21d9524d5e13927555eb7bf37cad4498cc560f2f03179e5667fb07c8a82eb06
+  id: res-858c280c6d2d23224021
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/app/tool-call-logger.ts
+  status: review
+  summary: ''
+  title: tool-call-logger.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: f83749ee68dddd1175e0f2a0203227f7259d6bfd7733416d7b07ab1c16cb9fec
+  id: res-95dcb9955cc8dc220ba5
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5e69d45f3c0652e91cfc6d171e4133cb3e55615792c7e26c1e4c0ae605a9df89
+  id: res-3e5329a7d4ebfd2a2b21
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/server/extensions.ts
+  status: review
+  summary: ''
+  title: extensions.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e957ce3ae18144d6a5212aeb46747553a377b110b5f18c8f3a056eb795a24995
+  id: res-a86c4a3596a268881b3d
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/server/forms/elicitation.ts
+  status: review
+  summary: ''
+  title: elicitation.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 21c34f2a258c83506001126b7a6c725aee8c966226fa74a119dd9df6300d4f81
+  id: res-188ca7077c3996844b1e
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/server/forms/mrtr.ts
+  status: review
+  summary: ''
+  title: mrtr.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 477a69b5bf38b2bc1177f87f6fdb6b798f4cec754b50db00049acc0dadee3315
+  id: res-547b02c17726398b4ce7
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/server/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 49b53f2dee2c6866654bd1287a8acc6b7b1052bcff108e1971b80e51b93bc1ff
+  id: res-4e067198aa6b81cea2e9
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/server/mentions.ts
+  status: review
+  summary: ''
+  title: mentions.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 6456302f35a2703978ecac9e23b75634b637f5e3b33e6a08e74995e2817c401a
+  id: res-701ea7b836b4e04dbc5c
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/server/settings.ts
+  status: review
+  summary: ''
+  title: settings.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c39fe1a63f8380692176be35afe94e4b63ffc6ab2e4b276973eeb888b707cbf1
+  id: res-19575fd2063141a40604
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/shared/deep-link-entrypoint.ts
+  status: review
+  summary: ''
+  title: deep-link-entrypoint.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 32632955e4c818af34d9583cbd407331ffbd4f8f5c7e8eadeb584b76259a9557
+  id: res-e581b33d114260a6a778
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/shared/file-entrypoint.ts
+  status: review
+  summary: ''
+  title: file-entrypoint.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: df57955637ba47df7a677ddead68fb6eb142aa4570b84021910a3b44f8a439e8
+  id: res-de740cb1fe5cf3b61b6c
+  issues:
+  - needs description
+  kind: code
+  original_path: typescript/src/server/forms/fields.ts
+  path: typescript/src/shared/forms/fields.ts
+  status: review
+  summary: ''
+  title: fields.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 44fdd6f5c69acd9f95906e94b5d695f961a9693116df69256424062592bc01f3
+  id: res-f0f6dba48481b9008931
+  issues:
+  - needs description
+  kind: code
+  original_path: typescript/src/server/forms/file-picker.ts
+  path: typescript/src/shared/forms/resource-picker.ts
+  status: review
+  summary: ''
+  title: resource-picker.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 42d1830d9ac67003cbcb82b065d3881d6a402d29b6d6df57eb17923e14ab1581
+  id: res-0a9d5b5a3390e69b4885
+  issues:
+  - needs description
+  kind: code
+  original_path: typescript/src/server/forms/schema.ts
+  path: typescript/src/shared/forms/schema.ts
+  status: review
+  summary: ''
+  title: schema.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c3e931d382bd50e4606629c50db2760c21e7ec263065f47696968c932a117d01
+  id: res-7e225f2d6a319701173b
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/shared/mentions.ts
+  status: review
+  summary: ''
+  title: mentions.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 9bac94ffb3fa8b701517c160dbdbc8cb88e3b619bf07a519e957e26db9b02272
+  id: res-c980f427022c66e835c4
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/shared/preview-target.ts
+  status: review
+  summary: ''
+  title: preview-target.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 83e2e35aa1a44a8a51865202d6a19cd80d3dce7fc7fcced4dbc139c9193beb5f
+  id: res-a394e86dc53692164542
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/shared/resources.ts
+  status: review
+  summary: ''
+  title: resources.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d28d09cc5024104d36315d10726a0432bf2ed1955c32c225ff1c25810b71f4ca
+  id: res-35df943f5996bfef34f9
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/shared/settings.ts
+  status: review
+  summary: ''
+  title: settings.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: fce075565172a094789b8b5db745bc5812ec92d90e7b0f0f3f6a82ae47221e6d
+  id: res-05e3e15294a54a1d3fba
+  issues:
+  - needs description
+  kind: code
+  path: typescript/src/shared/strings.ts
+  status: review
+  summary: ''
+  title: strings.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 370a3ccef5e8bd6a66c295359cf598d0884f1643027dd7dac2199bb60fb9e16a
+  id: res-f4ee8568922dac6c1d80
+  issues:
+  - needs description
+  kind: code
+  original_path: typescript/src/server/ui.ts
+  path: typescript/src/shared/ui.ts
+  status: review
+  summary: ''
+  title: ui.ts
+snapshots: {}
+source:
+  commit: 8ffe0f651cf6118f666f6c3e76904b1d98a86ae9
+  tree: 807e62094969f05fe29672da02bbae46754b71ed
+version: 1

@@ -1,0 +1,844 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 37c95ab045232f8399465252449a4ba1c2e8b0510cd0df91be6e00a72f74b88f
+  id: res-d448b8e7fefe6c0bfada
+  issues: []
+  kind: document
+  metadata:
+    excerpt: THE FOLLOWING SETS FORTH ATTRIBUTION NOTICES FOR THIRD PARTY SOFTWARE THAT MAY BE CONTAINED
+      IN PORTIONS OF THIS PRODUCT.
+    title: '**Third-Party Notices**'
+  path: THIRD_PARTY_NOTICES.md
+  status: extracted
+  summary: THE FOLLOWING SETS FORTH ATTRIBUTION NOTICES FOR THIRD PARTY SOFTWARE THAT MAY BE CONTAINED
+    IN PORTIONS OF THIS PRODUCT.
+  title: '**Third-Party Notices**'
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    rights: 1
+    skill: 1
+  files: 2
+  fingerprint: 601686b189a58514c8b237603fb22d4ff018b7c5941c5f18b4a94612d5cbea1c
+  id: res-50d306da678984817ec6
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: "Stop and check this skill before finishing any reply to a question about how to use
+      Claude or a Claude product \u2014 it recommends matching courses, tutorials, and use cases from
+      Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can
+      I\", \"getting started with\", \"what can Claude do\", \"teach me\", \"learn to use\"; questions
+      about artifacts, projects, skills, plugins, connectors, MCP; requests about rolling Claude out to
+      a team, class, or organization; and any ask for training materials, onboarding content, or learning
+      resources. Use it when the user is learning"
+    license: Complete terms in LICENSE.txt
+    name: academy-guide
+    title: Claude Academy guide
+  path: skills/academy-guide/SKILL.md
+  status: review
+  summary: "Stop and check this skill before finishing any reply to a question about how to use Claude
+    or a Claude product \u2014 it recommends matching courses, tutorials, and use cases from Claude Academy
+    (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting
+    started with\", \"what can Claude do\", \"teach me\", \"learn to use\"; questions about artifacts,
+    projects, skills, plugins, connectors, MCP; requests about rolling Claude out to a team, class, or
+    organization; and any ask for training materials, onboarding content, or learning resources. Use it
+    when the user is learning"
+  title: academy-guide
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 1
+    document: 1
+    rights: 1
+    skill: 1
+  files: 4
+  fingerprint: c727d4c77ea1204393ab8e0963d10507c51ead6a6f3c91f916832b7a131403e9
+  id: res-d882cf8a63491b4aa297
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Creating algorithmic art using p5.js with seeded randomness and interactive parameter
+      exploration. Use this when users request creating art using code, generative art, algorithmic art,
+      flow fields, or particle systems. Create original algorithmic art rather than copying existing artists'
+      work to avoid copyright violations.
+    license: Complete terms in LICENSE.txt
+    name: algorithmic-art
+  path: skills/algorithmic-art/SKILL.md
+  status: review
+  summary: Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration.
+    Use this when users request creating art using code, generative art, algorithmic art, flow fields,
+    or particle systems. Create original algorithmic art rather than copying existing artists' work to
+    avoid copyright violations.
+  title: algorithmic-art
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    rights: 1
+    skill: 1
+  files: 2
+  fingerprint: d28a2407a882c5524a4363063d6c15daed14c4853ce9ea0e7105c377e1546c45
+  id: res-447a6c05bef9ff905c63
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Applies Anthropic's official brand colors and typography to any sort of artifact that
+      may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines,
+      visual formatting, or company design standards apply.
+    license: Complete terms in LICENSE.txt
+    name: brand-guidelines
+    title: Anthropic Brand Styling
+  path: skills/brand-guidelines/SKILL.md
+  status: review
+  summary: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit
+    from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting,
+    or company design standards apply.
+  title: brand-guidelines
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    asset: 54
+    document: 27
+    rights: 1
+    skill: 1
+  files: 83
+  fingerprint: a61278fedd71a90ea5917607c3a90f9f2c25326559310cfc6139dd0fdf945466
+  id: res-8075c07abaf5a9c3a581
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Create beautiful visual art in .png and .pdf documents using design philosophy. You should
+      use this skill when the user asks to create a poster, piece of art, design, or other static piece.
+      Create original visual designs, never copying existing artists' work to avoid copyright violations.
+    license: Complete terms in LICENSE.txt
+    name: canvas-design
+  path: skills/canvas-design/SKILL.md
+  status: review
+  summary: Create beautiful visual art in .png and .pdf documents using design philosophy. You should
+    use this skill when the user asks to create a poster, piece of art, design, or other static piece.
+    Create original visual designs, never copying existing artists' work to avoid copyright violations.
+  title: canvas-design
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 5
+    document: 61
+    rights: 1
+    skill: 1
+  files: 68
+  fingerprint: 30b840cfc007a3776349fdbfc34b55d788a6256c03f47a0791613490513422a5
+  id: res-579407b7c99bc653b145
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming,
+      tool use, MCP, agents, caching, token counting, model migration. TRIGGER \u2014 read BEFORE opening
+      the target file; don't skip because it \"looks like a one-liner\" \u2014 whenever: the prompt names
+      Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`,
+      `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching)
+      \u2014 never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent"
+    license: Complete terms in LICENSE.txt
+    name: claude-api
+    title: Building LLM-Powered Applications with Claude
+  path: skills/claude-api/SKILL.md
+  status: review
+  summary: "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming,
+    tool use, MCP, agents, caching, token counting, model migration. TRIGGER \u2014 read BEFORE opening
+    the target file; don't skip because it \"looks like a one-liner\" \u2014 whenever: the prompt names
+    Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`,
+    `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching)
+    \u2014 never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent"
+  title: claude-api
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 6
+    guide: 1
+  files: 7
+  fingerprint: d12a51b18357dd46378d7ab47af86249aff2902f289bb081da100d6eac42cbe4
+  id: res-17995a38855110280683
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Types are organized by namespace. If a type you need isn't shown in an example below, locate
+      it via this table first - don't block on fetching SDK source over the network.
+    title: Claude API - C#
+  path: skills/claude-api/csharp/claude-api/README.md
+  status: extracted
+  summary: Types are organized by namespace. If a type you need isn't shown in an example below, locate
+    it via this table first - don't block on fetching SDK source over the network.
+  title: Claude API - C#
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 5
+    guide: 1
+  files: 6
+  fingerprint: 0e82f4f33544b2122317b4d8cfd3db24abfb945054ae5610ca383bf77f083f1d
+  id: res-5aa33c21c1f40dfa68d6
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Other task pages: `batches.md` has message batches. `tool-use.md` has code execution results
+      and generated files, Agent Skills, container reuse, programmatic tool calling, input examples and
+      the MCP connector.'
+    title: Claude API - Go
+  path: skills/claude-api/go/claude-api/README.md
+  status: extracted
+  summary: 'Other task pages: `batches.md` has message batches. `tool-use.md` has code execution results
+    and generated files, Agent Skills, container reuse, programmatic tool calling, input examples and
+    the MCP connector.'
+  title: Claude API - Go
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 3489652ad5a39f7f33baac88f8284ce89862542d221b06386d5048a429a42381
+  id: res-86f09e89d30f561589cc
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch`
+      / `web_search` only when the job as described needs the web (a general-purpose or open-ended job
+      stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent
+      Toolset. They also set the `auto`\u2026"
+    title: Managed Agents - Go
+  path: skills/claude-api/go/managed-agents/README.md
+  status: extracted
+  summary: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` /
+    `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays
+    off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent Toolset.
+    They also set the `auto`\u2026"
+  title: Managed Agents - Go
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 5
+    guide: 1
+  files: 6
+  fingerprint: 55ea8c13b76effd4fb604f6972a5ff86b7ea57e5db50991d93f5e827d993ed81
+  id: res-54b50c0bd8aa7d1c2655
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Types are organized by package. If a class you need isn't shown in an example below, locate
+      it via this table first - don't block on fetching SDK source over the network.
+    title: Claude API - Java
+  path: skills/claude-api/java/claude-api/README.md
+  status: extracted
+  summary: Types are organized by package. If a class you need isn't shown in an example below, locate
+    it via this table first - don't block on fetching SDK source over the network.
+  title: Claude API - Java
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: e55001706157ab5f7e720df3f072cfc30703a7903add59799b847e2b9e4f239a
+  id: res-f6794f27789a688f671b
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "var environment = client.beta().environments().create(EnvironmentCreateParams.builder()
+      .name(\"my-dev-env\") .config(BetaCloudConfigParams.builder() .networking(BetaLimitedNetworkParams.builder()
+      .allowPackageManagers(true) .allowMcpServers(true) .build()) .build()) .build()); System.out.println(\"Environment
+      ID: \" +\u2026"
+    title: Managed Agents - Java
+  path: skills/claude-api/java/managed-agents/README.md
+  status: extracted
+  summary: "var environment = client.beta().environments().create(EnvironmentCreateParams.builder() .name(\"my-dev-env\")
+    .config(BetaCloudConfigParams.builder() .networking(BetaLimitedNetworkParams.builder() .allowPackageManagers(true)
+    .allowMcpServers(true) .build()) .build()) .build()); System.out.println(\"Environment ID: \" +\u2026"
+  title: Managed Agents - Java
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 6
+    guide: 1
+  files: 7
+  fingerprint: 0abf3349ed99335b73eb2dc87378bb81b0c6a85e5d4306e4175ba88d3d6d2915
+  id: res-e529b1d163a5e217a2ff
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Timeouts, retries, raw responses and headers, list paging: `php/claude-api/client-options.md`.'
+    title: Claude API - PHP
+  path: skills/claude-api/php/claude-api/README.md
+  status: extracted
+  summary: 'Timeouts, retries, raw responses and headers, list paging: `php/claude-api/client-options.md`.'
+  title: Claude API - PHP
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: b49af9da39dcaee70939c735b2d06dfe5560da3ae7b556591d94613d7559e094
+  id: res-baa1607acdc10d93cb75
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The examples on this page need PHP SDK 1.0.0+; earlier versions require a `type:` argument
+      on most `::with()` calls.
+    title: Managed Agents - PHP
+  path: skills/claude-api/php/managed-agents/README.md
+  status: extracted
+  summary: The examples on this page need PHP SDK 1.0.0+; earlier versions require a `type:` argument
+    on most `::with()` calls.
+  title: Managed Agents - PHP
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 6
+    guide: 1
+  files: 7
+  fingerprint: 1094445bcbe2babd19d85d6f7328085d0eac9783a0f8ee045d9feeb8f3f038b4
+  id: res-c9ec1e3955041361045d
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'client = anthropic.Anthropic(default_headers={"anthropic-workspace-id": "wrkspc_..."}) #
+      key not scoped to one workspace'
+    title: Claude API - Python
+  path: skills/claude-api/python/claude-api/README.md
+  status: extracted
+  summary: 'client = anthropic.Anthropic(default_headers={"anthropic-workspace-id": "wrkspc_..."}) # key
+    not scoped to one workspace'
+  title: Claude API - Python
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 9c6697bcbe50caa1bd55c90c54ce3aa4a097c8945fb4b9a9cf21c18bd9ad3c39
+  id: res-a5bc35038d05c23a9f77
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch`
+      / `web_search` only when the job as described needs the web (a general-purpose or open-ended job
+      stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent
+      Toolset. They also set the `auto`\u2026"
+    title: Managed Agents - Python
+  path: skills/claude-api/python/managed-agents/README.md
+  status: extracted
+  summary: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` /
+    `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays
+    off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent Toolset.
+    They also set the `auto`\u2026"
+  title: Managed Agents - Python
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 3
+    guide: 1
+  files: 4
+  fingerprint: 20ef2581575a18f97d97dcb7c9d4bd6317043d00b6d8ae01285e24c70740b316
+  id: res-7b7f8da2b4890ed0dfe9
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'A key that isn''t scoped to one workspace must name one: pass `workspace_id: "wrkspc_..."`
+      on each `create`.'
+    title: Claude API - Ruby
+  path: skills/claude-api/ruby/claude-api/README.md
+  status: extracted
+  summary: 'A key that isn''t scoped to one workspace must name one: pass `workspace_id: "wrkspc_..."`
+    on each `create`.'
+  title: Claude API - Ruby
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 5e5dc79d44725220464ab4ea6de6ba4e430d3107a7acbb2891e90538ea7c32c5
+  id: res-b711884caa8536c61be3
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch`
+      / `web_search` only when the job as described needs the web (a general-purpose or open-ended job
+      stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent
+      Toolset. They also set the `auto`\u2026"
+    title: Managed Agents - Ruby
+  path: skills/claude-api/ruby/managed-agents/README.md
+  status: extracted
+  summary: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` /
+    `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays
+    off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent Toolset.
+    They also set the `auto`\u2026"
+  title: Managed Agents - Ruby
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 5
+    guide: 1
+  files: 6
+  fingerprint: 0fd105548beeeee97751da01e29c6dacf4755b77f90bd152a07be153675b6898
+  id: res-90caec50480f6b338342
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'const client = new Anthropic({ defaultHeaders: { "anthropic-workspace-id": "wrkspc_..."
+      } }); // key not scoped to one workspace ```'
+    title: Claude API - TypeScript
+  path: skills/claude-api/typescript/claude-api/README.md
+  status: extracted
+  summary: 'const client = new Anthropic({ defaultHeaders: { "anthropic-workspace-id": "wrkspc_..." }
+    }); // key not scoped to one workspace ```'
+  title: Claude API - TypeScript
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: a9f04b741da710454e8c4bcf1c5463f082ac179d7342cd3b93e38cfa2f06082c
+  id: res-f5bc32de8397b4a9c931
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch`
+      / `web_search` only when the job as described needs the web (a general-purpose or open-ended job
+      stays off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent
+      Toolset. They also set the `auto`\u2026"
+    title: Managed Agents - TypeScript
+  path: skills/claude-api/typescript/managed-agents/README.md
+  status: extracted
+  summary: "The examples on this page turn both web tools off. Set `enabled` to true on `web_fetch` /
+    `web_search` only when the job as described needs the web (a general-purpose or open-ended job stays
+    off; tell the user how to switch it on) - see `shared/managed-agents-tools.md` \xA7 Agent Toolset.
+    They also set the `auto`\u2026"
+  title: Managed Agents - TypeScript
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    rights: 1
+    skill: 1
+  files: 2
+  fingerprint: aa4af18d2bb3aaa5c9409f091b73d156e205f4e7c6db6db34361eb0a5e03af25
+  id: res-934ef72f3eb1d94d5844
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: "After you give a substantive answer or draft that the user may act on \u2014 advice
+      or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates
+      or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step
+      argument \u2014 invoke this skill BEFORE finalizing your reply and then, if it applies, append 2-3
+      short follow-up questions, each tied to something specific in what you just produced, that help
+      the user check key facts, probe the reasoning or assumptions, and notice missing context. Do this
+      at most once per conversation. "
+    license: Complete terms in LICENSE.txt
+    name: discernment-nudge
+    title: Discernment nudge
+  path: skills/discernment-nudge/SKILL.md
+  status: review
+  summary: "After you give a substantive answer or draft that the user may act on \u2014 advice or recommendations,
+    drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis
+    or interpretation of data, factual claims they may rely on, or a multi-step argument \u2014 invoke
+    this skill BEFORE finalizing your reply and then, if it applies, append 2-3 short follow-up questions,
+    each tied to something specific in what you just produced, that help the user check key facts, probe
+    the reasoning or assumptions, and notice missing context. Do this at most once per conversation. "
+  title: discernment-nudge
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 15
+    data: 5
+    rights: 1
+    skill: 1
+    unknown: 39
+  files: 61
+  fingerprint: 6be811b32015d0f3781998aa34c882fd8a79e96331eb415ab2e24f0ee425063d
+  id: res-117510b830f693f47bb5
+  issues:
+  - unclassified file format
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: 'Use this skill whenever the user wants to create, read, edit, or manipulate Word documents
+      (.docx files) or Word templates (.dotx files). Triggers include: any mention of ''Word doc'', ''word
+      document'', ''.docx'', ''.dotx'', or requests to produce professional documents with formatting
+      like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing
+      content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace
+      in Word files, working with tracked changes or comments, or converting content into a polished Word
+      documen'
+    license: Complete terms in LICENSE.txt
+    name: docx
+    title: DOCX creation, editing, and analysis
+  path: skills/docx/SKILL.md
+  status: review
+  summary: 'Use this skill whenever the user wants to create, read, edit, or manipulate Word documents
+    (.docx files) or Word templates (.dotx files). Triggers include: any mention of ''Word doc'', ''word
+    document'', ''.docx'', ''.dotx'', or requests to produce professional documents with formatting like
+    tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing
+    content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace
+    in Word files, working with tracked changes or comments, or converting content into a polished Word
+    documen'
+  title: docx
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    rights: 1
+    skill: 1
+  files: 2
+  fingerprint: c7407f399d57342e65e045b0b5b7b81f0dd65a7bd20f561f842b9bd34f9a3abe
+  id: res-2fc98096ac06c6d6310b
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Guidance for distinctive, intentional visual design when building new UI or reshaping
+      an existing one. Helps with aesthetic direction, typography, and making choices that don't read
+      as templated defaults.
+    license: Complete terms in LICENSE.txt
+    name: frontend-design
+    title: Frontend Design
+  path: skills/frontend-design/SKILL.md
+  status: review
+  summary: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing
+    one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
+  title: frontend-design
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    document: 4
+    rights: 1
+    skill: 1
+  files: 6
+  fingerprint: 19eeca25cae330866092a11dad1c3ce2556cdf662551a3ccb8cb874f3aa8c01f
+  id: res-9380ff3d5308a7499a88
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: A set of resources to help me write all kinds of internal communications, using the formats
+      that my company likes to use. Claude should use this skill whenever asked to write some sort of
+      internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs,
+      incident reports, project updates, etc.).
+    license: Complete terms in LICENSE.txt
+    name: internal-comms
+  path: skills/internal-comms/SKILL.md
+  status: review
+  summary: A set of resources to help me write all kinds of internal communications, using the formats
+    that my company likes to use. Claude should use this skill whenever asked to write some sort of internal
+    communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident
+    reports, project updates, etc.).
+  title: internal-comms
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 2
+    data: 1
+    document: 6
+    rights: 1
+    skill: 1
+  files: 11
+  fingerprint: 2988ab2ac6fef83a7dbbc241e1ea88b124bffef50722667ed50d23d42afb1f0a
+  id: res-ecd23baec421344ef5c2
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs
+      to interact with external services through well-designed tools. Use when building MCP servers to
+      integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
+    license: Complete terms in LICENSE.txt
+    name: mcp-builder
+    title: MCP Server Development Guide
+  path: skills/mcp-builder/SKILL.md
+  status: review
+  summary: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact
+    with external services through well-designed tools. Use when building MCP servers to integrate external
+    APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
+  title: mcp-builder
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 8
+    document: 2
+    rights: 1
+    skill: 1
+  files: 12
+  fingerprint: 2fc65ffa2b1c2eade2de346ce1f2bf92606d1a0f79bbb6c8ad7aaa9341b7a35d
+  id: res-ae08fda9614dfed27b0e
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Use this skill whenever the user wants to do anything with PDF files. This includes reading
+      or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs
+      apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting
+      PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a
+      .pdf file or asks to produce one, use this skill.
+    license: Complete terms in LICENSE.txt
+    name: pdf
+    title: PDF Processing Guide
+  path: skills/pdf/SKILL.md
+  status: review
+  summary: Use this skill whenever the user wants to do anything with PDF files. This includes reading
+    or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart,
+    rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs,
+    extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file
+    or asks to produce one, use this skill.
+  title: pdf
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 17
+    rights: 1
+    skill: 1
+    unknown: 39
+  files: 58
+  fingerprint: 9678de846b57b22463d4a36872f206bea8907219e93b49f74f314e35e4c7a706
+  id: res-5859ffce9a51c225489b
+  issues:
+  - unclassified file format
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: "Use this skill any time a .pptx or .potx file is involved in any way \u2014 as input,
+      output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing,
+      or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere,
+      like in an email or summary); editing, modifying, or updating existing presentations; combining
+      or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger
+      whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx
+      filename, regardless o"
+    license: Complete terms in LICENSE.txt
+    name: pptx
+    title: PPTX creation, editing, and analysis
+  path: skills/pptx/SKILL.md
+  status: review
+  summary: "Use this skill any time a .pptx or .potx file is involved in any way \u2014 as input, output,
+    or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or
+    extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere,
+    like in an email or summary); editing, modifying, or updating existing presentations; combining or
+    splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger
+    whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx
+    filename, regardless o"
+  title: pptx
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 10
+    document: 6
+    rights: 1
+    skill: 1
+  files: 18
+  fingerprint: 6894a23c9701d2e3d7e6e1493baf23c525e3a362a1a92b35f9f50e0203b98450
+  id: res-be304257714b0be58347
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Create new skills, modify and improve existing skills, and measure skill performance.
+      Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals
+      to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description
+      for better triggering accuracy.
+    name: skill-creator
+    title: Skill Creator
+  path: skills/skill-creator/SKILL.md
+  status: review
+  summary: Create new skills, modify and improve existing skills, and measure skill performance. Use when
+    users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test
+    a skill, benchmark skill performance with variance analysis, or optimize a skill's description for
+    better triggering accuracy.
+  title: skill-creator
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 4
+    document: 1
+    rights: 1
+    skill: 1
+  files: 7
+  fingerprint: b072a66131f8b939c4499c07098117596efaacfba79fcb7c970fa0dbd4c0bda9
+  id: res-7da3449375ba1d2db838
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints,
+      validation tools, and animation concepts. Use when users request animated GIFs for Slack like "make
+      me a GIF of X doing Y for Slack."
+    license: Complete terms in LICENSE.txt
+    name: slack-gif-creator
+    title: Slack GIF Creator
+  path: skills/slack-gif-creator/SKILL.md
+  status: review
+  summary: Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints,
+    validation tools, and animation concepts. Use when users request animated GIFs for Slack like "make
+    me a GIF of X doing Y for Slack."
+  title: slack-gif-creator
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    document: 11
+    rights: 1
+    skill: 1
+  files: 13
+  fingerprint: adefa9661fddbea46d164748825af3a546be8221ac2600c21d6336bf1209ce30
+  id: res-5c3ba317360d32ab1465
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings,
+      HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any
+      artifact that has been creating, or can generate a new theme on-the-fly.
+    license: Complete terms in LICENSE.txt
+    name: theme-factory
+    title: Theme Factory Skill
+  path: skills/theme-factory/SKILL.md
+  status: review
+  summary: Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings,
+    HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact
+    that has been creating, or can generate a new theme on-the-fly.
+  title: theme-factory
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 2
+    rights: 1
+    skill: 1
+  files: 4
+  fingerprint: 7d6b1569c787578cc979ef20aecc9638b9ec8565d10ef7736bc36528ab03f4bd
+  id: res-c8250044921cdb902ed6
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using
+      modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring
+      state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.
+    license: Complete terms in LICENSE.txt
+    name: web-artifacts-builder
+    title: Web Artifacts Builder
+  path: skills/web-artifacts-builder/SKILL.md
+  status: review
+  summary: Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern
+    frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state
+    management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.
+  title: web-artifacts-builder
+- basis: structure only
+  category: archive
+  collection: null
+  file_kinds:
+    archive: 1
+  files: 1
+  fingerprint: 164a7fc6619079d0818530be8d4822f954e4bd1fa1d8e19381895adf7abeb35c
+  id: res-85e4a9496d638566bf6f
+  issues:
+  - contents not inspected
+  - needs description
+  kind: archive
+  path: skills/web-artifacts-builder/scripts/shadcn-components.tar.gz
+  status: review
+  summary: ''
+  title: shadcn-components.tar.gz
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 4
+    rights: 1
+    skill: 1
+  files: 6
+  fingerprint: 597edaaaadf92dee5f71550a448e30b45d2ac07bbb09884abad32d8a10415cff
+  id: res-d006daf53a4cbeb751ea
+  issues:
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: Toolkit for interacting with and testing local web applications using Playwright. Supports
+      verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing
+      browser logs.
+    license: Complete terms in LICENSE.txt
+    name: webapp-testing
+    title: Web Application Testing
+  path: skills/webapp-testing/SKILL.md
+  status: review
+  summary: Toolkit for interacting with and testing local web applications using Playwright. Supports
+    verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing
+    browser logs.
+  title: webapp-testing
+- basis: source metadata
+  category: skill
+  collection: null
+  file_kinds:
+    code: 12
+    rights: 1
+    skill: 1
+    unknown: 39
+  files: 53
+  fingerprint: a2f8f6674bab19a8a5a05cb2dc039deca992f8c57dd484b37b2299587a7a9b93
+  id: res-f7e7ac6c6ea97307e4d2
+  issues:
+  - unclassified file format
+  - unreviewed skill role
+  kind: skill
+  metadata:
+    description: "Use this skill any time a spreadsheet file is the primary input or output. This means
+      any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv,
+      or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data);
+      create a new spreadsheet from scratch or from other data sources; or convert between tabular file
+      formats. Trigger especially when the user references a spreadsheet file by name or path \u2014 even
+      casually (like \"the xlsx in my downloads\") \u2014 and wants something done to it or produced from
+      it. Also trigger for cleaning "
+    license: Complete terms in LICENSE.txt
+    name: xlsx
+    title: XLSX creation, editing, and analysis
+  path: skills/xlsx/SKILL.md
+  status: review
+  summary: "Use this skill any time a spreadsheet file is the primary input or output. This means any
+    task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv
+    file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create
+    a new spreadsheet from scratch or from other data sources; or convert between tabular file formats.
+    Trigger especially when the user references a spreadsheet file by name or path \u2014 even casually
+    (like \"the xlsx in my downloads\") \u2014 and wants something done to it or produced from it. Also
+    trigger for cleaning "
+  title: xlsx
+snapshots: {}
+source:
+  commit: eab359a9dfb38b84a179fe0c2b9c77bdb64918cb
+  tree: 73544834b4d484aff40eb7d647af264b20655250
+version: 1

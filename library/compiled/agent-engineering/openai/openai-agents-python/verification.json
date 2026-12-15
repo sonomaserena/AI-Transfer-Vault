@@ -1,0 +1,66 @@
+{
+  "categories": {
+    "code": 337,
+    "configuration": 10,
+    "data": 3,
+    "document": 433,
+    "example": 42,
+    "external": 15,
+    "guide": 4,
+    "package": 2,
+    "skill": 14,
+    "support-set": 3,
+    "symlink": 1,
+    "test-material": 3
+  },
+  "compatibility": {},
+  "counts": {
+    "acquisition_records": 0,
+    "archives": 0,
+    "blobs": 1763,
+    "directories": 274,
+    "distinct_blobs": 1729,
+    "duplicate_groups": 4,
+    "duplicate_paths": 34,
+    "entrypoints": 848,
+    "external": 15,
+    "extracted_unreviewed": 274,
+    "generated_excluded": 0,
+    "imported_collections": 0,
+    "lfs_pointers": 0,
+    "needing_review": 590,
+    "paths": 1763,
+    "resources": 867,
+    "review_records": 590,
+    "submodules": 0,
+    "support_paths": 915,
+    "symlinks": 1,
+    "unknown_files": 3
+  },
+  "issues": {
+    "external reference not inspected": 15,
+    "needs description": 555,
+    "unclassified file format": 3,
+    "unreviewed skill role": 18
+  },
+  "kinds": {
+    "asset": 9,
+    "code": 1099,
+    "configuration": 32,
+    "data": 69,
+    "document": 483,
+    "guide": 43,
+    "package": 4,
+    "provenance": 1,
+    "rights": 1,
+    "skill": 18,
+    "symlink": 1,
+    "unknown": 3
+  },
+  "semantic_review": "open",
+  "source": {
+    "commit": "936df9d5573ee7a03466ae98edea64580bb7c873",
+    "tree": "f2f4ca4b513e3cb4eb6e01ba3e5fccfc901f41db"
+  },
+  "structural_checks": "passed"
+}
