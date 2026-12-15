@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hashi",
+  "version": "0.0.0",
+  "description": "Plan in ChatGPT, build with local agents, and review real workspace evidence.",
+  "author": {"name": "Hashi contributors"},
+  "homepage": "https://github.com/sheldonxxxx/Hashi",
+  "repository": "https://github.com/sheldonxxxx/Hashi",
+  "license": "MIT",
+  "keywords": ["mcp", "coding", "workspace"],
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "displayName": "Hashi",
+        "shortDescription": "Plan, build, and review",
+        "longDescription": "Inspect workspace evidence, prepare bounded tasks for local agents, and review their changes.",
+        "developerName": "Hashi contributors",
+        "category": "Productivity",
+        "defaultPrompt": "Help me plan and review work in my workspace."
+      }
+    }
+  }
+}

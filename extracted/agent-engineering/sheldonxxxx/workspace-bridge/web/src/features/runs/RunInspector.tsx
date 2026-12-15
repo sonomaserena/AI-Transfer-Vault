@@ -1,0 +1,756 @@
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { ArrowRight, CircleHelp, Command, RefreshCw } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
+} from "@/components/ui/sheet";
+import {
+  api,
+  dateTime,
+  decidedByLabel,
+  displayState,
+  jsonText,
+  runtimeName,
+  type Run,
+} from "@/lib/api";
+import type { ConfirmState, TextDetail } from "@/components/manager-types";
+import type { ExecutionRecord } from "./api";
+import {
+  objectValue,
+  executionInputPreview,
+  executionOutputPreview,
+} from "./feed-preview";
+import { ExecutionStatus } from "./ExecutionStatus";
+import { RunChanges } from "./RunChanges";
+import { useRunInspector } from "./useRunInspector";
+import { ManualAnswer, ManualInput } from "./ManualControl";
+
+function StateBadge({ value }: { value: string }) {
+  const lower = value.toLowerCase();
+  const tone = /healthy|ready|completed|succeeded|enabled|active/.test(lower)
+    ? "success"
+    : /waiting|review|pending|paused/.test(lower)
+      ? "warning"
+      : /failed|error|unavailable|locked|blocked/.test(lower)
+        ? "danger"
+        : "neutral";
+  return (
+    <Badge variant="outline" className={`state-badge tone-${tone}`}>
+      {value}
+    </Badge>
+  );
+}
+function Empty({
+  title,
+  children,
+  action,
+}: {
+  title: string;
+  children?: ReactNode;
+  action?: ReactNode;
+}) {
+  return (
+    <div className="empty-view">
+      <div className="empty-symbol">
+        <CircleHelp size={22} />
+      </div>
+      <h3>{title}</h3>
+      {children && <p>{children}</p>}
+      {action}
+    </div>
+  );
+}
+function thinkingEffortLabel(effort: string) {
+  return (
+    (
+      {
+        off: "Off",
+        minimal: "Minimal",
+        low: "Low",
+        medium: "Medium",
+        high: "High",
+        xhigh: "Extra high",
+        max: "Maximum",
+        ultra: "Ultra",
+      } as Record<string, string>
+    )[effort] || effort
+  );
+}
+
+export function RunInspector({
+  run,
+  onClose,
+  onNotice,
+  onRefresh,
+  onDetail,
+  onConfirm,
+  lastMcpCall,
+}: {
+  run: Run | null;
+  lastMcpCall?: string | null;
+  onClose: () => void;
+  onNotice: (message: string) => void;
+  onRefresh: () => Promise<void>;
+  onDetail: (detail: TextDetail) => void;
+  onConfirm: (state: ConfirmState) => void;
+}) {
+  const {
+    data,
+    activity,
+    executions,
+    activityCursor,
+    executionCursor,
+    loadingOlder,
+    load,
+    loadOlder,
+  } = useRunInspector(run, onNotice);
+  const [tab, setTab] = useState<"summary" | "activity" | "executions">(
+    "summary",
+  );
+  const panelRef = useRef<HTMLDivElement | null>(null);
+  const loadOlderRef = useRef<HTMLDivElement | null>(null);
+  const pullStartY = useRef<number | null>(null);
+  const pullDistanceRef = useRef(0);
+  const pullRefreshingRef = useRef(false);
+  const [pullDistance, setPullDistance] = useState(0);
+  const [pullRefreshing, setPullRefreshing] = useState(false);
+  useEffect(() => {
+    const cursor = tab === "activity" ? activityCursor : executionCursor;
+    const target = loadOlderRef.current;
+    const root = panelRef.current;
+    if (
+      !cursor ||
+      loadingOlder ||
+      (tab !== "activity" && tab !== "executions") ||
+      !target ||
+      !root ||
+      typeof IntersectionObserver === "undefined"
+    ) {
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) void loadOlder(tab);
+      },
+      { root, rootMargin: "180px 0px" },
+    );
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [activityCursor, executionCursor, loadOlder, loadingOlder, tab]);
+  useEffect(() => {
+    const panel = panelRef.current;
+    if (!panel || !run) return;
+
+    const resetPull = () => {
+      pullStartY.current = null;
+      pullDistanceRef.current = 0;
+      setPullDistance(0);
+    };
+    const handleTouchStart = (event: TouchEvent) => {
+      if (
+        event.touches.length !== 1 ||
+        panel.scrollTop > 0 ||
+        pullRefreshingRef.current
+      ) {
+        pullStartY.current = null;
+        return;
+      }
+      pullStartY.current = event.touches[0].clientY;
+    };
+    const handleTouchMove = (event: TouchEvent) => {
+      const startY = pullStartY.current;
+      if (startY === null) return;
+      if (event.touches.length !== 1 || panel.scrollTop > 0) {
+        resetPull();
+        return;
+      }
+      const distance = event.touches[0].clientY - startY;
+      if (distance <= 0) {
+        resetPull();
+        return;
+      }
+      if (distance > 6) event.preventDefault();
+      const nextDistance = Math.min(distance, 96);
+      pullDistanceRef.current = nextDistance;
+      setPullDistance(nextDistance);
+    };
+    const handleTouchEnd = () => {
+      pullStartY.current = null;
+      const shouldRefresh = pullDistanceRef.current >= 68;
+      pullDistanceRef.current = 0;
+      setPullDistance(0);
+      if (!shouldRefresh || pullRefreshingRef.current) return;
+
+      pullRefreshingRef.current = true;
+      setPullRefreshing(true);
+      void Promise.allSettled([load(run.run_id), onRefresh()])
+        .then(([, pageRefresh]) => {
+          if (pageRefresh.status === "rejected")
+            onNotice(
+              pageRefresh.reason instanceof Error
+                ? pageRefresh.reason.message
+                : "Unable to refresh page data.",
+            );
+        })
+        .finally(() => {
+          pullRefreshingRef.current = false;
+          setPullRefreshing(false);
+        });
+    };
+
+    panel.addEventListener("touchstart", handleTouchStart, { passive: true });
+    panel.addEventListener("touchmove", handleTouchMove, { passive: false });
+    panel.addEventListener("touchend", handleTouchEnd, { passive: true });
+    panel.addEventListener("touchcancel", resetPull, { passive: true });
+    return () => {
+      panel.removeEventListener("touchstart", handleTouchStart);
+      panel.removeEventListener("touchmove", handleTouchMove);
+      panel.removeEventListener("touchend", handleTouchEnd);
+      panel.removeEventListener("touchcancel", resetPull);
+    };
+  }, [load, onNotice, onRefresh, run]);
+  if (!run) return null;
+  const current = data || run;
+  const pending = (current.interactions || []).filter(
+    (i) => i.state === "pending",
+  );
+  const answered = (current.interactions || []).filter((i) => i.decision);
+  return (
+    <Sheet open={Boolean(run)} onOpenChange={(value) => !value && onClose()}>
+      <SheetContent ref={panelRef} side="right" className="run-sheet">
+        <div
+          className="run-pull-indicator"
+          data-visible={pullRefreshing || pullDistance > 0}
+          aria-hidden={!pullRefreshing && pullDistance === 0}
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <span>
+            <RefreshCw size={13} className={pullRefreshing ? "spinning" : ""} />
+            {pullRefreshing
+              ? "Refreshing run…"
+              : pullDistance >= 68
+                ? "Release to refresh"
+                : "Pull down to refresh"}
+          </span>
+        </div>
+        <SheetHeader>
+          <div className="inspector-state">
+            <StateBadge value={displayState(current)} />{" "}
+            <span>
+              {current.adapter_name || "Unknown adapter"} ·{" "}
+              {runtimeName(current.runtime_type || "unknown")}
+            </span>
+          </div>
+          <SheetTitle>
+            {current.handoff_title || current.job_id || "Agent run"}
+          </SheetTitle>
+          <SheetDescription>
+            {current.workspace_name || current.workspace_id || "Workspace"} ·
+            started {dateTime(current.created)}
+          </SheetDescription>
+        </SheetHeader>
+        <div className="inspector-tabs" role="tablist" aria-label="Run detail">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab === "summary"}
+            onClick={() => setTab("summary")}
+          >
+            Summary
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab === "activity"}
+            onClick={() => setTab("activity")}
+          >
+            Activities
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab === "executions"}
+            onClick={() => setTab("executions")}
+          >
+            Executions
+          </button>
+        </div>
+        <div className="inspector-body">
+          {tab === "summary" && (
+            <>
+              {current.runtime_type === "opencode" &&
+                current.runtime_conversation_id &&
+                current.phase === "terminal" && (
+                  <div className="run-result">
+                    <p>
+                      Open the idle session from a terminal on its Node host:
+                    </p>
+                    <code>
+                      hashi adapter --state &lt;adapter-state&gt; open-session{" "}
+                      {current.runtime_conversation_id}
+                    </code>
+                    <p>
+                      Native handoff returns control to you. Rebind its security
+                      profile while idle before resuming through the Bridge.
+                    </p>
+                  </div>
+                )}
+              <div className="run-facts">
+                <div>
+                  <span>Model</span>
+                  <strong>
+                    {current.model || "Default"}
+                    {current.reasoning ? (
+                      <> · {thinkingEffortLabel(current.reasoning)}</>
+                    ) : null}
+                  </strong>
+                </div>
+                <div>
+                  <span>Conversation</span>
+                  <strong>{current.conversation_id || "—"}</strong>
+                </div>
+                <div>
+                  <span>Run ID</span>
+                  <strong>{current.run_id}</strong>
+                </div>
+                <div>
+                  <span>Node</span>
+                  <strong>
+                    {current.node_name || current.node_id || "Unknown"} · rev{" "}
+                    {current.node_revision || "—"}
+                  </strong>
+                </div>
+                <div>
+                  <span>Adapter</span>
+                  <strong>
+                    {current.adapter_name || current.adapter_id || "Unknown"} ·
+                    rev {current.adapter_revision || "—"}
+                  </strong>
+                </div>
+              </div>
+              <section className="request-panel effective-security-panel">
+                <StateBadge
+                  value={
+                    current.effective_security?.source === "profile"
+                      ? "Bridge profile"
+                      : current.effective_security?.source === "native"
+                        ? "Agent's own security"
+                        : "Security unavailable"
+                  }
+                />
+                <h3>Security used for this run</h3>
+                {current.effective_security?.source === "profile" ? (
+                  <p>
+                    Profile {current.effective_security.profile_id || "unknown"}{" "}
+                    · revision{" "}
+                    {current.effective_security.revision || "unknown"}
+                  </p>
+                ) : current.effective_security?.source === "native" ? (
+                  <p>
+                    The agent's own configuration decided; each approval it
+                    asked for became an interaction.
+                  </p>
+                ) : (
+                  <p>The immutable security snapshot was not available.</p>
+                )}
+              </section>
+              <section className="request-panel token-usage-panel">
+                <h3>Token usage</h3>
+                {current.token_usage ? (
+                  <div className="run-facts">
+                    <div>
+                      <span>Total</span>
+                      <strong>
+                        {current.token_usage.total_tokens ?? "Not reported"}
+                      </strong>
+                    </div>
+                    <div>
+                      <span>Input</span>
+                      <strong>
+                        {current.token_usage.input_tokens ?? "Not reported"}
+                      </strong>
+                    </div>
+                    <div>
+                      <span>Cached input</span>
+                      <strong>
+                        {current.token_usage.cached_input_tokens ??
+                          "Not reported"}
+                      </strong>
+                    </div>
+                    <div>
+                      <span>Cache-write input</span>
+                      <strong>
+                        {current.token_usage.cache_write_input_tokens ??
+                          "Not reported"}
+                      </strong>
+                    </div>
+                    <div>
+                      <span>Output</span>
+                      <strong>
+                        {current.token_usage.output_tokens ?? "Not reported"}
+                      </strong>
+                    </div>
+                    <div>
+                      <span>Reasoning output</span>
+                      <strong>
+                        {current.token_usage.reasoning_output_tokens ??
+                          "Not reported"}
+                      </strong>
+                    </div>
+                  </div>
+                ) : (
+                  <p>Not reported</p>
+                )}
+              </section>
+              {current.checkpoint && (
+                <RunChanges
+                  key={current.run_id}
+                  runId={current.run_id}
+                  checkpoint={current.checkpoint}
+                />
+              )}
+              {pending.map((item) => (
+                <section className="request-panel" key={item.id}>
+                  <StateBadge value="Needs review" />
+                  <h3>{item.details?.title || item.kind}</h3>
+                  <p>{item.details?.resource || ""}</p>
+                  {item.details?.requested && (
+                    <pre>{jsonText(item.details.requested)}</pre>
+                  )}
+                  {item.details?.choices?.length ? (
+                    <small>
+                      Options:{" "}
+                      {item.details.choices.map((c) => c.label).join(", ")}
+                    </small>
+                  ) : null}
+                  <p className="muted-note">
+                    ChatGPT normally answers this in its chat.
+                  </p>
+                  <ManualAnswer
+                    runId={current.run_id}
+                    item={item}
+                    onConfirm={onConfirm}
+                    onNotice={onNotice}
+                    onChanged={() => load(current.run_id)}
+                  />
+                </section>
+              ))}
+              {!pending.length && (
+                <p className="muted-note">No live requests are waiting.</p>
+              )}
+              {answered.map((item) => (
+                <p className="muted-note" key={item.id}>
+                  {item.details?.title || item.kind}:{" "}
+                  {item.details?.choices?.find(
+                    (c) => c.id === item.decision?.choice_id,
+                  )?.label || "answered"}
+                  , decided by {decidedByLabel(item.decision?.decided_by)}{" "}
+                  {dateTime(item.decision?.decided)}. {item.decision?.reason}
+                </p>
+              ))}
+              {Boolean(current.input_messages?.length) && (
+                <section className="request-panel" aria-live="polite">
+                  <h3>Recent messages</h3>
+                  <ul className="run-input-receipts">
+                    {current.input_messages?.slice(-5).map((message) => (
+                      <li key={message.requestId}>
+                        <div className="run-input-message">
+                          <small>
+                            {message.mode === "steer" ? "Steer" : "Follow-up"}
+                            {message.origin === "manager" ? " (from you)" : ""}
+                          </small>
+                          <p>{message.text ?? "Message text unavailable."}</p>
+                        </div>
+                        <StateBadge
+                          value={
+                            message.status === "unknown"
+                              ? "Delivery unconfirmed"
+                              : message.status === "delivered"
+                                ? "Sent"
+                                : message.status
+                          }
+                        />
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
+              {current.phase === "active" && (
+                <ManualInput
+                  run={current}
+                  lastCall={lastMcpCall}
+                  onNotice={onNotice}
+                  onChanged={() => load(current.run_id)}
+                />
+              )}
+              <div className="inspector-actions">
+                <Button
+                  variant="outline"
+                  size="sm"
+                  onClick={() =>
+                    onDetail({
+                      title: "Run details",
+                      description:
+                        "Run state, identifiers, timestamps, and recorded result metadata.",
+                      content: current,
+                    })
+                  }
+                >
+                  Run details
+                </Button>
+                {(current.phase === "active" || current.active) && (
+                  <Button
+                    variant="destructive"
+                    size="sm"
+                    onClick={() =>
+                      onConfirm({
+                        title: "Stop this run?",
+                        description:
+                          "The active runtime conversation is cancelled. No arbitrary process is killed.",
+                        destructive: true,
+                        action: async () => {
+                          await api(`/api/runs/${run.run_id}/stop`, "POST");
+                          onNotice("Run stopped.");
+                          onClose();
+                        },
+                      })
+                    }
+                  >
+                    Stop run
+                  </Button>
+                )}
+                {current.phase !== "terminal" && (
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={() =>
+                      onConfirm({
+                        title: "Abandon this run?",
+                        description:
+                          "Use this when the Node or agent is gone. The run is marked orphaned and its conversation is freed. Nothing is sent to the agent.",
+                        destructive: true,
+                        action: async () => {
+                          await api(`/api/runs/${run.run_id}/abandon`, "POST");
+                          onNotice("Run abandoned.");
+                          onClose();
+                        },
+                      })
+                    }
+                  >
+                    Abandon run
+                  </Button>
+                )}
+              </div>
+            </>
+          )}
+          {tab === "activity" &&
+            (activity.length ? (
+              <>
+                <div className="execution-list">
+                  {activity.map((item) => {
+                    const details = item.details;
+                    const input = objectValue(details?.input);
+                    const result = objectValue(details?.result);
+                    const fullTitle = String(
+                      details?.title ||
+                        input.summary ||
+                        item.kind.replace(/_/g, " "),
+                    );
+                    const title =
+                      fullTitle.length > 120
+                        ? `${fullTitle.slice(0, 117)}…`
+                        : fullTitle;
+                    const activityRecord: ExecutionRecord = {
+                      execution_id: item.id,
+                      tool: title,
+                      state: item.status,
+                      started: item.created,
+                      target_preview:
+                        typeof input.summary === "string"
+                          ? input.summary
+                          : undefined,
+                    };
+                    const failed =
+                      ["failed", "error"].includes(item.status.toLowerCase()) ||
+                      result.is_error === true ||
+                      result.isError === true;
+                    const output = executionOutputPreview(
+                      details,
+                      activityRecord,
+                    );
+                    return (
+                      <article className="execution-card" key={item.id}>
+                        <header className="execution-card-head">
+                          <div className="execution-tool">
+                            <span className="execution-tool-icon">
+                              <Command size={15} aria-hidden="true" />
+                            </span>
+                            <div>
+                              <h3 title={fullTitle}>{title}</h3>
+                              <span>
+                                Activity · {item.kind.replace(/_/g, " ")}
+                              </span>
+                            </div>
+                          </div>
+                          <div className="execution-meta">
+                            <ExecutionStatus
+                              state={item.status}
+                              isError={failed}
+                            />
+                            {item.created ? (
+                              <time dateTime={item.created}>
+                                Started {dateTime(item.created)}
+                              </time>
+                            ) : (
+                              <span>Start time unavailable</span>
+                            )}
+                          </div>
+                        </header>
+                        <div className="execution-terminal">
+                          <section className="execution-preview">
+                            <h4>Input</h4>
+                            <pre>
+                              {executionInputPreview(activityRecord, details)}
+                            </pre>
+                          </section>
+                          <section className="execution-preview">
+                            <h4>Output preview</h4>
+                            <pre>{output.text}</pre>
+                          </section>
+                        </div>
+                        <footer className="execution-card-footer">
+                          <Button
+                            variant="ghost"
+                            size="sm"
+                            onClick={() =>
+                              onDetail({
+                                title: `Activity ${item.id}`,
+                                content: details,
+                              })
+                            }
+                          >
+                            Full record <ArrowRight size={14} />
+                          </Button>
+                        </footer>
+                      </article>
+                    );
+                  })}
+                </div>
+                {activityCursor && (
+                  <div className="feed-older" ref={loadOlderRef}>
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      disabled={loadingOlder}
+                      onClick={() => void loadOlder("activity")}
+                    >
+                      {loadingOlder
+                        ? "Loading older activities…"
+                        : "Load older activities"}
+                    </Button>
+                  </div>
+                )}
+              </>
+            ) : (
+              <Empty title="No activities recorded" />
+            ))}
+          {tab === "executions" &&
+            (executions.length ? (
+              <div className="execution-list">
+                {executions.map((ex) => {
+                  const recorded = activity.find(
+                    (item) => item.id === ex.execution_id,
+                  );
+                  const details = recorded?.details;
+                  const result = objectValue(details?.result);
+                  const failed = ex.is_error || result.is_error === true;
+                  const output = executionOutputPreview(details, ex);
+                  return (
+                    <article className="execution-card" key={ex.execution_id}>
+                      <header className="execution-card-head">
+                        <div className="execution-tool">
+                          <span className="execution-tool-icon">
+                            <Command size={15} aria-hidden="true" />
+                          </span>
+                          <div>
+                            <h3>{ex.tool || "Tool"}</h3>
+                            <span>Execution #{ex.sequence || "?"}</span>
+                          </div>
+                        </div>
+                        <div className="execution-meta">
+                          <ExecutionStatus state={ex.state} isError={failed} />
+                          {ex.started ? (
+                            <time dateTime={ex.started}>
+                              Started {dateTime(ex.started)}
+                            </time>
+                          ) : (
+                            <span>Start time unavailable</span>
+                          )}
+                        </div>
+                      </header>
+                      <div className="execution-terminal">
+                        <section className="execution-preview">
+                          <h4>Input</h4>
+                          <pre>{executionInputPreview(ex, details)}</pre>
+                        </section>
+                        <section className="execution-preview">
+                          <h4>Output preview</h4>
+                          <pre>{output.text}</pre>
+                        </section>
+                      </div>
+                      <footer className="execution-card-footer">
+                        {typeof ex.duration_ms === "number" && (
+                          <span>{(ex.duration_ms / 1000).toFixed(1)}s</span>
+                        )}
+                        <Button
+                          variant="ghost"
+                          size="sm"
+                          onClick={async () => {
+                            try {
+                              const detail = await api(
+                                `/api/runs/${run.run_id}/executions/${encodeURIComponent(ex.execution_id)}`,
+                              );
+                              onDetail({
+                                title: `Execution ${ex.execution_id}`,
+                                content: detail,
+                              });
+                            } catch (error) {
+                              onNotice((error as Error).message);
+                            }
+                          }}
+                        >
+                          Full record <ArrowRight size={14} />
+                        </Button>
+                      </footer>
+                    </article>
+                  );
+                })}
+                {executionCursor && (
+                  <div className="feed-older" ref={loadOlderRef}>
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      disabled={loadingOlder}
+                      onClick={() => void loadOlder("executions")}
+                    >
+                      {loadingOlder
+                        ? "Loading older executions…"
+                        : "Load older executions"}
+                    </Button>
+                  </div>
+                )}
+              </div>
+            ) : (
+              <Empty title="No executions recorded" />
+            ))}
+        </div>
+      </SheetContent>
+    </Sheet>
+  );
+}

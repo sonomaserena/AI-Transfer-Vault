@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.RyanAlberts/agent-harnesses",
+  "description": "Agent-harness picks, decision guides, setup templates, and skills; live GitHub/HN discovery.",
+  "repository": {
+    "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
+    "source": "github"
+  },
+  "version": "0.8.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "agent-harnesses-mcp",
+      "version": "0.8.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

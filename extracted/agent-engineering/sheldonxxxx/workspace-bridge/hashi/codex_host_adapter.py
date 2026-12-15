@@ -1,0 +1,1964 @@
+"""Dedicated Codex app-server v2 host adapter speaking Runtime Protocol v1.
+
+Run this as a separate host process. The Bridge service contacts only its
+token-authenticated HTTP surface; it does not import Codex RPC types.
+
+A run under a Bridge security profile keeps its Codex thread on the read-only
+permission profile with on-request approvals. Every file change and every
+command that needs more than that sandbox therefore arrives as an approval,
+which this adapter decides from the run's rules (``write_*``, ``protected``,
+``commands``) or relays to the Bridge when the rule says ask. Commands inside
+the read-only sandbox run without asking, which is why a profile that limits
+``shell``, reads, web or extensions cannot run on Codex. A ``native`` run uses
+Codex's own configuration and relays every approval.
+"""
+from __future__ import annotations
+
+import json
+import fcntl
+import logging
+import os
+import re
+import secrets
+import shlex
+import sqlite3
+import subprocess
+import sys
+import threading
+import time
+from datetime import datetime, timezone
+from hashlib import sha256
+from pathlib import Path
+from typing import Any
+
+
+from . import __version__
+from .codex_rpc import CodexRpc, CodexRpcError, sanitize_diagnostic
+from .login_path import runtime_env_with_login_path, safe_summary
+from . import security_profiles as profiles
+from .run_roots import run_directory
+from .security import redact
+
+
+_LOG = logging.getLogger(__name__)
+_MESSAGE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,99}\Z")
+
+
+def _ensure_operational_stderr_handler() -> None:
+    """Attach a minimal stderr handler surviving Uvicorn reconfiguration.
+
+    Managed LaunchAgents persist process stderr to ``stderr.log``; Uvicorn's
+    own ``log_config`` only manages ``uvicorn.*`` loggers, so a dedicated
+    module logger with its own ``StreamHandler(sys.stderr)`` is not cleared
+    by ``uvicorn.run``. Idempotent: never adds a duplicate stderr handler.
+    Only already-sanitized bounded summaries are ever emitted via ``_LOG``.
+    """
+    try:
+        for existing in _LOG.handlers:
+            if isinstance(existing, logging.StreamHandler):
+                try:
+                    if existing.stream is sys.stderr:
+                        return
+                except Exception:
+                    return
+        handler = logging.StreamHandler(sys.stderr)
+        handler.setFormatter(logging.Formatter("%(message)s"))
+        _LOG.addHandler(handler)
+    except Exception:
+        pass
+
+
+def _now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _id(prefix: str) -> str:
+    return prefix + secrets.token_hex(12)
+
+
+def _clean(value: Any, limit: int = 1000) -> str:
+    text = value if isinstance(value, str) else "" if value is None else str(value)
+    safe, _ = redact(text[:limit])
+    return safe
+
+
+# Account quota buckets are bounded; a snapshot never fabricates data.
+USAGE_BUCKETS_MAX = 12
+
+
+def _usage_text(value: Any, limit: int) -> str | None:
+    if isinstance(value, str) and value and len(value) <= limit:
+        return _clean(value, limit)
+    return None
+
+
+def _usage_int(value: Any, minimum: int, maximum: int) -> int | None:
+    if isinstance(value, bool) or not isinstance(value, int):
+        return None
+    return value if minimum <= value <= maximum else None
+
+
+def _normalize_usage_window(value: Any) -> dict | None:
+    """Normalize one native RateLimitWindow into the contract.
+
+    A missing or invalid ``usedPercent`` means the window carries no
+    observable remaining quota and is dropped (never rendered as 0%
+    remaining). ``remainingPercent`` is derived only for display as
+    clamp(100 - usedPercent); ``usedPercent`` stays preserved and null
+    duration/reset stay null.
+    """
+    if not isinstance(value, dict):
+        return None
+    used = _usage_int(value.get("usedPercent"), 0, 1000)
+    if used is None:
+        return None
+    return {
+        "usedPercent": used,
+        "remainingPercent": max(0, min(100, 100 - used)),
+        "windowDurationMins": _usage_int(value.get("windowDurationMins"),
+                                         0, 10_000_000),
+        "resetsAt": _usage_int(value.get("resetsAt"), 0, 9007199254740991),
+    }
+
+
+def _normalize_usage_bucket(row: Any) -> dict | None:
+    """Normalize one native Codex RateLimitSnapshot into the contract.
+
+    The normalized bucket carries bounded snapshot metadata plus a
+    ``windows`` list normalized from ``primary`` then ``secondary`` when
+    present (order preserved from the native fields; primary/secondary
+    meanings are never assumed and windows are labeled only from
+    ``windowDurationMins``; opaque limit ids are never mapped to models).
+    A snapshot with no valid window is still kept when it carries usable
+    credits/spend-control/rate-limit metadata, so that metadata remains
+    observable; UI quota remaining always requires at least one valid
+    window. accountId and raw upsell payloads never survive
+    normalization and unknown native fields are never forwarded.
+    """
+    if not isinstance(row, dict):
+        return None
+    windows = [window for window in (_normalize_usage_window(row.get("primary")),
+                                     _normalize_usage_window(row.get("secondary")))
+               if window is not None]
+    spend_control = row.get("spendControlReached")
+    bucket = {
+        "limitId": _usage_text(row.get("limitId"), 200),
+        "limitName": _usage_text(row.get("limitName"), 120),
+        "planType": _usage_text(row.get("planType"), 60),
+        "rateLimitReachedType": _usage_text(row.get("rateLimitReachedType"), 60),
+        "spendControlReached": (spend_control
+                                if isinstance(spend_control, bool) else None),
+        "credits": None,
+        "individualLimit": None,
+        "windows": windows,
+    }
+    credits = row.get("credits")
+    if (isinstance(credits, dict)
+            and isinstance(credits.get("hasCredits"), bool)
+            and isinstance(credits.get("unlimited"), bool)):
+        bucket["credits"] = {
+            "hasCredits": credits["hasCredits"],
+            "unlimited": credits["unlimited"],
+            "balance": _usage_text(credits.get("balance"), 200)}
+    individual = row.get("individualLimit")
+    if isinstance(individual, dict):
+        limit = _usage_text(individual.get("limit"), 60)
+        used_text = _usage_text(individual.get("used"), 60)
+        remaining = _usage_int(individual.get("remainingPercent"), 0, 100)
+        if limit is not None and used_text is not None and remaining is not None:
+            bucket["individualLimit"] = {
+                "limit": limit, "used": used_text,
+                "remainingPercent": remaining,
+                "resetsAt": _usage_int(individual.get("resetsAt"),
+                                       0, 9007199254740991)}
+    metadata = (bucket["credits"] is not None
+                or bucket["individualLimit"] is not None
+                or bucket["spendControlReached"] is not None
+                or bucket["rateLimitReachedType"] is not None)
+    if not windows and not metadata:
+        return None
+    return bucket
+
+
+def _normalize_usage_limits(raw: Any) -> dict:
+    """Normalize native account/rateLimits/read into the generic contract.
+
+    Official schema: ``rateLimits`` is one required RateLimitSnapshot
+    object and ``rateLimitsByLimitId`` is an optional object whose values
+    are RateLimitSnapshots. Buckets come from ``rateLimitsByLimitId``
+    when present (all returned buckets preserved), otherwise the single
+    ``rateLimits`` snapshot becomes the one fallback bucket. A read with
+    no usable bucket data is reported as unavailable instead of being
+    guessed at.
+    """
+    if not isinstance(raw, dict):
+        raise AdapterFailure("Codex usage limits are unavailable", 502,
+                             "runtime_unavailable")
+    by_id = raw.get("rateLimitsByLimitId")
+    if isinstance(by_id, dict) and by_id:
+        rows = [by_id[key] for key in sorted(by_id, key=str)]
+    else:
+        limits = raw.get("rateLimits")
+        rows = [limits] if isinstance(limits, dict) else []
+    ordinary = raw.get("ordinaryUsageAllowed")
+    buckets = [bucket for bucket in (_normalize_usage_bucket(row)
+                                     for row in rows[:USAGE_BUCKETS_MAX])
+               if bucket is not None]
+    if not buckets:
+        raise AdapterFailure("Codex usage limits are unavailable", 502,
+                             "runtime_unavailable")
+    return {"available": True,
+            "ordinaryUsageAllowed": (ordinary if isinstance(ordinary, bool)
+                                     else None),
+            "buckets": buckets}
+
+
+class AdapterFailure(Exception):
+    def __init__(self, message: str, status: int = 400, code: str = "invalid_arguments"):
+        super().__init__(message)
+        self.status = status
+        self.code = code
+
+
+# Thread settings for every profile run; see the module docstring.
+PROFILE_THREAD_SETTINGS = {"permissions": ":read-only", "approvalPolicy": "on-request",
+                           "approvalsReviewer": "user"}
+_MAX_FILE_CHANGE_ITEMS = 512
+# Thread states with no turn running. Codex leaves a thread in systemError
+# after a failed turn, and the next turn starts normally from there.
+_IDLE_THREAD = frozenset({"idle", "systemError"})
+
+
+_MAX_SAFE_INTEGER = 9007199254740991
+_CODEX_USAGE_FIELDS = (
+    "inputTokens", "cachedInputTokens", "cacheWriteInputTokens",
+    "outputTokens", "reasoningOutputTokens", "totalTokens")
+_CODEX_USAGE_ALIASES: dict[str, tuple[str, ...]] = {
+    "inputTokens": ("inputTokens", "input_tokens", "input"),
+    "cachedInputTokens": ("cachedInputTokens", "cached_input_tokens",
+                            "cacheRead", "cache_read"),
+    "cacheWriteInputTokens": ("cacheWriteInputTokens",
+                                "cache_write_input_tokens",
+                                "cacheWrite", "cache_write"),
+    "outputTokens": ("outputTokens", "output_tokens", "output"),
+    "reasoningOutputTokens": ("reasoningOutputTokens",
+                                "reasoning_output_tokens", "reasoning",
+                                "reasoning_tokens", "reasoningTokens"),
+    "totalTokens": ("totalTokens", "total_tokens", "total"),
+}
+
+
+def _normalize_codex_usage(raw: Any) -> dict | None:
+    """Normalize one native Codex usage snapshot to Runtime Protocol counters.
+
+    Applies to both per-response (``tokenUsage.last``) and cumulative
+    (``tokenUsage.total``) snapshots. Only non-negative safe-integer
+    counters are retained; absent counters stay absent (never synthesized
+    as zero). A present-but-malformed recognized counter invalidates the
+    whole snapshot; unknown provider fields are ignored for forward
+    compatibility.
+    """
+    if not isinstance(raw, dict):
+        return None
+    result: dict[str, int] = {}
+    for field in _CODEX_USAGE_FIELDS:
+        for alias in _CODEX_USAGE_ALIASES[field]:
+            if alias not in raw:
+                continue
+            candidate = raw[alias]
+            if (isinstance(candidate, bool) or not isinstance(candidate, int)
+                    or candidate < 0 or candidate > _MAX_SAFE_INTEGER):
+                return None
+            result[field] = int(candidate)
+            break
+    return result or None
+
+
+def _parse_stored_codex_usage(stored: Any) -> dict | None:
+    if not isinstance(stored, str) or not stored:
+        return None
+    try:
+        value = json.loads(stored)
+    except (TypeError, ValueError):
+        return None
+    normalized = _normalize_codex_usage(value) if isinstance(value, dict) else None
+    return normalized
+
+
+def _extract_codex_last(token_usage: Any) -> dict | None:
+    if not isinstance(token_usage, dict):
+        return None
+    last = token_usage.get("last")
+    return _normalize_codex_usage(last)
+
+
+def _extract_codex_total(token_usage: Any) -> dict | None:
+    """Normalize the cumulative ``tokenUsage.total`` snapshot, if present."""
+    if not isinstance(token_usage, dict):
+        return None
+    total = token_usage.get("total")
+    return _normalize_codex_usage(total)
+
+
+def _codex_cli_version(executable: Any, env: dict | None = None) -> str:
+    """Read a fallback version from the same Codex executable as app-server.
+
+    Uses the same resolved runtime environment as the app-server child so the
+    version probe discovers the executable the same way the server did.
+    """
+    if not isinstance(executable, str) or not executable:
+        return ""
+    try:
+        result = subprocess.run([executable, "--version"], stdin=subprocess.DEVNULL,
+                                capture_output=True, text=True, encoding="utf-8",
+                                errors="replace", timeout=3, check=False, env=env)
+    except (OSError, subprocess.SubprocessError):
+        return ""
+    if result.returncode != 0:
+        return ""
+    output = result.stdout or result.stderr
+    match = re.search(r"(?<![\w.])v?(\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?)\b",
+                      output)
+    return match.group(1)[:80] if match else ""
+
+
+class CodexHostAdapter:
+    def __init__(self, state: Path, projects_root: Path, *, rpc: CodexRpc | None = None,
+                 worktrees_root: Path | None = None,
+                 _exit_process: Any | None = None,
+                 _login_path_resolver: Any | None = None,
+                 _runtime_env: dict | None | bool = False):
+        self.state = state.resolve()
+        self.state.mkdir(mode=0o700, parents=True, exist_ok=True)
+        os.chmod(self.state, 0o700)
+        lock_path = self.state / "adapter.lock"
+        self._lock_fd = os.open(lock_path, os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+        try:
+            fcntl.flock(self._lock_fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            os.close(self._lock_fd)
+            raise RuntimeError("Another Codex host adapter owns this state") from None
+        self._closed = False
+        self.projects_root = projects_root.resolve(strict=True)
+        if not self.projects_root.is_dir():
+            raise ValueError("Projects root must be a directory")
+        self.worktrees_root = worktrees_root
+        self.db = sqlite3.connect(self.state / "codex-adapter.sqlite3", check_same_thread=False)
+        self.db.row_factory = sqlite3.Row
+        self.db.executescript("""
+          PRAGMA journal_mode=WAL;
+          PRAGMA foreign_keys=ON;
+          CREATE TABLE IF NOT EXISTS conversations (
+            id TEXT PRIMARY KEY, thread TEXT NOT NULL UNIQUE,
+            workspace TEXT NOT NULL, cwd TEXT NOT NULL,
+            profile TEXT NOT NULL, revision TEXT NOT NULL,
+            created TEXT NOT NULL,
+            source TEXT NOT NULL DEFAULT 'profile',
+            applied_revision TEXT NOT NULL DEFAULT '', security_snapshot TEXT,
+            permission_revision TEXT NOT NULL DEFAULT '',
+            approval_revision TEXT NOT NULL DEFAULT '',
+            model TEXT NOT NULL DEFAULT '', effort TEXT NOT NULL DEFAULT '');
+          CREATE TABLE IF NOT EXISTS conversation_replacements (
+            previous TEXT PRIMARY KEY REFERENCES conversations(id),
+            replacement TEXT NOT NULL REFERENCES conversations(id),
+            reason TEXT NOT NULL, created TEXT NOT NULL);
+          CREATE TABLE IF NOT EXISTS runs (
+            id TEXT PRIMARY KEY, conversation TEXT NOT NULL REFERENCES conversations(id),
+            client_run TEXT, input_hash TEXT,
+            security_binding TEXT,
+            turn TEXT UNIQUE, phase TEXT NOT NULL, active_state TEXT,
+            outcome TEXT, result TEXT NOT NULL DEFAULT '', error TEXT NOT NULL DEFAULT '',
+            usage TEXT, usage_baseline TEXT, usage_cumulative TEXT,
+            created TEXT NOT NULL, updated TEXT NOT NULL);
+          CREATE UNIQUE INDEX IF NOT EXISTS ux_active_conversation
+            ON runs(conversation) WHERE phase IN ('starting','active');
+          CREATE TABLE IF NOT EXISTS activities (
+            id TEXT PRIMARY KEY, run TEXT NOT NULL REFERENCES runs(id),
+            native_id TEXT NOT NULL, kind TEXT NOT NULL, status TEXT NOT NULL,
+            summary TEXT NOT NULL, result TEXT NOT NULL DEFAULT '{}',
+            created TEXT NOT NULL, updated TEXT NOT NULL,
+            UNIQUE(run,native_id));
+          CREATE TABLE IF NOT EXISTS input_messages (
+            run TEXT NOT NULL REFERENCES runs(id) ON DELETE CASCADE,
+            request_id TEXT NOT NULL,
+            mode TEXT NOT NULL, input_hash TEXT NOT NULL, status TEXT NOT NULL,
+            ordinal INTEGER NOT NULL, PRIMARY KEY(run,request_id),
+            UNIQUE(run,ordinal));
+          CREATE TABLE IF NOT EXISTS run_turns (
+            run TEXT NOT NULL REFERENCES runs(id) ON DELETE CASCADE,
+            turn TEXT NOT NULL,
+            ordinal INTEGER NOT NULL, PRIMARY KEY(run,turn));
+        """)
+        self.db.execute("CREATE UNIQUE INDEX IF NOT EXISTS ux_client_run "
+                        "ON runs(conversation,client_run) WHERE client_run IS NOT NULL")
+        os.chmod(self.state / "codex-adapter.sqlite3", 0o600)
+        self.lock = threading.RLock()
+        self.condition = threading.Condition(self.lock)
+        self.instance_id = _id("codex_instance_")
+        self.cursor = 0
+        self.events_buffer: list[dict] = []
+        self.pending: dict[str, dict] = {}
+        self._admission: dict[str, threading.Lock] = {}
+        self._early_notifications: list[tuple[str, dict]] = []
+        self._early_requests: list[tuple[int | str, str, dict]] = []
+        self._run_rules: dict[str, dict] = {}
+        self._file_changes: dict[str, list[str]] = {}
+        self._queued_inputs: dict[str, list[tuple[str, list[dict]]]] = {}
+        self._turn_settings: dict[str, dict] = {}
+        self._next_turn_start: set[str] = set()
+        self._cancel_requested: set[str] = set()
+        self._delivery_locks: dict[str, threading.Lock] = {}
+        # A pending server callback is process-local. A prior instance cannot
+        # prove it still owns that callback after restart.
+        with self.lock, self.db:
+            self.db.execute("UPDATE input_messages SET status='discarded' WHERE status='queued'")
+            self.db.execute(
+                "UPDATE runs SET phase='terminal',active_state=NULL,outcome='interrupted',"
+                "error='adapter_restarted',updated=? WHERE phase IN ('starting','active')",
+                (_now(),))
+        self._fatal_lock = threading.Lock()
+        self._fatal_reported = False
+        self._exit_process = _exit_process if _exit_process is not None else os._exit
+        # Resolve the terminal-equivalent executable search path once for the
+        # runtime environment. Only PATH is imported; all other shell output
+        # and environment values are discarded. On failure the inherited
+        # service PATH is kept. `_runtime_env=False` (default) means resolve
+        # now; an explicit dict (or None for inherit) is used directly so
+        # unit tests stay deterministic without spawning a login shell.
+        if _runtime_env is not False:
+            self._runtime_env = dict(_runtime_env) if isinstance(_runtime_env, dict) else None
+            self._login_path_result = {"resolved": False, "path": None,
+                                         "shell": "/bin/sh", "shell_basename": "sh",
+                                         "entry_count": 0, "code": "spawn_error"}
+        elif _login_path_resolver is not None:
+            try:
+                env, result = runtime_env_with_login_path(
+                    None, _resolve=_login_path_resolver)
+            except Exception:
+                env, result = dict(os.environ), {"resolved": False, "path": None,
+                                                  "shell": "/bin/sh", "shell_basename": "sh",
+                                                  "entry_count": 0, "code": "spawn_error"}
+            self._runtime_env = env
+            self._login_path_result = result
+        elif rpc is not None:
+            # Injected RPC (tests): reuse its explicit env when present so the
+            # version probe shares the app-server environment; otherwise the
+            # inherited environment is the safe fallback with no shell spawn.
+            existing = getattr(rpc, "_runtime_env", None)
+            self._runtime_env = dict(existing) if isinstance(existing, dict) else None
+            self._login_path_result = {"resolved": isinstance(existing, dict),
+                                         "path": None, "shell": "/bin/sh",
+                                         "shell_basename": "sh", "entry_count": 0,
+                                         "code": "ok" if isinstance(existing, dict) else "spawn_error"}
+        else:
+            try:
+                env, result = runtime_env_with_login_path()
+            except Exception:
+                env, result = dict(os.environ), {"resolved": False, "path": None,
+                                                  "shell": "/bin/sh", "shell_basename": "sh",
+                                                  "entry_count": 0, "code": "spawn_error"}
+            self._runtime_env = env
+            self._login_path_result = result
+        try:
+            summary = safe_summary(self._login_path_result)
+            _LOG.info("Codex login PATH %s (shell=%s entries=%s code=%s)",
+                      "resolved" if summary.get("resolved") else "not-resolved",
+                      summary.get("shell_basename"), summary.get("entry_count"),
+                      summary.get("code"))
+        except Exception:
+            pass
+        self.rpc = rpc or CodexRpc(on_notification=self._notification,
+                                   on_request=self._request,
+                                   on_unexpected_exit=self._on_native_engine_lost,
+                                   env=self._runtime_env)
+        self._native_cli_version_checked = False
+        self._native_cli_version = ""
+        if rpc is not None:
+            rpc.on_notification = self._notification
+            rpc.on_request = self._request
+            try:
+                rpc.on_unexpected_exit = self._on_native_engine_lost
+            except Exception:
+                pass
+
+    def _on_native_engine_lost(self) -> None:
+        """Terminate the adapter so the supervisor restarts one failure domain."""
+        with self._fatal_lock:
+            if self._fatal_reported:
+                return
+            self._fatal_reported = True
+        _LOG.critical("Codex native app-server exited unexpectedly; "
+                      "terminating adapter for supervisor recovery")
+        try:
+            self._exit_process(1)
+        except Exception:
+            pass
+
+    def _emit(self, event_type: str, conversation: str, run: str = "",
+              activity: str = "", interaction: str = "") -> None:
+        self.cursor += 1
+        self.events_buffer.append({"instanceId": self.instance_id, "cursor": self.cursor,
+                                   "type": event_type, "conversationId": conversation,
+                                   "runId": run, "activityId": activity,
+                                   "interactionId": interaction})
+        if len(self.events_buffer) > 1000:
+            self.events_buffer = self.events_buffer[-1000:]
+        self.condition.notify_all()
+
+    def descriptor(self) -> dict:
+        if getattr(self.rpc, "alive", True) is False:
+            raise AdapterFailure("Codex app-server is unavailable", 503,
+                                 "runtime_unavailable")
+        initialized = getattr(self.rpc, "initialize_result", {}) or {}
+        agent = initialized.get("userAgent") or ""
+        match = re.search(r"Codex [^/\s]+/([0-9][^\s(]+)", agent)
+        native_version = (match.group(1) if match else
+                          (initialized.get("serverInfo") or {}).get("version") or
+                          "")
+        if not native_version:
+            with self.lock:
+                if not self._native_cli_version_checked:
+                    process = getattr(self.rpc, "_process", None)
+                    command = getattr(process, "args", ())
+                    executable = (command[0] if isinstance(command, (list, tuple))
+                                  and command else None)
+                    runtime_env = getattr(self, "_runtime_env", None)
+                    if not isinstance(runtime_env, dict) and runtime_env is not None:
+                        runtime_env = None
+                    self._native_cli_version = _codex_cli_version(executable, runtime_env)
+                    self._native_cli_version_checked = True
+                native_version = self._native_cli_version or "unknown"
+        native_version = native_version[:80]
+        return {"protocol": {"major": 1, "minor": 0},
+                "runtime": {"id": "codex", "displayName": "Codex",
+                            "adapterVersion": __version__, "nativeVersion": native_version,
+                            "instanceId": self.instance_id},
+                "features": {"models": 1, "conversations": 1, "runs": 1,
+                             "activities": 1, "interactions": 1, "events": 1,
+                             "steering": 1, "queueing": 1, "inputControls": 1,
+                             "usageLimits": 1}}
+
+    def usage_limits(self) -> dict:
+        """Read current Codex account rate limits, normalized at this boundary.
+
+        The native account/rateLimits/read response never crosses the
+        adapter HTTP surface raw; accountId and upsell payloads are
+        dropped during normalization and unknown native fields are never
+        forwarded. Account quota is separate from run-scoped token usage
+        and from adapter health/status semantics.
+        """
+        if getattr(self.rpc, "alive", True) is False:
+            raise AdapterFailure("Codex app-server is unavailable", 503,
+                                 "runtime_unavailable")
+        try:
+            raw = self.rpc.call("account/rateLimits/read", {}, timeout=10)
+        except CodexRpcError:
+            raise AdapterFailure("Codex usage limits are unavailable", 502,
+                                 "runtime_unavailable") from None
+        return _normalize_usage_limits(raw)
+
+    def models(self) -> dict:
+        result = self.rpc.call("model/list", {"limit": 1000})
+        models = []
+        for model in result.get("data", [])[:1000]:
+            if not isinstance(model, dict) or not isinstance(model.get("id"), str):
+                continue
+            raw_efforts = model.get("supportedReasoningEfforts") or []
+            efforts = []
+            if isinstance(raw_efforts, list):
+                for item in raw_efforts[:20]:
+                    effort = (item if isinstance(item, str) else
+                              item.get("reasoningEffort", item.get("effort"))
+                              if isinstance(item, dict) else None)
+                    if isinstance(effort, str) and effort and len(effort) <= 40:
+                        if effort not in efforts:
+                            efforts.append(effort)
+            default_effort = model.get("defaultReasoningEffort")
+            models.append({"selector": model["id"],
+                           "displayName": _clean(model.get("displayName") or model["id"], 120),
+                           "inputModalities": model.get("inputModalities") or ["text"],
+                           "reasoningOptions": efforts,
+                           "defaultReasoningEffort": (default_effort
+                               if isinstance(default_effort, str)
+                               and default_effort in efforts else None),
+                           "default": model.get("isDefault") is True})
+        return {"models": models}
+
+    def _cwd(self, requested: Any) -> str:
+        if not isinstance(requested, str) or not requested:
+            raise AdapterFailure("Workspace directory is required")
+        try:
+            return run_directory(requested, self.projects_root, self.worktrees_root)
+        except (OSError, RuntimeError, ValueError):
+            raise AdapterFailure("Workspace directory is outside the configured projects root") from None
+
+    def _conversation(self, conversation_id: str) -> dict:
+        with self.lock:
+            row = self.db.execute("SELECT * FROM conversations WHERE id=?",
+                                  (conversation_id,)).fetchone()
+        if row is None:
+            raise AdapterFailure("Conversation not found", 404, "not_found")
+        return dict(row)
+
+    @staticmethod
+    def _is_invalidated(owned: dict) -> bool:
+        thread = owned.get("thread", "")
+        return (owned.get("revision") == "invalidated"
+                or owned.get("applied_revision") in ("invalidated", "rebind-pending")
+                or (isinstance(thread, str) and thread.startswith("invalidated-")))
+
+    def _replacement_target(self, conversation_id: str) -> str:
+        current = conversation_id
+        seen = {current}
+        with self.lock:
+            for _ in range(8):
+                row = self.db.execute(
+                    "SELECT replacement FROM conversation_replacements WHERE previous=?",
+                    (current,)).fetchone()
+                if row is None:
+                    return current
+                current = row["replacement"]
+                if current in seen:
+                    raise AdapterFailure("Conversation replacement chain is invalid", 502,
+                                         "binding_mismatch")
+                seen.add(current)
+        raise AdapterFailure("Conversation replacement chain is too long", 502,
+                             "binding_mismatch")
+
+    def _thread_start_failure(self, exc: CodexRpcError) -> AdapterFailure:
+        detail = sanitize_diagnostic(str(exc), limit=300) or "native request failed"
+        stderr_summary = getattr(self.rpc, "stderr_summary", None)
+        stderr = sanitize_diagnostic(stderr_summary(), limit=2048) if callable(
+            stderr_summary) else ""
+        summary = f"Codex thread/start failed: {detail}"
+        if stderr:
+            summary += f"; app-server stderr: {stderr}"
+        summary = summary[:2600]
+        _ensure_operational_stderr_handler()
+        _LOG.warning("%s", summary)
+        # HTTP-visible message carries only the concise sanitized native
+        # detail; the fuller stderr tail stays operational-log-only.
+        return AdapterFailure(f"Codex thread/start failed: {detail}", 502,
+                              "runtime_unavailable")
+
+    @staticmethod
+    def _security(body: dict) -> tuple[str, str, dict] | None:
+        """The run's Bridge profile, or ``None`` for Codex's own configuration."""
+        value = body.get("security")
+        if value == {"source": "native"}:
+            return None
+        try:
+            return profiles.from_wire(value)
+        except Exception as exc:  # BridgeError from validation
+            raise AdapterFailure(_clean(str(exc), 200) or "Security profile is invalid",
+                                 400, "invalid_profile") from None
+
+    @staticmethod
+    def _binding(owned: dict) -> dict:
+        if owned.get("source", "profile") == "profile":
+            return {"source": "profile", "profile": {"id": owned["profile"],
+                                                     "revision": owned["revision"]}}
+        return {"source": "native"}
+
+    @staticmethod
+    def _check_profile_thread(native: dict, what: str) -> None:
+        if "activePermissionProfile" in native:
+            active_profile = native.get("activePermissionProfile")
+            if (not isinstance(active_profile, dict)
+                    or active_profile.get("id") != PROFILE_THREAD_SETTINGS["permissions"]):
+                raise AdapterFailure(f"Codex {what} the thread with a different permission profile",
+                                     502, "binding_mismatch")
+
+    def create_conversation(self, body: dict) -> dict:
+        workspace = body.get("workspaceId")
+        if not isinstance(workspace, str) or not workspace or len(workspace) > 100:
+            raise AdapterFailure("Invalid workspace id")
+        cwd = self._cwd(body.get("directory"))
+        security = self._security(body)
+        params: dict = {"cwd": cwd, "ephemeral": False}
+        if security is not None:
+            params.update(PROFILE_THREAD_SETTINGS)
+        try:
+            native = self.rpc.call("thread/start", params, timeout=30)
+        except CodexRpcError as exc:
+            raise self._thread_start_failure(exc) from None
+        thread = (native.get("thread") or {}).get("id")
+        if not isinstance(thread, str) or not thread or native.get("cwd") != cwd:
+            raise AdapterFailure("Codex thread binding was not confirmed", 502,
+                                 "binding_mismatch")
+        if security is not None:
+            self._check_profile_thread(native, "started")
+        profile_id, revision = (security[0], security[1]) if security else ("", "")
+        # A turn's model and effort stay on the thread for later turns, so runs
+        # that choose neither are sent the ones the thread started with.
+        model = native.get("model") if isinstance(native.get("model"), str) else ""
+        effort = (native.get("reasoningEffort")
+                  if isinstance(native.get("reasoningEffort"), str) else "")
+        owned = {"id": _id("conv_"), "source": "profile" if security else "native",
+                 "profile": profile_id, "revision": revision}
+        with self.lock, self.db:
+            self.db.execute(
+                "INSERT INTO conversations"
+                "(id,thread,workspace,cwd,profile,revision,created,source,applied_revision,"
+                "permission_revision,model,effort) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
+                (owned["id"], thread, workspace, cwd, profile_id, revision, _now(),
+                 owned["source"], revision,
+                 PROFILE_THREAD_SETTINGS["permissions"] if security is not None else "",
+                 model[:260], effort[:20]))
+            self._emit("conversation.created", owned["id"])
+        return {"id": owned["id"], "runtime": "codex", "nativeId": thread,
+                "workspaceId": workspace, "securityBinding": self._binding(owned),
+                "status": "idle"}
+
+    def conversation(self, conversation_id: str) -> dict:
+        owned = self._conversation(conversation_id)
+        if self._is_invalidated(owned):
+            raise AdapterFailure("Conversation is unavailable", 404, "not_found")
+        status = self._thread_status(owned)
+        return {"id": owned["id"], "runtime": "codex", "nativeId": owned["thread"],
+                "workspaceId": owned["workspace"],
+                "status": "idle" if status in _IDLE_THREAD else status,
+                "securityBinding": self._binding(owned)}
+
+    def _thread_status(self, owned: dict) -> str | None:
+        """The owned thread's status, resuming it first when Codex has not loaded it."""
+        profile_thread = owned.get("source", "profile") == "profile"
+        try:
+            native = self.rpc.call("thread/read", {"threadId": owned["thread"],
+                                                   "includeTurns": False})
+            status = ((native.get("thread") or {}).get("status") or {}).get("type")
+        except CodexRpcError as exc:
+            raise AdapterFailure(_clean(str(exc), 300), 502, "runtime_unavailable") from None
+        if status == "notLoaded":
+            resume_params = {"threadId": owned["thread"], "cwd": owned["cwd"],
+                             "excludeTurns": True}
+            if profile_thread:
+                resume_params.update(PROFILE_THREAD_SETTINGS)
+            try:
+                resumed = self.rpc.call("thread/resume", resume_params, timeout=30)
+            except CodexRpcError:
+                status = "unavailable"
+            else:
+                if ((resumed.get("thread") or {}).get("id") != owned["thread"]
+                        or resumed.get("cwd") != owned["cwd"]):
+                    raise AdapterFailure("Resumed thread binding changed", 502,
+                                         "binding_mismatch")
+                if profile_thread:
+                    self._check_profile_thread(resumed, "resumed")
+                status = ((resumed.get("thread") or {}).get("status") or {}).get("type")
+        elif (native.get("thread") or {}).get("id") != owned["thread"]:
+            raise AdapterFailure("Thread identity changed", 502, "binding_mismatch")
+        return status
+
+    def _run(self, run_id: str) -> dict:
+        with self.lock:
+            row = self.db.execute("SELECT * FROM runs WHERE id=?", (run_id,)).fetchone()
+        if row is None:
+            raise AdapterFailure("Run not found", 404, "not_found")
+        return dict(row)
+
+    def _run_public(self, run: dict) -> dict:
+        result = {"id": run["id"], "conversationId": run["conversation"],
+                "clientRunId": run.get("client_run"),
+                "nativeId": run["turn"], "phase": run["phase"],
+                "activeState": run["active_state"], "outcome": run["outcome"],
+                "result": _clean(run["result"], 20000),
+                "error": _clean(run["error"], 300),
+                "createdAt": run["created"], "updatedAt": run["updated"]}
+        try:
+            binding = json.loads(run.get("security_binding") or "null")
+        except (TypeError, ValueError):
+            binding = None
+        if isinstance(binding, dict):
+            result["securityBinding"] = binding
+        usage = _parse_stored_codex_usage(run.get("usage"))
+        if usage is not None:
+            result["usage"] = usage
+        with self.lock:
+            messages = self.db.execute(
+                "SELECT request_id,mode,status FROM input_messages WHERE run=? "
+                "ORDER BY ordinal LIMIT 51", (run["id"],)).fetchall()
+        if messages:
+            result["inputMessages"] = [
+                {"requestId": row["request_id"], "mode": row["mode"],
+                 "status": row["status"]} for row in messages[:50]]
+        return result
+
+    def _predecessor_cumulative(self, conversation_id: str,
+                                before_created: str,
+                                exclude_run_id: str = "") -> dict | None:
+        """Return the fieldwise max cumulative total of prior runs.
+
+        Only runs provably created before the current run are considered,
+        so a continuation boundary never includes its own or future thread
+        totals. Ordering uses ``(created, rowid)`` so equal timestamps still
+        resolve by insertion order. Malformed stored cumulatives are
+        ignored; an empty result means no authoritative baseline exists yet
+        (fresh thread or pre-fix history).
+        """
+        try:
+            current_row = self.db.execute(
+                "SELECT rowid FROM runs WHERE id=?", (exclude_run_id,)).fetchone()
+            current_rowid = int(current_row["rowid"]) if current_row is not None else None
+        except Exception:
+            current_rowid = None
+        try:
+            rows = self.db.execute(
+                "SELECT id, created, rowid, usage_cumulative FROM runs WHERE conversation=?",
+                (conversation_id,)).fetchall()
+        except Exception:
+            return None
+        merged: dict[str, int] = {}
+        for row in rows:
+            try:
+                rid = row["id"]
+                created = row["created"]
+                try:
+                    rowid = int(row["rowid"])
+                except Exception:
+                    rowid = None
+            except Exception:
+                continue
+            if rid == exclude_run_id:
+                continue
+            if not isinstance(created, str):
+                continue
+            is_prior = False
+            if created < before_created:
+                is_prior = True
+            elif (created == before_created and current_rowid is not None
+                    and rowid is not None and rowid < current_rowid):
+                is_prior = True
+            if not is_prior:
+                continue
+            stored = None
+            try:
+                stored = row["usage_cumulative"]
+            except Exception:
+                stored = None
+            parsed = _parse_stored_codex_usage(stored)
+            if not parsed:
+                continue
+            for field, value in parsed.items():
+                if field not in _CODEX_USAGE_FIELDS:
+                    continue
+                if (not isinstance(value, int) or isinstance(value, bool)
+                        or value < 0 or value > _MAX_SAFE_INTEGER):
+                    continue
+                if field not in merged or value > merged[field]:
+                    merged[field] = int(value)
+        return merged or None
+
+    def _has_prior_runs(self, conversation_id: str, before_created: str,
+                        exclude_run_id: str = "") -> bool:
+        try:
+            current_row = self.db.execute(
+                "SELECT rowid FROM runs WHERE id=?", (exclude_run_id,)).fetchone()
+            current_rowid = int(current_row["rowid"]) if current_row is not None else None
+        except Exception:
+            current_rowid = None
+        try:
+            rows = self.db.execute(
+                "SELECT id, created, rowid FROM runs WHERE conversation=? AND id!=?",
+                (conversation_id, exclude_run_id)).fetchall()
+        except Exception:
+            return False
+        for row in rows:
+            try:
+                created = row["created"]
+                rowid = int(row["rowid"])
+            except Exception:
+                continue
+            if not isinstance(created, str):
+                continue
+            if created < before_created:
+                return True
+            if (created == before_created and current_rowid is not None
+                    and rowid < current_rowid):
+                return True
+        return False
+
+    def _input(self, items: Any) -> list[dict]:
+        if not isinstance(items, list) or not items or len(items) > 10:
+            raise AdapterFailure("Input requires 1..10 typed items")
+        mapped = []
+        for item in items:
+            if not isinstance(item, dict) or item.get("type") != "text":
+                raise AdapterFailure("Only text input is supported by this adapter version",
+                                     501, "unsupported_input")
+            text = item.get("text")
+            if not isinstance(text, str) or not text or len(text) > 60000:
+                raise AdapterFailure("Invalid text input")
+            mapped.append({"type": "text", "text": text})
+        return mapped
+
+    def start_run(self, conversation_id: str, body: dict) -> dict:
+        input_items = self._input(body.get("input"))
+        client_run_id = body.get("clientRunId")
+        if client_run_id is not None and (not isinstance(client_run_id, str)
+                or not client_run_id or len(client_run_id) > 200):
+            raise AdapterFailure("Invalid client run id")
+        input_hash = sha256(json.dumps({"input": input_items, "model": body.get("model"),
+            "reasoning": body.get("reasoning")}, sort_keys=True).encode()).hexdigest()
+        security = self._security(body)
+        params: dict = {"input": input_items}
+        model = body.get("model")
+        if model is not None:
+            if not isinstance(model, str) or not model or len(model) > 260:
+                raise AdapterFailure("Invalid model selector")
+            params["model"] = model
+        effort = body.get("reasoning")
+        if effort is not None:
+            if not isinstance(effort, str) or effort not in (
+                    "minimal", "low", "medium", "high", "xhigh", "max", "ultra"):
+                raise AdapterFailure("Invalid reasoning effort")
+            if model is not None:
+                model_row = next((item for item in self.models()["models"]
+                                  if item["selector"] == model), None)
+                if model_row is None or effort not in model_row["reasoningOptions"]:
+                    raise AdapterFailure("Reasoning effort is not supported by this model",
+                                         400, "unsupported_reasoning")
+            params["effort"] = effort
+        original_conversation_id = conversation_id
+        while True:
+            resolved_id = self._replacement_target(original_conversation_id)
+            with self.lock:
+                owned = self._conversation(resolved_id)
+                admission = self._admission.setdefault(resolved_id, threading.Lock())
+            admission.acquire()
+            if resolved_id == self._replacement_target(original_conversation_id):
+                conversation_id = resolved_id
+                break
+            admission.release()
+
+        if self._is_invalidated(owned):
+            admission.release()
+            raise AdapterFailure("Conversation is unavailable", 404, "not_found")
+        # The same per-conversation admission lock spans idle verification,
+        # security refresh/replacement, and turn/start. Settings can therefore
+        # never race ahead of an already admitted turn.
+        try:
+            with self.lock:
+                if client_run_id:
+                    previous = self.db.execute(
+                        "SELECT * FROM runs WHERE conversation=? AND client_run=?",
+                        (conversation_id, client_run_id)).fetchone()
+                    if previous is not None:
+                        if previous["input_hash"] != input_hash:
+                            raise AdapterFailure("Client run id has different input", 409,
+                                                 "idempotency_conflict")
+                        return self._run_public(dict(previous))
+                busy = self.db.execute(
+                    "SELECT id FROM runs WHERE conversation=? AND phase IN ('starting','active')",
+                    (conversation_id,)).fetchone()
+                if busy:
+                    raise AdapterFailure("Conversation is busy", 409, "conversation_busy")
+            # After a restart Codex has not loaded the thread; resume it first.
+            if self._thread_status(owned) not in _IDLE_THREAD:
+                raise AdapterFailure("Conversation is not idle", 409, "conversation_busy")
+
+            # The thread's sandbox was fixed when it started, so a
+            # conversation cannot move between a profile and native Codex.
+            # Threads from before 1.0 may hold a looser sandbox, so a profile
+            # run also needs the read-only marker set at thread start.
+            profile_thread = (owned.get("source", "profile") == "profile"
+                              and owned.get("permission_revision")
+                              == PROFILE_THREAD_SETTINGS["permissions"])
+            if (security is not None) != profile_thread:
+                raise AdapterFailure("This conversation started under a different security "
+                                     "source; start a new conversation", 409,
+                                     "security_source_changed")
+            if security is not None:
+                owned.update(profile=security[0], revision=security[1])
+                with self.lock, self.db:
+                    self.db.execute(
+                        "UPDATE conversations SET profile=?,revision=?,applied_revision=? WHERE id=?",
+                        (security[0], security[1], security[1], conversation_id))
+            security_binding = self._binding(owned)
+            run_id = _id("run_")
+            now = _now()
+            with self.lock, self.db:
+                # Run-scoped accounting boundary: the new turn starts fresh
+                # from the predecessor's cumulative thread total. Persisting
+                # the baseline at admission keeps continuation and restart
+                # correct without depending on experimental raw events.
+                baseline_payload = None
+                try:
+                    predecessor = self._predecessor_cumulative(
+                        conversation_id, now, exclude_run_id=run_id)
+                except Exception:
+                    predecessor = None
+                if predecessor:
+                    baseline_payload = json.dumps(
+                        predecessor, sort_keys=True, separators=(",", ":"))
+                self.db.execute(
+                    "INSERT INTO runs(id,conversation,client_run,input_hash,security_binding,turn,phase,"
+                    "active_state,outcome,result,error,usage,usage_baseline,usage_cumulative,created,updated) "
+                    "VALUES(?,?,?,?,?,NULL,'starting',NULL,NULL,'','',NULL,?,?,?,?)",
+                    (run_id, conversation_id, client_run_id, input_hash,
+                     json.dumps(security_binding, sort_keys=True,
+                                separators=(",", ":")) if security_binding else None,
+                     baseline_payload, None, now, now))
+                if security is not None:
+                    self._run_rules[run_id] = security[2]
+            params["threadId"] = owned["thread"]
+            if owned.get("model") and "model" not in params:
+                params["model"] = owned["model"]
+                if owned.get("effort") and "effort" not in params:
+                    params["effort"] = owned["effort"]
+            try:
+                result = self.rpc.call("turn/start", params, timeout=45)
+                turn = (result.get("turn") or {}).get("id")
+                if not isinstance(turn, str) or not turn:
+                    raise CodexRpcError("Turn identity is missing")
+            except CodexRpcError as exc:
+                with self.lock, self.db:
+                    self._run_rules.pop(run_id, None)
+                    self.db.execute(
+                        "UPDATE runs SET phase='terminal',outcome='failed',error=?,updated=? WHERE id=?",
+                        (_clean(str(exc), 300), _now(), run_id))
+                    orphan_requests = [entry for entry in self._early_requests
+                                       if entry[2].get("threadId") == owned["thread"]]
+                    self._early_requests = [entry for entry in self._early_requests
+                                            if entry not in orphan_requests]
+                    self._early_notifications = [entry for entry in self._early_notifications
+                                                 if entry[1].get("threadId") != owned["thread"]]
+                for request_id, _, _ in orphan_requests:
+                    try:
+                        self.rpc.respond(request_id, error={"code": -32602,
+                            "message": "Native run start was not confirmed"})
+                    except CodexRpcError:
+                        pass
+                raise AdapterFailure(_clean(str(exc), 300), 502,
+                                     "runtime_unavailable") from None
+            with self.lock, self.db:
+                self.db.execute(
+                    "UPDATE runs SET turn=?,phase='active',active_state='running',updated=? WHERE id=?",
+                    (turn, _now(), run_id))
+                self.db.execute("INSERT INTO run_turns(run,turn,ordinal) VALUES(?,?,0)",
+                                (run_id, turn))
+                self._turn_settings[run_id] = {
+                    "threadId": owned["thread"],
+                    **({"model": params["model"]} if "model" in params else {}),
+                    **({"effort": params["effort"]} if "effort" in params else {})}
+                self._delivery_locks[run_id] = threading.Lock()
+                self._emit("run.started", conversation_id, run_id)
+                def _early_turn(params: dict) -> str | None:
+                    raw = params.get("turn")
+                    ident = raw.get("id") if isinstance(raw, dict) else None
+                    return ident or params.get("turnId")
+                early_notifications = [entry for entry in self._early_notifications
+                                       if entry[1].get("threadId") == owned["thread"]
+                                       and _early_turn(entry[1]) == turn]
+                self._early_notifications = [entry for entry in self._early_notifications
+                                             if entry not in early_notifications]
+                early_requests = [entry for entry in self._early_requests
+                                  if entry[2].get("threadId") == owned["thread"]
+                                  and entry[2].get("turnId") == turn]
+                self._early_requests = [entry for entry in self._early_requests
+                                        if entry not in early_requests]
+            for method, event in early_notifications:
+                self._notification(method, event)
+            for request_id, method, event in early_requests:
+                self._request(request_id, method, event)
+            return self._run_public(self._run(run_id))
+        finally:
+            admission.release()
+
+    def find_run(self, conversation_id: str, client_run_id: str) -> dict:
+        _owned = self._conversation(conversation_id)
+        if self._is_invalidated(_owned):
+            raise AdapterFailure("Conversation is unavailable", 404, "not_found")
+        with self.lock:
+            row = self.db.execute(
+                "SELECT id FROM runs WHERE conversation=? AND client_run=?",
+                (conversation_id, client_run_id)).fetchone()
+        if row is None:
+            raise AdapterFailure("Run not found", 404, "not_found")
+        return self.run(row["id"])
+
+    def run(self, run_id: str) -> dict:
+        run = self._run(run_id)
+        if run["phase"] == "active" and run["turn"]:
+            if getattr(self.rpc, "alive", True) is False:
+                with self.lock, self.db:
+                    self._finish_run(run, "interrupted", "native_server_exited")
+            else:
+                owned = self._conversation(run["conversation"])
+                if self._is_invalidated(owned):
+                    raise AdapterFailure("Conversation is unavailable", 404, "not_found")
+                try:
+                    snapshot = self.rpc.call("thread/turns/list", {
+                        "threadId": owned["thread"], "limit": 20,
+                        "sortDirection": "desc", "itemsView": "full"}, timeout=15)
+                except CodexRpcError:
+                    pass
+                else:
+                    found = False
+                    for turn in snapshot.get("data", []):
+                        if not isinstance(turn, dict) or turn.get("id") != run["turn"]:
+                            continue
+                        found = True
+                        for item in turn.get("items", [])[:1000]:
+                            if isinstance(item, dict):
+                                status = item.get("status")
+                                event = ("item/completed" if status in
+                                         ("completed", "failed", "declined")
+                                         else "item/started")
+                                self._notification(event, {
+                                    "threadId": owned["thread"], "turnId": run["turn"],
+                                    "item": item})
+                        # Just after turn/start Codex can list the new turn as
+                        # interrupted with no completion time; only a turn it
+                        # finished, or one too old for that race, is final.
+                        age = time.time() - datetime.fromisoformat(run["created"]).timestamp()
+                        if (turn.get("status") in ("completed", "interrupted", "failed")
+                                and (turn.get("completedAt") is not None or age > 30)):
+                            self._notification("turn/completed", {
+                                "threadId": owned["thread"], "turn": turn})
+                        break
+                    if not found:
+                        try:
+                            thread_state = self.rpc.call("thread/read", {
+                                "threadId": owned["thread"], "includeTurns": False},
+                                timeout=10)
+                        except CodexRpcError:
+                            thread_state = {}
+                        status = ((thread_state.get("thread") or {}).get("status") or {}).get("type")
+                        age = time.time() - datetime.fromisoformat(run["created"]).timestamp()
+                        if status in _IDLE_THREAD and age > 30:
+                            with self.lock, self.db:
+                                latest = self._run(run_id)
+                                if latest["phase"] == "active" and latest["turn"] == run["turn"]:
+                                    self._finish_run(latest, "orphaned", "native_turn_missing")
+        return self._run_public(self._run(run_id))
+
+    def cancel(self, run_id: str) -> dict:
+        delivery = self._delivery_lock(run_id)
+        with delivery:
+            with self.lock, self.db:
+                run = self._run(run_id)
+                if run["phase"] == "terminal":
+                    return self._run_public(run)
+                self._cancel_requested.add(run_id)
+                self._discard_queued(run_id)
+                owned = self._conversation(run["conversation"])
+                turn = run["turn"]
+                if not turn and run_id in self._next_turn_start:
+                    self._finish_run(run, "interrupted", "cancelled")
+                    return self._run_public(self._run(run_id))
+        if not turn:
+            return self._run_public(self._run(run_id))
+        try:
+            self.rpc.call("turn/interrupt", {"threadId": owned["thread"],
+                                             "turnId": turn})
+        except CodexRpcError:
+            raise AdapterFailure("Codex cancellation was not confirmed", 502,
+                                 "runtime_unavailable") from None
+        # The completion notification decides the terminal outcome. A request
+        # acknowledgement is not evidence that the turn has stopped.
+        return self._run_public(self._run(run_id))
+
+    def steer(self, run_id: str, body: dict) -> dict:
+        request_id, input_items, input_hash = self._message_body(run_id, body)
+        delivery = self._delivery_lock(run_id)
+        with delivery:
+            with self.lock, self.db:
+                previous = self._message_retry(run_id, request_id, "steer", input_hash)
+                if previous:
+                    return self._run_public(self._run(run_id))
+                run = self._run(run_id)
+                if (run["phase"] != "active" or not run["turn"]
+                        or run_id in self._cancel_requested):
+                    raise AdapterFailure("Expected run is not active", 409, "run_mismatch")
+                owned = self._conversation(run["conversation"])
+                self._insert_message(run_id, request_id, "steer", input_hash, "unknown")
+                turn = run["turn"]
+            try:
+                self.rpc.call("turn/steer", {"threadId": owned["thread"],
+                                             "expectedTurnId": turn,
+                                             "input": input_items})
+            except CodexRpcError:
+                raise AdapterFailure("Codex steer delivery is unknown", 409,
+                                     "steer_rejected") from None
+            with self.lock, self.db:
+                current = self._run(run_id)
+                if current["phase"] == "active" and current["turn"] == turn:
+                    self.db.execute("UPDATE input_messages SET status='delivered' "
+                                    "WHERE run=? AND request_id=? AND status='unknown'",
+                                    (run_id, request_id))
+                    self._input_activity(run_id, request_id, "steer", "delivered")
+        return self._run_public(self._run(run_id))
+
+    def _delivery_lock(self, run_id: str) -> threading.Lock:
+        with self.lock:
+            return self._delivery_locks.setdefault(run_id, threading.Lock())
+
+    def queue(self, run_id: str, body: dict) -> dict:
+        request_id, input_items, input_hash = self._message_body(run_id, body)
+        with self.lock, self.db:
+            previous = self._message_retry(run_id, request_id, "queue", input_hash)
+            if previous:
+                return self._run_public(self._run(run_id))
+            run = self._run(run_id)
+            if run["phase"] != "active" or run_id in self._cancel_requested:
+                raise AdapterFailure("Expected run is not active", 409, "run_mismatch")
+            if run_id not in self._turn_settings:
+                raise AdapterFailure("Run settings are unavailable", 409, "run_mismatch")
+            pending = self.db.execute("SELECT count(*) FROM input_messages "
+                "WHERE run=? AND status='queued'", (run_id,)).fetchone()[0]
+            if pending >= 20:
+                raise AdapterFailure("Too many pending input messages", 409, "queue_full")
+            self._insert_message(run_id, request_id, "queue", input_hash, "queued")
+            self._queued_inputs.setdefault(run_id, []).append((request_id, input_items))
+            self._input_activity(run_id, request_id, "queue", "queued")
+            return self._run_public(self._run(run_id))
+
+    def _message_body(self, run_id: str, body: dict) -> tuple[str, list[dict], str]:
+        if body.get("expectedRunId") != run_id:
+            raise AdapterFailure("Expected run differs", 409, "run_mismatch")
+        request_id = body.get("requestId")
+        if not isinstance(request_id, str) or not _MESSAGE_ID.fullmatch(request_id):
+            raise AdapterFailure("Invalid request id")
+        input_items = self._input(body.get("input"))
+        input_hash = sha256(json.dumps(input_items, sort_keys=True,
+            separators=(",", ":"), ensure_ascii=True).encode("utf-8")).hexdigest()
+        return request_id, input_items, input_hash
+
+    def _message_retry(self, run_id: str, request_id: str, mode: str,
+                       input_hash: str) -> bool:
+        self._run(run_id)
+        row = self.db.execute("SELECT mode,input_hash FROM input_messages "
+                              "WHERE run=? AND request_id=?",
+                              (run_id, request_id)).fetchone()
+        if row is None:
+            return False
+        if row["mode"] != mode or row["input_hash"] != input_hash:
+            raise AdapterFailure("Request id has different input", 409,
+                                 "idempotency_conflict")
+        return True
+
+    def _insert_message(self, run_id: str, request_id: str, mode: str,
+                        input_hash: str, status: str) -> None:
+        count = self.db.execute("SELECT count(*) FROM input_messages WHERE run=?",
+                                (run_id,)).fetchone()[0]
+        if count >= 50:
+            raise AdapterFailure("Too many input messages", 409, "message_limit")
+        self.db.execute("INSERT INTO input_messages "
+                        "(run,request_id,mode,input_hash,status,ordinal) "
+                        "VALUES(?,?,?,?,?,?)",
+                        (run_id, request_id, mode, input_hash, status, count))
+
+    def _input_activity(self, run_id: str, request_id: str, mode: str,
+                        status: str) -> None:
+        run = self._run(run_id)
+        native_id = "input:" + request_id
+        activity_id = "act_" + sha256((run_id + ":" + native_id).encode()).hexdigest()[:24]
+        now = _now()
+        self.db.execute("INSERT INTO activities "
+            "(id,run,native_id,kind,status,summary,result,created,updated) "
+            "VALUES(?,?,?,?,?,?,?,?,?) ON CONFLICT(run,native_id) DO UPDATE SET "
+            "status=excluded.status,summary=excluded.summary,updated=excluded.updated",
+            (activity_id, run_id, native_id, "other", "completed",
+             mode + " input " + status, "{}", now, now))
+        self._emit("activity.completed", run["conversation"], run_id, activity_id)
+
+    def _discard_queued(self, run_id: str) -> None:
+        self._queued_inputs.pop(run_id, None)
+        self.db.execute("UPDATE input_messages SET status='discarded' "
+                        "WHERE run=? AND status='queued'", (run_id,))
+
+    def _finish_run(self, run: dict, outcome: str, error: str = "") -> None:
+        # Codex may end a declined command as an interruption with no error.
+        # Retain the adapter's durable policy explanation in that case only;
+        # a recovered denial must not turn a successful run into an error.
+        if not error and outcome in ("interrupted", "failed"):
+            prior_error = self._run(run["id"])["error"]
+            if prior_error.startswith("Security profile denied a command: "):
+                error = prior_error
+        self._discard_queued(run["id"])
+        self._turn_settings.pop(run["id"], None)
+        self._next_turn_start.discard(run["id"])
+        self._cancel_requested.discard(run["id"])
+        self._delivery_locks.pop(run["id"], None)
+        self._run_rules.pop(run["id"], None)
+        self.db.execute("UPDATE runs SET phase='terminal',active_state=NULL,"
+                        "outcome=?,error=?,updated=? WHERE id=? AND phase='active'",
+                        (outcome, _clean(error, 300), _now(), run["id"]))
+        for interaction_id, entry in list(self.pending.items()):
+            if entry["public"]["runId"] == run["id"]:
+                self.pending.pop(interaction_id, None)
+        self._emit("run.completed", run["conversation"], run["id"])
+
+    def _start_queued_turn(self, run_id: str, prior_turn: str) -> None:
+        """Start the next turn away from the native RPC reader callback."""
+        delivery = self._delivery_lock(run_id)
+        with delivery:
+            try:
+                self._start_queued_turn_locked(run_id, prior_turn)
+            except Exception:
+                # A worker must never leave the logical run active without a
+                # confirmed native turn, even for an unexpected local error.
+                _LOG.warning("Codex queued turn worker failed")
+                self._fail_queued_start(run_id)
+
+    def _fail_queued_start(self, run_id: str) -> None:
+        orphan_requests = []
+        with self.lock, self.db:
+            run = self._run(run_id)
+            thread = self._conversation(run["conversation"])["thread"]
+            self._early_notifications = [entry for entry in self._early_notifications
+                if entry[1].get("threadId") != thread]
+            orphan_requests = [entry for entry in self._early_requests
+                if entry[2].get("threadId") == thread]
+            self._early_requests = [entry for entry in self._early_requests
+                if entry[2].get("threadId") != thread]
+            if run["phase"] == "active":
+                self._finish_run(run, "failed", "queued_turn_start_unconfirmed")
+        for rpc_id, _method, _params in orphan_requests:
+            try:
+                self.rpc.respond(rpc_id, error={"code": -32602,
+                    "message": "Native run start was not confirmed"})
+            except CodexRpcError:
+                pass
+
+    def _start_queued_turn_locked(self, run_id: str, prior_turn: str) -> None:
+        with self.lock, self.db:
+            run = self._run(run_id)
+            if (run["phase"] != "active" or run_id in self._cancel_requested
+                    or run_id not in self._next_turn_start):
+                return
+            entries = self._queued_inputs.get(run_id) or []
+            settings = self._turn_settings.get(run_id)
+            if not entries or settings is None:
+                self._finish_run(run, "failed", "queued_input_unavailable")
+                return
+            request_id, input_items = entries.pop(0)
+            self.db.execute("UPDATE input_messages SET status='unknown' "
+                            "WHERE run=? AND request_id=? AND status='queued'",
+                            (run_id, request_id))
+            params = {**settings, "input": input_items}
+        try:
+            result = self.rpc.call("turn/start", params, timeout=45)
+            turn = (result.get("turn") or {}).get("id")
+            if not isinstance(turn, str) or not turn or turn == prior_turn:
+                raise CodexRpcError("New turn identity was not confirmed")
+        except (CodexRpcError, TypeError, AttributeError):
+            self._fail_queued_start(run_id)
+            return
+        with self.lock, self.db:
+            run = self._run(run_id)
+            if run["phase"] != "active":
+                return
+            self.db.execute("UPDATE runs SET turn=?,active_state='running',updated=? "
+                            "WHERE id=? AND phase='active'", (turn, _now(), run_id))
+            ordinal = self.db.execute("SELECT coalesce(max(ordinal),-1)+1 "
+                "FROM run_turns WHERE run=?", (run_id,)).fetchone()[0]
+            self.db.execute("INSERT INTO run_turns(run,turn,ordinal) VALUES(?,?,?)",
+                            (run_id, turn, ordinal))
+            self._next_turn_start.discard(run_id)
+            self.db.execute("UPDATE input_messages SET status='delivered' "
+                            "WHERE run=? AND request_id=? AND status='unknown'",
+                            (run_id, request_id))
+            self._input_activity(run_id, request_id, "queue", "delivered")
+            early_notifications = [entry for entry in self._early_notifications
+                if entry[1].get("threadId") == params["threadId"] and
+                ((entry[1].get("turn") or {}).get("id") or
+                 entry[1].get("turnId") or
+                 (entry[1].get("tokenUsage") or {}).get("turnId")) == turn]
+            self._early_notifications = [entry for entry in self._early_notifications
+                if entry[1].get("threadId") != params["threadId"]]
+            early_requests = [entry for entry in self._early_requests
+                if entry[2].get("threadId") == params["threadId"]
+                and entry[2].get("turnId") == turn]
+            rejected_requests = [entry for entry in self._early_requests
+                if entry[2].get("threadId") == params["threadId"]
+                and entry not in early_requests]
+            self._early_requests = [entry for entry in self._early_requests
+                if entry[2].get("threadId") != params["threadId"]]
+            cancel = run_id in self._cancel_requested
+        for method, event in early_notifications:
+            self._notification(method, event)
+        for rpc_id, method, event in early_requests:
+            self._request(rpc_id, method, event)
+        for rpc_id, _method, _event in rejected_requests:
+            try:
+                self.rpc.respond(rpc_id, error={"code": -32602,
+                    "message": "Unowned native interaction"})
+            except CodexRpcError:
+                pass
+        if cancel:
+            with self.lock:
+                current = self._run(run_id)
+                still_active = current["phase"] == "active" and current["turn"] == turn
+            if still_active:
+                try:
+                    self.rpc.call("turn/interrupt", {"threadId": params["threadId"],
+                                                     "turnId": turn})
+                except CodexRpcError:
+                    with self.lock, self.db:
+                        current = self._run(run_id)
+                        if current["phase"] == "active" and current["turn"] == turn:
+                            self._finish_run(current, "interrupted", "cancel_unconfirmed")
+
+    def _notification_token_usage(self, params: dict) -> None:
+        """Aggregate the owned turn from cumulative ``tokenUsage.total``.
+
+        Native ``TokenUsageInfo`` accumulates every model response into
+        ``total`` while ``last`` carries only the newest response, so the
+        run-scoped aggregate is ``total - baseline`` per field. The baseline
+        is the predecessor's cumulative thread total captured at admission
+        (fresh threads imply zero); continuation runs therefore exclude
+        previous turns. Duplicate totals are idempotent snapshots, wrong
+        thread/turn notifications are ignored, and decreasing/reset or
+        malformed cumulatives are dropped fieldwise without fabricating
+        counters. Already-consumed usage survives terminal outcomes because
+        usage columns are never cleared on completion/failure paths.
+        """
+        thread = params.get("threadId")
+        if not isinstance(thread, str):
+            raw_thread = params.get("thread")
+            thread = raw_thread.get("id") if isinstance(raw_thread, dict) else None
+        raw_turn = params.get("turn")
+        turn = (raw_turn.get("id") if isinstance(raw_turn, dict) else None)
+        if not isinstance(turn, str):
+            turn = params.get("turnId")
+        if not isinstance(turn, str):
+            token_block = params.get("tokenUsage")
+            if isinstance(token_block, dict):
+                candidate = token_block.get("turnId")
+                if isinstance(candidate, str):
+                    turn = candidate
+        if not isinstance(thread, str) or not isinstance(turn, str):
+            return
+        token_usage = params.get("tokenUsage")
+        if token_usage is None:
+            token_usage = params.get("token_usage")
+        if token_usage is None:
+            token_usage = params.get("usage")
+        total = _extract_codex_total(token_usage)
+        if total is None:
+            # Stable accounting requires the cumulative total. A last-only
+            # or malformed snapshot carries no run boundary and is dropped
+            # without clearing prior valid usage.
+            return
+        last = _extract_codex_last(token_usage)
+        with self.lock:
+            row = self.db.execute(
+                "SELECT runs.* FROM runs JOIN conversations "
+                "ON runs.conversation=conversations.id JOIN run_turns "
+                "ON run_turns.run=runs.id WHERE conversations.thread=? "
+                "AND run_turns.turn=?", (thread, turn)).fetchone()
+            if row is None:
+                starting = self.db.execute(
+                    "SELECT 1 FROM runs JOIN conversations ON runs.conversation=conversations.id "
+                    "WHERE conversations.thread=? AND runs.phase='starting'",
+                    (thread,)).fetchone()
+                queued_start = any(settings.get("threadId") == thread
+                    and run_id in self._next_turn_start
+                    for run_id, settings in self._turn_settings.items())
+                if (starting or queued_start) and len(self._early_notifications) < 100:
+                    self._early_notifications.append(("thread/tokenUsage/updated", params))
+                return
+            current = dict(row)
+            run_id = current["id"]
+            conversation_id = current["conversation"]
+            created = current["created"]
+            try:
+                stored_baseline = _parse_stored_codex_usage(current.get("usage_baseline"))
+            except Exception:
+                stored_baseline = None
+            try:
+                stored_cumulative = _parse_stored_codex_usage(current.get("usage_cumulative"))
+            except Exception:
+                stored_cumulative = None
+            try:
+                prior_delta = _parse_stored_codex_usage(current.get("usage"))
+            except Exception:
+                prior_delta = None
+            stored_baseline = stored_baseline or {}
+            stored_cumulative = stored_cumulative or {}
+            prior_delta = prior_delta or {}
+            try:
+                predecessor = self._predecessor_cumulative(
+                    conversation_id, created, exclude_run_id=run_id)
+            except Exception:
+                predecessor = None
+            predecessor = predecessor or {}
+            try:
+                has_prior = self._has_prior_runs(
+                    conversation_id, created, exclude_run_id=run_id)
+            except Exception:
+                has_prior = bool(predecessor)
+            # Effective baseline per field: the freshest proven predecessor
+            # total wins over the admission snapshot, so a late predecessor
+            # update cannot leak into this turn. Fresh threads imply zero.
+            new_baseline: dict[str, int] = dict(stored_baseline)
+            new_cumulative: dict[str, int] = dict(stored_cumulative)
+            new_delta: dict[str, int] = dict(prior_delta)
+            baseline_changed = False
+            cumulative_changed = False
+            delta_changed = False
+            for field in _CODEX_USAGE_FIELDS:
+                if field not in total:
+                    continue
+                current_total = total[field]
+                # Decreasing vs this run's own prior end is a reset/replay:
+                # keep the fieldwise max and never publish a smaller delta.
+                prior_end = stored_cumulative.get(field)
+                if (isinstance(prior_end, int) and not isinstance(prior_end, bool)
+                        and current_total < prior_end):
+                    continue
+                candidates: list[int] = []
+                if field in stored_baseline and isinstance(stored_baseline[field], int):
+                    candidates.append(int(stored_baseline[field]))
+                if field in predecessor and isinstance(predecessor[field], int):
+                    candidates.append(int(predecessor[field]))
+                if candidates:
+                    effective = max(candidates)
+                elif not has_prior:
+                    effective = 0
+                elif last is not None and field in last:
+                    candidate_last = last[field]
+                    if (not isinstance(candidate_last, int)
+                            or isinstance(candidate_last, bool)
+                            or current_total < candidate_last):
+                        # Cannot prove a migration baseline; still record the
+                        # cumulative for future boundaries but publish nothing.
+                        if (field not in new_cumulative
+                                or current_total > new_cumulative[field]):
+                            new_cumulative[field] = int(current_total)
+                            cumulative_changed = True
+                        continue
+                    effective = int(current_total) - int(candidate_last)
+                else:
+                    if (field not in new_cumulative
+                            or current_total > new_cumulative[field]):
+                        new_cumulative[field] = int(current_total)
+                        cumulative_changed = True
+                    continue
+                if current_total < effective:
+                    # Decreasing/reset vs the proven baseline: drop fieldwise.
+                    continue
+                if field not in new_baseline or effective > new_baseline[field]:
+                    new_baseline[field] = int(effective)
+                    baseline_changed = True
+                if (field not in new_cumulative
+                        or current_total > new_cumulative[field]):
+                    new_cumulative[field] = int(current_total)
+                    cumulative_changed = True
+                derived = int(current_total) - int(new_baseline[field])
+                if derived < 0:
+                    continue
+                if new_delta.get(field) != derived:
+                    new_delta[field] = int(derived)
+                    delta_changed = True
+            # Drop unknown stored fields that could never have validated.
+            new_baseline = {key: value for key, value in new_baseline.items()
+                            if key in _CODEX_USAGE_FIELDS}
+            new_cumulative = {key: value for key, value in new_cumulative.items()
+                              if key in _CODEX_USAGE_FIELDS}
+            new_delta = {key: value for key, value in new_delta.items()
+                         if key in _CODEX_USAGE_FIELDS}
+            if not new_delta and prior_delta:
+                # Never clear a proven delta on a bad update; keep history.
+                new_delta = dict(prior_delta)
+                delta_changed = False
+            with self.db:
+                if baseline_changed or cumulative_changed or delta_changed or not prior_delta:
+                    baseline_payload = (json.dumps(new_baseline, sort_keys=True,
+                                                   separators=(",", ":"))
+                                          if new_baseline else None)
+                    cumulative_payload = (json.dumps(new_cumulative, sort_keys=True,
+                                                     separators=(",", ":"))
+                                            if new_cumulative else None)
+                    if new_delta:
+                        delta_payload = json.dumps(new_delta, sort_keys=True,
+                                                 separators=(",", ":"))
+                    else:
+                        # No provable run usage yet; leave the public field
+                        # absent rather than synthesizing zeros.
+                        delta_payload = None
+                        if not prior_delta:
+                            # Nothing to persist yet unless cumulative/baseline
+                            # advanced for future boundaries.
+                            if not (baseline_changed or cumulative_changed):
+                                return
+                    try:
+                        self.db.execute(
+                            "UPDATE runs SET usage=?,usage_baseline=?,usage_cumulative=?,updated=? "
+                            "WHERE id=?",
+                            (delta_payload, baseline_payload, cumulative_payload,
+                             _now(), run_id))
+                    except Exception:
+                        # Legacy state without the new columns keeps the last
+                        # provable delta rather than refusing accounting.
+                        if new_delta:
+                            fallback = json.dumps(new_delta, sort_keys=True,
+                                                separators=(",", ":"))
+                            self.db.execute(
+                                "UPDATE runs SET usage=?,updated=? WHERE id=?",
+                                (fallback, _now(), run_id))
+
+    def _notification(self, method: str, params: dict) -> None:
+        if not isinstance(params, dict):
+            return
+        if method == "thread/tokenUsage/updated":
+            self._notification_token_usage(params)
+            return
+        thread = params.get("threadId")
+        raw_turn = params.get("turn")
+        turn = (raw_turn.get("id") if isinstance(raw_turn, dict) else None) or params.get("turnId")
+        if not isinstance(thread, str) or not isinstance(turn, str):
+            return
+        with self.lock:
+            row = self.db.execute(
+                "SELECT runs.*, conversations.thread FROM runs JOIN conversations "
+                "ON runs.conversation=conversations.id WHERE conversations.thread=? "
+                "AND runs.turn=? AND runs.phase='active'", (thread, turn)).fetchone()
+            if row is None:
+                starting = self.db.execute(
+                    "SELECT 1 FROM runs JOIN conversations ON runs.conversation=conversations.id "
+                    "WHERE conversations.thread=? AND runs.phase='starting'",
+                    (thread,)).fetchone()
+                queued_start = any(settings.get("threadId") == thread
+                    and run_id in self._next_turn_start
+                    for run_id, settings in self._turn_settings.items())
+                if (starting or queued_start) and len(self._early_notifications) < 100:
+                    self._early_notifications.append((method, params))
+                return
+            run = dict(row)
+            if method == "turn/completed":
+                native_status = (params.get("turn") or {}).get("status")
+                outcome = {"completed": "succeeded", "interrupted": "interrupted",
+                           "failed": "failed"}.get(native_status, "failed")
+                native_error = (params.get("turn") or {}).get("error")
+                if isinstance(native_error, dict):
+                    native_error = native_error.get("message")
+                with self.db:
+                    if (outcome == "succeeded" and run["id"] not in self._cancel_requested
+                            and self._queued_inputs.get(run["id"])
+                            and run["id"] not in self._next_turn_start):
+                        self._next_turn_start.add(run["id"])
+                        self.db.execute("UPDATE runs SET turn=NULL,active_state='running',"
+                                        "updated=? WHERE id=? AND phase='active'",
+                                        (_now(), run["id"]))
+                        for interaction_id, entry in list(self.pending.items()):
+                            if entry["public"]["runId"] == run["id"]:
+                                self.pending.pop(interaction_id, None)
+                        threading.Thread(target=self._start_queued_turn,
+                            args=(run["id"], turn), daemon=True).start()
+                    else:
+                        if run["id"] in self._cancel_requested and outcome == "succeeded":
+                            outcome = "interrupted"
+                        self._finish_run(run, outcome, native_error or "")
+                return
+            if method not in ("item/started", "item/completed"):
+                return
+            item = params.get("item") or {}
+            if not isinstance(item, dict) or not isinstance(item.get("id"), str):
+                return
+            kind = {"commandExecution": "command", "fileChange": "file_change",
+                    "mcpToolCall": "tool_call", "webSearch": "search",
+                    "collabToolCall": "subagent", "agentMessage": "other"}.get(
+                        item.get("type"), "other")
+            native_id = item["id"][:200]
+            if item.get("type") == "fileChange" and isinstance(item.get("changes"), list):
+                # Remembered so a file change approval is judged by its paths.
+                self._file_changes[item["id"]] = [
+                    change["path"] for change in item["changes"][:200]
+                    if isinstance(change, dict) and isinstance(change.get("path"), str)]
+                while len(self._file_changes) > _MAX_FILE_CHANGE_ITEMS:
+                    self._file_changes.pop(next(iter(self._file_changes)))
+            summary = _clean(item.get("command") or item.get("text") or item.get("type"), 500)
+            native_status = item.get("status")
+            status = (native_status if native_status in ("completed", "failed", "declined")
+                      else "completed" if method == "item/completed" else "running")
+            result_summary = {}
+            if method == "item/completed":
+                if isinstance(item.get("exitCode"), int):
+                    result_summary["exitCode"] = item["exitCode"]
+                if isinstance(item.get("durationMs"), int):
+                    result_summary["durationMs"] = item["durationMs"]
+                if isinstance(item.get("aggregatedOutput"), str):
+                    result_summary["outputPreview"] = _clean(item["aggregatedOutput"], 1000)
+            activity_id = "act_" + sha256((run["id"] + ":" + native_id).encode()).hexdigest()[:24]
+            with self.db:
+                self.db.execute(
+                    "INSERT INTO activities(id,run,native_id,kind,status,summary,result,created,updated) "
+                    "VALUES(?,?,?,?,?,?,?,?,?) ON CONFLICT(run,native_id) DO UPDATE SET "
+                    "status=CASE WHEN activities.status IN ('completed','failed','declined') "
+                    "THEN activities.status ELSE excluded.status END,"
+                    "summary=excluded.summary,"
+                    "result=CASE WHEN activities.status IN ('completed','failed','declined') "
+                    "AND excluded.status='running' THEN activities.result "
+                    "ELSE excluded.result END,"
+                    "updated=excluded.updated",
+                    (activity_id, run["id"], native_id, kind, status, summary,
+                     json.dumps(result_summary), _now(), _now()))
+                if item.get("type") == "agentMessage" and method == "item/completed":
+                    self.db.execute("UPDATE runs SET result=?,updated=? WHERE id=?",
+                                    (_clean(item.get("text"), 20000), _now(), run["id"]))
+            self._emit("activity." + status, run["conversation"], run["id"], activity_id)
+
+    def _approval_mode(self, rules: dict, cwd: str, method: str,
+                       params: dict) -> tuple[str, str]:
+        """Decide one native approval from a profile run's rules."""
+        if method == "item/permissions/requestApproval":
+            # Extra sandbox permissions would outlive the decision at hand.
+            return "deny", "Additional sandbox permissions are not allowed"
+        if method == "item/commandExecution/requestApproval":
+            command = params.get("command")
+            if isinstance(command, list):
+                # Quoted, so an argv like [zsh, -lc, script] keeps its script whole.
+                command = shlex.join(str(part) for part in command)
+            return profiles.command_mode(rules, command)
+        with self.lock:
+            paths = self._file_changes.get(params.get("itemId"))
+        if not paths:
+            # Unknown targets could be protected paths: never allow blindly.
+            if rules["write_inside"] == "deny" and rules["write_outside"] == "deny":
+                return "deny", "File writes are disabled by this security profile"
+            return "ask", ""
+        mode = "allow"
+        for path in paths:
+            decision, reason = profiles.path_mode(rules, cwd, path, write=True)
+            if decision == "deny":
+                return "deny", reason
+            mode = profiles.stricter(mode, decision)
+        return mode, ""
+
+    def _answer_approval(self, request_id: int | str, method: str, params: dict,
+                         mode: str) -> None:
+        if method == "item/permissions/requestApproval":
+            self.rpc.respond(request_id, {"permissions": {}, "scope": "turn"})
+            return
+        available = params.get("availableDecisions")
+        if not isinstance(available, list):
+            available = ["accept", "decline", "cancel"]
+        # Only ever this one request: no session grants or policy amendments.
+        wanted = ("accept",) if mode == "allow" else ("decline", "cancel")
+        choice = next((item for item in wanted if item in available), None)
+        if choice is None:
+            self.rpc.respond(request_id, error={"code": -32602,
+                "message": "The security profile's decision is unavailable for this request"})
+        else:
+            self.rpc.respond(request_id, {"decision": choice})
+
+    def _request(self, request_id: int | str, method: str, params: dict) -> None:
+        if not isinstance(params, dict):
+            params = {}
+        if method not in {
+            "item/commandExecution/requestApproval", "item/fileChange/requestApproval",
+            "item/permissions/requestApproval", "item/tool/requestUserInput",
+        }:
+            self.rpc.respond(request_id, error={"code": -32601,
+                                                "message": "Unsupported adapter interaction"})
+            return
+        thread = params.get("threadId")
+        turn = params.get("turnId")
+        with self.lock:
+            row = self.db.execute(
+                "SELECT runs.id,runs.conversation FROM runs JOIN conversations "
+                "ON runs.conversation=conversations.id WHERE conversations.thread=? "
+                "AND runs.turn=? AND runs.phase='active'", (thread, turn)).fetchone()
+            if row is None:
+                starting = self.db.execute(
+                    "SELECT 1 FROM runs JOIN conversations ON runs.conversation=conversations.id "
+                    "WHERE conversations.thread=? AND runs.phase='starting'",
+                    (thread,)).fetchone()
+                queued_start = any(settings.get("threadId") == thread
+                    and run_id in self._next_turn_start
+                    for run_id, settings in self._turn_settings.items())
+                if (starting or queued_start) and len(self._early_requests) < 100:
+                    self._early_requests.append((request_id, method, params))
+                    return
+                self.rpc.respond(request_id, error={"code": -32602,
+                                                    "message": "Unowned native interaction"})
+                return
+            run_id = row["id"]
+            owned = self._conversation(row["conversation"])
+            rules = self._run_rules.get(run_id)
+            if rules is not None and method.endswith("requestApproval"):
+                mode, reason = self._approval_mode(rules, owned["cwd"], method, params)
+                if mode != "ask":
+                    if mode == "deny" and method == "item/commandExecution/requestApproval":
+                        with self.db:
+                            self.db.execute("UPDATE runs SET error=?,updated=? WHERE id=?",
+                                (_clean("Security profile denied a command: " + reason, 300),
+                                 _now(), run_id))
+                    self._answer_approval(request_id, method, params, mode)
+                    return
+            interaction_id = _id("int_")
+            choices = []
+            responses = {}
+            if method.endswith("requestApproval") and method != "item/permissions/requestApproval":
+                decisions = params.get("availableDecisions")
+                if not isinstance(decisions, list):
+                    decisions = ["accept", "decline", "cancel"]
+                for decision in decisions[:20]:
+                    # Session-wide grants and policy amendments outlive this
+                    # exact request, so this profile exposes only one-shot
+                    # approval or denial.
+                    if decision not in ("accept", "decline", "cancel"):
+                        continue
+                    choice_id = _id("choice_")
+                    semantic = "approve" if decision == "accept" else "deny" if decision in ("decline", "cancel") else "other"
+                    choices.append({"id": choice_id, "label": _clean(decision, 120),
+                                    "semantic": semantic})
+                    responses[choice_id] = {"decision": decision}
+                if not choices:
+                    self.rpc.respond(request_id, error={"code": -32602,
+                        "message": "No bounded approval decision is available"})
+                    return
+            elif method == "item/permissions/requestApproval":
+                requested = params.get("permissions") or {}
+                for label, response in (
+                    ("Grant requested permissions for this turn",
+                     {"permissions": requested, "scope": "turn"}),
+                    ("Deny", {"permissions": {}, "scope": "turn"}),
+                ):
+                    choice_id = _id("choice_")
+                    choices.append({"id": choice_id, "label": label,
+                                    "semantic": "approve" if requested and response["permissions"] else "deny"})
+                    responses[choice_id] = response
+            else:
+                # Form response validation is intentionally handled on resolve.
+                pass
+            raw_fields = params.get("questions") if not choices else None
+            fields = None
+            if isinstance(raw_fields, list):
+                fields = []
+                for question in raw_fields[:20]:
+                    if not isinstance(question, dict):
+                        continue
+                    options = question.get("options")
+                    if not isinstance(options, list):
+                        options = []
+                    fields.append({"id": _clean(question.get("id"), 100),
+                                   "header": _clean(question.get("header"), 100),
+                                   "question": _clean(question.get("question"), 1000),
+                                   "options": [{"label": _clean(option.get("label"), 100),
+                                                "description": _clean(option.get("description"), 300)}
+                                               for option in options[:20]
+                                               if isinstance(option, dict)]})
+            requested = params.get("permissions") if method == "item/permissions/requestApproval" else None
+            if isinstance(requested, dict):
+                requested = {str(key)[:100]: _clean(value, 300)
+                             for key, value in list(requested.items())[:20]}
+            else:
+                requested = None
+            interaction = {"id": interaction_id, "runId": run_id,
+                           "kind": "choice" if choices else "form",
+                           "state": "pending", "title": _clean(params.get("reason") or method, 200),
+                           "resource": _clean(params.get("command") or params.get("cwd") or
+                                              params.get("path"), 1000),
+                           "requested": requested,
+                           "choices": choices, "fields": fields,
+                           "nativeRequestId": str(request_id),
+                           "requestMethod": method}
+            self.pending[interaction_id] = {"public": interaction,
+                                            "rpc_id": request_id,
+                                            "responses": responses,
+                                            "params": params}
+            with self.db:
+                self.db.execute(
+                    "UPDATE runs SET active_state='waiting_interaction',updated=? WHERE id=?",
+                    (_now(), run_id))
+            self._emit("interaction.pending", row["conversation"], run_id,
+                       interaction=interaction_id)
+
+    def interactions(self, run_id: str) -> dict:
+        self._run(run_id)
+        with self.lock:
+            return {"interactions": [entry["public"] for entry in self.pending.values()
+                                     if entry["public"]["runId"] == run_id]}
+
+    def resolve(self, interaction_id: str, body: dict) -> dict:
+        with self.lock:
+            entry = self.pending.get(interaction_id)
+            if entry is None:
+                raise AdapterFailure("Interaction is stale or unknown", 409,
+                                     "interaction_stale")
+            interaction = entry["public"]
+            run = self._run(interaction["runId"])
+            if run["phase"] != "active":
+                raise AdapterFailure("Interaction run is no longer active", 409,
+                                     "interaction_stale")
+            if interaction["kind"] == "choice":
+                response = entry["responses"].get(body.get("choiceId"))
+                if response is None:
+                    raise AdapterFailure("Choice is not available")
+            else:
+                answers = body.get("answers")
+                if not isinstance(answers, dict) or len(json.dumps(answers)) > 16000:
+                    raise AdapterFailure("Invalid form response")
+                method = interaction["requestMethod"]
+                if method == "item/tool/requestUserInput":
+                    question_ids = {q.get("id") for q in entry["params"].get("questions", [])
+                                    if isinstance(q, dict)}
+                    if set(answers) != question_ids:
+                        raise AdapterFailure("Form answers do not match the request")
+                    if any(not isinstance(answer, dict)
+                           or not isinstance(answer.get("answers"), list)
+                           or len(answer["answers"]) > 20
+                           or any(not isinstance(item, str) or len(item) > 2000
+                                  for item in answer["answers"])
+                           for answer in answers.values()):
+                        raise AdapterFailure("Invalid form answers")
+                    response = {"answers": answers}
+                else:
+                    raise AdapterFailure("Form kind is unsupported", 501, "unsupported_interaction")
+            try:
+                self.rpc.respond(entry["rpc_id"], response)
+            except CodexRpcError as exc:
+                raise AdapterFailure(_clean(str(exc), 300), 502, "runtime_unavailable") from None
+            self.pending.pop(interaction_id, None)
+            remaining = any(p["public"]["runId"] == run["id"] for p in self.pending.values())
+            with self.db:
+                self.db.execute("UPDATE runs SET active_state=?,updated=? WHERE id=?",
+                                ("waiting_interaction" if remaining else "running", _now(), run["id"]))
+            self._emit("interaction.resolved", run["conversation"], run["id"],
+                       interaction=interaction_id)
+            return {"id": interaction_id, "state": "resolved", "runId": run["id"]}
+
+    def activities(self, run_id: str) -> dict:
+        self._run(run_id)
+        with self.lock:
+            rows = self.db.execute(
+                "SELECT * FROM activities WHERE run=? ORDER BY created,id LIMIT 1000",
+                (run_id,)).fetchall()
+        return {"activities": [self._activity_public(dict(row)) for row in rows]}
+
+    def _activity_public(self, row: dict) -> dict:
+        return {"id": row["id"], "runId": row["run"], "nativeId": row["native_id"],
+                "kind": row["kind"], "status": row["status"],
+                "input": {"summary": row["summary"]},
+                "result": json.loads(row["result"]),
+                "createdAt": row["created"], "updatedAt": row["updated"]}
+
+    def activity(self, activity_id: str) -> dict:
+        with self.lock:
+            row = self.db.execute("SELECT * FROM activities WHERE id=?",
+                                  (activity_id,)).fetchone()
+        if row is None:
+            raise AdapterFailure("Activity not found", 404, "not_found")
+        return self._activity_public(dict(row))
+
+    def events(self, after: int, wait_ms: int) -> dict:
+        wait_seconds = min(max(wait_ms, 0), 25000) / 1000
+        with self.condition:
+            if after >= self.cursor and wait_seconds:
+                self.condition.wait(wait_seconds)
+            events = [event for event in self.events_buffer if event["cursor"] > after]
+            return {"instanceId": self.instance_id, "cursor": self.cursor,
+                    "events": events[:100]}
+
+    def close(self) -> None:
+        if self._closed:
+            return
+        self._closed = True
+        self.rpc.close()
+        self.db.close()
+        fcntl.flock(self._lock_fd, fcntl.LOCK_UN)
+        os.close(self._lock_fd)

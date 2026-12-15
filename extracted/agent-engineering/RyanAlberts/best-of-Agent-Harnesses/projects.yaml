@@ -1,0 +1,764 @@
+configuration:
+  min_stars: 0
+  min_projectrank: 0
+  require_github: True
+  allowed_licenses: ["all"]
+  hide_project_license: True
+  markdown_header_file: "config/header.md"
+  markdown_footer_file: "config/footer.md"
+  projects_history_folder: "history"
+
+categories:
+  - category: "progressive-disclosure"
+    title: "Progressive disclosure harnesses"
+    subtitle: "Formats, runtimes, and patterns that reveal context, tools, or instructions in layers—index first, details on demand—to control tokens and improve agent focus (the \"map, not encyclopedia\" principle)."
+  - category: "coding-agent-products"
+    title: "Coding agent products (IDEs, CLIs, full suites)"
+    subtitle: "Turnkey coding agents you install and run: IDE extensions, terminal CLIs, Dockerized workspaces. Each entry notes which part is the harness (the agent loop, tool wiring, approval model) versus the UI shell (VS Code extension, TUI, browser client)."
+  - category: "coding-harness-configs"
+    title: "Coding harness configs and SDKs"
+    subtitle: "Skill packs, slash-command libraries, meta-prompting frameworks, and official SDKs that give you the harness (the agent loop, planning, memory, hooks) without bundling a specific IDE or CLI shell."
+  - category: "personal-agent-runtimes"
+    title: "Personal agent runtimes"
+    subtitle: "Always-on, self-hosted agents you run as a daemon and talk to from chat apps: gateway runtimes, second brains, and self-improving assistants. The agent as a product you operate, not a library you build with."
+  - category: "frameworks"
+    title: "Frameworks"
+    subtitle: "General-purpose agent and LLM application frameworks (the app layer, not harnesses per se)."
+  - category: "multi-agent"
+    title: "Multi-agent and orchestration"
+    subtitle: "Harnesses and patterns for multi-agent coordination and handoffs."
+  - category: "plugins-mcp-cli"
+    title: "Plugins, MCPs, CLI tools"
+    subtitle: "IDE plugins, concrete MCP servers, and CLI tools that give agents tools and context."
+  - category: "memory"
+    title: "Memory and state"
+    subtitle: "Persistent memory layers that give agents recall across turns and sessions: knowledge graphs, vector stores, and session-capture tools that survive a restart. The state a harness needs but rarely ships with."
+  - category: "evaluation"
+    title: "Evaluation and benchmarking harnesses"
+    subtitle: "Agentic eval systems, reasoning benchmarks, and open agent benchmarks."
+  - category: "observability"
+    title: "Observability and eval-ops"
+    subtitle: "Tracing, monitoring, and production evaluation for live agent runs: capture every step, tool call, and token, then score and debug in the loop. Distinct from the fixed-task benchmarks above—this is what you run against your own traffic."
+  - category: "research-task"
+    title: "Research and task-specific harnesses"
+    subtitle: "Deep research, document QA, and domain-specific agent loops."
+  - category: "libraries-sdks"
+    title: "Libraries and SDKs"
+    subtitle: "Lightweight runtimes, tool loops, and provider-agnostic harness primitives."
+
+labels:
+  - label: "python"
+    image: "https://www.python.org/static/favicon.ico"
+    description: "Python-based"
+  - label: "javascript"
+    image: "https://cdn.icon-icons.com/icons2/2108/PNG/512/javascript_icon_130900.png"
+    description: "JavaScript/TypeScript-based"
+
+projects:
+  # Progressive disclosure harnesses
+  - name: agents.md
+    github_id: agentsmd/agents.md
+    labels: ["javascript"]
+    category: "progressive-disclosure"
+  - name: awesome-cursorrules
+    github_id: PatrickJS/awesome-cursorrules
+    category: "progressive-disclosure"
+  - name: MCP-Zero
+    github_id: xfey/MCP-Zero
+    category: "progressive-disclosure"
+  - name: langgraph-bigtool
+    github_id: langchain-ai/langgraph-bigtool
+    labels: ["python"]
+    category: "progressive-disclosure"
+  - name: ToolGen
+    github_id: Reason-Wang/ToolGen
+    labels: ["python"]
+    category: "progressive-disclosure"
+  - name: ToolRAG
+    github_id: antl3x/ToolRAG
+    category: "progressive-disclosure"
+  - name: context-mode
+    github_id: mksglu/context-mode
+    category: "progressive-disclosure"
+  - name: Headroom
+    github_id: headroomlabs-ai/headroom
+    category: "progressive-disclosure"
+  # Coding agent products (IDEs, CLIs, full suites)
+  - name: Prime Agent
+    github_id: PrimeIntellect-ai/prime-agent
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: oh-my-pi
+    github_id: can1357/oh-my-pi
+    labels: ["rust"]
+    category: "coding-agent-products"
+  - name: pi
+    github_id: earendil-works/pi
+    category: "coding-agent-products"
+  - name: AgentBox
+    github_id: madarco/agentbox
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Proliferate
+    github_id: proliferate-ai/proliferate
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Cline
+    github_id: cline/cline
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Roo-Code
+    github_id: RooCodeInc/Roo-Code
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Codex
+    github_id: openai/codex
+    category: "coding-agent-products"
+  - name: Gemini CLI
+    github_id: google-gemini/gemini-cli
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: crush
+    github_id: charmbracelet/crush
+    category: "coding-agent-products"
+  - name: opencode
+    github_id: anomalyco/opencode
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: OpenHands
+    github_id: OpenHands/OpenHands
+    labels: ["python"]
+    category: "coding-agent-products"
+  - name: goose
+    github_id: aaif-goose/goose
+    category: "coding-agent-products"
+  - name: claw-code-agent
+    github_id: HarnessLab/claw-code-agent
+    labels: ["python"]
+    category: "coding-agent-products"
+  - name: Open Interpreter
+    github_id: openinterpreter/openinterpreter
+    labels: ["python"]
+    category: "coding-agent-products"
+  - name: qwen-code
+    github_id: QwenLM/qwen-code
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Kilo Code
+    github_id: Kilo-Org/kilocode
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Symphony
+    github_id: openai/symphony
+    category: "coding-agent-products"
+  - name: vibe-kanban
+    github_id: BloopAI/vibe-kanban
+    category: "coding-agent-products"
+  - name: eigent
+    github_id: eigent-ai/eigent
+    category: "coding-agent-products"
+  - name: jcode
+    github_id: 1jehuang/jcode
+    labels: ["rust"]
+    category: "coding-agent-products"
+  - name: cc-haha
+    github_id: NanmiCoder/cc-haha
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: YYLO
+    github_id: yylo-dev/yylo
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: DeepSeek Harness
+    github_id: deepseek-ai/deepseek-harness
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Grok Build
+    github_id: xai-org/grok-build
+    labels: ["rust"]
+    category: "coding-agent-products"
+  - name: Codewhale
+    github_id: codewhale-hq/Codewhale
+    labels: ["rust"]
+    category: "coding-agent-products"
+  - name: Empryo
+    github_id: proxysoul/Empryo
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Tianshu Harness
+    github_id: huiliyi37/Tianshu-harness
+    labels: ["javascript"]
+    category: "coding-agent-products"
+  - name: Orbi
+    github_id: orbi-build/orbi
+    labels: ["python"]
+    category: "coding-agent-products"
+  - name: rpi
+    github_id: bigfish1913/pi-rust
+    labels: ["rust"]
+    category: "coding-agent-products"
+  # Coding harness configs and SDKs
+  - name: LoopTroop
+    github_id: looptroop-ai/LoopTroop
+    labels: ["javascript"]
+    category: "coding-harness-configs"
+  - name: get-shit-done
+    github_id: open-gsd/gsd-core
+    category: "coding-harness-configs"
+  - name: GStack
+    github_id: garrytan/gstack
+    labels: ["javascript"]
+    category: "coding-harness-configs"
+  - name: superpowers
+    github_id: obra/superpowers
+    category: "coding-harness-configs"
+  - name: pmstack
+    github_id: RyanAlberts/pmstack
+    category: "coding-harness-configs"
+  - name: Claude Agent SDK
+    github_id: anthropics/claude-agent-sdk-python
+    labels: ["python"]
+    category: "coding-harness-configs"
+  - name: AutoHarness
+    github_id: aiming-lab/AutoHarness
+    labels: ["python"]
+    category: "coding-harness-configs"
+  - name: RepoMaster
+    github_id: QuantaAlpha/RepoMaster
+    labels: ["python"]
+    category: "coding-harness-configs"
+  - name: SWE-agent
+    github_id: SWE-agent/SWE-agent
+    labels: ["python"]
+    category: "coding-harness-configs"
+  - name: Anthropic Skills
+    github_id: anthropics/skills
+    category: "coding-harness-configs"
+  - name: Claude Code Subagents
+    github_id: wshobson/agents
+    category: "coding-harness-configs"
+  - name: agents-cli
+    github_id: google/agents-cli
+    category: "coding-harness-configs"
+  - name: skillhub
+    github_id: iflytek/skillhub
+    category: "coding-harness-configs"
+  - name: awesome-claude-code
+    github_id: hesreallyhim/awesome-claude-code
+    category: "coding-harness-configs"
+  - name: Agent Skills
+    github_id: addyosmani/agent-skills
+    category: "coding-harness-configs"
+  - name: planning-with-files
+    github_id: OthmanAdi/planning-with-files
+    category: "coding-harness-configs"
+  - name: Meta-Harness
+    github_id: stanford-iris-lab/meta-harness
+    category: "coding-harness-configs"
+  - name: Ouroboros (Q00)
+    github_id: Q00/ouroboros
+    labels: ["python"]
+    category: "coding-harness-configs"
+  # Personal agent runtimes
+  - name: QM
+    github_id: yc-software/qm
+    labels: ["javascript"]
+    category: "personal-agent-runtimes"
+  - name: OpenJarvis
+    github_id: open-jarvis/OpenJarvis
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  - name: Talon
+    github_id: thefalconry/talon
+    labels: ["javascript"]
+    category: "personal-agent-runtimes"
+  - name: OpenClaw
+    github_id: openclaw/openclaw
+    labels: ["javascript"]
+    category: "personal-agent-runtimes"
+  - name: Hermes
+    github_id: NousResearch/hermes-agent
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  - name: Khoj
+    github_id: khoj-ai/khoj
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  - name: Eliza
+    github_id: elizaOS/eliza
+    labels: ["javascript"]
+    category: "personal-agent-runtimes"
+  - name: Agent Zero
+    github_id: agent0ai/agent-zero
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  - name: OpenHarness (HKUDS)
+    github_id: HKUDS/OpenHarness
+    category: "personal-agent-runtimes"
+  - name: AIlice
+    github_id: myshell-ai/AIlice
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  - name: nanobot
+    github_id: HKUDS/nanobot
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  - name: CowAgent
+    github_id: zhayujie/CowAgent
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  - name: AnythingLLM
+    github_id: Mintplex-Labs/anything-llm
+    labels: ["javascript"]
+    category: "personal-agent-runtimes"
+  - name: Ouroboros (razzant)
+    github_id: razzant/ouroboros
+    labels: ["python"]
+    category: "personal-agent-runtimes"
+  # Frameworks
+  - name: langgraph
+    github_id: langchain-ai/langgraph
+    labels: ["python"]
+    category: "frameworks"
+  - name: langchain
+    github_id: langchain-ai/langchain
+    labels: ["python"]
+    category: "frameworks"
+  - name: llama-index
+    github_id: run-llama/llama_index
+    labels: ["python"]
+    category: "frameworks"
+  - name: semantic-kernel
+    github_id: microsoft/semantic-kernel
+    labels: ["python"]
+    category: "frameworks"
+  - name: mastra
+    github_id: mastra-ai/mastra
+    labels: ["javascript"]
+    category: "frameworks"
+  - name: agno
+    github_id: agno-agi/agno
+    labels: ["python"]
+    category: "frameworks"
+  - name: letta
+    github_id: letta-ai/letta
+    labels: ["python"]
+    category: "frameworks"
+  - name: langflow
+    github_id: langflow-ai/langflow
+    labels: ["python"]
+    category: "frameworks"
+  - name: rasa
+    github_id: RasaHQ/rasa
+    labels: ["python"]
+    category: "frameworks"
+  - name: botpress
+    github_id: botpress/botpress
+    labels: ["javascript"]
+    category: "frameworks"
+  - name: Dify
+    github_id: langgenius/dify
+    labels: ["python"]
+    category: "frameworks"
+  - name: n8n
+    github_id: n8n-io/n8n
+    labels: ["javascript"]
+    category: "frameworks"
+  - name: AutoGPT
+    github_id: Significant-Gravitas/AutoGPT
+    labels: ["python"]
+    category: "frameworks"
+  - name: Bee Agent Framework
+    github_id: i-am-bee/beeai-framework
+    category: "frameworks"
+  - name: agent-squad
+    github_id: 2FastLabs/agent-squad
+    category: "frameworks"
+  - name: SuperAgentX
+    github_id: superagentxai/superagentx
+    labels: ["python"]
+    category: "frameworks"
+  - name: AgentVerse
+    github_id: OpenBMB/AgentVerse
+    labels: ["python"]
+    category: "frameworks"
+  - name: R2R
+    github_id: SciPhi-AI/R2R
+    labels: ["python"]
+    category: "frameworks"
+  - name: Google ADK
+    github_id: google/adk-python
+    labels: ["python"]
+    category: "frameworks"
+  - name: AgentStack
+    github_id: agentstack-ai/AgentStack
+    category: "frameworks"
+  - name: AgentSilex
+    github_id: howl-anderson/agentsilex
+    labels: ["python"]
+    category: "frameworks"
+  - name: Flowise
+    github_id: FlowiseAI/Flowise
+    labels: ["javascript"]
+    category: "frameworks"
+  - name: browser-use
+    github_id: browser-use/browser-use
+    labels: ["python"]
+    category: "frameworks"
+  - name: Stagehand
+    github_id: browserbase/stagehand
+    labels: ["javascript"]
+    category: "frameworks"
+  - name: youtu-agent
+    github_id: TencentCloudADP/youtu-agent
+    category: "frameworks"
+  - name: Haystack
+    github_id: deepset-ai/haystack
+    labels: ["python"]
+    category: "frameworks"
+  # Multi-agent and orchestration
+  - name: openai-agents-python
+    github_id: openai/openai-agents-python
+    labels: ["python"]
+    category: "multi-agent"
+  - name: crewAI
+    github_id: crewAIInc/crewAI
+    labels: ["python"]
+    category: "multi-agent"
+  - name: AG2
+    github_id: ag2ai/ag2
+    labels: ["python"]
+    category: "multi-agent"
+  - name: PraisonAI
+    github_id: MervinPraison/PraisonAI
+    labels: ["python"]
+    category: "multi-agent"
+  - name: AgentRL
+    github_id: THUDM/AgentRL
+    labels: ["python"]
+    category: "multi-agent"
+  - name: MetaGPT
+    github_id: FoundationAgents/MetaGPT
+    labels: ["python"]
+    category: "multi-agent"
+  - name: OpenManus
+    github_id: FoundationAgents/OpenManus
+    labels: ["python"]
+    category: "multi-agent"
+  - name: ChatDev
+    github_id: OpenBMB/ChatDev
+    labels: ["python"]
+    category: "multi-agent"
+  - name: Microsoft Agent Framework
+    github_id: microsoft/agent-framework
+    labels: ["python"]
+    category: "multi-agent"
+  - name: hive
+    github_id: aden-hive/hive
+    labels: ["python"]
+    category: "multi-agent"
+  - name: CUGA
+    github_id: cuga-project/cuga-agent
+    labels: ["python"]
+    category: "multi-agent"
+  - name: omnigent
+    github_id: omnigent-ai/omnigent
+    labels: ["python"]
+    category: "multi-agent"
+  - name: Agent Teams AI
+    github_id: 777genius/agent-teams-ai
+    labels: ["javascript"]
+    category: "multi-agent"
+  - name: Open Multi-Agent
+    github_id: open-multi-agent/open-multi-agent
+    labels: ["javascript"]
+    category: "multi-agent"
+  - name: Orkas
+    github_id: Orkas-AI/Orkas
+    labels: ["javascript"]
+    category: "multi-agent"
+  - name: fractal
+    github_id: plasma-ai/fractal
+    labels: ["python"]
+    category: "multi-agent"
+  - name: Claudexor
+    github_id: razzant/claudexor
+    labels: ["javascript"]
+    category: "multi-agent"
+  - name: GraphCode
+    github_id: scgopi/GraphCode
+    category: "multi-agent"
+  - name: HarnessRouter
+    github_id: HarnessRouter/harnessrouter
+    labels: ["python"]
+    category: "multi-agent"
+  - name: Desplega Agent Swarm
+    github_id: desplega-ai/agent-swarm
+    labels: ["javascript"]
+    category: "multi-agent"
+  - name: Agent Barn
+    github_id: aai-labs/agent-barn
+    labels: ["python"]
+    category: "multi-agent"
+  - name: Raven
+    github_id: EverMind-AI/Raven
+    labels: ["python"]
+    category: "multi-agent"
+  # Plugins, MCPs, CLI tools
+  - name: aider
+    github_id: Aider-AI/aider
+    labels: ["python"]
+    category: "plugins-mcp-cli"
+  - name: agentlog
+    github_id: RyanAlberts/agentlog
+    labels: ["python"]
+    category: "plugins-mcp-cli"
+  - name: Better-OpenCodeMCP
+    github_id: ajhcs/Better-OpenCodeMCP
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: MCP Python SDK
+    github_id: modelcontextprotocol/python-sdk
+    labels: ["python"]
+    category: "plugins-mcp-cli"
+  - name: MCP TypeScript SDK
+    github_id: modelcontextprotocol/typescript-sdk
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: continue
+    github_id: continuedev/continue
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: MCP Inspector
+    github_id: modelcontextprotocol/inspector
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: github-mcp-server
+    github_id: github/github-mcp-server
+    category: "plugins-mcp-cli"
+  - name: MCP Registry
+    github_id: modelcontextprotocol/registry
+    category: "plugins-mcp-cli"
+  - name: Docker MCP Gateway
+    github_id: docker/mcp-gateway
+    category: "plugins-mcp-cli"
+  - name: puppeteer-real-browser-mcp
+    github_id: withLinda/puppeteer-real-browser-mcp-server
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: agent-vault
+    github_id: Infisical/agent-vault
+    category: "plugins-mcp-cli"
+  - name: MCP Servers
+    github_id: modelcontextprotocol/servers
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: Context7
+    github_id: upstash/context7
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: Playwright MCP
+    github_id: microsoft/playwright-mcp
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: chrome-devtools-mcp
+    github_id: ChromeDevTools/chrome-devtools-mcp
+    labels: ["javascript"]
+    category: "plugins-mcp-cli"
+  - name: Agent Governance Toolkit
+    github_id: microsoft/agent-governance-toolkit
+    labels: ["python"]
+    category: "plugins-mcp-cli"
+  - name: cocoindex-code
+    github_id: cocoindex-io/cocoindex-code
+    category: "plugins-mcp-cli"
+  - name: mcp-context-forge
+    github_id: IBM/mcp-context-forge
+    labels: ["python"]
+    category: "plugins-mcp-cli"
+  # Memory and state
+  - name: Graphiti (Zep)
+    github_id: getzep/graphiti
+    labels: ["python"]
+    category: "memory"
+  - name: cognee
+    github_id: topoteretes/cognee
+    labels: ["python"]
+    category: "memory"
+  - name: Mem0
+    github_id: mem0ai/mem0
+    labels: ["python"]
+    category: "memory"
+  - name: claude-mem
+    github_id: thedotmack/claude-mem
+    category: "memory"
+  - name: beads
+    github_id: gastownhall/beads
+    category: "memory"
+  - name: deja
+    github_id: vshulcz/deja-vu
+    category: "memory"
+  # Evaluation and benchmarking harnesses
+  - name: agent-qa
+    github_id: vostride/agent-qa
+    labels: ["javascript"]
+    category: "evaluation"
+  - name: ARC-AGI-2
+    github_id: arcprize/ARC-AGI-2
+    category: "evaluation"
+  - name: arc-agi-benchmarking
+    github_id: arcprize/arc-agi-benchmarking
+    labels: ["python"]
+    category: "evaluation"
+  - name: AgencyBench
+    github_id: GAIR-NLP/AgencyBench
+    labels: ["python"]
+    category: "evaluation"
+  - name: TRAIL
+    github_id: patronus-ai/trail-benchmark
+    category: "evaluation"
+  - name: AgentBench
+    github_id: THUDM/AgentBench
+    labels: ["python"]
+    category: "evaluation"
+  - name: WebArena
+    github_id: web-arena-x/webarena
+    labels: ["python"]
+    category: "evaluation"
+  - name: SWE-bench
+    github_id: SWE-bench/SWE-bench
+    labels: ["python"]
+    category: "evaluation"
+  - name: ClawBench
+    github_id: TIGER-AI-Lab/ClawBench
+    labels: ["python"]
+    category: "evaluation"
+  - name: Terminal-Bench
+    github_id: harbor-framework/terminal-bench
+    labels: ["python"]
+    category: "evaluation"
+  - name: SWE-Gym
+    github_id: SWE-Gym/SWE-Gym
+    labels: ["python"]
+    category: "evaluation"
+  - name: swe-smith
+    github_id: SWE-bench/SWE-smith
+    labels: ["python"]
+    category: "evaluation"
+  - name: SUPER
+    github_id: allenai/super-benchmark
+    labels: ["python"]
+    category: "evaluation"
+  - name: VitaBench
+    github_id: meituan-longcat/vitabench
+    category: "evaluation"
+  - name: letta-evals
+    github_id: letta-ai/letta-evals
+    labels: ["python"]
+    category: "evaluation"
+  - name: WebVoyager
+    github_id: MinorJerry/WebVoyager
+    category: "evaluation"
+  - name: inspect_evals
+    github_id: UKGovernmentBEIS/inspect_evals
+    category: "evaluation"
+  - name: inspect_ai
+    github_id: UKGovernmentBEIS/inspect_ai
+    labels: ["python"]
+    category: "evaluation"
+  - name: Agent Lightning
+    github_id: microsoft/agent-lightning
+    labels: ["python"]
+    category: "evaluation"
+  # Observability and eval-ops
+  - name: Langfuse
+    github_id: langfuse/langfuse
+    labels: ["javascript"]
+    category: "observability"
+  - name: MLflow
+    github_id: mlflow/mlflow
+    labels: ["python"]
+    category: "observability"
+  - name: Opik
+    github_id: comet-ml/opik
+    labels: ["python"]
+    category: "observability"
+  - name: Arize Phoenix
+    github_id: Arize-ai/phoenix
+    labels: ["python"]
+    category: "observability"
+  # Research and task-specific harnesses
+  - name: gpt-researcher
+    github_id: assafelovic/gpt-researcher
+    labels: ["python"]
+    category: "research-task"
+  - name: openagents
+    github_id: OpenAgentsInc/openagents
+    category: "research-task"
+  - name: DeerFlow
+    github_id: bytedance/deer-flow
+    labels: ["python"]
+    category: "research-task"
+  - name: MiroThinker
+    github_id: MiroMindAI/MiroThinker
+    category: "research-task"
+  - name: AutoResearchClaw
+    github_id: aiming-lab/AutoResearchClaw
+    category: "research-task"
+  - name: Jev Social
+    github_id: socai-io/jev-social
+    labels: ["javascript"]
+    category: "research-task"
+  # Libraries and SDKs
+  - name: deepagents
+    github_id: langchain-ai/deepagents
+    labels: ["python"]
+    category: "libraries-sdks"
+  - name: pydantic-ai
+    github_id: pydantic/pydantic-ai
+    labels: ["python"]
+    category: "libraries-sdks"
+  - name: open-harness
+    github_id: MaxGfeller/open-harness
+    labels: ["javascript"]
+    category: "libraries-sdks"
+  - name: vercel/ai
+    github_id: vercel/ai
+    labels: ["javascript"]
+    category: "libraries-sdks"
+  - name: smolagents
+    github_id: huggingface/smolagents
+    labels: ["python"]
+    category: "libraries-sdks"
+  - name: strands-agents
+    github_id: strands-agents/harness-sdk
+    labels: ["python"]
+    category: "libraries-sdks"
+  - name: openai-agents-js
+    github_id: openai/openai-agents-js
+    labels: ["javascript"]
+    category: "libraries-sdks"
+  - name: LiteLLM
+    github_id: BerriAI/litellm
+    labels: ["python"]
+    category: "libraries-sdks"
+  - name: Composio
+    github_id: ComposioHQ/composio
+    category: "libraries-sdks"
+  - name: Cloudflare Agents
+    github_id: cloudflare/agents
+    labels: ["javascript"]
+    category: "libraries-sdks"
+  - name: E2B
+    github_id: e2b-dev/E2B
+    labels: ["python"]
+    category: "libraries-sdks"
+  - name: Steel
+    github_id: steel-dev/steel-browser
+    category: "libraries-sdks"
+  - name: Agent Sandbox
+    github_id: kubernetes-sigs/agent-sandbox
+    category: "libraries-sdks"
+  - name: Community-curated agent lists
+    github_id: brandonhimpfen/awesome-ai-agents
+    category: "libraries-sdks"

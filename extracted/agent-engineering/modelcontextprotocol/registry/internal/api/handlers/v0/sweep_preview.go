@@ -1,0 +1,73 @@
+package v0
+
+import (
+	"context"
+	"crypto/hmac"
+	"encoding/json"
+	"log/slog"
+	"net/http"
+	"time"
+
+	"github.com/danielgtaylor/huma/v2"
+	"github.com/modelcontextprotocol/registry/internal/auth"
+	"github.com/modelcontextprotocol/registry/internal/config"
+	"github.com/modelcontextprotocol/registry/internal/database"
+	"github.com/modelcontextprotocol/registry/internal/malware"
+	"github.com/modelcontextprotocol/registry/internal/service"
+)
+
+func RegisterSweepPreview(api huma.API, prefix string, mgr *auth.JWTManager, store database.ModerationStore, registry service.RegistryService, cfg *config.Config) {
+	key := cfg.SweepSigningKey
+	type previewInput struct {
+		Authorization string `header:"Authorization" required:"true"`
+	}
+	huma.Register(api, adminOperation(prefix, http.MethodGet, "sweep-preview", "sweep-preview", "Read the latest automatic moderation preview"), func(ctx context.Context, in *previewInput) (*adminResponse[*database.SweepPreview], error) {
+		if _, err := authorizeModerator(ctx, mgr, in.Authorization); err != nil {
+			return nil, err
+		}
+		plan, err := store.LatestSweepPreview(ctx)
+		if err != nil {
+			return nil, huma.Error503ServiceUnavailable("Could not read sweep preview")
+		}
+		if plan == nil {
+			return nil, huma.Error404NotFound("No signed sweep has been received")
+		}
+		if time.Since(plan.ObservedAt) > 36*time.Hour {
+			plan.Paused = append(plan.Paused, "stale report")
+		}
+		if v := plan.Verification; v != nil && time.Since(v.ObservedAt) > 26*time.Hour {
+			v.Paused = append(v.Paused, "late sweep")
+			v.NeedsAttention = true
+		}
+		return privateResponse(plan), nil
+	})
+	if len(key) < 32 {
+		return
+	}
+	type submissionInput struct {
+		Signature string `header:"X-Sweep-Signature" required:"true"`
+		RawBody   []byte `contentType:"application/json"`
+	}
+	op := adminOperation(prefix, http.MethodPost, "sweep-reports", "submit-sweep-report", "Submit a signed sweep report")
+	op.Security = nil
+	op.Hidden = true
+	op.SkipValidateBody = true
+	op.MaxBodyBytes = 8 << 20
+	huma.Register(api, op, func(ctx context.Context, in *submissionInput) (*struct{}, error) {
+		if !hmac.Equal([]byte(in.Signature), []byte(malware.SignSubmission(key, in.RawBody))) {
+			return nil, huma.Error401Unauthorized("Invalid sweep signature")
+		}
+		var s malware.Submission
+		if err := json.Unmarshal(in.RawBody, &s); err != nil || !s.Valid(time.Now()) {
+			return nil, huma.Error422UnprocessableEntity("Invalid or expired sweep report")
+		}
+		if err := store.RecordSweep(ctx, s); err != nil {
+			return nil, huma.Error503ServiceUnavailable("Could not record sweep report")
+		}
+		if err := verifySweep(ctx, store, registry, cfg, s.ObservedAt); err != nil {
+			slog.WarnContext(ctx, "REGISTRY_MODERATION_EXCEPTION", "reason", "verification or commit failed")
+			return nil, huma.Error503ServiceUnavailable("Could not verify sweep preview")
+		}
+		return &struct{}{}, nil
+	})
+}

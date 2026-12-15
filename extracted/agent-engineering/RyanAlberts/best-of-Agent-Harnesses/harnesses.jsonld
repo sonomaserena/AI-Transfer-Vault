@@ -1,0 +1,2268 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Best of Agent Harnesses",
+  "description": "Hand-curated, ranked list of AI agent harnesses, orchestration frameworks, and harness techniques.",
+  "url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/",
+  "sameAs": "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creator": {
+    "@type": "Person",
+    "name": "Ryan Alberts",
+    "url": "https://github.com/RyanAlberts"
+  },
+  "dateModified": "2026-12-13",
+  "keywords": [
+    "agent harness",
+    "AI agents",
+    "LLM",
+    "MCP",
+    "agentic AI",
+    "orchestration"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/harnesses.json"
+    }
+  ],
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 186,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "description": "Compresses tool outputs, logs, files, and RAG chunks with content-aware compressors before they reach the model—claimed 20% fewer tokens for coding agents and 60–95% fewer for JSON, same answers. Ships as a library, HTTP proxy, or MCP server, so it drops in front of whatever harness you already run.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, rag"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "awesome-cursorrules",
+          "url": "https://github.com/PatrickJS/awesome-cursorrules",
+          "description": "Curated .cursorrules and skills that leverage Cursor's index-then-load model; the canonical collection for rules-as-progressive-disclosure in the IDE.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "ide"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Context-window optimization layer that sandboxes tool output before it reaches the model (claimed 98% reduction) and persists session memory across 17 agent platforms via MCP and hooks—progressive disclosure applied to tool results, not just instructions.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, sandbox"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agents.md",
+          "url": "https://github.com/agentsmd/agents.md",
+          "description": "Open format for repo-scoped agent briefings; nested AGENTS.md files scope instructions per directory, so agents get a map of what exists and load only what's relevant. Read by 20+ tools including Codex, Cursor, and Copilot.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "langgraph-bigtool",
+          "url": "https://github.com/langchain-ai/langgraph-bigtool",
+          "description": "Build LangGraph agents with large tool sets; retrieval and on-demand tool loading so agents scale beyond context without stuffing every schema upfront.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "tool-discovery, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MCP-Zero",
+          "url": "https://github.com/xfey/MCP-Zero",
+          "description": "Active tool discovery for autonomous agents: model requests tools by requirement; hierarchical semantic routing over 308 servers / 2,797 tools with ~98% token reduction (APIBank).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "tool-discovery"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "ToolGen",
+          "url": "https://github.com/Reason-Wang/ToolGen",
+          "description": "ICLR 2025: unified tool retrieval and calling via generation; 47k+ tools without context stuffing—retrieval and invocation in one generative step.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "tool-discovery, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "ToolRAG",
+          "url": "https://github.com/antl3x/ToolRAG",
+          "description": "Semantic tool retrieval for LLMs; serves only the tools the user query demands (MCP-compatible), unlimited tool sets with zero context penalty.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, tool-discovery"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "DeepSeek Harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "description": "DeepSeek's official open-source agent **harness** (`dsh`), built so that everything is a plugin: the model adapter, tool registry, session log, sandbox and approval policy, and the agent loop itself are Cordis plugins you replace from configuration, and one plugin tree boots as a Web UI, a headless runner, a desktop app, an SDK server, or an ACP server. Developer preview, with breaking changes expected.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "browser, sandbox, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "description": "Open-source terminal coding agent (formerly `sst/opencode`; transferred to anomalyco). The **harness** is a multi-provider tool-call loop (Claude, OpenAI, Gemini, local) with strong plugin and MCP support; the TUI is the shell. 100% OSS, very actively shipped.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, provider-agnostic, cli, tui, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Codex",
+          "url": "https://github.com/openai/codex",
+          "description": "OpenAI's terminal coding agent. The **harness** is the sandboxed tool-call loop with multi-provider support; the CLI is the shell. Reference implementation for \"official CLI that ships code.\"",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, provider-agnostic, cli"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "The upstream AI agent toolkit behind this list's oh-my-pi fork: a unified multi-provider LLM API, agent loop, and TUI shell providing the **harness** that oh-my-pi's Rust rewrite builds on.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "provider-agnostic, tui, rust"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Gemini CLI",
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "description": "Google's first-party terminal agent for Gemini. The **harness** is the plugin/MCP tool-call loop; the terminal is the shell—Google's parallel to Claude Code / Codex, not just an API.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "OpenHands",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "description": "Dockerized software-engineering agent. The **harness** is the bash/editor/browser toolset with micro-agents and event-stream session bridging; Docker is the sandbox. Main OSS choice for teams self-hosting autonomous repo work.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, browser, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Cline",
+          "url": "https://github.com/cline/cline",
+          "description": "VS Code extension whose **harness** is a plan-then-act loop with per-step human approval and cost transparency; the VS Code integration is the UI shell. Open-source counterweight to Cursor.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Open Interpreter",
+          "url": "https://github.com/openinterpreter/openinterpreter",
+          "description": "Lightweight terminal coding agent oriented to open models (DeepSeek, Kimi, Qwen). The **harness** is a code-execution loop — the model writes code, the harness executes it with confirmation gates; the CLI is the shell. The original \"let the LLM run code on my machine\" project, reborn for open weights.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "goose",
+          "url": "https://github.com/aaif-goose/goose",
+          "description": "Block-originated Rust agent, now stewarded by the Linux Foundation's Agentic AI Foundation (`aaif-goose/goose`). The **harness** is the MCP/ACP extension model with recipes and provider choice; there's no fixed UI slot—you bolt it into whatever shell you use.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, rust"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Codewhale",
+          "url": "https://github.com/codewhale-hq/Codewhale",
+          "description": "Open-source Rust terminal coding agent for any model (40+ providers, local models included). The **harness** pairs a goal-driven work loop with permission modes (Ask, Auto-Review by a reviewer model, Full Access) and an optional workspace-write sandbox, and `/receipts` lists every file it changed, command it ran, and web or MCP call it made; the TUI is the shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, sandbox, cli, tui, rust"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "oh-my-pi",
+          "url": "https://github.com/can1357/oh-my-pi",
+          "description": "Terminal coding agent (fork of Pi) that wires the IDE into the **harness**: hash-anchored edits, a 32-tool loop tuned per-model, LSP rename/references/diagnostics on every write, a real DAP debugger (lldb/dlv/debugpy), long-lived Python + Bun execution kernels that call back into the agent's tools, browser control, and 40+ providers (Claude/OpenAI/Gemini/local). ~55k-line Rust core.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "browser, provider-agnostic, cli, ide, rust, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "qwen-code",
+          "url": "https://github.com/QwenLM/qwen-code",
+          "description": "Alibaba's official terminal coding agent, forked from Gemini CLI's agent loop and retuned for Qwen models. The **harness** is the same sandboxed tool-call loop as its upstream; the terminal is the shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "crush",
+          "url": "https://github.com/charmbracelet/crush",
+          "description": "Charm's terminal coding agent (Charm's fork of the original OpenCode). The **harness** is the tool-calling loop with session persistence; the Bubble Tea TUI is the shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, cli, tui"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 22,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "vibe-kanban",
+          "url": "https://github.com/BloopAI/vibe-kanban",
+          "description": "Kanban-style fleet manager for running Claude Code, Codex, or any coding agent across many tasks at once. The **harness** contribution is the task-queue/review layer on top of whichever agent executes; not an agent loop itself.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Symphony",
+          "url": "https://github.com/openai/symphony",
+          "description": "OpenAI's harness for fanning a task out into many isolated, autonomous coding-agent implementation runs and surfacing the ones that pass, so a team manages outcomes instead of supervising each session.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Kilo Code",
+          "url": "https://github.com/Kilo-Org/kilocode",
+          "description": "VS Code extension and CLI in the Cline/Roo-Code lineage — a natural pick now that Roo-Code is archived upstream. The **harness** is an approval-gated autonomous-mode loop with a provider/tool marketplace; the IDE is the shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, cli, ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Grok Build",
+          "url": "https://github.com/xai-org/grok-build",
+          "description": "SpaceXAI's terminal coding agent. The **harness** is a Rust agent runtime that edits files, runs shell commands, searches the web, and keeps workspace checkpoints; it runs in a full-screen TUI, headless for scripts and CI, or inside editors over the Agent Client Protocol. The public repo is synced from the company monorepo.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "browser, cli, tui, rust"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 26,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Roo Code",
+          "url": "https://github.com/RooCodeInc/Roo-Code",
+          "description": "VS Code/Cursor extension in the Cline lineage. The **harness** is the approval-gated agent with custom modes and a strong MCP story; the IDE is the UI. Popular community fork when you want that workflow without the upstream extension.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, workflow, ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 27,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Prime Agent",
+          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+          "description": "Prime Intellect's self-improving coding and research agent. The **harness** is a recursive language model loop (context as a variable, sub-agents as function calls inside a persistent IPython REPL) plus a Continual Harness that lets the agent create, read, update, and delete its own prompts, skills, memory, and sub-agents mid-run; daemon-backed sessions survive a closed terminal, and autonomous mode runs on turn, token, and time budgets. 95.5% on ARC-AGI-3 with Opus 5; the terminal UI is the shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 28,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "description": "Rust terminal coding agent pitched as the most RAM-efficient **harness** in its class; MCP support, multi-provider (Claude/OpenAI).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, provider-agnostic, cli, rust"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "eigent",
+          "url": "https://github.com/eigent-ai/eigent",
+          "description": "Open-source desktop **harness** positioned as a local, free alternative to Claude Cowork and Codex: multi-agent workspace orchestration in a self-hosted app rather than a hosted product.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, local"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 30,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "cc-haha",
+          "url": "https://github.com/NanmiCoder/cc-haha",
+          "description": "Local-first desktop workspace **harness** for Claude Code and other agents: multi-agent sessions, Git worktrees, code diffs, a skill marketplace, and chat-app access (WeChat, Telegram, WhatsApp).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 31,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Empryo",
+          "url": "https://github.com/proxysoul/Empryo",
+          "description": "Coding agent for the desktop, the terminal, and CI. The **harness** builds a repo map before each task (tree-sitter symbols, import graph, git co-change), edits by symbol through AST and LSP, then runs typecheck, lint, and tests in the same turn. This repo holds the public SoulForge v2 core under BUSL-1.1; the current Empryo v3 app is developed privately under its own license.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "workflow, cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 32,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Tianshu Harness",
+          "url": "https://github.com/huiliyi37/Tianshu-harness",
+          "description": "TypeScript coding-agent runtime shared by a terminal TUI, a desktop app, and a VS Code extension. The **harness** keeps each task's goal, scope, and success criteria in a task contract outside the chat history, blocks a claim of done until tests, a diff, or a verification command back it, and takes a git checkpoint before each turn's first edit. The main README is Chinese; an English README is linked.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "cli, ide, tui, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 33,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AgentBox",
+          "url": "https://github.com/madarco/agentbox",
+          "description": "Runs multiple coding agents in parallel, each in its own sandboxed VM, locally or in the cloud, from one command. The **harness** contribution is the VM-per-agent isolation and fleet fan-out layer; whichever agent runs inside owns the loop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 34,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "claw-code-agent",
+          "url": "https://github.com/HarnessLab/claw-code-agent",
+          "description": "Python reimplementation of the Claude Code agent architecture with zero external dependencies; interactive chat, streaming, plugin runtime, nested agent delegation, cost tracking, MCP transport—portable harness without the Rust/TS toolchain.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, rust, python, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 35,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Proliferate",
+          "url": "https://github.com/proliferate-ai/proliferate",
+          "description": "Open-source AI IDE for Claude Code, Codex, OpenCode, and more. The **harness** contribution is the workspace/session orchestration layer: run multiple coding agents in parallel, locally or in the cloud, with isolated workspaces, reusable workflows, and shared team context.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, sandbox, ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 36,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "rpi",
+          "url": "https://github.com/bigfish1913/pi-rust",
+          "description": "Rust coding-agent runtime that began as a reimplementation of Pi and now develops on its own. The embeddable **harness** owns a provider-agnostic streaming agent loop, tool execution, JSONL sessions that resume after a crash from the last committed frame, and a native plugin ABI; the terminal TUI is a shell over the same crates, and a deterministic offline provider covers tests.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, provider-agnostic, cli, tui, rust"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 37,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Orbi",
+          "url": "https://github.com/orbi-build/orbi",
+          "description": "Self-hosted runner that takes a GitHub issue labeled `ai-ready` to a reviewed, merged pull request and a tagged release: each run gets its own branch and worktree, Pi writes the change, a separate review session checks it against the issue's acceptance criteria, and only the reviewed head merges. The **harness** contribution is the issue-to-release delivery and review gate on top of Pi; it does not own an agent loop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 38,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "YYLO",
+          "url": "https://github.com/yylo-dev/yylo",
+          "description": "Command-line orchestrator for coding agents (drives Pi and Codex subagents): every task gets a dedicated branch/worktree and a typed lifecycle — read-only preflight, risk-scaled merge-queue review, release-readiness gates — with receipt-backed changes. The **harness** contribution is the git-native task/merge orchestration layer on top of whichever agent executes; not an agent loop itself.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 39,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "Performance-oriented harness pack for Claude Code and 13 other harnesses (Codex, Cursor, OpenCode, Gemini CLI, more): skills, instincts, memory, security, research-first workflows. Treats harness engineering itself as the performance lever.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, cli, ide"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 40,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Anthropic Skills",
+          "url": "https://github.com/anthropics/skills",
+          "description": "Anthropic's official Agent Skills repository: SKILL.md-based folders (instructions, scripts, resources) Claude dynamically loads on Claude Code, Claude.ai, and the API. The reference for progressive-disclosure skill packs in 2026.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 41,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "GStack",
+          "url": "https://github.com/garrytan/gstack",
+          "description": "Garry Tan's Claude Code skill stack: 23 slash-command modes (CEO/eng/design review, QA, ship, browse, retro, …) that structure one assistant as a virtual engineering team. Daily driver while running YC.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 42,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "description": "Addy Osmani's production-grade skill pack: 24 engineering skills and 4 specialist agent personas that encode senior-dev workflows (spec through deploy) across 70+ coding agents including Claude Code, Cursor, and Copilot. The **harness** contribution is the skill/workflow layer, not a new agent loop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "workflow, ide"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 43,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "awesome-claude-code",
+          "url": "https://github.com/hesreallyhim/awesome-claude-code",
+          "description": "Large community-curated index of Claude Code skills, slash commands, status lines, and plugins—resources for extending the harness, not a harness itself, but the most-followed catalog of the genre.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 44,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "wshobson/agents",
+          "url": "https://github.com/wshobson/agents",
+          "description": "Cross-harness marketplace of drop-in subagents and skills for Claude Code, Codex CLI, Cursor, OpenCode, and Copilot; specialized, production-ready agent definitions you install rather than hand-write.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, cli, ide"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 45,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "planning-with-files",
+          "url": "https://github.com/OthmanAdi/planning-with-files",
+          "description": "Skill for persistent, file-based planning across long-running coding-agent sessions: crash-proof markdown plans, session recovery after `/clear`/compaction, and a deterministic completion gate—Manus-style planning as a drop-in **harness** layer via the Agent Skills standard.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 46,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "SWE-agent",
+          "url": "https://github.com/SWE-agent/SWE-agent",
+          "description": "LM-driven harness built for SWE-bench: edit state, command execution, and issue-focused loop—the reference agent stack next to the benchmark itself.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, evals, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 47,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "get-shit-done",
+          "url": "https://github.com/open-gsd/gsd-core",
+          "description": "Goal-backward planning and wave-based execution over fresh context windows; avoids context rot by design. Python/JS meta-prompting for Claude Code, OpenCode, Gemini CLI.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 48,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Claude Agent SDK",
+          "url": "https://github.com/anthropics/claude-agent-sdk-python",
+          "description": "Official Anthropic SDK (Python + [TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript), [demos](https://github.com/anthropics/claude-agent-sdk-demos), [quickstarts](https://github.com/anthropics/claude-quickstarts)): built-in tools, MCP, long-running coding agents with session bridging.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, python, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 49,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agents-cli",
+          "url": "https://github.com/google/agents-cli",
+          "description": "Google's official CLI and skill pack that layers agent-creation, evaluation, and deployment skills on top of whatever coding assistant you already run, rather than shipping its own agent loop—the **harness** as a config/skills add-on, not a new runtime.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, cli"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 50,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Ouroboros (Q00)",
+          "url": "https://github.com/Q00/ouroboros",
+          "description": "Spec-first layer that wraps an existing coding agent (Claude Code, Codex CLI, OpenCode, and ten more runtime families) instead of replacing it. The **harness** pins an acceptance spec before the run and checks it afterwards itself, keeps verify commands and expected outputs out of the worker's contract so the agent is asked for the outcome rather than handed the test, and runs its evolution loop unattended, with lineage kept in an event store that survives restarts.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 51,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "skillhub",
+          "url": "https://github.com/iflytek/skillhub",
+          "description": "iFlytek's self-hosted registry for publishing, versioning, and governing agent skill packages—the **harness** config layer treated as an enterprise artifact store rather than a CLI or IDE shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "local, cli, ide"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 52,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Meta-Harness",
+          "url": "https://github.com/stanford-iris-lab/meta-harness",
+          "description": "Reference implementation from the Meta-Harness paper: an academic testbed for harness-engineering research, not a product—useful as a citation-grade baseline rather than something you'd run in production.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 53,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "RepoMaster",
+          "url": "https://github.com/QuantaAlpha/RepoMaster",
+          "description": "Repo-scoped research harness: builds function-call and module-dependency graphs to explore only what's needed; large relative gains on MLE-bench and GitTaskBench with lower token use.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "workflow, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 54,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AutoHarness",
+          "url": "https://github.com/aiming-lab/AutoHarness",
+          "description": "Lightweight governance harness: wraps any LLM client in ~2 lines for automated harness engineering—6–14 step pipeline, YAML constitution, risk-pattern matching, session persistence with cost tracking, multi-agent profiles.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, provider-agnostic, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 55,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "LoopTroop",
+          "url": "https://github.com/looptroop-ai/LoopTroop",
+          "description": "Config layer that chains LLM councils for planning, Ralph loops for iterative refinement, and OpenCode worktrees for shipping. The **harness** contribution is the council → loop → worktree pipeline; OpenCode underneath executes.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 56,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "pmstack",
+          "url": "https://github.com/RyanAlberts/pmstack",
+          "description": "Claude Code config for AI product managers: CLAUDE.md plus skills for competitive analysis, PRD-from-signal, metric frameworks, stakeholder briefs, and agent eval design. \"GStack for PMs.\"",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 57,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "OpenClaw",
+          "url": "https://github.com/openclaw/openclaw",
+          "description": "Self-hosted, always-on personal agent (formerly Clawdbot/Moltbot): a gateway + event-loop runtime that treats messages, heartbeats, crons, and webhooks as one input queue, persists state to local files, and lives in your chat apps (WhatsApp, Telegram, Slack, Discord). 13,700+ community skills; the fastest-growing repo in GitHub history.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "typescript, multi-agent"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 58,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Hermes",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "Nous Research's self-improving agent: a learning loop turns experience into reusable skills, builds a persistent user model across sessions, and checkpoints state to disk with rollback; lean enough for a $5 VPS, driven from chat, and model-agnostic (Nous Portal, OpenRouter, OpenAI, or any endpoint).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, python, provider-agnostic"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 59,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AnythingLLM",
+          "url": "https://github.com/Mintplex-Labs/anything-llm",
+          "description": "Self-hosted \"AI second brain\" **harness**: chat with your documents, run built-in agent skills (web search, code execution, browsing), and manage multi-user workspaces with a bundled vector DB, so there is no separate RAG stack to wire up.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "rag, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 60,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "nanobot",
+          "url": "https://github.com/HKUDS/nanobot",
+          "description": "Ultra-lightweight, self-hosted personal agent framework: the **harness** is a Python daemon wiring tools, memory, and MCP into chat/webhook front ends (Telegram, Discord, web); minimal footprint alternative to heavier personal-runtime stacks.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, local, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 61,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "CowAgent",
+          "url": "https://github.com/zhayujie/CowAgent",
+          "description": "Self-hosted **harness** (formerly chatgpt-on-wechat) that plans tasks, runs tools/skills, and self-evolves via memory; multi-model, multi-channel (WeChat, Telegram, etc.), one-line install.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 62,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Khoj",
+          "url": "https://github.com/khoj-ai/khoj",
+          "description": "Self-hostable \"AI second brain\": answers over your docs and the web, custom agents, scheduled automations, and multi-client reach (web, Obsidian, Emacs, WhatsApp). A personal-agent harness with retrieval at the core.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 63,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "OpenJarvis",
+          "url": "https://github.com/open-jarvis/OpenJarvis",
+          "description": "Stanford Hazy Research's local-first personal AI **harness**: on-device model inference (Ollama built in), agent execution, memory, and learning as shared primitives, with on-demand, scheduled, and continuous agents and evaluations that count energy, latency, and dollars alongside accuracy; a cloud model can tune the local configuration once so run time stays on your own hardware.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, local, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 64,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Zero",
+          "url": "https://github.com/agent0ai/agent-zero",
+          "description": "Organic, prompt-defined personal agent framework: hierarchical sub-agents, persistent memory, browser and code tools, and self-modifying behavior; runs in Docker with a web UI.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, browser, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 65,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Eliza",
+          "url": "https://github.com/elizaOS/eliza",
+          "description": "Open \"agentic operating system\" (elizaOS): persistent multi-agent runtime with character files, a plugin ecosystem, and social/platform integrations — the harness behind a large share of autonomous social agents.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 66,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "QM",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Y Combinator's multiplayer agent **harness** for work, open-sourced from months of internal use: every person and room gets scoped memory, files, credentials, permissions, crons, web apps, and a durable sandbox; sessions, memory, and the work queue live in Postgres, sandboxes are a resource the agent reaches for rather than the place it lives, and Pi, OpenCode, Codex, or Claude Code can drive the same core. Slack and the web app are the shells.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, sandbox, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 67,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "OpenHarness (HKUDS)",
+          "url": "https://github.com/HKUDS/OpenHarness",
+          "description": "Open agent harness with a built-in personal agent (\"Ohmo\") that runs across Feishu, Slack, Telegram, and Discord; core tool-use, skills, memory, multi-agent coordination with auto-compaction for multi-day sessions.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 68,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Ouroboros (razzant)",
+          "url": "https://github.com/razzant/ouroboros",
+          "description": "Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, browser, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 69,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AIlice",
+          "url": "https://github.com/myshell-ai/AIlice",
+          "description": "Fully autonomous general-purpose agent; one binary, Docker-ready, for when you want \"set goal and walk away\" without a framework.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 70,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Talon",
+          "url": "https://github.com/thefalconry/talon",
+          "description": "Multi-platform personal agent living in Telegram, Discord, Teams, and the terminal. The **harness** is a pluggable-backend loop (Claude, Kilo, OpenCode, Codex, OpenAI Agents) with full MCP tool access and persistent background agents (Goals, Heartbeat, Dream); the chat apps are shells.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 71,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "description": "Fair-code workflow engine with 400+ nodes and native AI nodes; the self-hosted Zapier that actually does agents and LangChain.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "workflow, local, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 72,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "description": "The original autonomous loop: goal in, agent iterates with tools and memory; Forge is the dev framework, Benchmark the eval harness.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, evals, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 73,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Dify",
+          "url": "https://github.com/langgenius/dify",
+          "description": "One-stop LLM app platform: visual workflows, RAG pipeline, 50+ tools, model management; \"ship from prototype to prod\" in a single UI.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "low-code, rag, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 74,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "langflow",
+          "url": "https://github.com/langflow-ai/langflow",
+          "description": "Low-code UI to build and deploy LangChain/LangGraph flows; visual DAG editor and one-click run.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "low-code, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 75,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "langchain",
+          "url": "https://github.com/langchain-ai/langchain",
+          "description": "Chains, tools, retrievers, and agents; the usual entry point for \"add tools to an LLM\" in Python/JS.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 76,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description": "Python web-agent **harness**: natural-language goals become browser actions, driven directly over the Chrome DevTools Protocol (it dropped Playwright in August 2025). The biggest community in the browser-agent category.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "browser, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 77,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Flowise",
+          "url": "https://github.com/FlowiseAI/Flowise",
+          "description": "Drag-and-drop LangChain UI; deploy flows without code. The low-code sibling to Langflow, with a different component and hosting story.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "low-code, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 78,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "llama-index",
+          "url": "https://github.com/run-llama/llama_index",
+          "description": "Data-centric: indexing, RAG, and query engines; agent abstractions sit on top of your data pipelines.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "rag, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 79,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "langgraph",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "description": "State-machine graphs over LLM steps; checkpointing, human-in-the-loop, and durable execution so workflows survive restarts.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "workflow, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 80,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agno",
+          "url": "https://github.com/agno-agi/agno",
+          "description": "Python agents with memory, knowledge bases, tools, and structured outputs; continues the PhiData-era product line under the Agno name—production apps, evals, and pipelines.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, evals, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 81,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "mastra",
+          "url": "https://github.com/mastra-ai/mastra",
+          "description": "TypeScript-first; agents, tools, and workflows with a single runtime and minimal boilerplate.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "typed, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 82,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "semantic-kernel",
+          "url": "https://github.com/microsoft/semantic-kernel",
+          "description": "Microsoft's plugin and planner layer for LLMs; C#, Python, Java; strong on enterprise auth and orchestration.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 83,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Haystack",
+          "url": "https://github.com/deepset-ai/haystack",
+          "description": "Open-source orchestration framework for context-engineered LLM apps: modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation—closer to LangChain's territory than a coding-agent harness.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, rag, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 84,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Stagehand",
+          "url": "https://github.com/browserbase/stagehand",
+          "description": "Browserbase's SDK for browser agents: natural-language actions (act, extract, observe) and deterministic Playwright code mix in one script, so agent flexibility and repeatable automation live in the same **harness**.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "browser, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 85,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "letta",
+          "url": "https://github.com/letta-ai/letta",
+          "description": "Python agent runtime with tool use and control flow; lean API; stateful agents with long-horizon memory.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 86,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Google ADK",
+          "url": "https://github.com/google/adk-python",
+          "description": "Google's official Agent Development Kit: code-first Python toolkit for building, evaluating, and deploying agents. Optimized for Gemini but model-agnostic; deploys to Cloud Run / Vertex AI; ships a dev UI with eval and a code-execution sandbox.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 87,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "rasa",
+          "url": "https://github.com/RasaHQ/rasa",
+          "description": "Conversational AI stack (NLU, dialogue, actions); long-standing OSS choice for chat and voice bots.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "voice, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 88,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "botpress",
+          "url": "https://github.com/botpress/botpress",
+          "description": "Visual bot builder and runtime; multi-channel, open-source alternative to commercial bot platforms.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "low-code, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 89,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "R2R",
+          "url": "https://github.com/SciPhi-AI/R2R",
+          "description": "RAG-first: hybrid search, knowledge graphs, multimodal; the framework for \"production RAG\" when you care more about retrieval than chat UI.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "vision, rag, workflow, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 90,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agent-squad",
+          "url": "https://github.com/2FastLabs/agent-squad",
+          "description": "AWS-originated orchestrator (now under 2FastLabs): intent classification, streaming, SupervisorAgent; \"agent-as-tools\" so one agent delegates to a squad.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 91,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AgentVerse",
+          "url": "https://github.com/OpenBMB/AgentVerse",
+          "description": "Task-solving and simulation envs for multi-LLM agents; deploy many agents in custom environments without building infra from scratch.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 92,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "youtu-agent",
+          "url": "https://github.com/TencentCloudADP/youtu-agent",
+          "description": "Tencent Cloud's agent framework: a minimal tool-calling **harness** designed to perform well with open-source models, positioned as a lighter alternative to heavier orchestration frameworks.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 93,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Bee Agent Framework",
+          "url": "https://github.com/i-am-bee/beeai-framework",
+          "description": "Python + TypeScript, LF AI–backed; MCP/ACP, workflows, Requirement Agent; the one that pushes \"production multi-agent\" without LangChain.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, multi-agent, python, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 94,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AgentStack",
+          "url": "https://github.com/agentstack-ai/AgentStack",
+          "description": "Scaffolds full agent projects; plugs in CrewAI, LangGraph, OpenAI Swarm, LlamaStack and wires AgentOps observability from day one.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 95,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AgentSilex",
+          "url": "https://github.com/howl-anderson/agentsilex",
+          "description": "~300 lines of readable agent code on top of LiteLLM; the \"I want to see the whole loop\" option for learning or minimal production.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 96,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "SuperAgentX",
+          "url": "https://github.com/superagentxai/superagentx",
+          "description": "Lightweight multi-agent orchestrator with an AGI-angle; minimal surface, docs-first, for teams that want orchestration without the kitchen sink.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 97,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MetaGPT",
+          "url": "https://github.com/FoundationAgents/MetaGPT",
+          "description": "The \"AI software company\" multi-agent framework: role-played PM, architect, and engineer agents turn a one-line requirement into specs, designs, and code along an SOP assembly line. The landmark of the genre; development pace has slowed in 2026.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 98,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "crewAI",
+          "url": "https://github.com/crewAIInc/crewAI",
+          "description": "Role-based agents (roles, goals, backstories) in Crews; Flows add event-driven and hierarchical control for production.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 99,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "OpenManus",
+          "url": "https://github.com/FoundationAgents/OpenManus",
+          "description": "Open, invite-free general agent from the MetaGPT team: planning plus tool use over a multi-agent loop, aimed at reproducing Manus-style autonomous task completion on your own keys.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 100,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "ChatDev",
+          "url": "https://github.com/OpenBMB/ChatDev",
+          "description": "Multi-agent software-company simulation (CEO, CTO, programmer, tester) built on chat chains with communicative dehallucination; ChatDev 2.0 continues the line. MetaGPT's conversational sibling.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 101,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "openai-agents-python",
+          "url": "https://github.com/openai/openai-agents-python",
+          "description": "Handoffs, guardrails, and multi-LLM routing; minimal surface so you own the loop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 102,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "omnigent",
+          "url": "https://github.com/omnigent-ai/omnigent",
+          "description": "Open-source meta-**harness**: orchestrates Claude Code, Codex, Cursor, Pi, and custom agents behind one policy/sandboxing layer so teams swap harnesses without rewriting workflows.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, ide, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 103,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "hive",
+          "url": "https://github.com/aden-hive/hive",
+          "description": "Self-hosted multi-agent **harness** aimed at production workloads: human-in-the-loop checkpoints and a self-improving agent loop, distinct from single-session coding-agent shells.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 104,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "description": "Autonomous multi-agent teams with a single entry point; emphasis on minimal config.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 105,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Orkas",
+          "url": "https://github.com/Orkas-AI/Orkas",
+          "description": "Local-first desktop AI team. The **harness** is a Commander agent that turns one chat goal into a plan and runs specialist agents in parallel or in sequence, with tool approvals, session checkpoints, tool-round budgets and idle watchdogs for stalled runs, durable per-agent memory, and support for built-in or external agent runtimes.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 106,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Open Multi-Agent",
+          "url": "https://github.com/open-multi-agent/open-multi-agent",
+          "description": "Self-hosted TypeScript multi-agent runtime. The **harness** is a coordinator that plans a task DAG from one goal at runtime and a deterministic scheduler that runs specialized agents, with durable approvals that pause before a plan, task, or tool call, PostgreSQL-backed checkpoints for restart recovery, and a verifiable run journal for replay; `runTasks()` keeps the graph fixed when the topology must not change.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, low-code, workflow, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 107,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Raven",
+          "url": "https://github.com/EverMind-AI/Raven",
+          "description": "EverMind's host agent, with its loop split into memory, planning, capability, and action modules. The **harness** plans complex tasks as DAGs and orchestrates built-in research, coding, design, and on-call agents plus third-party agents (Claude Code, Codex, OpenClaw, Hermes Agent) over ACP, CLI, or OpenAI-compatible APIs, with long-term memory; labeled pre-alpha, with tagged releases since v0.1.0.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, multi-agent, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 108,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AG2",
+          "url": "https://github.com/ag2ai/ag2",
+          "description": "AG2 (formerly AutoGen): the community-governed continuation of the original AutoGen project after Microsoft's fork diverged—conversable multi-agent groups, code execution, and human-in-the-loop under an open-source AgentOS banner. Graduated off the radar this cycle.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 109,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "HarnessRouter",
+          "url": "https://github.com/HarnessRouter/harnessrouter",
+          "description": "Self-hostable Community Edition of a unified interface for complete agent harnesses. The **harness** contribution is the layer around them: each task runs a full harness (Codex, Claude Code, Hermes, Pi, DeepSeek Harness, and others) in its own on-demand sandbox, the harness is a request parameter behind an OpenAI Responses-compatible API (the open Unified Harness Protocol), and the layer handles sessions, streaming, files, and traces.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 110,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Teams AI",
+          "url": "https://github.com/777genius/agent-teams-ai",
+          "description": "Desktop app that runs a team of coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, and others) on a kanban board: agents take tasks, message each other, and review each other's work before it is accepted. The **harness** contribution is the team-coordination layer over existing agent CLIs, with per-action approval or full autonomy; the kanban board is the shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 111,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "CUGA",
+          "url": "https://github.com/cuga-project/cuga-agent",
+          "description": "Open-source enterprise agent **harness**: a code-act loop in which the model writes Python that calls MCP, OpenAPI, and LangChain tools as functions inside a restricted sandbox, with results kept as variables, pre-execution verification, reflection, and tool shortlisting; CugaSupervisor coordinates multi-agent teams locally or over A2A, and runtime-enforced policies (intent guards, tool approvals, ToolGuard checks) gate what agents may do. Previously ranked #1 on the AppWorld and WebArena leaderboards; runs on open-weight or hosted models, including air-gapped deployments. Maintained by IBM and open to community contributions.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, multi-agent, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 112,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Desplega Agent Swarm",
+          "url": "https://github.com/desplega-ai/agent-swarm",
+          "description": "Self-hosted multi-agent orchestration service: a lead agent delegates queued tasks to Claude Code, Codex, and other workers in isolated containers. The **harness** contribution is the lead-to-worker hierarchy, the task queue, shared memory, and review gates, with MCP tools and Slack and GitHub integrations; the workers own their inner loops.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, multi-agent, sandbox, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 113,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "fractal",
+          "url": "https://github.com/plasma-ai/fractal",
+          "description": "Hierarchical coding-agent **harness**: each autonomous loop works in its own git worktree and can delegate separable subtasks to child loops, so the execution tree grows recursively, with five coding-agent CLIs wired into per-node loops, shared SQLite run state, operator controls, and depth, cost, and time limits.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 114,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Claudexor",
+          "url": "https://github.com/razzant/claudexor",
+          "description": "Local-first control plane that routes one coding thread across Claude Code, Codex, Cursor, and OpenCode. The **harness** contribution is the layer around those agents: quota-aware rotation across isolated subscription profiles, bounded context handoffs between agents and accounts, best-of-N races, cross-family review, and typed apply gates.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, sandbox, ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 115,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AgentRL",
+          "url": "https://github.com/THUDM/AgentRL",
+          "description": "Multitask, multiturn RL for LLM agents; Ray-based scaling, rollout/actor workers—for teams that want to train agents, not just run them.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "training, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 116,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Microsoft Agent Framework",
+          "url": "https://github.com/microsoft/agent-framework",
+          "description": "Microsoft's convergence of AutoGen and Semantic Kernel: build, orchestrate, and deploy agents and multi-agent workflows in Python and .NET, with graph-based workflows and checkpointing — the designated successor harness for both lines.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, workflow, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 117,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "GraphCode",
+          "url": "https://github.com/scgopi/GraphCode",
+          "description": "macOS canvas that runs Claude Code, Codex CLI, Copilot CLI, and OpenCode sessions as nodes on a graph. The **harness** is the graph itself: each loop is typed by what ends it (a turn, a shell predicate or declared goal, a cadence, or a sub-graph), hand-off and spawn edges fire when a loop resolves, and a launchd daemon keeps sessions alive across app quits and reboots; the agent CLIs own their inner loops.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, workflow, cli"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 118,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Barn",
+          "url": "https://github.com/aai-labs/agent-barn",
+          "description": "Control plane for teams of agents on your own Kubernetes cluster, deployed with Helm. The **harness** contribution is the layer around runtimes such as Hermes and OpenClaw: chat front ends (Slack, Teams, Telegram, Discord, email), tool wiring to Jira, GitHub, and Confluence, a model key per agent, and an audit record of every conversation, tool call, and cost.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 119,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MCP Servers",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "description": "The official reference collection of Model Context Protocol servers (filesystem, git, fetch, memory, time, and more)—the canonical, vetted toolset agents connect to, and the pattern every other MCP server is measured against.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 120,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Context7",
+          "url": "https://github.com/upstash/context7",
+          "description": "MCP server that injects up-to-date, version-specific library docs into an agent's context on demand; kills the stale-training-data hallucinations that plague codegen.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, training, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 121,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Google's official Chrome DevTools MCP server: exposes console, network, and performance-trace inspection as tool calls agents can drive directly, instead of a human clicking through the DevTools panel.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, browser, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 122,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "aider",
+          "url": "https://github.com/Aider-AI/aider",
+          "description": "Git-aware CLI pair programmer; edits in-repo, supports multiple models and MCP so agents see version control and tools.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 123,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Playwright MCP",
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "description": "Playwright's official MCP server: structured browser control (navigate, click, fill, extract) via the accessibility tree rather than screenshots, so web tasks stay fast and deterministic.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, vision, browser, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 124,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "continue",
+          "url": "https://github.com/continuedev/continue",
+          "description": "Open-source IDE extension (VS Code, JetBrains); in-editor completion and chat with local or API models.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 125,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "github-mcp-server",
+          "url": "https://github.com/github/github-mcp-server",
+          "description": "GitHub's official MCP server (Go): repos, issues, PRs, code search, Actions. Replaces the older community `cyanheads/github-mcp-server` as the canonical way to give agents GitHub access.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 126,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MCP Python SDK",
+          "url": "https://github.com/modelcontextprotocol/python-sdk",
+          "description": "Official SDK to build and consume MCP servers/clients in Python; stdio and SSE transports.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 127,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MCP TypeScript SDK",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+          "description": "Official MCP implementation for Node/TS; reference for the protocol.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 128,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MCP Inspector",
+          "url": "https://github.com/modelcontextprotocol/inspector",
+          "description": "GUI to test and debug MCP servers; inspect tools, resources, and prompts.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 129,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MCP Registry",
+          "url": "https://github.com/modelcontextprotocol/registry",
+          "description": "Official, community-driven registry for MCP servers—the \"app store\" MCP clients use to discover servers. Maintained by Anthropic + ecosystem maintainers; v0.1 API frozen, production-grade.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 130,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Governance Toolkit",
+          "url": "https://github.com/microsoft/agent-governance-toolkit",
+          "description": "Microsoft's policy-enforcement layer for autonomous agents: zero-trust identity, execution sandboxing, and OWASP Agentic Top-10 coverage sit in front of the agent loop as a **harness** security layer—the governance counterpart to Infisical's agent-vault.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 131,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "mcp-context-forge",
+          "url": "https://github.com/IBM/mcp-context-forge",
+          "description": "IBM's official AI gateway/registry/proxy that sits in front of any MCP, A2A, or REST/gRPC API: unified endpoint, centralized discovery, guardrails, and plugin support—the enterprise front door for **harness** tool calling. Graduated off the radar this cycle.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 132,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "cocoindex-code",
+          "url": "https://github.com/cocoindex-io/cocoindex-code",
+          "description": "Embedded, tree-sitter/AST-based code-search CLI and MCP server that gives coding agents fast semantic lookups over a repo instead of grepping or re-reading whole files into context.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, cli"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 133,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agent-vault",
+          "url": "https://github.com/Infisical/agent-vault",
+          "description": "Infisical's HTTP credential proxy that fronts secrets for Claude Code, OpenClaw, and other agent harnesses so the agent's tool calls never see raw credentials—a **harness** security layer, not an agent loop itself.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 134,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Docker MCP Gateway",
+          "url": "https://github.com/docker/mcp-gateway",
+          "description": "Docker's official MCP CLI plugin / gateway; container-aware MCP tooling from Docker (replaces deprecated `docker/mcp-servers` path).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, sandbox, cli"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 135,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "puppeteer-real-browser-mcp",
+          "url": "https://github.com/withLinda/puppeteer-real-browser-mcp-server",
+          "description": "Puppeteer MCP with real-browser and anti-detection; for agents that need to drive sites that block headless.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, browser, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 136,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Better-OpenCodeMCP",
+          "url": "https://github.com/ajhcs/Better-OpenCodeMCP",
+          "description": "MCP server for OpenCode/Crush: async task execution, model bridging (e.g. Claude→Gemini), process pooling.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 137,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agentlog",
+          "url": "https://github.com/RyanAlberts/agentlog",
+          "description": "Persistent decision memory for any project: `remember`, `recall`, `reflect`. Single-file Python CLI that stores decisions as JSONL and uses Claude or Gemini to retrieve and synthesize patterns—Karpathy's LLM Wiki concept as a CLI.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 138,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "description": "Session-memory plugin for Claude Code, Codex, OpenClaw, Gemini, Copilot, and more: captures everything an agent does during a session, AI-compresses it, and injects the relevant context into future sessions. Session-to-session memory as a drop-in.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 139,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Mem0",
+          "url": "https://github.com/mem0ai/mem0",
+          "description": "Universal memory layer for AI agents: stores user/org/session memory, retrieves on demand. Apache-2.0; the de-facto memory primitive paired with most harnesses in 2026.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 140,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "cognee",
+          "url": "https://github.com/topoteretes/cognee",
+          "description": "Open-source memory layer for agents: an extract–cognify–load pipeline that turns your data into a queryable knowledge graph plus vector store, so agents recall facts and relationships across sessions instead of re-reading context.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, rag, workflow, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 141,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Graphiti (Zep)",
+          "url": "https://github.com/getzep/graphiti",
+          "description": "Zep's open-source memory engine: real-time temporal knowledge graphs that track how facts about users and entities change over time, so agents can answer \"what was true when.\" The layer behind Zep's hosted memory platform.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, rag, workflow, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 142,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "beads",
+          "url": "https://github.com/gastownhall/beads",
+          "description": "Portable persistent-memory layer for coding agents: tracks decisions and task state outside the harness's own context window so it survives session resets and model swaps.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 143,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "deja",
+          "url": "https://github.com/vshulcz/deja-vu",
+          "description": "Memory layer built from the session transcripts that Claude Code, Codex, Cursor, and 39 other agents already write to disk, so recall starts with history from before it was installed. It wires recall into each **harness** the way that harness supports: hooks at session start, before an edit or command, and after a command fails, plus an MCP tool; local BM25 search in one Go binary, with credentials redacted as the index is built.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, ide"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 144,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Lightning",
+          "url": "https://github.com/microsoft/agent-lightning",
+          "description": "Microsoft's training-oriented harness: optimization loops for agent behavior—when you need to improve policies over rollouts, not only score a fixed prompt.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, training, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 145,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "SWE-bench",
+          "url": "https://github.com/SWE-bench/SWE-bench",
+          "description": "LMs resolve real GitHub issues; Docker harness, instance IDs; standard for code-agent evals.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 146,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AgentBench",
+          "url": "https://github.com/THUDM/AgentBench",
+          "description": "ICLR'24 benchmark: agents across AlfWorld, DB, knowledge graphs, OS, webshop; Docker Compose, function-calling interface.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, sandbox, rag, workflow, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 147,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "inspect_ai",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "description": "Inspect AI core: composable eval tasks, sandboxes, scorers, and multi-model runs; the framework behind inspect_evals, not just the task bundle.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 148,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "WebArena",
+          "url": "https://github.com/web-arena-x/webarena",
+          "description": "Realistic web env (e.g. e‑commerce, CMS, dev tools); 812 tasks; measures end-to-end web agent success.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 149,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "ClawBench",
+          "url": "https://github.com/TIGER-AI-Lab/ClawBench",
+          "description": "Open web-agent evaluation **harness**: runs selectable agents in isolated Docker containers across 153 live-site tasks (plus 130 in V2), intercepts irreversible requests, and records video, screenshots, HTTP traffic, actions, and agent messages for replayable scoring.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, vision, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 150,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Terminal-Bench",
+          "url": "https://github.com/harbor-framework/terminal-bench",
+          "description": "The terminal-task benchmark coding agents now cite next to SWE-bench: hard, containerized terminal tasks scored end to end. Terminal-Bench 2.0 runs on the harbor evaluation framework; the 1.0 tasks live on in the org's terminal-bench-1 repo.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 151,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "WebVoyager",
+          "url": "https://github.com/MinorJerry/WebVoyager",
+          "description": "End-to-end web agent with LMMs: screenshots + actions on real sites; benchmark on 15 sites, GPT-4V for automatic eval.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, vision"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 152,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "swe-smith",
+          "url": "https://github.com/SWE-bench/SWE-smith",
+          "description": "Data generation for SWE agents; 50k+ instances across 128 repos; used for SWE-agent-LM training.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "training, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 153,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agent-qa",
+          "url": "https://github.com/vostride/agent-qa",
+          "description": "Self-improving QA **harness** for web and mobile apps: natural-language tests, memory-backed self-healing, dashboard/CLI, MCP and skills support, plus sandboxed hooks for production regression checks.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, sandbox, cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 154,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "inspect_evals",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
+          "description": "UK AISI/Arcadia/Vector: GAIA and other evals in Inspect AI; level 1–3, sandboxed, tool-calling solvers.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, sandbox"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 155,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "SWE-Gym",
+          "url": "https://github.com/SWE-Gym/SWE-Gym",
+          "description": "Training and evaluation for SWE agents and verifiers (ICML 2025).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, training, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 156,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "ARC-AGI-2",
+          "url": "https://github.com/arcprize/ARC-AGI-2",
+          "description": "ARC Prize task set: grid-based abstraction/reasoning; public and private splits for generalization.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 157,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "arc-agi-benchmarking",
+          "url": "https://github.com/arcprize/arc-agi-benchmarking",
+          "description": "Runner for ARC-AGI: multi-provider (OpenAI, Anthropic, Gemini, etc.), rate limits, retries, and scoring.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, provider-agnostic, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 158,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "VitaBench",
+          "url": "https://github.com/meituan-longcat/vitabench",
+          "description": "ICLR'26: 66 tools, real-world apps (delivery, travel, retail); 100 cross-scenario + 300 single-scenario tasks; adopted by Qwen/Seed.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 159,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AgencyBench",
+          "url": "https://github.com/GAIR-NLP/AgencyBench",
+          "description": "Long-horizon agent benchmark: 32 scenarios, 138 tasks, ~1M tokens and ~90 tool calls; Docker sandbox and rubric-based + LLM judges.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 160,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "letta-evals",
+          "url": "https://github.com/letta-ai/letta-evals",
+          "description": "Eval harness for stateful Letta agents; configurable suites and grading (LLM or rule-based) so you can measure what you ship.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 161,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "SUPER",
+          "url": "https://github.com/allenai/super-benchmark",
+          "description": "Agents that set up and run ML/NLP from GitHub repos; 45 expert problems, 152 masked tasks, 602 AutoGen tasks; Docker-based.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 162,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "TRAIL",
+          "url": "https://github.com/patronus-ai/trail-benchmark",
+          "description": "Trace reasoning and agentic issue localization; 148 long-context traces, 841 errors, 20+ error types; Hugging Face dataset.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 163,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Langfuse",
+          "url": "https://github.com/langfuse/langfuse",
+          "description": "Open-source LLM engineering platform: full-trace observability, online and offline evals, prompt management, and cost metrics for agent runs in production—the monitoring layer most harnesses lack out of the box.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 164,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MLflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "description": "Mature ML platform now covering GenAI: MLflow Tracing captures every agent step, tool call, and token, with built-in LLM evals and prompt versioning—observability for teams already standardized on MLflow.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 165,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Opik",
+          "url": "https://github.com/comet-ml/opik",
+          "description": "Comet's open-source agent observability and evaluation platform: tracing, scoring, and experiment comparison with the whole core feature set free to self-host under Apache-2.0.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 166,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Arize Phoenix",
+          "url": "https://github.com/Arize-ai/phoenix",
+          "description": "Arize's source-available, local-first tracing and eval layer: run it on your laptop or your own infra, and graduate to the managed Arize AX platform only when you need it.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 167,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "DeerFlow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "description": "ByteDance's long-horizon research **harness**: a LangGraph-based agent loop that researches, codes, and creates using sandboxes, memory, tools, and subagents behind a message gateway—an alternative to the reference gpt-researcher stack for multi-hour tasks.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 168,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "gpt-researcher",
+          "url": "https://github.com/assafelovic/gpt-researcher",
+          "description": "Autonomous deep-research agent: web + local sources, citation-grounded reports, multi-agent and deep-research modes. The reference open-source research harness.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 169,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AutoResearchClaw",
+          "url": "https://github.com/aiming-lab/AutoResearchClaw",
+          "description": "Fully autonomous, self-evolving research **harness**: multi-agent debate and citation verification carry a project from idea to a written paper without a human in the loop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 170,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "MiroThinker",
+          "url": "https://github.com/MiroMindAI/MiroThinker",
+          "description": "Deep-research **harness** tuned for long browsing-and-reasoning chains; benchmarked on BrowseComp, GAIA, and HLE by pairing a dedicated agent loop with its own MiroThinker models rather than bolting search onto a generic chat agent.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 171,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "openagents",
+          "url": "https://github.com/OpenAgentsInc/openagents",
+          "description": "Platform for autonomous agents and autopilot-style workflows; decentralized/Nostr-oriented (Pylon runtime, actively shipped in 2026).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 172,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Jev Social",
+          "url": "https://github.com/socai-io/jev-social",
+          "description": "Local-first social media research agent for Instagram, TikTok, and LinkedIn. The **harness** is a bounded decide-act-observe loop: the agent picks a typed, read-only operation from the currently valid candidates, the socai CLI runs it in the user's own Chrome session and returns evidence, and the run ends on an explicit finish or a step cap, keeping partial evidence and recoverable checkpoints when access is blocked.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "browser, cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 173,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "LiteLLM",
+          "url": "https://github.com/BerriAI/litellm",
+          "description": "One interface to 100+ LLMs; routing, caching, budgets. Not an agent framework—the pipe every agent framework uses.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "provider-agnostic, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 174,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "deepagents",
+          "url": "https://github.com/langchain-ai/deepagents",
+          "description": "LangChain's Python+TypeScript agent harness on top of LangGraph: planning tool, virtual filesystem, shell sandbox, sub-agent spawning—the \"Claude Code-style\" harness as a reusable library.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, sandbox, python, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 175,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Composio",
+          "url": "https://github.com/ComposioHQ/composio",
+          "description": "1,000+ toolkits with auth, tool search, and a sandboxed workbench—drop-in tool layer so agents stop reinventing OAuth + integrations. Python and TypeScript.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, tool-discovery, python, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 176,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "smolagents",
+          "url": "https://github.com/huggingface/smolagents",
+          "description": "Code-as-action agents: model outputs Python executed in sandbox (E2B, Modal, etc.); ~1k LOC core.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 177,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "vercel/ai",
+          "url": "https://github.com/vercel/ai",
+          "description": "React and Node SDK for streaming, tool calls, and agent-style UIs; provider-agnostic.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "provider-agnostic, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 178,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai",
+          "description": "Type-safe Python agents with Pydantic I/O; multi-provider, MCP, Logfire observability, and human-in-the-loop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, typed, provider-agnostic, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 179,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "E2B",
+          "url": "https://github.com/e2b-dev/E2B",
+          "description": "Firecracker sandboxes for executing agent-generated code; the hosted isolation layer many tool-calling demos use instead of running arbitrary LLM output on your laptop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 180,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "strands-agents",
+          "url": "https://github.com/strands-agents/harness-sdk",
+          "description": "Model-driven Python SDK; decorators for tools, native MCP, multi-agent; \"minimal code\" without sacrificing provider choice.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, multi-agent, typed, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 181,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Steel",
+          "url": "https://github.com/steel-dev/steel-browser",
+          "description": "Open-source browser API for agents: cloud or self-hosted Chrome sessions with stealth, residential proxies, CAPTCHA solving, and persistent profiles. The only open-source core in the hosted browser-infrastructure lane (Browserbase and Hyperbrowser are closed).",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, browser, local"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 182,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Cloudflare Agents",
+          "url": "https://github.com/cloudflare/agents",
+          "description": "Persistent, stateful agents on Durable Objects: state, websockets, scheduling, and AI chat baked in. The serverless answer to \"where does the agent live?\"",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 183,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Sandbox",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+          "description": "Kubernetes-native sandbox primitive for agent runtimes: a Sandbox resource plus warm pools and claims for fast-start, isolated, stateful workloads. The self-hosted answer to hosted sandbox APIs, from the Kubernetes SIGs org.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, sandbox, local"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 184,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "openai-agents-js",
+          "url": "https://github.com/openai/openai-agents-js",
+          "description": "Official OpenAI Agents SDK for Node/TS: handoffs, guardrails, voice; the JS counterpart to openai-agents-python.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, voice, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 185,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "open-harness",
+          "url": "https://github.com/MaxGfeller/open-harness",
+          "description": "TypeScript Agent class on Vercel AI SDK; streaming events, filesystem/bash tools, MCP, and subagent delegation.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, multi-agent, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 186,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Community-curated agent lists",
+          "url": "https://github.com/brandonhimpfen/awesome-ai-agents",
+          "description": "Broader directories: e.g. [brandonhimpfen/awesome-ai-agents](https://github.com/brandonhimpfen/awesome-ai-agents), [axioma-ai-labs/awesome-ai-agent-frameworks](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks), [mb-mal/awesome-ai-agents-frameworks](https://github.com/mb-mal/awesome-ai-agents-frameworks)—differ by scope and update cadence.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": ""
+        }
+      }
+    ]
+  }
+}

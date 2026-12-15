@@ -1,0 +1,60 @@
+{
+  "name": "hashi-pi-host-adapter",
+  "version": "1.1.1",
+  "type": "module",
+  "description": "Pi runtime adapter for Hashi: let ChatGPT plan and review while Pi builds on your machine.",
+  "keywords": [
+    "hashi",
+    "mcp",
+    "chatgpt",
+    "pi",
+    "ai-agents",
+    "coding-agent"
+  ],
+  "homepage": "https://github.com/sheldonxxxx/Hashi/blob/main/docs/RUNTIMES.md",
+  "bugs": {
+    "url": "https://github.com/sheldonxxxx/Hashi/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sheldonxxxx/Hashi",
+    "directory": "runtime/pi-host-adapter"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  },
+  "bin": {
+    "hashi-pi-adapter": "pi-adapter.mjs"
+  },
+  "files": [
+    "adapter.mjs",
+    "config.mjs",
+    "executions.mjs",
+    "execution-store.mjs",
+    "extensions.mjs",
+    "fingerprint.mjs",
+    "logging.mjs",
+    "login-path.mjs",
+    "main.mjs",
+    "paths.mjs",
+    "pi-adapter.mjs",
+    "policy.mjs",
+    "sdk-events.mjs",
+    "sdk-transport.mjs",
+    "stdio.mjs",
+    "trusted-permission-extension.mjs",
+    "wbrp.mjs"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.4.0"
+  },
+  "scripts": {
+    "start": "node main.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

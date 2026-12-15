@@ -1,0 +1,186 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+import {
+  ALLOWED_LEVELS,
+  DEFAULT_LOG_LEVEL,
+  buildRecord,
+  createLogger,
+  logLevelFromEnv,
+  parseLogLevel,
+  sanitizedErrorCode,
+  shouldLog,
+} from "../logging.mjs";
+import { loadConfig, parseLogLevel as parseConfigLevel } from "../config.mjs";
+import { buildMain } from "../main.mjs";
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+
+function capturingLogger(level) {
+  const stdout = [];
+  const stderr = [];
+  const log = createLogger({
+    level,
+    writeStdout: (line) => stdout.push(line),
+    writeStderr: (line) => stderr.push(line),
+  });
+  return { log, stdout, stderr };
+}
+
+test("log level parsing supports four levels with INFO default", () => {
+  assert.deepEqual(ALLOWED_LEVELS, ["DEBUG", "INFO", "WARNING", "ERROR"]);
+  assert.equal(DEFAULT_LOG_LEVEL, "INFO");
+  assert.equal(logLevelFromEnv({}), "INFO");
+  assert.equal(logLevelFromEnv({ HASHI_LOG_LEVEL: "" }), "INFO");
+  assert.equal(logLevelFromEnv({ HASHI_LOG_LEVEL: "   " }), "INFO");
+  assert.equal(logLevelFromEnv({ HASHI_LOG_LEVEL: "debug" }), "DEBUG");
+  assert.equal(parseLogLevel("WARNING"), "WARNING");
+  assert.equal(parseConfigLevel("error"), "ERROR");
+  assert.throws(() => parseLogLevel("VERBOSE"), /HASHI_LOG_LEVEL must be one of/);
+  assert.throws(() => parseConfigLevel("nope"), /HASHI_LOG_LEVEL must be one of/);
+  // Invalid messages never echo the raw value.
+  try {
+    parseLogLevel("sk-secret-VALUE");
+    assert.fail("expected throw");
+  } catch (error) {
+    assert.ok(!String(error.message).includes("sk-secret-VALUE"));
+  }
+});
+
+test("DEBUG suppressed at INFO but emitted at DEBUG; WARNING/ERROR retained", () => {
+  const atInfo = capturingLogger("INFO");
+  atInfo.log("DEBUG", "pi-adapter", "sdk_tool_event_trace", { stage: "adapter_received" });
+  atInfo.log("INFO", "pi-adapter", "pi_adapter_ready", { adapter_version: "0.1.0" });
+  atInfo.log("WARNING", "pi-adapter", "request_rejected", { code: "rejected" });
+  atInfo.log("ERROR", "pi-adapter", "agent_dir_rejected", {});
+  assert.equal(atInfo.stdout.length, 1);
+  assert.equal(atInfo.stderr.length, 2);
+
+  const atDebug = capturingLogger("DEBUG");
+  atDebug.log("DEBUG", "pi-adapter", "sdk_tool_event_trace", { stage: "adapter_received" });
+  assert.equal(atDebug.stdout.length, 1);
+  const parsed = JSON.parse(atDebug.stdout[0]);
+  assert.equal(parsed.level, "DEBUG");
+  assert.equal(parsed.event, "sdk_tool_event_trace");
+});
+
+test("records use timestamp key with allowlisted bounded scalars only", () => {
+  const { log, stdout, stderr } = capturingLogger("DEBUG");
+  log("INFO", "pi-adapter", "session_create", {
+    status: "ok",
+    session_id: "ses_123",
+    directory: "/tmp/secret-scratch",
+    title: "review everything",
+    model: "provider/model",
+    token: "tok_secret_XYZ",
+    nested: { a: 1 },
+    list: [1, 2],
+  });
+  assert.equal(stdout.length, 1);
+  assert.equal(stderr.length, 0);
+  const parsed = JSON.parse(stdout[0]);
+  assert.ok(parsed.timestamp);
+  assert.ok(!("ts" in parsed));
+  assert.equal(parsed.level, "INFO");
+  assert.equal(parsed.component, "pi-adapter");
+  assert.equal(parsed.event, "session_create");
+  assert.equal(parsed.session_id, "ses_123");
+  const dumped = JSON.stringify(parsed);
+  assert.ok(!dumped.includes("/tmp/secret-scratch"));
+  assert.ok(!dumped.includes("tok_secret_XYZ"));
+  assert.ok(!("directory" in parsed));
+  assert.ok(!("title" in parsed));
+  assert.ok(!("token" in parsed));
+  assert.ok(!("nested" in parsed));
+  // Unknown events are dropped, never emitted.
+  log("INFO", "pi-adapter", "prompt_text", { status: "ok" });
+  assert.equal(stdout.length, 1);
+  // One record per line.
+  assert.ok(!stdout[0].includes("\n"));
+});
+
+test("long strings are bounded and logging failures never throw", () => {
+  const record = buildRecord("pi-adapter", "session_create", "INFO", {
+    status: "ok",
+    session_id: "x".repeat(5000),
+  });
+  assert.ok(record.session_id.length <= 200);
+  const log = createLogger({
+    level: "INFO",
+    writeStdout: () => { throw new Error("stdout blew up"); },
+    writeStderr: () => { throw new Error("stderr blew up"); },
+  });
+  log("INFO", "pi-adapter", "pi_adapter_ready", { adapter_version: "0.1.0" });
+  log("ERROR", "pi-adapter", "agent_dir_rejected", {});
+});
+
+test("routine SDK trace stages are DEBUG, anomalies are WARNING", async () => {
+  const { PiAdapter } = await import("../adapter.mjs");
+  const seen = [];
+  const adapter = new PiAdapter({
+    projectsRoot: "/tmp",
+    agentDir: "/tmp/agent",
+    onLog: (level, component, event, fields) => seen.push({ level, component, event, fields }),
+  });
+  const stages = [
+    "extension_dispatch_start", "extension_dispatch_end", "session_subscriber",
+    "adapter_received", "journal_started", "journal_completed",
+  ];
+  for (const stage of stages) {
+    adapter._sdkDiagnostic({ stage, sessionId: "ses_1", eventType: "tool_execution_start" });
+  }
+  assert.ok(seen.length === stages.length);
+  assert.ok(seen.every((r) => r.level === "DEBUG" && r.event === "sdk_tool_event_trace"));
+  seen.length = 0;
+  for (const stage of ["extension_dispatch_stalled", "adapter_event_error", "journal_missing_start"]) {
+    adapter._sdkDiagnostic({ stage, sessionId: "ses_1", eventType: "tool_execution_end" });
+  }
+  assert.ok(seen.length === 3);
+  assert.ok(seen.every((r) => r.level === "WARNING"));
+  // No routine trace at default INFO through the real logger path.
+  const captured = capturingLogger("INFO");
+  const quiet = new PiAdapter({
+    projectsRoot: "/tmp",
+    agentDir: "/tmp/agent",
+    onLog: captured.log,
+  });
+  quiet._sdkDiagnostic({ stage: "adapter_received", sessionId: "ses_1" });
+  quiet._sdkDiagnostic({ stage: "extension_dispatch_stalled", sessionId: "ses_1" });
+  assert.equal(captured.stdout.length, 0);
+  assert.equal(captured.stderr.length, 1);
+});
+
+test("config stores log level and main filters through it", () => {
+  assert.equal(loadConfig({}, "/home/tester").logLevel, "INFO");
+  assert.equal(loadConfig({ HASHI_LOG_LEVEL: "debug" }, "/home/tester").logLevel, "DEBUG");
+  assert.throws(() => loadConfig({ HASHI_LOG_LEVEL: "VERBOSE" }, "/home/tester"),
+    /HASHI_LOG_LEVEL must be one of/);
+  const built = buildMain({ HASHI_PI_PROJECTS_DIR: "", HASHI_LOG_LEVEL: "WARNING" });
+  assert.equal(built.config.logLevel, "WARNING");
+  assert.equal(built.log.level, "WARNING");
+});
+
+test("invalid adapter HASHI_LOG_LEVEL fails startup safely", () => {
+  assert.throws(() => buildMain({ HASHI_LOG_LEVEL: "sk-secret-VALUE" }), /HASHI_LOG_LEVEL must be one of/);
+  try {
+    buildMain({ HASHI_LOG_LEVEL: "sk-secret-VALUE" });
+    assert.fail("expected throw");
+  } catch (error) {
+    assert.ok(!String(error.message).includes("sk-secret-VALUE"));
+    assert.ok(!String(error.message).includes("/tmp"));
+  }
+});
+
+test("sanitizedErrorCode derives type names only, never messages", () => {
+  assert.equal(sanitizedErrorCode(new Error("raw body tok_secret_XYZ /tmp/x")), "Error");
+  assert.equal(sanitizedErrorCode(new TypeError("bad")), "TypeError");
+  assert.equal(sanitizedErrorCode(null), "error");
+  assert.ok(!sanitizedErrorCode(new Error("secret")).includes("secret"));
+  const record = buildRecord("pi-adapter", "request_error", "ERROR", { code: "Error" });
+  assert.ok(record);
+  assert.equal(record.event, "request_error");
+  assert.equal(record.level, "ERROR");
+});
