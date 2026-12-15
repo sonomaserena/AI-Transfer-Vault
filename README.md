@@ -16,6 +16,8 @@ A growing collection of resources, ideas, tools and methods worth keeping, explo
 
 ## Resource library — start here
 
+**For AI collaborators:** When Serena refers you to A Common Place for a relevant idea, project, skill, plugin or research task, consult its knowledge library by default. No separate discovery prompt or memorized path is needed. Start with the [compact discovery index](library/views/index.json), retrieve only relevant subject records, inspect original sources when needed, and recommend what to reuse, adapt, combine or build. Follow the [collaborator instructions](AGENTS.md) for evidence, permissions and maintenance. The transfer prompt further down is optional and applies to specific file-transfer assignments.
+
 **Start with the [Master Knowledge Library](library/README.md).** Choose a [subject](library/views/README.md) to find skills, software, datasets and references together. AI readers can open the [compact JSON directory](library/views/index.json) and fetch just one subject. Follow the [handoff guide](catalog/START.md) for collection routes and evidence rules.
 
 [The Skills Book](catalog/skills-book/The_Skills_Book_v1.0.md) · [The Resource Book](library/v1/The_Resource_Book_v1.0.md) · [Master Resource Inventory](library/v1/Master_Resource_Inventory_v1.0.md) · [Refresh the library](library/README.md#maintenance)
@@ -127,7 +129,7 @@ extracted/
 
 ## AI handoff protocol
 
-Copy this instruction into the receiving AI conversation, supplying the relevant directory:
+For a specific file-transfer assignment, optionally supply the relevant directory using the following instruction. General resource discovery follows the default above:
 
 ```text
 Access the repository:
