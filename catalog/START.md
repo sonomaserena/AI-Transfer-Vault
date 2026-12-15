@@ -4,7 +4,7 @@ This is the compact entrypoint for ChatGPT, Claude, Codex, Claude Code and other
 
 ## Read progressively
 
-1. Read this file. For an inventory question, read [manifest.json](index/manifest.json).
+1. Start in the [Master Knowledge Library](../library/README.md). Pick a subject in its [directory](../library/views/index.json) and read that shard for skills and non-skill resources. For legacy collections, read [manifest.json](index/manifest.json).
 2. Route by problem through [Discovery desk](DISCOVERY.md) or [intents.json](index/intents.json). For collection lookup, read [Collections](COLLECTIONS.md) or the appropriate collection shard listed in the manifest.
 3. For combining resources read [Relationship atlas](RELATIONSHIPS.md) or [relationships.json](index/relationships.json). For examples of use read [Opportunity playbook](OPPORTUNITIES.md).
 4. Fetch only relevant source entrypoints and necessary references. Use the complete [registry](registry.json) or [skill index](SKILLS.md) if the narrower lookup fails; use Git tree/search for uncataloged material.

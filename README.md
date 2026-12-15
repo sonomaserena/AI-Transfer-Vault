@@ -16,7 +16,9 @@ A growing collection of resources, ideas, tools and methods worth keeping, explo
 
 ## Resource library — start here
 
-**For AI collaborators:** [Start here](catalog/START.md) for progressive retrieval, intent routing, relationship discovery and the shared ChatGPT/Claude handoff protocol.
+**Start with the [Master Knowledge Library](library/README.md).** Choose a [subject](library/views/README.md) to find skills, software, datasets and references together. AI readers can open the [compact JSON directory](library/views/index.json) and fetch just one subject. Follow the [handoff guide](catalog/START.md) for collection routes and evidence rules.
+
+[The Skills Book](catalog/skills-book/The_Skills_Book_v1.0.md) · [The Resource Book](library/v1/The_Resource_Book_v1.0.md) · [Master Resource Inventory](library/v1/Master_Resource_Inventory_v1.0.md) · [Refresh the library](library/README.md#maintenance)
 
 A Common Place brings together resources from different disciplines and makes their reusable capabilities discoverable. The catalog organizes resources by what they can enable, with broad project tags as secondary navigation. Existing archive and extraction paths are preserved.
 
@@ -27,7 +29,7 @@ A Common Place brings together resources from different disciplines and makes th
 | Every discovered SKILL.md path, including fixtures | [Skill discovery index](catalog/SKILLS.md) |
 | Skill descriptions, examples, boundaries and practical pathways | [The Skills Book — v1.0](catalog/skills-book/README.md) |
 | Source paths, counts, provenance and refresh rules | [Inventory & maintenance](catalog/INVENTORY.md) |
-| Structured data for AI collaborators | [Machine-readable registry](catalog/registry.json) |
+| Legacy collection and skill records | [Compatibility registry](catalog/registry.json) |
 | Find resources by intent or explore combinations | [Discovery desk](catalog/DISCOVERY.md) |
 | See how resources could work together | [Relationship atlas](catalog/RELATIONSHIPS.md) |
 | Check index freshness and maintain records | [Maintenance](catalog/MAINTENANCE.md) |

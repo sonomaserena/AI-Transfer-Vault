@@ -1,0 +1,31 @@
+{
+  "all_relationship_targets_resolve": true,
+  "appendix_records": 36,
+  "candidate_records": 258,
+  "compiler_enrichment_schema_valid": true,
+  "compiler_live_rebuild_performed": false,
+  "compiler_schema_source": "Repository-Compiler-Chat-Packet.zip / compiler/records.py (v0.1.0 supplied source)",
+  "editorial_fields_and_paths_exact_match": true,
+  "editorial_themes": 59,
+  "full_enrichment_records": 2504,
+  "functional_categories": 26,
+  "json_yaml_equivalent": true,
+  "limitations": [
+    "Requirements not independently verified; null preserves uncertainty.",
+    "Candidate and appendix roles retained; repository-specific ACP-258 is not general-purpose.",
+    "Detailed sidecars are not accepted by the compiler v0.1.0 enrichment schema and must be kept outside its managed output.",
+    "No live Git audit or runtime qualification performed."
+  ],
+  "non_book_registry_records_unchanged": 2176,
+  "phase_i_review_flags": 95,
+  "relationship_groups": 30,
+  "repository_modified": false,
+  "skill_paths_exact_match": true,
+  "skill_records": 294,
+  "source_book_copies_identical": true,
+  "source_book_sha256": "762433744b1aaf0c073d134ab57cbfa9207fed19482f8ad85260ca42843e692b",
+  "source_revision": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+  "tracked_paths": 47829,
+  "unified_book_records": 328,
+  "unified_registry_records": 2504
+}

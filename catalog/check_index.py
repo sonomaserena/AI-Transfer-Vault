@@ -13,7 +13,7 @@ registry = json.loads((ROOT / "catalog/registry.json").read_text(encoding="utf-8
 baseline = manifest["audited_source_commit"]
 
 def is_source(path):
-    return not (path.startswith(("catalog/", ".github/")) or path in {"README.md", "AGENTS.md", "CLAUDE.md"})
+    return not (path.startswith(("catalog/", ".github/", "library/")) or path in {"README.md", "AGENTS.md", "CLAUDE.md"})
 
 try:
     changes = [p.decode("utf-8", "surrogateescape") for p in git("diff", "--no-renames", "--name-only", "-z", baseline, "HEAD").split(b"\0") if p]

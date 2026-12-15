@@ -1,0 +1,34 @@
+{
+  "additionalProperties": {
+    "additionalProperties": false,
+    "properties": {
+      "by": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "category": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "evidence": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "fingerprint": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "summary": {
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "summary",
+      "by",
+      "fingerprint"
+    ],
+    "type": "object"
+  },
+  "type": "object"
+}

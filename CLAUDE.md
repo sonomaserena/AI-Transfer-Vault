@@ -1,6 +1,6 @@
 # A Common Place — collaborator guide
 
-For discovery, retrieval, connection, inspiration and index maintenance, start at [catalog/START.md](catalog/START.md). Read only the relevant indexes and primary sources. The [manifest](catalog/index/manifest.json) points to smaller collection and topic shards; use the full registry only when necessary.
+For discovery, retrieval, connection, inspiration and index maintenance, start with the [Master Knowledge Library](library/README.md) and its [category directory](library/views/index.json). Read one relevant shard, then follow source paths. Use [catalog/START.md](catalog/START.md) for collection routes and the cross-client handoff. Read only the relevant indexes and primary sources. The [manifest](catalog/index/manifest.json) points to smaller collection and topic shards; use the full registry only when necessary.
 
 Modes: FIND (locate resources by intent), CONNECT (explain complementary, overlapping or transferable capabilities), INSPIRE (propose new cross-domain uses), AUDIT (find gaps), CURATE (update only with authority).
 

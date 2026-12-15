@@ -1,6 +1,8 @@
 # Index maintenance
 
-The audited Git snapshot for the current discovery index is `3ba0ae19381bbfe74e620d398f70f587bec46189`. The canonical legacy records are in [registry.json](registry.json). The discovery views are derived or curated; they must not silently replace source evidence.
+Run the [library refresh](../library/README.md#maintenance) for the current compiler inventory and subject directory. The following steps maintain the separate Skill House compatibility routes.
+
+The audited Git snapshot for the legacy discovery index is `3ba0ae19381bbfe74e620d398f70f587bec46189`. The canonical legacy records are in [registry.json](registry.json). The discovery views are derived or curated; they must not silently replace source evidence.
 
 The manifest also records directory-specific reviews in `supplemental_audits`. The checker compares each listed directory to its own commit. Keep these directories disjoint. Historical blob and skill counts describe their original snapshots. The phonesthetic supplement leaves earlier game development and Material Maker changes pending review.
 
