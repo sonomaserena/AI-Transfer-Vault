@@ -7,10 +7,10 @@
   "coverage": {
     "tracked_blobs": 9340,
     "skill_paths": 292,
-    "collection_records": 17,
+    "collection_records": 18,
     "relationship_hypotheses": 22,
-    "intent_routes": 10,
-    "indexed_skill_records": 294
+    "intent_routes": 12,
+    "indexed_skill_records": 1690
   },
   "collections": [
     {
@@ -264,48 +264,65 @@
       ],
       "record": "catalog/index/collections/phonesthetic.json",
       "skill_records": 2
+    },
+    {
+      "id": "agent-engineering",
+      "title": "Agent engineering",
+      "path": "extracted/agent-engineering",
+      "entrypoint": "catalog/AGENT-ENGINEERING.md",
+      "tags": [
+        "agent harnesses",
+        "skills",
+        "plugins",
+        "MCP",
+        "orchestration",
+        "model gateways",
+        "coding agents"
+      ],
+      "record": "catalog/index/collections/agent-engineering.json",
+      "skill_records": 1396
     }
   ],
   "topics": [
     {
       "tag": "agent-systems",
       "path": "catalog/index/topics/agent-systems.json",
-      "count": 38
+      "count": 426
     },
     {
       "tag": "audio-media",
       "path": "catalog/index/topics/audio-media.json",
-      "count": 2
+      "count": 64
     },
     {
       "tag": "creative-design",
       "path": "catalog/index/topics/creative-design.json",
-      "count": 14
+      "count": 201
     },
     {
       "tag": "engineering",
       "path": "catalog/index/topics/engineering.json",
-      "count": 39
+      "count": 831
     },
     {
       "tag": "knowledge-analysis",
       "path": "catalog/index/topics/knowledge-analysis.json",
-      "count": 26
+      "count": 341
     },
     {
       "tag": "operations",
       "path": "catalog/index/topics/operations.json",
-      "count": 27
+      "count": 180
     },
     {
       "tag": "specialist",
       "path": "catalog/index/topics/specialist.json",
-      "count": 152
+      "count": 296
     },
     {
       "tag": "writing-publishing",
       "path": "catalog/index/topics/writing-publishing.json",
-      "count": 19
+      "count": 64
     }
   ],
   "relationships": "catalog/index/relationships.json",
@@ -321,6 +338,15 @@
       "skill_paths": 2,
       "snapshots": 9,
       "index_only": 5
+    },
+    {
+      "commit": "920575c9eb93efac7998df9503d766b1ea7e1ed6",
+      "path": "extracted/agent-engineering",
+      "files": 48133,
+      "bytes": 2244644522,
+      "skill_paths": 1396,
+      "snapshots": 19,
+      "index_only": 2
     }
   ]
 }

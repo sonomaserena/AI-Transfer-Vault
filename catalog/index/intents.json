@@ -249,6 +249,53 @@
       ],
       "relationships": [],
       "possible_output": "A shortlist annotated with pronunciations and sources."
+    },
+    {
+      "id": "INT-11",
+      "intent": "design or compare an agent harness, operating protocol or orchestration setup",
+      "queries": [
+        "agent harness",
+        "orchestration",
+        "subagents",
+        "planning",
+        "verification",
+        "coding agent",
+        "multi-agent",
+        "handoffs",
+        "context management",
+        "execution discipline"
+      ],
+      "starting_points": [
+        "collection:agent-engineering",
+        "collection:superpowers"
+      ],
+      "relationships": [],
+      "possible_output": "A shortlist of harness patterns with the source files that implement them and what each would cost to adopt."
+    },
+    {
+      "id": "INT-12",
+      "intent": "package, publish or connect a skill, plugin or MCP tool",
+      "queries": [
+        "SKILL.md",
+        "agent skills",
+        "plugin",
+        "marketplace",
+        "MCP server",
+        "MCP registry",
+        "connector",
+        "ChatGPT app",
+        "Codex plugin",
+        "tool integration",
+        "bridge"
+      ],
+      "starting_points": [
+        "collection:agent-engineering",
+        "skill:agent-engineering:extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
+        "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.system/plugin-creator/SKILL.md",
+        "skill:agent-engineering:extracted/agent-engineering/anthropics/skills/skills/mcp-builder/SKILL.md"
+      ],
+      "relationships": [],
+      "possible_output": "A packaging and integration plan that names the format, manifest and server pattern to follow."
     }
   ]
 }

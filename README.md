@@ -10,6 +10,8 @@ A growing collection of resources, ideas, tools and methods worth keeping, explo
 
 [Phonesthetic intelligence · 9 snapshots and 5 external references](catalog/PHONESTHETIC.md)
 
+[Agent engineering · 19 snapshots, 20 compiled libraries and 2 external references](catalog/AGENT-ENGINEERING.md)
+
 </div>
 
 ---
@@ -26,6 +28,7 @@ A Common Place brings together resources from different disciplines and makes th
 
 | Find | Open |
 |---|---|
+| Study agent harnesses, skills, plugins and MCP tools | [Agent engineering](catalog/AGENT-ENGINEERING.md) · [compiled libraries](library/compiled/agent-engineering) |
 | Audit or make another repository machine-ready | [Repository Compiler](resources/repository-compiler/README.md) · [source tool](https://github.com/sonomaserena/Repository-Compiler) |
 | What is here, what it does and why it matters | [Collection directory](catalog/COLLECTIONS.md) |
 | Practical and unexpected cross-project uses | [Opportunity playbook](catalog/OPPORTUNITIES.md) |

@@ -17,6 +17,8 @@
 
 For repository auditing, documentation, knowledge-library generation or machine-readiness, see [Repository Compiler](../resources/repository-compiler/README.md), a first-party linked CLI. Its implementation remains in [its own repository](https://github.com/sonomaserena/Repository-Compiler). Consult [reviewed machine-readable additions](additions.json) alongside the subject directory; these are authoritative post-v1 editorial records and may precede the next generated-view refresh. Historical edition counts remain unchanged.
 
+The [agent-engineering register](../catalog/AGENT-ENGINEERING.md) adds one Repository Compiler library per acquired repository under [compiled/agent-engineering](compiled/agent-engineering/). Each covers a single upstream repository at its pinned commit, with that commit's reviewed notes, and opens at its own START.md. They are generated output: rebuild one outside the repository with the recipe on the collection page and replace its folder whole. The rule below about keeping output outside Git applies to the compile of A Common Place itself.
+
 ## Editions and evidence
 
 At [29571584](https://github.com/sonomaserena/a-common-place/commit/29571584b54366346cf1ad39a97b8e6c46bdc676), [The Skills Book](../catalog/skills-book/The_Skills_Book_v1.0.md) covers 258 candidates and 36 appendix entries. [The Resource Book](v1/The_Resource_Book_v1.0.md) adds 34 independent resources. The [Master Resource Inventory](v1/Master_Resource_Inventory_v1.0.md) explains all 2,504 structural records, including support material and external references.

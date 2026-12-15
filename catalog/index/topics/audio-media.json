@@ -20,6 +20,591 @@
       "kind": "candidate",
       "description": "Last.fm music data API from the terminal. Lookup user listening history, get artist/album/track metadata, discover similar music via collaborative filtering, explore global and per-country charts, search, manage tags, and scrobble listening events. A",
       "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/skills/runaway-guard/SKILL.md",
+      "name": "runaway-guard",
+      "path": "extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/skills/runaway-guard/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Runaway guard: a hook that stops a live Claude Code or Codex session when the agent loops on the same tool call, keeps failing, or exceeds a dollar cap. Use when the user wants a spending cap, budget limit, or cost ceiling for interactive agent sessions (the built-in --max-budget-usd works only in…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill brand-voice.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/fal-ai-media/SKILL.md",
+      "name": "fal-ai-media",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/fal-ai-media/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill fal-ai-media.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/fal-ai-media/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill video-editing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.cursor/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.cursor/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Cursor adapter copy of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill brand-voice.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/connections-optimizer/SKILL.md",
+      "name": "connections-optimizer",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/connections-optimizer/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill connections-optimizer.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/connections-optimizer/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/council/SKILL.md",
+      "name": "council",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/council/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill council.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/council/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/fal-ai-media/SKILL.md",
+      "name": "fal-ai-media",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/fal-ai-media/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill fal-ai-media.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/fal-ai-media/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/lead-intelligence/SKILL.md",
+      "name": "lead-intelligence",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/lead-intelligence/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill lead-intelligence.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/lead-intelligence/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/manim-video/SKILL.md",
+      "name": "manim-video",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/manim-video/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill manim-video.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/manim-video/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/remotion-video-creation/SKILL.md",
+      "name": "remotion-video-creation",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/remotion-video-creation/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill remotion-video-creation.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/remotion-video-creation/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/ui-demo/SKILL.md",
+      "name": "ui-demo",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/ui-demo/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill ui-demo.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/ui-demo/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill video-editing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/videodb/SKILL.md",
+      "name": "videodb",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/videodb/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill videodb.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/videodb/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill brand-voice.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/connections-optimizer/SKILL.md",
+      "name": "connections-optimizer",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/connections-optimizer/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill connections-optimizer.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/connections-optimizer/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/council/SKILL.md",
+      "name": "council",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/council/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill council.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/council/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/fal-ai-media/SKILL.md",
+      "name": "fal-ai-media",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/fal-ai-media/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill fal-ai-media.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/fal-ai-media/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/lead-intelligence/SKILL.md",
+      "name": "lead-intelligence",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/lead-intelligence/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill lead-intelligence.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/lead-intelligence/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/manim-video/SKILL.md",
+      "name": "manim-video",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/manim-video/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill manim-video.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/manim-video/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/remotion-video-creation/SKILL.md",
+      "name": "remotion-video-creation",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/remotion-video-creation/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill remotion-video-creation.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/remotion-video-creation/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/ui-demo/SKILL.md",
+      "name": "ui-demo",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/ui-demo/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill ui-demo.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/ui-demo/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill video-editing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/videodb/SKILL.md",
+      "name": "videodb",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/videodb/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill videodb.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/videodb/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/ecc-council/SKILL.md",
+      "name": "ecc-council",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/ecc-council/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/connections-optimizer/SKILL.md",
+      "name": "connections-optimizer",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/connections-optimizer/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice. Use when the user wants to clean up following lists, grow toward current priorities, or rebalance a social graph around…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/council/SKILL.md",
+      "name": "council",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/council/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/fal-ai-media/SKILL.md",
+      "name": "fal-ai-media",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/fal-ai-media/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, or audio with AI.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/lead-intelligence/SKILL.md",
+      "name": "lead-intelligence",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/lead-intelligence/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, source-derived voice modeling, and channel-specific outreach across email, LinkedIn, and X. Use when the user wants to find, qualify, and…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/manim-video/SKILL.md",
+      "name": "manim-video",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/manim-video/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. Use when the user wants a clean animated explainer rather than a generic talking-head script.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
+      "name": "remotion-video-creation",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion — animations, audio, captions, charts, or transitions.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/short-video-distribution/SKILL.md",
+      "name": "short-video-distribution",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/short-video-distribution/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever path the user has (a connected…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/taste-application/SKILL.md",
+      "name": "taste-application",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/taste-application/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on fal, grade with the pack's measured LUT, cut at the measured cadence, weave in existing footage, composite overlay plates, mint 3D props, and verify the…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/taste-distillation/SKILL.md",
+      "name": "taste-distillation",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/taste-distillation/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stills, screen-blend overlay plates, and a text spec for a generative model. Use when the user wants to capture the look of reference footage, build a repeatable…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/taste/SKILL.md",
+      "name": "taste",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/taste/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + color + light system, beat-synced editing grammar, and a pipeline chaining ECC's video skills from b-roll generation to distribution. Use…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/tasteforge-video/SKILL.md",
+      "name": "tasteforge-video",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/tasteforge-video/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML export; provenance audits; and offline planning that must fail closed before provider generation.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/ui-demo/SKILL.md",
+      "name": "ui-demo",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/ui-demo/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video of a web application. Produces WebM videos with visible cursor, natural pacing, and professional feel.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/videodb/SKILL.md",
+      "name": "videodb",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/videodb/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips, transcode and reframe, do timeline edits (subtitles, overlays, dubbing), and run real-time…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/android/SKILL.md",
+      "name": "zoom-contact-center-android",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/android/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Contact Center SDK for Android. Use for native Android chat/video/ZVA/scheduled callback integrations, campaign mode, service lifecycle, and rejoin handling.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/ios/SKILL.md",
+      "name": "zoom-contact-center-ios",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/ios/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Contact Center SDK for iOS. Use for native iOS chat/video/ZVA/scheduled callback integrations, app lifecycle bridging, rejoin flow, and callback handling.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/web/SKILL.md",
+      "name": "zoom-contact-center-web",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/web/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Contact Center SDK for Web. Use for web chat/video/campaign embeds, engagement event handling, app-context integrations, and Smart Embed postMessage workflows.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/meeting-sdk/linux/SKILL.md",
+      "name": "zoom-meeting-sdk-linux",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/meeting-sdk/linux/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Meeting SDK for Linux - C++ headless meeting bots with raw audio/video access, transcription, recording, and AI integration for server-side automation",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/meeting-sdk/windows/SKILL.md",
+      "name": "zoom-meeting-sdk-windows",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/meeting-sdk/windows/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Meeting SDK for Windows - Native C++ SDK for embedding Zoom meetings into Windows desktop applications. Supports custom UI architecture with raw video/audio data, headless bots, and deep integration with meeting features. Includes SDK architecture patterns and Windows message loop handling.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/SKILL.md",
+      "name": "build-zoom-video-sdk-app",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Use when using Video SDK.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/android/SKILL.md",
+      "name": "zoom-video-sdk-android",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/android/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for Android native apps. Use when building custom Android video experiences with full UI control, session tokens, raw media options, and event-driven participant state.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/flutter/SKILL.md",
+      "name": "zoom-video-sdk-flutter",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/flutter/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for Flutter. Use when building custom video session apps in Flutter with flutter_zoom_videosdk, event-driven architecture, session lifecycle handling, and mobile platform integration patterns.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/ios/SKILL.md",
+      "name": "zoom-video-sdk-ios",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/ios/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for iOS native apps. Use when building custom iOS video sessions with full UI control, token-based session auth, and event-driven media/participant flows.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/linux/SKILL.md",
+      "name": "zoom-video-sdk-linux",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/linux/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for Linux - C++ headless bots, raw audio/video capture/injection, Qt/GTK integration, Docker support",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/macos/SKILL.md",
+      "name": "zoom-video-sdk-macos",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/macos/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for macOS native desktop apps. Use when building custom macOS video sessions with native UI control, tokenized join, and desktop-oriented media/device workflows.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/react-native/SKILL.md",
+      "name": "zoom-video-sdk-react-native",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/react-native/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for React Native. Use when building custom mobile video session experiences with @zoom/react-native-videosdk, event listeners, helper-based APIs, and backend JWT token flows.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/unity/SKILL.md",
+      "name": "zoom-video-sdk-unity",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/unity/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for Unity wrapper integrations. Use when building custom Unity-based video session experiences and mapping Unity scene/UI state to Video SDK events.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/web/SKILL.md",
+      "name": "zoom-video-sdk-web",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/web/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for Web - JavaScript/TypeScript integration for browser-based video sessions, real-time communication, screen sharing, recording, and live transcription",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/windows/SKILL.md",
+      "name": "zoom-video-sdk-windows",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/windows/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Zoom Video SDK for Windows - C++ integration for video sessions, raw audio/video capture, screen sharing, recording, and real-time communication",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/speech/SKILL.md",
+      "name": "speech",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/speech/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation via the OpenAI Audio API; run the bundled CLI (`scripts/text_to_speech.py`) with built-in voices and require `OPENAI_API_KEY` for live calls. Custom voice creation is…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/transcribe/SKILL.md",
+      "name": "transcribe",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/transcribe/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.",
+      "basis": "SKILL.md front matter"
     }
   ]
 }

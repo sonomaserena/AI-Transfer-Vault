@@ -245,6 +245,1470 @@
       "kind": "candidate",
       "description": "Turn a raw product or monetization idea into a battle-tested go-to-market plan: evidence reconnaissance over existing assets, a 12-station decision-tree grilling (strategic role, ICP, beachhead market, pricing, build sequencing, kill criteria and mor",
       "basis": "upstream README excerpt"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/mle-workflow/SKILL.md",
+      "name": "mle-workflow",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/mle-workflow/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill mle-workflow.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/mle-workflow/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.kiro/skills/database-migrations/SKILL.md",
+      "name": "database-migrations",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.kiro/skills/database-migrations/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Kiro adapter copy of ECC skill database-migrations.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.kiro/skills/deployment-patterns/SKILL.md",
+      "name": "deployment-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.kiro/skills/deployment-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Kiro adapter copy of ECC skill deployment-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.kiro/skills/django-security/SKILL.md",
+      "name": "django-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.kiro/skills/django-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Kiro adapter copy of ECC skill django-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/django-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.kiro/skills/docker-patterns/SKILL.md",
+      "name": "docker-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.kiro/skills/docker-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Kiro adapter copy of ECC skill docker-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.kiro/skills/mle-workflow/SKILL.md",
+      "name": "mle-workflow",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.kiro/skills/mle-workflow/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Kiro adapter copy of ECC skill mle-workflow.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/mle-workflow/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/es/skills/database-migrations/SKILL.md",
+      "name": "database-migrations",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/es/skills/database-migrations/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Spanish translation of ECC skill database-migrations.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/es/skills/deployment-patterns/SKILL.md",
+      "name": "deployment-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/es/skills/deployment-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Spanish translation of ECC skill deployment-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/es/skills/docker-patterns/SKILL.md",
+      "name": "docker-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/es/skills/docker-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Spanish translation of ECC skill docker-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/es/skills/laravel-security/SKILL.md",
+      "name": "laravel-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/es/skills/laravel-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Spanish translation of ECC skill laravel-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/es/skills/laravel-verification/SKILL.md",
+      "name": "laravel-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/es/skills/laravel-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Spanish translation of ECC skill laravel-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/es/skills/quarkus-verification/SKILL.md",
+      "name": "quarkus-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/es/skills/quarkus-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Spanish translation of ECC skill quarkus-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/quarkus-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/automation-audit-ops/SKILL.md",
+      "name": "automation-audit-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/automation-audit-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill automation-audit-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/automation-audit-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/browser-qa/SKILL.md",
+      "name": "browser-qa",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/browser-qa/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill browser-qa.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/browser-qa/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/canary-watch/SKILL.md",
+      "name": "canary-watch",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/canary-watch/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill canary-watch.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/canary-watch/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/customer-billing-ops/SKILL.md",
+      "name": "customer-billing-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/customer-billing-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill customer-billing-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/customer-billing-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/dashboard-builder/SKILL.md",
+      "name": "dashboard-builder",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/dashboard-builder/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill dashboard-builder.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/dashboard-builder/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/database-migrations/SKILL.md",
+      "name": "database-migrations",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/database-migrations/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill database-migrations.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/deployment-patterns/SKILL.md",
+      "name": "deployment-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/deployment-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill deployment-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/django-security/SKILL.md",
+      "name": "django-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/django-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill django-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/django-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/django-verification/SKILL.md",
+      "name": "django-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/django-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill django-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/django-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/docker-patterns/SKILL.md",
+      "name": "docker-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/docker-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill docker-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/ecc-tools-cost-audit/SKILL.md",
+      "name": "ecc-tools-cost-audit",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/ecc-tools-cost-audit/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill ecc-tools-cost-audit.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/ecc-tools-cost-audit/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/email-ops/SKILL.md",
+      "name": "email-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/email-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill email-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/email-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/enterprise-agent-ops/SKILL.md",
+      "name": "enterprise-agent-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/enterprise-agent-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill enterprise-agent-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/enterprise-agent-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/finance-billing-ops/SKILL.md",
+      "name": "finance-billing-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/finance-billing-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill finance-billing-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/finance-billing-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/github-ops/SKILL.md",
+      "name": "github-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/github-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill github-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/github-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/google-workspace-ops/SKILL.md",
+      "name": "google-workspace-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/google-workspace-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill google-workspace-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/google-workspace-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/healthcare-eval-harness/SKILL.md",
+      "name": "healthcare-eval-harness",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/healthcare-eval-harness/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill healthcare-eval-harness.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/healthcare-eval-harness/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/hermes-imports/SKILL.md",
+      "name": "hermes-imports",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/hermes-imports/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill hermes-imports.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/hermes-imports/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/laravel-security/SKILL.md",
+      "name": "laravel-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/laravel-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill laravel-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/laravel-verification/SKILL.md",
+      "name": "laravel-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/laravel-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill laravel-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/messages-ops/SKILL.md",
+      "name": "messages-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/messages-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill messages-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/messages-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/mle-workflow/SKILL.md",
+      "name": "mle-workflow",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/mle-workflow/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill mle-workflow.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/mle-workflow/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/network-config-validation/SKILL.md",
+      "name": "network-config-validation",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/network-config-validation/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill network-config-validation.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/network-config-validation/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/opensource-pipeline/SKILL.md",
+      "name": "opensource-pipeline",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/opensource-pipeline/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill opensource-pipeline.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/opensource-pipeline/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/project-flow-ops/SKILL.md",
+      "name": "project-flow-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/project-flow-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill project-flow-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/project-flow-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/quarkus-verification/SKILL.md",
+      "name": "quarkus-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/quarkus-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill quarkus-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/quarkus-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/research-ops/SKILL.md",
+      "name": "research-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/research-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill research-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/research-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/santa-method/SKILL.md",
+      "name": "santa-method",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/santa-method/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill santa-method.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/santa-method/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/terminal-ops/SKILL.md",
+      "name": "terminal-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/terminal-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill terminal-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/terminal-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/unified-notifications-ops/SKILL.md",
+      "name": "unified-notifications-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/unified-notifications-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill unified-notifications-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/unified-notifications-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/database-migrations/SKILL.md",
+      "name": "database-migrations",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/database-migrations/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Turkish translation of ECC skill database-migrations.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/deployment-patterns/SKILL.md",
+      "name": "deployment-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/deployment-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Turkish translation of ECC skill deployment-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/docker-patterns/SKILL.md",
+      "name": "docker-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/docker-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Turkish translation of ECC skill docker-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/laravel-security/SKILL.md",
+      "name": "laravel-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/laravel-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Turkish translation of ECC skill laravel-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/laravel-verification/SKILL.md",
+      "name": "laravel-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/laravel-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Turkish translation of ECC skill laravel-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/quarkus-verification/SKILL.md",
+      "name": "quarkus-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/tr/skills/quarkus-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Turkish translation of ECC skill quarkus-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/quarkus-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/automation-audit-ops/SKILL.md",
+      "name": "automation-audit-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/automation-audit-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill automation-audit-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/automation-audit-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/browser-qa/SKILL.md",
+      "name": "browser-qa",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/browser-qa/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill browser-qa.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/browser-qa/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/canary-watch/SKILL.md",
+      "name": "canary-watch",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/canary-watch/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill canary-watch.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/canary-watch/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/customer-billing-ops/SKILL.md",
+      "name": "customer-billing-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/customer-billing-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill customer-billing-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/customer-billing-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/dashboard-builder/SKILL.md",
+      "name": "dashboard-builder",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/dashboard-builder/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill dashboard-builder.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/dashboard-builder/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/database-migrations/SKILL.md",
+      "name": "database-migrations",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/database-migrations/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill database-migrations.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/deployment-patterns/SKILL.md",
+      "name": "deployment-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/deployment-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill deployment-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/django-security/SKILL.md",
+      "name": "django-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/django-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill django-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/django-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/django-verification/SKILL.md",
+      "name": "django-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/django-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill django-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/django-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/docker-patterns/SKILL.md",
+      "name": "docker-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/docker-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill docker-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/ecc-tools-cost-audit/SKILL.md",
+      "name": "ecc-tools-cost-audit",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/ecc-tools-cost-audit/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill ecc-tools-cost-audit.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/ecc-tools-cost-audit/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/email-ops/SKILL.md",
+      "name": "email-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/email-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill email-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/email-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/enterprise-agent-ops/SKILL.md",
+      "name": "enterprise-agent-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/enterprise-agent-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill enterprise-agent-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/enterprise-agent-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/finance-billing-ops/SKILL.md",
+      "name": "finance-billing-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/finance-billing-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill finance-billing-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/finance-billing-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/github-ops/SKILL.md",
+      "name": "github-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/github-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill github-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/github-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/google-workspace-ops/SKILL.md",
+      "name": "google-workspace-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/google-workspace-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill google-workspace-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/google-workspace-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/healthcare-eval-harness/SKILL.md",
+      "name": "healthcare-eval-harness",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/healthcare-eval-harness/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill healthcare-eval-harness.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/healthcare-eval-harness/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/hermes-imports/SKILL.md",
+      "name": "hermes-imports",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/hermes-imports/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill hermes-imports.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/hermes-imports/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/laravel-security/SKILL.md",
+      "name": "laravel-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/laravel-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill laravel-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/laravel-verification/SKILL.md",
+      "name": "laravel-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/laravel-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill laravel-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/messages-ops/SKILL.md",
+      "name": "messages-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/messages-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill messages-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/messages-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/opensource-pipeline/SKILL.md",
+      "name": "opensource-pipeline",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/opensource-pipeline/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill opensource-pipeline.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/opensource-pipeline/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/project-flow-ops/SKILL.md",
+      "name": "project-flow-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/project-flow-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill project-flow-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/project-flow-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/research-ops/SKILL.md",
+      "name": "research-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/research-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill research-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/research-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/santa-method/SKILL.md",
+      "name": "santa-method",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/santa-method/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill santa-method.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/santa-method/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/terminal-ops/SKILL.md",
+      "name": "terminal-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/terminal-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill terminal-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/terminal-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/unified-notifications-ops/SKILL.md",
+      "name": "unified-notifications-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/unified-notifications-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill unified-notifications-ops.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/unified-notifications-ops/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/dashboard-builder/SKILL.md",
+      "name": "dashboard-builder",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/dashboard-builder/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill dashboard-builder.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/dashboard-builder/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/database-migrations/SKILL.md",
+      "name": "database-migrations",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/database-migrations/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill database-migrations.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/deployment-patterns/SKILL.md",
+      "name": "deployment-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/deployment-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill deployment-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/django-security/SKILL.md",
+      "name": "django-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/django-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill django-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/django-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/django-verification/SKILL.md",
+      "name": "django-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/django-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill django-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/django-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/docker-patterns/SKILL.md",
+      "name": "docker-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/docker-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill docker-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/kubernetes-patterns/SKILL.md",
+      "name": "kubernetes-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/kubernetes-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill kubernetes-patterns.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/kubernetes-patterns/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/laravel-security/SKILL.md",
+      "name": "laravel-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/laravel-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill laravel-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/laravel-verification/SKILL.md",
+      "name": "laravel-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/laravel-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill laravel-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/mle-workflow/SKILL.md",
+      "name": "mle-workflow",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/mle-workflow/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill mle-workflow.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/mle-workflow/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/quarkus-verification/SKILL.md",
+      "name": "quarkus-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/quarkus-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill quarkus-verification.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/quarkus-verification/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/rails-security/SKILL.md",
+      "name": "rails-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/rails-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill rails-security.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/rails-security/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/automation-audit-ops/SKILL.md",
+      "name": "automation-audit-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/automation-audit-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken, redundant, or missing before fixing anything.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/browser-qa/SKILL.md",
+      "name": "browser-qa",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/browser-qa/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core Web Vitals smoke checks, form and auth-flow interaction tests, screenshot visual regression across three breakpoints, and axe-core accessibility audits…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/canary-watch/SKILL.md",
+      "name": "canary-watch",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/canary-watch/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Monitors and verifies deployed URLs after releases by checking HTTP endpoints, SSE streams, static assets, console errors, and performance regressions after deploys, merges, or dependency upgrades. Smoke, canary, and post-deploy verification.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/config-health/SKILL.md",
+      "name": "config-health",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/config-health/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Runtime configuration integrity monitoring for Claude Code. Detects config drift, rule staleness, and hook wiring gaps at startup, with an optional per-tool mode. Complements delivery-gate with startup soft monitoring.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/customer-billing-ops/SKILL.md",
+      "name": "customer-billing-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/customer-billing-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected billing tools like Stripe. Use when the user needs to help a customer, inspect subscription state, or manage revenue-impacting billing operations.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/dashboard-builder/SKILL.md",
+      "name": "dashboard-builder",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/dashboard-builder/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a working dashboard instead of a vanity board.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "name": "database-migrations",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely, Django, and golang-migrate. Use when writing a schema or data migration,…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md",
+      "name": "deployment-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/deployment-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications. Use when setting up CI/CD, containerizing an app, or checking production readiness before a release.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/django-security/SKILL.md",
+      "name": "django-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/django-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations. Use when reviewing Django authentication, authorization, input handling, or deployment settings.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/django-verification/SKILL.md",
+      "name": "django-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/django-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit security scans, settings and logging review, and diff review — producing a phased pass/fail report before release or PR. Use when preparing a…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md",
+      "name": "docker-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/docker-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration. Use when creating or reviewing Dockerfiles and Compose services, testing installers across Linux distributions, or planning accurate…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/ecc-tools-cost-audit/SKILL.md",
+      "name": "ecc-tools-cost-audit",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/ecc-tools-cost-audit/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, premium-model leakage, duplicate jobs, or GitHub App cost spikes in the ECC Tools repo.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/email-ops/SKILL.md",
+      "name": "email-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/email-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or send through the real mail surface, or prove what landed in Sent.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/enterprise-agent-ops/SKILL.md",
+      "name": "enterprise-agent-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/enterprise-agent-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces), least-privilege safety scopes and kill switches, and rollout/rollback change management with audit logs and success/cost metrics. Use when…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/finance-billing-ops/SKILL.md",
+      "name": "finance-billing-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/finance-billing-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user wants a sales snapshot, pricing comparison, duplicate-charge diagnosis, or code-backed billing reality instead of generic payments advice.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/github-ops/SKILL.md",
+      "name": "github-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/github-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release management, and security monitoring using the gh CLI. Use when the user wants to manage GitHub issues, PRs, CI status, releases, contributors, stale items, or any GitHub operational…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/google-workspace-ops/SKILL.md",
+      "name": "google-workspace-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/google-workspace-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, summarize, edit, migrate, or clean up Google Workspace assets without dropping to raw tool calls.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/healthcare-eval-harness/SKILL.md",
+      "name": "healthcare-eval-harness",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/healthcare-eval-harness/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Patient safety evaluation harness for healthcare application deployments. Automated test suites for CDSS accuracy, PHI exposure, clinical workflow integrity, and integration compliance. Blocks deployments on safety failures. Use when a healthcare deployment must be gated on patient-safety tests…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/hermes-imports/SKILL.md",
+      "name": "hermes-imports",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/hermes-imports/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a Hermes workflow for public ECC reuse without leaking private workspace state, credentials, or local-only paths.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/issue-review/SKILL.md",
+      "name": "issue-review",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/issue-review/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Review a GitHub issue the way /code-review reviews a PR. Fetches the issue with the gh CLI, checks the report against the current codebase, searches for duplicates and prior fixes, scores completeness, assigns severity, and writes a triage report plus a draft reply. Posting comments or labels is…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
+      "name": "kubernetes-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. Use when writing or reviewing Kubernetes manifests, or debugging probes, RBAC, autoscaling, resource limits, or pods that keep getting…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/laravel-security/SKILL.md",
+      "name": "laravel-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations. Use when reviewing Laravel auth, Eloquent safety, CSRF, XSS, API security, or deployment configuration.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/laravel-verification/SKILL.md",
+      "name": "laravel-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/laravel-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness. Use when verifying a Laravel project before merge or deploy — lint, static analysis, tests, coverage, security.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/messages-ops/SKILL.md",
+      "name": "messages-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/messages-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which message source was actually checked.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/mle-workflow/SKILL.md",
+      "name": "mle-workflow",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/mle-workflow/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when building, reviewing, or hardening ML systems beyond one-off notebooks.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/network-config-validation/SKILL.md",
+      "name": "network-config-validation",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/network-config-validation/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-style security hygiene. Use when reviewing a router or switch configuration before deployment.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/opensource-pipeline/SKILL.md",
+      "name": "opensource-pipeline",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/opensource-pipeline/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Open-source pipeline: fork, sanitize, and package private projects for safe public release. Chains 3 agents (forker, sanitizer, packager). Triggers: '/opensource', 'open source this', 'make this public', 'prepare for open source'. Use when a private project must be forked, stripped of secrets, and…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/platform-factory/SKILL.md",
+      "name": "platform-factory",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/platform-factory/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platform Factory (pf) CLI, and keep its freeze lock in sync with a companion Claude Code hook. Use when a project contains .platform-factory/, when the user runs or…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/project-flow-ops/SKILL.md",
+      "name": "project-flow-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/project-flow-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping GitHub public-facing while Linear remains the internal execution layer. Use when the user wants backlog control, PR triage, or GitHub-to-Linear coordination.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/quarkus-verification/SKILL.md",
+      "name": "quarkus-verification",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/quarkus-verification/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Verification loop for Quarkus projects: build, static analysis (Checkstyle, PMD, SpotBugs), tests with JaCoCo coverage, OWASP dependency and container security scans, GraalVM native compilation, health checks, and config validation. Use when verifying a Quarkus service before a PR, after major…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/rails-security/SKILL.md",
+      "name": "rails-security",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/rails-security/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, authorization, strong parameters, SQL injection, XSS and output escaping, CSRF, file uploads, API security, credentials, untrusted boundaries, and dependency scanning. Use when reviewing…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
+      "name": "recsys-pipeline-architect",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI's open-sourced For You algorithm. Use this skill whenever the user is building any system that picks \"the top K items for a (user,…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/recursive-decision-ledger/SKILL.md",
+      "name": "recursive-decision-ledger",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/recursive-decision-ledger/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Run repeated rollouts (\"Prime Gauss\" style recursive prompting) while keeping an append-only decision ledger of trials, marks, coherence checks, and promotion gates, so recursive confidence never auto-approves live trading, deploy, or destructive actions. Use when the user asks for repeated…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/research-ops/SKILL.md",
+      "name": "research-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/research-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment, or a recommendation built from current public evidence and any supplied local context.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/santa-method/SKILL.md",
+      "name": "santa-method",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/santa-method/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Multi-agent adversarial verification: two independent reviewers with the same rubric must both pass before output ships, with a fix-and-re-review convergence loop and human escalation cap. Use when gating publishing, production deploys, compliance or brand-sensitive content, or hallucination-prone…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/terminal-ops/SKILL.md",
+      "name": "terminal-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/terminal-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fix pushed with exact proof of what was executed and verified.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "name": "terraform-patterns",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI. Use when writing or reviewing .tf files, structuring modules or environments, configuring backends and state locking, or debugging plan drift,…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/uncloud/SKILL.md",
+      "name": "uncloud",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/uncloud/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling, inspecting logs, or managing machines and volumes with the `uc` CLI.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/unified-notifications-ops/SKILL.md",
+      "name": "unified-notifications-ops",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/unified-notifications-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem is alert routing, deduplication, escalation, or inbox collapse.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/libs/talon/deepagents_talon/defaults/skills/safety/SKILL.md",
+      "name": "safety",
+      "path": "extracted/agent-engineering/langchain-ai/deepagents/libs/talon/deepagents_talon/defaults/skills/safety/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Check secret handling, staged changes and push targets, destructive Git operations, Docker image hygiene, and new dependencies before consequential coding actions. Use for commits, pushes, container builds or publishes, dependency additions, and explicit safety reviews.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/board-ops/SKILL.md",
+      "name": "board-ops",
+      "path": "extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/board-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "gh recipes for the Servers V2 project board (#43): add an issue's card, move its Status, set or change its Priority, delete a card, and recover from a deleted single-select option. Use when moving a card between columns; when setting Status or Priority; when an option ID is rejected; before…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/issue-triage/SKILL.md",
+      "name": "issue-triage",
+      "path": "extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/issue-triage/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Triage this repo's inflow — sweep unboarded issues onto the Servers V2 board (#43) as Incoming, score Priority with the rubric and post the score, classify outside PRs and spam (server listings, new servers, duplicates, no-ops) and close them with their canned comments, and run the board audit.…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/release/SKILL.md",
+      "name": "release",
+      "path": "extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/release/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Cut a milestone release: the release issue, the preparation PRs on v2/main (audit, changesets Version Packages, Python CalVer), the pure v2/main to main merge PR with its release ledger, then the GitHub Release a maintainer publishes.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/security-advisory/SKILL.md",
+      "name": "security-advisory",
+      "path": "extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/security-advisory/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Take a privately reported vulnerability through this repo's security advisory flow: board it as a draft card, check whether the code is this repo's server or the SDK underneath, accept or reject, fix it in the private fork, release, publish, then turn the card into public tracking. Use when a…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/create-fusion-deliverables/SKILL.md",
+      "name": "create-fusion-deliverables",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/create-fusion-deliverables/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Stage and verify Fusion exports, drawing PDFs, flat-pattern DXF, viewport images and local renders. Use for engineering deliverables, not automatic publication or release.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/handoff-fusion-engineering/SKILL.md",
+      "name": "handoff-fusion-engineering",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/handoff-fusion-engineering/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Prepare a traceable local Fusion engineering review draft with source identities, artifacts and unresolved assurance gates. Not for sending, publication or release approval.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/reconcile-fusion-data/SKILL.md",
+      "name": "reconcile-fusion-data",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/reconcile-fusion-data/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Inspect scoped Autodesk data, compare versioned BOMs, and prepare ownership-aware drafts or approved custom-property changes. Not for implicit PLM release, membership changes or CAD geometry editing.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/run-fusion-cloud-recipes/SKILL.md",
+      "name": "run-fusion-cloud-recipes",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/run-fusion-cloud-recipes/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Prepare, submit and reconcile reviewed Fusion Automation jobs with exact sources, scoped authorization and explicit budgets. Not for arbitrary model-generated cloud scripts.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/inspect-infrastructure-health/SKILL.md",
+      "name": "inspect-infrastructure-health",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/inspect-infrastructure-health/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Inspect reviewed Grafana infrastructure evidence for host or fleet CPU usage, memory load, disk space, and system load. Use for server-health checks, capacity symptoms, resource saturation, disk pressure, cloud or local host comparisons, and bounded infrastructure triage.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/monitor-iot-edge/SKILL.md",
+      "name": "monitor-iot-edge",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/monitor-iot-edge/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Monitor reviewed Grafana telemetry and freshness evidence for IoT devices and edge fleets. Use for smart devices, home automation sensors, remote equipment, wind turbines, space hardware, device-fleet freshness, missing telemetry, and bounded edge-health comparisons.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/setup-grafana-observability/SKILL.md",
+      "name": "setup-grafana-observability",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/setup-grafana-observability/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Guide setup for and verify a reviewed, read-only Grafana Observability profile and its activated capability packs. Use when a user asks to set up Grafana access, verify profile readiness, discover available infrastructure, APM, log, IoT or business KPI packs, or troubleshoot why a Grafana pack…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/openai-agents-python/.agents/skills/final-release-review/SKILL.md",
+      "name": "final-release-review",
+      "path": "extracted/agent-engineering/openai/openai-agents-python/.agents/skills/final-release-review/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Assess a Python SDK release candidate or release plan against the previous release and recommend ship or block.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/openai-agents-python/.agents/skills/release-candidate-prep/SKILL.md",
+      "name": "release-candidate-prep",
+      "path": "extracted/agent-engineering/openai/openai-agents-python/.agents/skills/release-candidate-prep/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Prepare a local Python SDK release candidate in a dedicated worktree. Use only when explicitly invoked with a version.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/cloudflare/skills/wrangler/SKILL.md",
+      "name": "wrangler",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/cloudflare/skills/wrangler/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflows, Pipelines, and Secrets Store. Load before running wrangler commands to ensure correct syntax and best practices. Biases towards retrieval from…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/defense-factory/skills/triage-finding/SKILL.md",
+      "name": "triage-finding",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/defense-factory/skills/triage-finding/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Triage supplied or imported security findings against a repository using its security policy and static code evidence. Accepts scanner reports, advisories, GitHub findings, and Jira or Linear tickets. Do not use for discovery, duplicate triage, runtime validation, or fixes.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/expo/skills/expo-deployment/SKILL.md",
+      "name": "expo-deployment",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/expo/skills/expo-deployment/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/superpowers/skills/writing-skills/SKILL.md",
+      "name": "writing-skills",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/superpowers/skills/writing-skills/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-cloud-setup/SKILL.md",
+      "name": "temporal-cloud-setup",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-cloud-setup/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Set up Temporal Cloud and run a sample Workflow on it for the user, doing the work end to end. Use when the user wants to set up Temporal Cloud, get started on Temporal Cloud, install the unified Temporal CLI (prerelease cloud-cli), create a Cloud namespace or API key, clone a money-transfer…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-developer/SKILL.md",
+      "name": "temporal-developer",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-developer/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Develop, debug, and manage Temporal applications across Python, TypeScript, Go, Java, .NET, Ruby, and Rust. Use when the user is building workflows, activities, or workers with a Temporal SDK, debugging issues like non-determinism errors, stuck workflows, or activity retries, using Temporal CLI,…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-ops/SKILL.md",
+      "name": "temporal-ops",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Administer and diagnose running Temporal Cloud or self-hosted Temporal Server environments via CLI (temporal, tcld) — not SDK code. Operations: namespace CRUD, Cloud capacity/APS, API-key rotation, mTLS cert rotation, workflow health, batch cancel/terminate/reset, export, search attributes, Ops…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-serverless/SKILL.md",
+      "name": "temporal-serverless",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/temporal/skills/temporal-serverless/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploy and operate Temporal Workers on serverless compute (AWS Lambda) driven by the Worker Controller Instance (WCI). Use when the user mentions: \"serverless worker\", \"Temporal serverless\", \"Worker Controller Instance\", \"WCI\", \"deploy Temporal worker on Lambda\", \"Lambda packaging\", \"Lambda…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/aspnet-core/SKILL.md",
+      "name": "aspnet-core",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/aspnet-core/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. Use when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs, controller-based Web APIs, SignalR, gRPC, middleware, dependency injection, configuration,…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/cloudflare-deploy/SKILL.md",
+      "name": "cloudflare-deploy",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/cloudflare-deploy/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/netlify-deploy/SKILL.md",
+      "name": "netlify-deploy",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/netlify-deploy/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/render-deploy/SKILL.md",
+      "name": "render-deploy",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/render-deploy/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/vercel-deploy/SKILL.md",
+      "name": "vercel-deploy",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/vercel-deploy/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+      "basis": "SKILL.md front matter"
     }
   ]
 }

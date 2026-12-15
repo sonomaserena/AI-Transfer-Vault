@@ -173,6 +173,431 @@
       "description": "Develop names for products and projects using metaphors.",
       "basis": "SKILL.md front matter",
       "id": "skill:phonesthetic:extracted/phonesthetic/glacierphonk/naming/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill brand-voice.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/content-engine/SKILL.md",
+      "name": "content-engine",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/content-engine/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill content-engine.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/content-engine/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/product-capability/SKILL.md",
+      "name": "product-capability",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/product-capability/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill product-capability.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/product-capability/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.agents/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.agents/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Codex (.agents) adapter copy of ECC skill video-editing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.cursor/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.cursor/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Cursor adapter copy of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/.cursor/skills/content-engine/SKILL.md",
+      "name": "content-engine",
+      "path": "extracted/agent-engineering/affaan-m/ECC/.cursor/skills/content-engine/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Cursor adapter copy of ECC skill content-engine.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/content-engine/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill brand-voice.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/content-engine/SKILL.md",
+      "name": "content-engine",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/content-engine/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill content-engine.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/content-engine/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/product-capability/SKILL.md",
+      "name": "product-capability",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/product-capability/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill product-capability.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/product-capability/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/seo/SKILL.md",
+      "name": "seo",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/seo/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill seo.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/seo/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/ja-JP/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Japanese translation of ECC skill video-editing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill article-writing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill brand-voice.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/content-engine/SKILL.md",
+      "name": "content-engine",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/content-engine/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill content-engine.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/content-engine/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/product-capability/SKILL.md",
+      "name": "product-capability",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/product-capability/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill product-capability.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/product-capability/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/seo/SKILL.md",
+      "name": "seo",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/seo/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill seo.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/seo/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/docs/zh-CN/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Simplified Chinese translation of ECC skill video-editing.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/product-capability/SKILL.md",
+      "name": "product-capability",
+      "path": "extracted/agent-engineering/affaan-m/ECC/pi/core/skills/product-capability/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "variant",
+      "description": "Pi harness adapter copy of ECC skill product-capability.",
+      "basis": "path; canonical copy at variant_of",
+      "variant_of": "extracted/agent-engineering/affaan-m/ECC/skills/product-capability/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/content-engine/SKILL.md",
+      "name": "content-engine",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/content-engine/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/i18n-sync/SKILL.md",
+      "name": "i18n-sync",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/i18n-sync/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding keys or languages, updating source copy, or reviewing missing and stale translations.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/marketing-campaign/SKILL.md",
+      "name": "marketing-campaign",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/marketing-campaign/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, email sequences, social posts, ad copy, short-form video scripts, and content calendars. Use as the orchestration layer for multi-channel product launches. Use…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/product-capability/SKILL.md",
+      "name": "product-capability",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/product-capability/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and unresolved decisions before multi-service work starts. Use when the user needs an ECC-native PRD-to-SRS lane instead of vague planning prose.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/seo/SKILL.md",
+      "name": "seo",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/seo/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strategy. Use when the user wants better search visibility, SEO remediation, schema markup, sitemap/robots work, or keyword mapping.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/short-video-distribution/SKILL.md",
+      "name": "short-video-distribution",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/short-video-distribution/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever path the user has (a connected…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/social-publisher/SKILL.md",
+      "name": "social-publisher",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/social-publisher/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, or Pinterest — or when managing campaigns, uploading media, or…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/story-lifecycle/SKILL.md",
+      "name": "story-lifecycle",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/story-lifecycle/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Manage a file-based epic → story → sprint development loop without requiring an external project management tool. Creates and tracks epics, breaks them into user stories, assigns them to sprints, and drives implementation story by story. Use when starting a new feature initiative or when the team…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/uncloud/SKILL.md",
+      "name": "uncloud",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/uncloud/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling, inspecting logs, or managing machines and volumes with the `uc` CLI.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "path": "extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/content-builder-agent/skills/blog-post/SKILL.md",
+      "name": "blog-post",
+      "path": "extracted/agent-engineering/langchain-ai/deepagents/examples/content-builder-agent/skills/blog-post/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "example",
+      "description": "Writes and structures long-form blog posts, creates tutorial outlines, and optimizes content for SEO with cover image generation. Use when the user asks to write a blog post, article, how-to guide, tutorial, technical writeup, thought leadership piece, or long-form content.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/content-builder-agent/skills/social-media/SKILL.md",
+      "name": "social-media",
+      "path": "extracted/agent-engineering/langchain-ai/deepagents/examples/content-builder-agent/skills/social-media/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "example",
+      "description": "Drafts engaging social media posts, writes hooks, suggests hashtags, creates thread structures, and generates companion images. Use when the user asks to write a LinkedIn post, tweet, Twitter/X thread, social media caption, social post, or repurpose content for social platforms.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/deploy-content-writer/skills/blog-post/SKILL.md",
+      "name": "blog-post",
+      "path": "extracted/agent-engineering/langchain-ai/deepagents/examples/deploy-content-writer/skills/blog-post/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "example",
+      "description": "Write structured long-form blog posts with research, SEO optimization, and cover image generation.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/deploy-content-writer/skills/social-media/SKILL.md",
+      "name": "social-media",
+      "path": "extracted/agent-engineering/langchain-ai/deepagents/examples/deploy-content-writer/skills/social-media/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "example",
+      "description": "Create social media content including Twitter/X threads, LinkedIn posts, and short-form updates.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/libs/code/examples/skills/arxiv-search/SKILL.md",
+      "name": "arxiv-search",
+      "path": "extracted/agent-engineering/langchain-ai/deepagents/libs/code/examples/skills/arxiv-search/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "example",
+      "description": "Searches arXiv for preprints and academic papers, retrieves abstracts, and filters by topic. Use when the user asks to find research papers, search arXiv, look up preprints, find academic articles in physics, math, CS, biology, statistics, or related fields.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/board-ops/SKILL.md",
+      "name": "board-ops",
+      "path": "extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/board-ops/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "gh recipes for the Servers V2 project board (#43): add an issue's card, move its Status, set or change its Priority, delete a card, and recover from a deleted single-select option. Use when moving a card between columns; when setting Status or Priority; when an option ID is rejected; before…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/codex/codex-rs/skills/src/assets/samples/imagegen/SKILL.md",
+      "name": "imagegen",
+      "path": "extracted/agent-engineering/openai/codex/codex-rs/skills/src/assets/samples/imagegen/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "example",
+      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references,…",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/inspect-fusion-design/SKILL.md",
+      "name": "inspect-fusion-design",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/inspect-fusion-design/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Inspect an explicit Fusion design, parameters, geometry, references, configuration and health without editing it. Use for model understanding or engineering audits.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/local-review-workbench/skills/review-local-changes/SKILL.md",
+      "name": "review-local-changes",
+      "path": "extracted/agent-engineering/openai/community-plugins/plugins/local-review-workbench/skills/review-local-changes/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Explain a local change, branch diff, patch, or pull request. Review correctness, compatibility, simplicity, and naming; validate findings without editing or posting.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/.codex/skills/docs-editor/SKILL.md",
+      "name": "docs-editor",
+      "path": "extracted/agent-engineering/openai/openai-cookbook/.codex/skills/docs-editor/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Review and edit OpenAI Cookbook notebooks, Markdown, and MDX for technical accuracy, clarity, grammar, consistency, runnable examples, and repository publication requirements. Use for editorial reviews, pre-merge documentation checks, or notebook Markdown-cell sweeps in openai-cookbook.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/cloudflare-deploy/SKILL.md",
+      "name": "cloudflare-deploy",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/cloudflare-deploy/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/netlify-deploy/SKILL.md",
+      "name": "netlify-deploy",
+      "path": "extracted/agent-engineering/openai/skills/skills/.curated/netlify-deploy/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+      "basis": "SKILL.md front matter"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.system/imagegen/SKILL.md",
+      "name": "imagegen",
+      "path": "extracted/agent-engineering/openai/skills/skills/.system/imagegen/SKILL.md",
+      "collection": "agent-engineering",
+      "kind": "candidate",
+      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references,…",
+      "basis": "SKILL.md front matter"
     }
   ]
 }

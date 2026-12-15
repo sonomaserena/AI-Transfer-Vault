@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Collections](COLLECTIONS.md) · [Skills](SKILLS.md)
 
+## [Agent engineering supplement](AGENT-ENGINEERING.md)
+
+At `920575c9eb93efac7998df9503d766b1ea7e1ed6`, `extracted/agent-engineering/` contains 48,133 files (2,244,644,522 bytes) including 1,396 SKILL.md paths, of which 760 are ECC variants. Nineteen snapshots are present, three of them limited to their licensed parts and one with a restricted subtree omitted. R03 is the existing Superpowers extraction and R01 and R07 are external references. Per-entry tree hashes, licenses and omissions are in the [provenance ledger](../extracted/AGENT-ENGINEERING.PROVENANCE.tsv). Compiled libraries live in `library/compiled/agent-engineering/` and are generated output.
+
 ## [Phonesthetic supplement](PHONESTHETIC.md)
 
 At `d1f588520fd07edd614cc3b703620efe277b21d8`, `extracted/phonesthetic/` contains 2,723 files (54,595,189 bytes) including two SKILL.md paths. Five external references have no local source copy. This scoped review excludes intervening unrelated acquisitions.

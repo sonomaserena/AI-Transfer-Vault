@@ -4,7 +4,7 @@ Run the [library refresh](../library/README.md#maintenance) for the current comp
 
 The audited Git snapshot for the legacy discovery index is `3ba0ae19381bbfe74e620d398f70f587bec46189`. The canonical legacy records are in [registry.json](registry.json). The discovery views are derived or curated; they must not silently replace source evidence.
 
-The manifest also records directory-specific reviews in `supplemental_audits`. The checker compares each listed directory to its own commit. Keep these directories disjoint. Historical blob and skill counts describe their original snapshots. The phonesthetic supplement leaves earlier game development and Material Maker changes pending review.
+The manifest also records directory-specific reviews in `supplemental_audits`. The checker compares each listed directory to its own commit. Keep these directories disjoint. Historical blob and skill counts describe their original snapshots. The phonesthetic supplement leaves earlier game development and Material Maker changes pending review. The agent-engineering supplement covers only `extracted/agent-engineering/`. Its registry uses one additional skill kind, `variant`, for translated or harness-adapter copies of a canonical skill named in `variant_of`; count and route to the canonical copy. Repository Compiler libraries under `library/compiled/` are generated: refresh them outside the repository and replace whole folders, as described in [the collection page](AGENT-ENGINEERING.md#compiled-libraries).
 
 ## After every acquisition or significant source change
 
