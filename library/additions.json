@@ -1,1 +1,50 @@
-{}
+{
+  "res-0af7dd79ae4af293f0ef": {
+    "approved": false,
+    "capabilities": [
+      "repository auditing",
+      "Git snapshot inventory",
+      "resource discovery",
+      "structural classification",
+      "duplicate detection",
+      "metadata extraction",
+      "human-readable documentation",
+      "machine-readable JSON and YAML",
+      "progressive disclosure",
+      "knowledge library generation",
+      "incremental synchronization",
+      "deterministic verification"
+    ],
+    "category": "Research, knowledge management and discovery",
+    "declared_metadata": {
+      "version": "v0.1.0",
+      "homepage": "https://github.com/sonomaserena/Repository-Compiler",
+      "availability": "Linked first-party utility; source not duplicated in A Common Place",
+      "upstream_revision": "80c9ac6bb2c29acea4520a40b78c0da47023b678"
+    },
+    "description": "Compile a committed Git snapshot into verified inventories, categorized human-readable catalogs and machine-readable knowledge records, with incremental synchronization and separately reviewed enrichment.",
+    "evidence_status": "Pinned upstream README inspected; existing A Common Place integration audit reports successful pilot and validation; tests not rerun for this catalog entry",
+    "example": "Compile an authorized project repository into an external output directory, review the resource records and integrate verified navigation and documentation suited to the project.",
+    "example_status": "Editorial illustration; not tested for arbitrary projects",
+    "form": "Linked first-party Python CLI",
+    "id": "res-0af7dd79ae4af293f0ef",
+    "limitations": "Committed Git content only. No archive, submodule or LFS expansion; semantic completeness requires editorial review. No assumption of compatibility with arbitrary repositories. Keep outputs outside source and at source access level.",
+    "name": "Repository Compiler",
+    "related_ids": [
+      "ACP-041",
+      "ACP-113",
+      "ACP-114",
+      "ACP-171"
+    ],
+    "requirements": "Git, full repository history, Python 3.11+, PyYAML, jsonschema, authorized source access and a separate output directory. Read the pinned upstream README before execution.",
+    "source": {
+      "fingerprint": "f30c0aea1fe37d2b6a7a89809e7983fa89c219220a40ef64c3debe6e0c47b4cb",
+      "inventory_evidence": "resources/repository-compiler/README.md",
+      "path": "resources/repository-compiler/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "2870dfa9d173a70964c4b2b55d25e512c4d59938",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/2870dfa9d173a70964c4b2b55d25e512c4d59938/resources/repository-compiler/README.md"
+    },
+    "tested": false
+  }
+}

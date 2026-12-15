@@ -14,6 +14,8 @@ This is the compact entrypoint for ChatGPT, Claude, Codex, Claude Code and other
 
 | Need | File |
 |---|---|
+| Repository audits, documentation and machine-readiness | [Repository Compiler](../resources/repository-compiler/README.md) |
+| Reviewed resources added after the foundation edition | [Machine-readable additions](../library/additions.json) |
 | Quick inventory and shard directory | [manifest](index/manifest.json) |
 | Search natural-language goals and synonyms | [intent routes](index/intents.json) |
 | Find complementary or overlapping resources | [relationship atlas](RELATIONSHIPS.md) |

@@ -26,6 +26,7 @@ A Common Place brings together resources from different disciplines and makes th
 
 | Find | Open |
 |---|---|
+| Audit or make another repository machine-ready | [Repository Compiler](resources/repository-compiler/README.md) · [source tool](https://github.com/sonomaserena/Repository-Compiler) |
 | What is here, what it does and why it matters | [Collection directory](catalog/COLLECTIONS.md) |
 | Practical and unexpected cross-project uses | [Opportunity playbook](catalog/OPPORTUNITIES.md) |
 | Every discovered SKILL.md path, including fixtures | [Skill discovery index](catalog/SKILLS.md) |

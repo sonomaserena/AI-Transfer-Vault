@@ -4,6 +4,7 @@ Start with the desired outcome rather than a product name. The [machine-readable
 
 | I want to… | Starting points | Explore |
 |---|---|---|
+| audit a repository or generate human and machine knowledge libraries | [Repository Compiler](../resources/repository-compiler/README.md) | Git snapshot enumeration, resource cataloging, structured registries, enrichment and incremental verification |
 | explore names and pronunciation | [Phonesthetic intelligence](PHONESTHETIC.md) | IPA, phonotactics, sound symbolism |
 | turn messy thoughts into plans | [voice-ramble-spec-agent](../reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md); [OpenAI Skill Creator](../extracted/OpenAI%20Skill%20Creator--09762c38e93c/contents/skill-creator/SKILL.md); [writing-plans](../extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-plans/SKILL.md) | REL-001, REL-002 |
 | learn from reading and existing work | [Skill Seekers](../extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md); [research-and-vault](../reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md); [Gary Blankenship / Skill Learning](../reverse-engineering/upstream/garyblankenship/SKILL.md/README.md); [content-to-skill](../reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md) | REL-005, REL-006, REL-007, REL-021 |

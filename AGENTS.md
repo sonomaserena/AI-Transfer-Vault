@@ -4,7 +4,7 @@
 
 When Serena refers you to A Common Place for brainstorming, planning, research, skill or plugin design, software development, or capability discovery, treat the reference as a request to consult the library as relevant to the task. A separate discovery prompt, bookmark, or exact file path is not required. Follow the active user's task and access permissions.
 
-1. Open the [compact discovery index](library/views/index.json) and [changes to review](library/views/changes.json). Select the relevant subject files instead of loading the entire repository.
+1. Open the [compact discovery index](library/views/index.json) and [changes to review](library/views/changes.json). Select the relevant subject files instead of loading the entire repository. Also check [reviewed additions](library/additions.json) for post-edition resources. For repository auditing, documentation or machine-readiness, consider [Repository Compiler](resources/repository-compiler/README.md) before building new tooling.
 2. Search by the goal or capability needed, including adjacent disciplines. Consider both skills and non-skill resources. Follow related IDs and collection routes when useful.
 3. Inspect the relevant original source materials before making consequential recommendations. Preserve stable IDs and source links; distinguish documented capabilities, inferred applications and tested behavior.
 4. Recommend the smallest useful combination of existing resources: reuse, adapt, combine or build only where a real gap remains. Explain requirements, limitations and uncertainties. Do not treat a catalog entry as proof of compatibility or approval.
