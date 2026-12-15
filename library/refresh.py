@@ -26,6 +26,8 @@ def encode(value):
 def compile_snapshot(out):
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     edits = load(V1 / "enrichment.json") | load(HERE / "updates.json")
+    if out.is_symlink() or out.resolve().is_relative_to(ROOT):
+        sys.exit("Choose an external compiler output directory.")
     if (out / "enrichment.json").exists():
         extra = load(out / "enrichment.json").keys() - edits.keys()
         if extra:
@@ -38,6 +40,10 @@ def compile_snapshot(out):
                     revision, "-o", str(out), "--enrichment", str(patch)]
             result = json.loads(subprocess.check_output(args))
             print(command, revision, result["counts"], result["metadata"])
+    inventory = load(out / "inventory.json")["entries"]
+    for row in inventory:
+        if row["path"].startswith("library/views/") and row["kind"] != "generated":
+            sys.exit("Unexpected input in generated views: " + row["path"])
     return {r["id"]: r for r in load(out / "registry.json")["resources"]}
 
 
@@ -45,10 +51,13 @@ def build(registry):
     edition = load(V1 / "unified-book-records.json")
     baseline = load(V1 / "enrichment.json")
     books = edition["records"].copy()
-    for key, record in load(HERE / "additions.json").items():
-        if record["id"] != key or key not in registry:
-            sys.exit(f"Unresolved editorial ID {key}")
-        books[key] = record
+    books.update(load(HERE / "additions.json"))
+    for key, record in books.items():
+        unknown = set(record["related_ids"]) - books.keys()
+        if unknown:
+            sys.exit(f"Unknown related IDs for {key}: {sorted(unknown)}")
+        if key != record["id"]:
+            sys.exit(f"Wrong editorial ID for {key}")
     groups = defaultdict(list)
     queue = {}
     for key, record in sorted(books.items()):

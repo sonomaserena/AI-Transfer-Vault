@@ -102,7 +102,7 @@ This is an optional organizational convention; transfer directories can retain t
 
 ## Automatic ZIP extraction
 
-Upload a ZIP to the repository root or a transfer folder and commit it directly to `main`. The [Extract transfer ZIPs](../../actions/workflows/extract-zips.yml) GitHub Actions workflow processes tracked ZIPs outside `extracted/` and `.github/`.
+Upload a ZIP to the repository root or a transfer folder and commit it directly to `main`. The [Extract transfer ZIPs](https://github.com/sonomaserena/a-common-place/actions/workflows/extract-zips.yml) GitHub Actions workflow processes tracked ZIPs outside `extracted/` and `.github/`.
 
 **Public collection:** This repository is intended for public-safe transfer materials. GitHub-hosted standard Actions runners are free for public repositories. Anyone can access uploaded archives and extracted contents; never upload confidential files or credentials. Private repositories can also run the workflow, subject to their Actions allowance.
 
