@@ -1,30 +1,30 @@
 {
   "res-6ebdb617a8104a7756d0": {
-    "by": "Codex · integration review, retaining v1 summary",
+    "by": "Claude · agent-engineering integration review, retaining earlier summary",
     "category": "Documentation / Research, knowledge management and discovery",
     "evidence": "CLAUDE.md",
-    "fingerprint": "0758421f204f86e11373e207bc44f7f6cdd7bdcef87b9b56967c79a9751fd3c0",
+    "fingerprint": "4c8a0f61de3d6f9a2e6f960462a6788b2d0dd4f4d5b63610773a9e40e5a0c6b3",
     "summary": "Duplicate of AGENTS.md for another agent client."
   },
   "res-7fe05de0d5ab026fff30": {
-    "by": "Codex · integration review, retaining v1 summary",
+    "by": "Claude · agent-engineering integration review, retaining earlier summary",
     "category": "Independent / Research, knowledge management and discovery",
     "evidence": "catalog/START.md",
-    "fingerprint": "685a2e38addc960823bb81afc3dcd26f991cea7e2fb3187988133af2cb79cb33",
+    "fingerprint": "d449bfe5c97d5fe43ed6a2d96779af5d25ca6dd60a09ea45aa5c98a63c4357ed",
     "summary": "Start with the compact navigation guide, then follow a relevant intent, collection or relationship shard to the original resource."
   },
   "res-a54ff182c7e8acf56acf": {
-    "by": "Codex · integration review, retaining v1 summary",
+    "by": "Claude · agent-engineering integration review, retaining earlier summary",
     "category": "Documentation / Research, knowledge management and discovery",
     "evidence": "AGENTS.md",
-    "fingerprint": "d74e6b5d35e55887a7d2c1c9484b312585e5f3bb5c4500985c0b2718a8b75191",
+    "fingerprint": "57eed2d931d06ed70f79ec8bde8e64d123459d3fb0ce9691a0ebbc8658398841",
     "summary": "Guides retrieval, audit and maintenance of A Common Place."
   },
   "res-b335630551682c19a781": {
-    "by": "Codex · integration review, retaining v1 summary",
+    "by": "Claude · agent-engineering integration review, retaining earlier summary",
     "category": "Documentation / Research, knowledge management and discovery",
     "evidence": "README.md",
-    "fingerprint": "21a5b7533c1862c2f6585e3fb18b94e0df3b0876caa42cb49abbcd8ad384f0e0",
+    "fingerprint": "de9a6c97009ae98040e993d7cb082e88032a63934ca8d81ca7542528b0e15de0",
     "summary": "Documentation for A Common Place — README.md"
   },
   "res-c1413887e200504c90e8": {
@@ -40,5 +40,12 @@
     "evidence": "resources/repository-compiler/README.md",
     "fingerprint": "f30c0aea1fe37d2b6a7a89809e7983fa89c219220a40ef64c3debe6e0c47b4cb",
     "summary": "Compile a committed Git snapshot into verified inventories, categorized human-readable catalogs and machine-readable knowledge records, with incremental synchronization and separately reviewed enrichment."
+  },
+  "res-64d8a599b75fe6701337": {
+    "by": "Claude · agent-engineering integration review, revised summary",
+    "category": "Mixed support / Repository maintenance and provenance",
+    "evidence": "extracted/",
+    "fingerprint": "86c1c23f92ae0e710b5267b6e11a6e721c2f0bf516d0862bca678f3104583da5",
+    "summary": "Extraction manifests, acquisition registers and provenance ledgers, Apple metadata, extracted Raleigh transit fixture files, and loose support files (schemas, examples, icons, tests) from three acquired OpenAI plugins: defense-factory, boltz-api-cli and temporal."
   }
 }
