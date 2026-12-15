@@ -25,6 +25,7 @@ A Common Place brings together resources from different disciplines and makes th
 | What is here, what it does and why it matters | [Collection directory](catalog/COLLECTIONS.md) |
 | Practical and unexpected cross-project uses | [Opportunity playbook](catalog/OPPORTUNITIES.md) |
 | Every discovered SKILL.md path, including fixtures | [Skill discovery index](catalog/SKILLS.md) |
+| Skill descriptions, examples, boundaries and practical pathways | [The Skills Book — v1.0](catalog/skills-book/README.md) |
 | Source paths, counts, provenance and refresh rules | [Inventory & maintenance](catalog/INVENTORY.md) |
 | Structured data for AI collaborators | [Machine-readable registry](catalog/registry.json) |
 | Find resources by intent or explore combinations | [Discovery desk](catalog/DISCOVERY.md) |
