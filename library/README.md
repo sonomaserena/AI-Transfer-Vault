@@ -21,6 +21,19 @@ At [29571584](https://github.com/sonomaserena/a-common-place/commit/29571584b543
 - [Enrichment](v1/enrichment.json) supplies fingerprint-bound summaries to Repository Compiler. Its regenerated registry is the structural lookup for all paths. Join by ID. The [legacy registry](../catalog/registry.json) continues to serve The Skill House.
 - [Review flags](v1/phase-i-review.json), [original verification](v1/verification.json), [package notes](v1/package-notes.md) and [input checksums](v1/manifest.json) describe the incoming edition. Original archive filenames in those documents refer to pre-integration files. Redundant registry exports, patch subsets and parallel book serializations are omitted. See [integration evidence](AUDIT.md).
 
+### Inventory Records
+
+The [original Word edition](v1/A_Common_Place_The_Skills_Book_v1.0.docx) accompanies Volume I. Use these dated records for auditing an ID or tracing an editorial decision.
+
+| Audit question | Record |
+| --- | --- |
+| Why was an item counted independently or grouped as support? | [Inventory decisions](v1/support/inventory-decisions.json) |
+| What did the compiler extract before editorial review? | [Pilot metadata](v1/support/pilot-metadata.json) |
+| How were unknown files interpreted? | [Format review](v1/support/format-review.json) |
+| Which sound sources were acquired? | [Sound directory](v1/support/sound-directory.json) |
+| Which original checks ran? | [Verification detail](v1/support/verification-detail.json) |
+| What wording preceded Volume II? | [34 previous summaries](v1/support/phase-i-summaries.json) |
+
 ## Maintenance
 
 Use a full Git history, Python 3.11+ and [Repository Compiler](https://github.com/sonomaserena/Repository-Compiler/tree/80c9ac6bb2c29acea4520a40b78c0da47023b678) with its requirements installed. From the repository root, with that checkout alongside this one, run after committing acquisitions and provenance:

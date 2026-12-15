@@ -1,0 +1,106 @@
+{
+  "source": {
+    "commit": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+    "tree": "22a9a1c037968723a45b4b50386387b0484507ad"
+  },
+  "files": 47829,
+  "directories": 4379,
+  "archives": [
+    {
+      "path": "Anthropic Skill Creator.zip",
+      "manifest": "extracted/Anthropic Skill Creator--e49fbc02df75/MANIFEST.json",
+      "verified_members": 18
+    },
+    {
+      "path": "OpenAI Skill Creator.zip",
+      "manifest": "extracted/OpenAI Skill Creator--09762c38e93c/MANIFEST.json",
+      "verified_members": 7
+    },
+    {
+      "path": "Skill_Seekers.zip",
+      "manifest": "extracted/Skill_Seekers--e21ed126025f/MANIFEST.json",
+      "verified_members": 3154
+    },
+    {
+      "path": "meta-skill-y.zip",
+      "manifest": "extracted/meta-skill-y--83bb653d4bcf/MANIFEST.json",
+      "verified_members": 625
+    },
+    {
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/raleigh/tests/fixtures/gtfs.zip",
+      "manifest": "extracted/reverse-engineering/upstream/magnus919/agent-skills/raleigh/tests/fixtures/gtfs--86437ea791c4/MANIFEST.json",
+      "verified_members": 6
+    },
+    {
+      "path": "skill-creator-pro.zip",
+      "manifest": "extracted/skill-creator-pro--1e8a0f3b9915/MANIFEST.json",
+      "verified_members": 24
+    },
+    {
+      "path": "superpowers.zip",
+      "manifest": "extracted/superpowers--13500a9df3ae/MANIFEST.json",
+      "verified_members": 239
+    },
+    {
+      "path": "extracted/phonesthetic/phoible/dev/data/phoible.csv.zip",
+      "contents": [
+        "phoible.csv"
+      ]
+    },
+    {
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/docs/experiments/jev-ranking/response-ledger-public.json.gz",
+      "expanded_bytes": 4996833,
+      "json_valid": true
+    }
+  ],
+  "verified_catalog_copies": 41,
+  "word_sha256": "893272150deafffb2b0e2005b4d031d76d62651fda07db1cb197fe63a972ff30",
+  "lfs_objects": 100,
+  "flags": {
+    "contents not inspected": 9,
+    "unclassified file format": 70,
+    "LFS payload not inspected": 4,
+    "unreadable metadata": 1,
+    "external reference not inspected": 12
+  },
+  "update": {
+    "objects_read_for_metadata": 0,
+    "reused_metadata_checks": 34490
+  },
+  "delta": {
+    "added": [],
+    "modified": [],
+    "removed": []
+  },
+  "check": {
+    "changed_outputs": [],
+    "commit": "29571584b54366346cf1ad39a97b8e6c46bdc676",
+    "counts": {
+      "acquisition_records": 24,
+      "archives": 9,
+      "blobs": 47829,
+      "directories": 4379,
+      "distinct_blobs": 35680,
+      "duplicate_groups": 2475,
+      "duplicate_paths": 12149,
+      "entrypoints": 2490,
+      "external": 12,
+      "extracted_unreviewed": 0,
+      "generated_excluded": 0,
+      "imported_collections": 17,
+      "lfs_pointers": 112,
+      "needing_review": 95,
+      "paths": 47829,
+      "resources": 2504,
+      "review_records": 95,
+      "submodules": 0,
+      "support_paths": 45339,
+      "symlinks": 1,
+      "unknown_files": 142
+    },
+    "metadata": {
+      "objects_read_for_metadata": 23733,
+      "reused_metadata_checks": 0
+    }
+  }
+}

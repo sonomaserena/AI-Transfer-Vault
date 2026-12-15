@@ -6,6 +6,12 @@ The incoming publication and GitHub main shared commit `29571584b54366346cf1ad39
 
 [The Skills Book](../catalog/skills-book/The_Skills_Book_v1.0.md) already matched byte-for-byte. The Resource Book and inventory are verbatim. The incoming knowledge archive SHA-256 is `51409881b51cecf3ec01b1f442ad30bffbf67782e6ef8a3ace2cab9c0a510c62`. [Compiler checksums](v1/compiler-checksums.json) describe the external baseline reconstruction. They do not control files in this checkout.
 
+## Inventory Records reconciliation
+
+The SHA-256 of Inventory_Records_v1.0.zip was `53e9c6cdfc49327a8f8090de014b7e7b0846c57be6cf0b6a87d87c2a863d1be0`. Repository Compiler independently checked the supplied compiled directory at the pinned commit. Its JSON and YAML agree. The file inventory and review queue match the enriched reconstruction byte for byte. All 2,504 decisions match IDs, compiler paths and member counts. All 292 independent IDs match the books. The original pilot metadata matches an unenriched run, the format review covers all 142 unknown paths, and all 294 skill and appendix IDs occur in the Word edition.
+
+The [five supporting records and Word file](README.md#inventory-records) are preserved verbatim. Only 34 summaries and their author fields changed between the two packages. To reconstruct the earlier compiler inputs, overlay [these original notes](v1/support/phase-i-summaries.json) on [v1 enrichment](v1/enrichment.json) by ID before running the pinned build. The [archive checksums](v1/support/inventory-checksums.json) cover the original ZIP members. The separate compiler checksums above cover the later enrichment.
+
 ## Integration delta
 
 - All existing IDs, categories and summaries survive. Navigation changes altered four group fingerprints (README, AGENTS, CLAUDE and catalog). [Reviewed overrides](updates.json) apply only to the current compilation. The discovery catalog's detailed v1 citation remains pinned, so [changes](views/changes.json) reports it as changed. The original entrypoint still resolves.
