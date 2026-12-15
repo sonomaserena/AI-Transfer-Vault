@@ -610,5 +610,94 @@
       "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/training-data-annotation/SKILL.md"
     },
     "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "one interface to many providers",
+      "routing and fallbacks",
+      "cost tracking",
+      "logging",
+      "self-hosted proxy"
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in A Common Place (RESTRICTED_SUBTREE_OMITTED); compiled library at library/compiled/agent-engineering/BerriAI/litellm",
+      "license": "MIT outside litellm/enterprise",
+      "register_category": "Model gateway",
+      "register_id": "R21",
+      "research_wave": "3",
+      "study_focus": "Provider abstraction, routing, cost accounting and logging.",
+      "upstream_repository": "https://github.com/BerriAI/litellm",
+      "upstream_revision": "5aabfce462669f4f36083e80cee2a5e7b092822d",
+      "url_provenance": "Public match"
+    },
+    "description": "An open-source AI gateway giving one OpenAI-format interface to more than 100 model providers, usable as a Python SDK or a self-hosted proxy with routing, cost tracking and logging.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Note which of its cost and logging features a multi-model writing workflow would actually need.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Model gateway",
+    "id": "res-07dadbb092dc0728c2ad",
+    "limitations": "litellm/enterprise is omitted because its license forbids redistribution, so the symlink litellm/proxy/enterprise does not resolve. Using providers costs money. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "LiteLLM",
+    "related_ids": [
+      "ACP-162"
+    ],
+    "requirements": "Python and provider credentials; a database for some proxy features.",
+    "source": {
+      "fingerprint": "954c3690e0cbf81b3e4de7b6c878a3330c39ffb62f163daa2bc175cfd4db0a23",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/BerriAI/litellm/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "658eb4b5924b7d3e62d4994159293ab9917f21df",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/658eb4b5924b7d3e62d4994159293ab9917f21df/extracted/agent-engineering/BerriAI/litellm/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "embeddings and retrieval",
+      "function calling",
+      "fine-tuning",
+      "realtime",
+      "agents",
+      "evaluation",
+      "ExecPlans"
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in A Common Place (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/openai/openai-cookbook",
+      "license": "MIT",
+      "register_category": "Engineering examples",
+      "register_id": "R22",
+      "research_wave": "2",
+      "study_focus": "Evaluation, tool use and implementation patterns.",
+      "upstream_repository": "https://github.com/openai/openai-cookbook",
+      "upstream_revision": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
+      "url_provenance": "Public match"
+    },
+    "description": "OpenAI's Cookbook: runnable notebooks and articles for common OpenAI API tasks such as embeddings, retrieval, function calling, fine-tuning, realtime, agents and evaluation, mostly in Python.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Read the ExecPlans article beside the Agents SDK's PLANS.md to see the same planning habit in two settings.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Runnable examples and articles",
+    "id": "res-9877bbc3cc9d5dbb9c48",
+    "limitations": "Running notebooks needs an OpenAI API key, which costs money. The snapshot is about 1.3 GB. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI Cookbook",
+    "related_ids": [
+      "ACP-029",
+      "res-481dbdb88d62e6282d06"
+    ],
+    "requirements": "Python and an OpenAI API key to run; none to read.",
+    "source": {
+      "fingerprint": "239f016c40daf7dc46f42b59865f69e5bfd6c7c85e0163cb7db844bc88e7abbc",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/openai-cookbook/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "658eb4b5924b7d3e62d4994159293ab9917f21df",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/658eb4b5924b7d3e62d4994159293ab9917f21df/extracted/agent-engineering/openai/openai-cookbook/README.md"
+    },
+    "tested": false
   }
 ]

@@ -714,5 +714,132 @@
       "url": "https://github.com/sonomaserena/a-common-place/blob/29571584b54366346cf1ad39a97b8e6c46bdc676/reverse-engineering/upstream/magnus919/agent-skills/flaresolverr-cli/SKILL.md"
     },
     "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "local file read and edit",
+      "code search",
+      "build and test commands",
+      "Git operations",
+      "pull requests"
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in A Common Place (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/zcrossoverz/repo-bridge",
+      "license": "MIT",
+      "register_category": "Repository MCP bridge",
+      "register_id": "R08",
+      "research_wave": "2",
+      "study_focus": "Read, edit, build, test, Git and PR operations; examine boundaries.",
+      "upstream_repository": "https://github.com/zcrossoverz/repo-bridge",
+      "upstream_revision": "e8177df1c5aa01e95d723a9824a152fa6298e6a8",
+      "url_provenance": "Public match to description"
+    },
+    "description": "An MCP server that gives ChatGPT on the web, or any MCP client, access to a local codebase to read, search and edit files, run builds and tests, use Git and open pull requests, without calling a model API itself.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "List exactly which of its tools a chat assistant would need for a documentation fix, and which you would leave switched off.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "MCP server for local repositories",
+    "id": "res-1d536d3dc7c096a03a64",
+    "limitations": "Exposes a local machine to a remote assistant. Its boundaries and permission model need review before use. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Repo Bridge",
+    "related_ids": [
+      "res-481dbdb88d62e6282d06"
+    ],
+    "requirements": "Node.js, an MCP client and a tunnel or connector the client can reach.",
+    "source": {
+      "fingerprint": "7c0eacd0ee368a528533c48558cef95e46c0d30f5657042b56f8ad31282db7fb",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/zcrossoverz/repo-bridge/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "658eb4b5924b7d3e62d4994159293ab9917f21df",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/658eb4b5924b7d3e62d4994159293ab9917f21df/extracted/agent-engineering/zcrossoverz/repo-bridge/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "ChatGPT plugin entry points",
+      "file viewers",
+      "composer mentions",
+      "form elicitation"
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in A Common Place (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/openai/mcp-extensions",
+      "license": "Apache-2.0",
+      "register_category": "Plugin integration",
+      "register_id": "R12",
+      "research_wave": "2",
+      "study_focus": "Study ChatGPT-specific plugin integration patterns.",
+      "upstream_repository": "https://github.com/openai/mcp-extensions",
+      "upstream_revision": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+      "url_provenance": "Public match"
+    },
+    "description": "OpenAI's extensions to MCP for ChatGPT plugins, covering sidebar entry points, file viewers, composer mentions and richer form elicitation, with Python and TypeScript packages and a sample plugin.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Check which ChatGPT-only features a planned MCP server would lose in other clients.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "MCP extension packages",
+    "id": "res-b5796c4d67d2e5bfc8ff",
+    "limitations": "ChatGPT-specific; other MCP clients ignore these extensions. Needs MCP SDK 2.x. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI MCP Extensions",
+    "related_ids": [
+      "res-481dbdb88d62e6282d06",
+      "res-9703716265ae4e2b2c4a"
+    ],
+    "requirements": "Python 3.10+ or TypeScript with the MCP server SDK 2.x.",
+    "source": {
+      "fingerprint": "6feb92b49617e30d41adc551ac6fbaea33d0ae384263586ac3f6036f30552b6a",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/mcp-extensions/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "658eb4b5924b7d3e62d4994159293ab9917f21df",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/658eb4b5924b7d3e62d4994159293ab9917f21df/extracted/agent-engineering/openai/mcp-extensions/README.md"
+    },
+    "tested": false
+  },
+  {
+    "approved": false,
+    "capabilities": [
+      "repository context for ChatGPT",
+      "custom app connector",
+      "bounded repository tools"
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in A Common Place (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/naplesblue/codexbridge",
+      "license": "MIT",
+      "register_category": "Local coding bridge",
+      "register_id": "R09",
+      "research_wave": "2",
+      "study_focus": "Bounded repository tools and Codex-style context for ChatGPT.",
+      "upstream_repository": "https://github.com/naplesblue/codexbridge",
+      "upstream_revision": "fbe4fc72c172155ad70757fd8826bd1501649ad9",
+      "url_provenance": "Public match to description"
+    },
+    "description": "A Node.js command-line tool that exposes a local repository and its Codex-style context to ChatGPT on the web through a custom app connector, so ChatGPT can work like a local coding agent.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Compare its connector setup with Repo Bridge and Hashi by what each lets ChatGPT read, run and change.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Local coding bridge for ChatGPT",
+    "id": "res-c2e02c47cb82844c9300",
+    "limitations": "Needs ChatGPT developer mode on an eligible plan. Exposes local files to a remote service. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "CodexBridge",
+    "related_ids": [
+      "ACP-173"
+    ],
+    "requirements": "Node 20 and a ChatGPT plan with developer mode.",
+    "source": {
+      "fingerprint": "54fa2d967de53febe7492d965c722a668a2c213fa048d0ce4da3610775f9f5bb",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/naplesblue/codexbridge/README.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "658eb4b5924b7d3e62d4994159293ab9917f21df",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/658eb4b5924b7d3e62d4994159293ab9917f21df/extracted/agent-engineering/naplesblue/codexbridge/README.md"
+    },
+    "tested": false
   }
 ]
