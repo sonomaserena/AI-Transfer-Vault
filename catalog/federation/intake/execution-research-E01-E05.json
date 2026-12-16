@@ -19,6 +19,24 @@
         "sha": "61cc9d46253c84da017eb24752d0264b433d8d7a",
         "header": "MIT License Copyright (c) 2025 Cloudflare, Inc.\n\nPermission is hereby granted, free of\ncharge, to any person obtaining a copy of this software and associated\ndocumentation files (the \"Software\"), to deal in the Software without\nrestriction, including",
         "url": "https://github.com/cloudflare/agents/blob/c0b41c0c2c0b839eb3232860bf87afc0134960d6/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "c0b41c0c2c0b839eb3232860bf87afc0134960d6",
+        "truncated": false,
+        "observed_blob_count": 3492,
+        "observed_raw_bytes": 36331192,
+        "largest_observed_blob_bytes": 983458,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "NOTICE",
+          "THIRD_PARTY_LICENSES.md",
+          "examples/next/harnesses/codex/LICENSE-CODEX-APACHE-2.0",
+          "examples/next/harnesses/codex/THIRD_PARTY_NOTICES.md",
+          "examples/webmcp-react/LICENSE"
+        ],
+        "potential_asset_paths_count": 48,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -38,6 +56,19 @@
         "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
         "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
         "url": "https://github.com/cloudflare/mcp/blob/4fcda295372bafd01d275789751e1036dc55a3f8/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "4fcda295372bafd01d275789751e1036dc55a3f8",
+        "truncated": false,
+        "observed_blob_count": 2549,
+        "observed_raw_bytes": 57651106,
+        "largest_observed_blob_bytes": 26862614,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 1,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -57,6 +88,20 @@
         "sha": "0d59321c73e9ee856b510280bf741c7a328d1299",
         "header": "                              Apache License\n                        Version 2.0, January 2004\n                     http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n   \"License\" shall mea",
         "url": "https://github.com/cloudflare/sandbox-sdk/blob/61cac81b53334b314e4a4daf04486b9cee9b65c2/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "61cac81b53334b314e4a4daf04486b9cee9b65c2",
+        "truncated": false,
+        "observed_blob_count": 298,
+        "observed_raw_bytes": 2193325,
+        "largest_observed_blob_bytes": 628998,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "packages/sandbox/LICENSE"
+        ],
+        "potential_asset_paths_count": 0,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -76,6 +121,27 @@
         "sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
         "header": "MIT License\n\nCopyright GitHub, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without lim",
         "url": "https://github.com/github/gh-aw/blob/852765c4acf8f1341fe5d410d0a4dde65f345c6a/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "852765c4acf8f1341fe5d410d0a4dde65f345c6a",
+        "truncated": false,
+        "observed_blob_count": 13855,
+        "observed_raw_bytes": 506372975,
+        "largest_observed_blob_bytes": 71773974,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          ".github/workflows/license-check.yml",
+          "LICENSE",
+          "docs/src/content/docs/reference/third-party-agent.md",
+          "pkg/bom/acs/LICENSE",
+          "pkg/bom/acs/NOTICE",
+          "pkg/bom/schema/LICENSE",
+          "pkg/cli/testdata/harbor/LICENSE",
+          "pkg/workflow/actionslanguageservice/LICENSE",
+          "pkg/workflow/actionslanguageservice/NOTICE"
+        ],
+        "potential_asset_paths_count": 168,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -95,6 +161,20 @@
         "sha": "4606e72e042564097e8780d66c1d4dcb611869bd",
         "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1.  Definitions.\n\n    \"License",
         "url": "https://github.com/openai/codex-action/blob/7c536bb5d85a1862fb9196883f1e73ac7f857114/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "7c536bb5d85a1862fb9196883f1e73ac7f857114",
+        "truncated": false,
+        "observed_blob_count": 33,
+        "observed_raw_bytes": 3964161,
+        "largest_observed_blob_bytes": 3698346,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "potential_asset_paths_count": 0,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     }
   ]
