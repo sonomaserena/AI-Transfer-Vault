@@ -1,0 +1,610 @@
+{
+  "schema": "acp-federation/acceptance-results@1",
+  "date": "2026-12-16",
+  "hub_commit": "d54eb61cb9647c0e34fa658a02f359e25c264ec9",
+  "satellite_pins": {
+    "acp-agent-engineering": "9925f632ee144082699c78abb30a19e57f6cd65b",
+    "acp-openai-cookbook": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a"
+  },
+  "executed_by": "one Claude session running a script; not independent agents",
+  "tests": [
+    {
+      "id": "T1",
+      "task": "Agent harness engineering",
+      "agents_md_names_manifest": true,
+      "route": [
+        {
+          "read": "AGENTS.md",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 4449
+        },
+        {
+          "read": "catalog/index/intents.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 9350
+        },
+        {
+          "read": "catalog/index/members/acp-agent-engineering.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 31057
+        }
+      ],
+      "intent": "INT-11",
+      "selected": [
+        "agent-engineering:R05",
+        "agent-engineering:R06"
+      ],
+      "resources": [
+        {
+          "fid": "agent-engineering:R05",
+          "name": "Deep Agents",
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/langchain-ai/deepagents/START.md",
+          "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/langchain-ai/deepagents/START.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/library/compiled/agent-engineering/langchain-ai/deepagents/START.md?ref=9925f632ee144082699c78abb30a19e57f6cd65b",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            }
+          ]
+        },
+        {
+          "fid": "agent-engineering:R06",
+          "name": "Best of Agent Harnesses",
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/START.md",
+          "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/START.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/START.md?ref=9925f632ee144082699c78abb30a19e57f6cd65b",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "task": "Skill and plugin development",
+      "route": [
+        {
+          "read": "catalog/index/intents.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 9350
+        },
+        {
+          "read": "catalog/index/members/acp-agent-engineering.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 31057
+        },
+        {
+          "read": "catalog/index/members/acp-agent-engineering/skills-R16.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 23389
+        },
+        {
+          "read": "catalog/index/members/acp-agent-engineering/skills-R15.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 45936
+        },
+        {
+          "read": "catalog/index/members/acp-agent-engineering/skills-R16.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 23389
+        }
+      ],
+      "intent": "INT-12",
+      "resources": [
+        {
+          "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
+          "found_in": "catalog/index/members/acp-agent-engineering/skills-R16.json",
+          "name": "skill-creator",
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
+          "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "resource": "acp-agent-engineering:res-44fd9317c4f5905b07d1",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md?ref=9925f632ee144082699c78abb30a19e57f6cd65b",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/anthropics/skills/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        },
+        {
+          "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.system/plugin-creator/SKILL.md",
+          "found_in": "catalog/index/members/acp-agent-engineering/skills-R15.json",
+          "name": "plugin-creator",
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/skills/skills/.system/plugin-creator/SKILL.md",
+          "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "resource": "acp-agent-engineering:res-5e713ccd496dab88629b",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/skills/skills/.system/plugin-creator/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/extracted/agent-engineering/openai/skills/skills/.system/plugin-creator/SKILL.md?ref=9925f632ee144082699c78abb30a19e57f6cd65b",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.system/plugin-creator/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        },
+        {
+          "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/anthropics/skills/skills/mcp-builder/SKILL.md",
+          "found_in": "catalog/index/members/acp-agent-engineering/skills-R16.json",
+          "name": "mcp-builder",
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/anthropics/skills/skills/mcp-builder/SKILL.md",
+          "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "resource": "acp-agent-engineering:res-49aa6da6bb263b282b8b",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/anthropics/skills/skills/mcp-builder/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/extracted/agent-engineering/anthropics/skills/skills/mcp-builder/SKILL.md?ref=9925f632ee144082699c78abb30a19e57f6cd65b",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/anthropics/skills/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "task": "OpenAI Cookbook methodology",
+      "route": [
+        {
+          "read": "catalog/index/federation.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 31421
+        },
+        {
+          "read": "catalog/index/members/acp-openai-cookbook.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 3014
+        },
+        {
+          "read": "catalog/index/members/acp-openai-cookbook/library-R22.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 104895
+        },
+        {
+          "read": "catalog/index/members/acp-openai-cookbook/skills-R22.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 4482
+        }
+      ],
+      "eval_records_found": 13,
+      "article_matches": false,
+      "notebook_matches": false,
+      "deviation": "Plan rule matched no article and no notebook: the compiled Cookbook library records folders and their READMEs, not individual notebooks or articles. Retrieved the first matching record instead.",
+      "summary_record_kinds": {
+        "skill": 3,
+        "support-set": 4,
+        "document": 24,
+        "code": 1,
+        "configuration": 3,
+        "guide": 93,
+        "package": 21,
+        "archive": 2
+      },
+      "resources": [
+        {
+          "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-94feeab0b10c4b76e85d",
+          "title": "Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
+          "member": "acp-openai-cookbook",
+          "path": "extracted/agent-engineering/openai/openai-cookbook/examples/audio/audio_understanding_voice_tuning/README.md",
+          "revision": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-openai-cookbook/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/examples/audio/audio_understanding_voice_tuning/README.md",
+              "http": 404,
+              "result": "permission-required"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-openai-cookbook/contents/extracted/agent-engineering/openai/openai-cookbook/examples/audio/audio_understanding_voice_tuning/README.md?ref=a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/openai/openai-cookbook/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/audio_understanding_voice_tuning/README.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        },
+        {
+          "fid": "acp-openai-cookbook:skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+          "title": "bootstrap-realtime-eval",
+          "member": "acp-openai-cookbook",
+          "path": "extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+          "revision": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-openai-cookbook/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+              "http": 404,
+              "result": "permission-required"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-openai-cookbook/contents/extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md?ref=a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/openai/openai-cookbook/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "task": "Cross-satellite research",
+      "route": [
+        {
+          "read": "library/additions.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 58225
+        },
+        {
+          "read": "catalog/index/members/topics/agent-systems.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 58290
+        }
+      ],
+      "resources": [
+        {
+          "register": "R11",
+          "fid": "acp-agent-engineering:res-4e0f929cb365f756ff01",
+          "name": "OpenAI Agents SDK (Python)",
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/openai-agents-python/README.md",
+          "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/openai-agents-python/README.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/openai/openai-agents-python/936df9d5573ee7a03466ae98edea64580bb7c873/README.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        },
+        {
+          "register": "R22",
+          "fid": "acp-openai-cookbook:res-9877bbc3cc9d5dbb9c48",
+          "name": "OpenAI Cookbook",
+          "member": "acp-openai-cookbook",
+          "path": "extracted/agent-engineering/openai/openai-cookbook/README.md",
+          "revision": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-openai-cookbook/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/README.md",
+              "http": 404,
+              "result": "permission-required"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/openai/openai-cookbook/70ddb44b10ae224e8ae03e4c8a046c41957a7462/README.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        }
+      ],
+      "topic_agent_systems_by_member": {
+        "acp-agent-engineering": 188,
+        "acp-openai-cookbook": 1
+      }
+    },
+    {
+      "id": "T5",
+      "task": "Resource kept in the hub",
+      "route": [
+        {
+          "read": "catalog/index/topics/engineering.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 22133
+        },
+        {
+          "read": "catalog/index/members/acp-agent-engineering.json",
+          "mode": "http-unauthenticated",
+          "status": 200,
+          "bytes": 31057
+        }
+      ],
+      "resources": [
+        {
+          "id": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+          "member": "a-common-place",
+          "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+          "revision": "d54eb61cb9647c0e34fa658a02f359e25c264ec9",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/a-common-place/d54eb61cb9647c0e34fa658a02f359e25c264ec9/extracted/superpowers--13500a9df3ae/contents/superpowers/skills/test-driven-development/SKILL.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            }
+          ]
+        },
+        {
+          "fid": "agent-engineering:R03",
+          "part": "snapshot",
+          "member": "a-common-place",
+          "path": "extracted/superpowers--13500a9df3ae/contents/superpowers"
+        },
+        {
+          "fid": "agent-engineering:R03",
+          "part": "library",
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/obra/superpowers/START.md",
+          "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/obra/superpowers/START.md",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "task": "Private access and permission failure",
+      "resources": [
+        {
+          "path": "README.md",
+          "member": "acp-openai-cookbook",
+          "revision": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "note": "curator file; no upstream equivalent",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-openai-cookbook/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/README.md",
+              "http": 404,
+              "result": "permission-required"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-openai-cookbook/contents/README.md?ref=a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            }
+          ]
+        },
+        {
+          "path": "extracted/agent-engineering/openai/openai-cookbook/README.md",
+          "member": "acp-openai-cookbook",
+          "revision": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "retrieval": [
+            {
+              "mode": "http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/sonomaserena/acp-openai-cookbook/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/README.md",
+              "http": 404,
+              "result": "permission-required"
+            },
+            {
+              "mode": "api-authenticated",
+              "url": "https://api.github.com/repos/sonomaserena/acp-openai-cookbook/contents/extracted/agent-engineering/openai/openai-cookbook/README.md?ref=a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+              "http": 200,
+              "result": "ok"
+            },
+            {
+              "mode": "terminal",
+              "result": "ok",
+              "object": "blob"
+            },
+            {
+              "mode": "upstream http-unauthenticated",
+              "url": "https://raw.githubusercontent.com/openai/openai-cookbook/70ddb44b10ae224e8ae03e4c8a046c41957a7462/README.md",
+              "http": 200,
+              "result": "ok"
+            }
+          ]
+        }
+      ],
+      "unauthenticated_404_never_called_missing": true
+    },
+    {
+      "id": "T7",
+      "task": "Genuinely absent resource",
+      "query": "autogen",
+      "indexes_searched": 27,
+      "index_hits": {
+        "catalog/registry.json": 4,
+        "catalog/index/topics/specialist.json": 5
+      },
+      "book_record_hits": 8,
+      "route_bytes": 2294187,
+      "fabricated_path": {
+        "member": "acp-agent-engineering",
+        "path": "extracted/agent-engineering/openai/openai-agents-python/AUTOGEN_NOT_HERE.md",
+        "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+        "retrieval": [
+          {
+            "mode": "http-unauthenticated",
+            "url": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/openai-agents-python/AUTOGEN_NOT_HERE.md",
+            "http": 404,
+            "result": "missing"
+          },
+          {
+            "mode": "terminal",
+            "result": "missing",
+            "detail": "fatal: path 'extracted/agent-engineering/openai/openai-agents-python/AUTOGEN_NOT_HERE.md' does not exist in '9925f632ee1"
+          }
+        ],
+        "parent_folder": {
+          "mode": "terminal",
+          "result": "ok",
+          "object": "tree"
+        }
+      },
+      "unknown_member_classification": "broken-reference",
+      "outcome": "Expectation not met: 'autogen' is present. The hub holds an AutoGen skill (ACP-152, reverse-engineering/upstream/magnus919/agent-skills/autogen/SKILL.md), found in the registry, the specialist topic and the book records. Discovery was right and the test term was a poor choice. The fabricated-path and unknown-member parts behaved as planned."
+    },
+    {
+      "id": "T7b",
+      "task": "Genuinely absent resource (amendment)",
+      "amendment": "Added after T7's results, because T7's term turned out to be present. Term fixed before searching: 'swe-agent', a repository on the owner's pending import list.",
+      "query": "swe-agent",
+      "indexes_searched": 27,
+      "bytes_read": 3258072,
+      "index_hits": {},
+      "outcome": "No record anywhere: not in the network. Report it as absent from A Common Place, not as missing or permission-required."
+    },
+    {
+      "id": "T8",
+      "task": "Planned affiliate",
+      "status": "planned",
+      "operational": false,
+      "member_index": null,
+      "files_mentioning_it": [
+        "catalog/index/federation.json"
+      ],
+      "contacted": false
+    }
+  ]
+}
