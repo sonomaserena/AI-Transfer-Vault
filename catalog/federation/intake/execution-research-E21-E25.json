@@ -19,6 +19,19 @@
         "sha": "c657cab45c850057a63b3605897f5195f3c4ac02",
         "header": "Attribution-NonCommercial 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distributio",
         "url": "https://github.com/facebookresearch/TUA-Bench/blob/ab71bf8c88f09e98323b47b3980189bf88bc2eba/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "ab71bf8c88f09e98323b47b3980189bf88bc2eba",
+        "truncated": false,
+        "observed_blob_count": 1981,
+        "observed_raw_bytes": 97781682,
+        "largest_observed_blob_bytes": 4419661,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 13,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -38,6 +51,22 @@
         "sha": "af3fa111d9303b3041d225fb851534e50a4bbec2",
         "header": "Copyright (c) Promptfoo 2025\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation",
         "url": "https://github.com/promptfoo/promptfoo/blob/fe106340735f72245690793f6125a087002f72d2/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "fe106340735f72245690793f6125a087002f72d2",
+        "truncated": false,
+        "observed_blob_count": 5890,
+        "observed_raw_bytes": 232698156,
+        "largest_observed_blob_bytes": 7566474,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "plugins/promptfoo/skills/promptfoo-provider-setup/scripts/vendor/LICENSE",
+          "src/redteam/providers/crescendo/LICENSE",
+          "vendor/rimraf-compat/LICENSE"
+        ],
+        "potential_asset_paths_count": 637,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -57,6 +86,27 @@
         "sha": "eaa2e5e444c8634f35b2a1137f7ea06e8353f475",
         "header": "Copyright (c) 2023-2026 ClickHouse, Inc.\n\nPortions of this software are licensed as follows:\n\n- All content that resides under the \"ee/\", \"web/src/ee/\", \"worker/src/ee/\", and/or \"packages/shared/src/server/ee/\" directories of this repository, if thes",
         "url": "https://github.com/langfuse/langfuse/blob/b113ad6592ede65ae8b206669edac98e7907db3f/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "b113ad6592ede65ae8b206669edac98e7907db3f",
+        "truncated": false,
+        "observed_blob_count": 9758,
+        "observed_raw_bytes": 74799319,
+        "largest_observed_blob_bytes": 1768410,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          ".agents/skills/skill-creator/license.txt",
+          "LICENSE",
+          "ee/LICENSE",
+          "packages/native/vendor/holomap/LICENSE-APACHE",
+          "packages/native/vendor/holomap/LICENSE-MIT",
+          "scripts/docker/dumb-init/LICENSE-dumb-init",
+          "scripts/docker/dumb-init/LICENSE-musl",
+          "scripts/docker/dumb-init/LICENSE-musl-components",
+          "web/third-party-licenses/scalar-api-reference.LICENSE.txt"
+        ],
+        "potential_asset_paths_count": 48,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -76,6 +126,19 @@
         "sha": "4a93985763241755401a10678395303de4e720ba",
         "header": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.0\"). All new code and specification contributions to the project are licensed under Apache-2.0. Documentation contributions (exclu",
         "url": "https://github.com/modelcontextprotocol/inspector/blob/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a",
+        "truncated": false,
+        "observed_blob_count": 2074,
+        "observed_raw_bytes": 25846900,
+        "largest_observed_blob_bytes": 486100,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 43,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -95,6 +158,24 @@
         "sha": "8f71f43fee3f78649d238238cbde51e6d7055c82",
         "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
         "url": "https://github.com/open-policy-agent/opa/blob/5774d2ab488d48f11f66dc1fa680ee19f1df4861/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "5774d2ab488d48f11f66dc1fa680ee19f1df4861",
+        "truncated": false,
+        "observed_blob_count": 8155,
+        "observed_raw_bytes": 77560148,
+        "largest_observed_blob_bytes": 5088914,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "internal/edittree/bitvector/license.txt",
+          "internal/gojsonschema/LICENSE-APACHE-2.0.txt",
+          "internal/methodlesstemplate/LICENSE",
+          "internal/providers/aws/NOTICE.txt",
+          "internal/semver/LICENSE"
+        ],
+        "potential_asset_paths_count": 375,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     }
   ]
