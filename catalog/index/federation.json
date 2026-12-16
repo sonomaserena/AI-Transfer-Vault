@@ -440,7 +440,7 @@
       "title": "OpenAI Cookbook",
       "repository": "https://github.com/sonomaserena/acp-openai-cookbook",
       "visibility": "private",
-      "status": "active",
+      "status": "frozen",
       "pinned_commit": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
       "descriptor": "satellite.json",
       "entrypoints": {
@@ -565,7 +565,11 @@
         "commit": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
         "path_prefix_to_drop": "extracted/agent-engineering/openai/openai-cookbook/",
         "note": "Same bytes at the same commit; readable without access."
-      }
+      },
+      "operational": false,
+      "constraints": [
+        "Owner-directed pause: preserve pinned holdings, provenance and citations. Exclude from routine discovery, intake, refresh and retrieval. Only an explicit owner request may initiate Cookbook-specific work. Reactivation requires separate owner authorization."
+      ]
     },
     {
       "id": "a-place-of-inquiry",
@@ -658,7 +662,7 @@
   "cost_policy": "Free infrastructure only: public GitHub repositories, local Repository Compiler runs, manually triggered Actions. No paid services, LFS, storage or metered inference without the owner's authorization.",
   "guide": "catalog/FEDERATION.md",
   "access": {
-    "principle": "Discovery never needs access: every member's holdings are described in the hub. Retrieval follows each reader's own GitHub permissions. Record the outcome with one of these terms, never as 'not found' unless it is.",
+    "principle": "Hub records describe active and historical holdings. Routine discovery and retrieval exclude frozen or non-operational members; explicit owner-directed research can consult them subject to permissions. Report actual retrieval outcomes, never absence when a member was excluded or inaccessible.",
     "outcomes": {
       "ok": "The file was retrieved at the pinned commit.",
       "permission-required": "The member is private and the reader's credentials lack access. GitHub answers 404 for this, so a 404 from a private member is not evidence of absence. Use the record's upstream_url, or ask the owner for access.",
@@ -675,9 +679,9 @@
     ]
   },
   "discovery_routes": {
-    "connector": "ChatGPT with the GitHub connector, or any client that can only fetch files: read AGENTS.md, then this manifest, then one member index (catalog/index/members/<member>.json) or one federated topic file, then one skills shard. Fetch the chosen file by its url or the member's api pattern. No clone or script is needed.",
-    "terminal": "Claude Code or Codex in a shell: the same files, or a sparse clone of one member folder at the pinned commit. python3 catalog/check_federation.py verifies the network when sibling clones exist.",
-    "api": "Plain HTTP: raw.githubusercontent.com for public members; api.github.com contents endpoint with a token for private ones. Patterns are under each member's url_patterns.",
-    "human": "README.md's network table, then catalog/FEDERATION.md and the collection page. Links open the satellite at the pinned commit; Cookbook links also give OpenAI's public copy."
+    "connector": "ChatGPT with the GitHub connector, or any client that can only fetch files: read AGENTS.md, then this manifest. For routine discovery select active operational members only; frozen holdings remain historical references, not search targets. Read one member index or federated topic file, then one skills shard. Fetch by URL or API pattern. No clone or script is needed.",
+    "terminal": "Claude Code or Codex in a shell: the same files, or a sparse clone of one member folder at the pinned commit. python3 catalog/check_federation.py verifies the network when sibling clones exist. For routine discovery, skip frozen and non-operational members; historical integrity verification may still inspect pinned records.",
+    "api": "Plain HTTP: raw.githubusercontent.com for public members; api.github.com contents endpoint with a token for private ones. Patterns are under each member's url_patterns. Respect member status and operational flags before selecting retrieval targets.",
+    "human": "README.md's network table, then catalog/FEDERATION.md and the collection page. Links open the satellite at the pinned commit; Cookbook links also give OpenAI's public copy. Frozen members are retained as historical references and are out of routine research scope."
   }
 }
