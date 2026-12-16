@@ -18,7 +18,7 @@
     "capability": "Agent harnesses, skill and plugin catalogs, MCP servers and bridges, orchestration SDKs, a model gateway and API examples.",
     "proposed_use": "Compare harness designs, borrow skill and plugin packaging patterns, and choose tool-integration routes before building.",
     "first_step": "Read the register table, then open a repository's compiled library START.md.",
-    "availability": "Held in satellites: 18 snapshots in acp-agent-engineering (public), the OpenAI Cookbook in acp-openai-cookbook (private), Superpowers in this hub, and 2 external references. Skill records are federated; see catalog/index/federation.json.",
+    "availability": "Held in satellites: 18 snapshots plus 24 rights-scoped execution research snapshots in acp-agent-engineering (public), the OpenAI Cookbook in acp-openai-cookbook (private, frozen), Superpowers in this hub, and 3 external references. Skill records are federated; see catalog/index/federation.json.",
     "held_in": [
       "acp-agent-engineering",
       "acp-openai-cookbook"
@@ -90,15 +90,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/affaan-m/ECC",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/affaan-m/ECC"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/affaan-m/ECC"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/affaan-m/ECC",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/affaan-m/ECC/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/affaan-m/ECC/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/affaan-m/ECC/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/affaan-m/ECC/index.json"
         },
         "upstream": "https://github.com/affaan-m/ECC/tree/bf100d562a6643406a67a0ec3c63a6b68058112f"
       }
@@ -140,9 +140,9 @@
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/obra/superpowers",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/obra/superpowers/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/obra/superpowers/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/obra/superpowers/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/obra/superpowers/index.json"
         },
         "upstream": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195"
       }
@@ -178,15 +178,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/openai/codex",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/codex"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/codex"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/openai/codex",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/codex/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/codex/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/codex/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/codex/index.json"
         },
         "upstream": "https://github.com/openai/codex/tree/78b91c3706b9437bf5558f95cc897a9259c477ce"
       }
@@ -222,15 +222,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/langchain-ai/deepagents",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/langchain-ai/deepagents"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/langchain-ai/deepagents"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/langchain-ai/deepagents",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/langchain-ai/deepagents/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/langchain-ai/deepagents/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/langchain-ai/deepagents/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/langchain-ai/deepagents/index.json"
         },
         "upstream": "https://github.com/langchain-ai/deepagents/tree/d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd"
       }
@@ -266,15 +266,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/index.json"
         },
         "upstream": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/tree/ad84f6ef46aca0af094e604118f0f514aade0394"
       }
@@ -334,15 +334,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/zcrossoverz/repo-bridge",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/zcrossoverz/repo-bridge"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/zcrossoverz/repo-bridge"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/zcrossoverz/repo-bridge",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/zcrossoverz/repo-bridge/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/zcrossoverz/repo-bridge/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/zcrossoverz/repo-bridge/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/zcrossoverz/repo-bridge/index.json"
         },
         "upstream": "https://github.com/zcrossoverz/repo-bridge/tree/e8177df1c5aa01e95d723a9824a152fa6298e6a8"
       }
@@ -378,15 +378,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/naplesblue/codexbridge",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/naplesblue/codexbridge"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/naplesblue/codexbridge"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/naplesblue/codexbridge",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/naplesblue/codexbridge/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/naplesblue/codexbridge/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/naplesblue/codexbridge/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/naplesblue/codexbridge/index.json"
         },
         "upstream": "https://github.com/naplesblue/codexbridge/tree/fbe4fc72c172155ad70757fd8826bd1501649ad9"
       }
@@ -422,15 +422,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/sheldonxxxx/workspace-bridge",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/sheldonxxxx/workspace-bridge"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/sheldonxxxx/workspace-bridge"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/sheldonxxxx/workspace-bridge",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/sheldonxxxx/workspace-bridge/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/sheldonxxxx/workspace-bridge/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/sheldonxxxx/workspace-bridge/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/sheldonxxxx/workspace-bridge/index.json"
         },
         "upstream": "https://github.com/sheldonxxxx/workspace-bridge/tree/44cef62623a6f346e3fa0721b40929d345237213"
       }
@@ -466,15 +466,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/openai/openai-agents-python",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/openai-agents-python"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/openai/openai-agents-python",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/openai-agents-python/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/openai-agents-python/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/openai-agents-python/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/openai-agents-python/index.json"
         },
         "upstream": "https://github.com/openai/openai-agents-python/tree/936df9d5573ee7a03466ae98edea64580bb7c873"
       }
@@ -510,15 +510,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/openai/mcp-extensions",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/mcp-extensions"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/mcp-extensions"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/openai/mcp-extensions",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/mcp-extensions/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/mcp-extensions/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/mcp-extensions/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/mcp-extensions/index.json"
         },
         "upstream": "https://github.com/openai/mcp-extensions/tree/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9"
       }
@@ -554,15 +554,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/openai/plugins",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/plugins"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/plugins"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/openai/plugins",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/plugins/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/plugins/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/plugins/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/plugins/index.json"
         },
         "upstream": "https://github.com/openai/plugins/tree/b81fd9eb0c96f5cfa06cab4479560bdec4c52592"
       }
@@ -598,15 +598,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/openai/community-plugins",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/community-plugins"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/openai/community-plugins",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/community-plugins/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/community-plugins/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/community-plugins/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/community-plugins/index.json"
         },
         "upstream": "https://github.com/openai/community-plugins/tree/7df7a417be7200bd0e25f66e8d8860f020835c3b"
       }
@@ -642,15 +642,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/openai/skills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/skills"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/skills"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/openai/skills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/skills/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/skills/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/skills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/skills/index.json"
         },
         "upstream": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
       }
@@ -686,15 +686,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/anthropics/skills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/anthropics/skills"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/anthropics/skills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/anthropics/skills/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/anthropics/skills/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/anthropics/skills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/anthropics/skills/index.json"
         },
         "upstream": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0"
       }
@@ -730,15 +730,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/agentskills/agentskills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/agentskills/agentskills"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/agentskills/agentskills"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/agentskills/agentskills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/agentskills/agentskills/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/agentskills/agentskills/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentskills/agentskills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentskills/agentskills/index.json"
         },
         "upstream": "https://github.com/agentskills/agentskills/tree/83021e2be457a9b6679148719c1f6074f0ad975e"
       }
@@ -774,15 +774,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/VoltAgent/awesome-agent-skills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/VoltAgent/awesome-agent-skills"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/VoltAgent/awesome-agent-skills"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/VoltAgent/awesome-agent-skills",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/VoltAgent/awesome-agent-skills/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/VoltAgent/awesome-agent-skills/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/VoltAgent/awesome-agent-skills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/VoltAgent/awesome-agent-skills/index.json"
         },
         "upstream": "https://github.com/VoltAgent/awesome-agent-skills/tree/5bf3e6921d9067e6245488203f15d9c342c04844"
       }
@@ -818,15 +818,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/modelcontextprotocol/servers",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/modelcontextprotocol/servers"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/modelcontextprotocol/servers",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/servers/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/servers/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/servers/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/servers/index.json"
         },
         "upstream": "https://github.com/modelcontextprotocol/servers/tree/172e0d52ae4add9ce7bbade3bfa842fce34157ce"
       }
@@ -862,15 +862,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/modelcontextprotocol/registry",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/modelcontextprotocol/registry"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/registry"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/modelcontextprotocol/registry",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/registry/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/registry/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/registry/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/registry/index.json"
         },
         "upstream": "https://github.com/modelcontextprotocol/registry/tree/58bd856d19abef0dee5322dfafbeff9395b0e229"
       }
@@ -906,15 +906,15 @@
         "snapshot": {
           "member": "acp-agent-engineering",
           "path": "extracted/agent-engineering/BerriAI/litellm",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/BerriAI/litellm"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/BerriAI/litellm"
         },
         "library": {
           "member": "acp-agent-engineering",
           "path": "library/compiled/agent-engineering/BerriAI/litellm",
-          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
-          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/BerriAI/litellm/START.md",
-          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/BerriAI/litellm/index.json"
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/BerriAI/litellm/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/BerriAI/litellm/index.json"
         },
         "upstream": "https://github.com/BerriAI/litellm/tree/5aabfce462669f4f36083e80cee2a5e7b092822d"
       }
@@ -961,6 +961,887 @@
           "index": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/library/compiled/agent-engineering/openai/openai-cookbook/index.json"
         },
         "upstream": "https://github.com/openai/openai-cookbook/tree/70ddb44b10ae224e8ae03e4c8a046c41957a7462"
+      }
+    },
+    {
+      "id": "EX-01",
+      "register": "execution-research",
+      "fid": "execution-research:EX-01",
+      "repository": "cloudflare/agents",
+      "upstream": "https://github.com/cloudflare/agents",
+      "commit": "c0b41c0c2c0b839eb3232860bf87afc0134960d6",
+      "role": "Study how Cloudflare binds durable agent state, scheduling and request handling. Useful when deciding what must survive a browser session versus what can stay transient.",
+      "license": "MIT",
+      "evidence": "https://github.com/cloudflare/agents/blob/c0b41c0c2c0b839eb3232860bf87afc0134960d6/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/cloudflare/agents",
+      "tree": "33ea85556454d9c9143653e15b405d41fcc8bd81",
+      "upstream_tree": "acd4493d8aa335044d3814dc6033922fcc2952fb",
+      "files": 70,
+      "bytes": 1287293,
+      "compiled_library": "library/compiled/agent-engineering/cloudflare/agents",
+      "compiled_commit": "2ae14f28f06e9d15fe93cd154d95a1d128827862",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/cloudflare/agents",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/cloudflare/agents"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/cloudflare/agents",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/cloudflare/agents/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/cloudflare/agents/index.json"
+        },
+        "upstream": "https://github.com/cloudflare/agents/tree/c0b41c0c2c0b839eb3232860bf87afc0134960d6"
+      }
+    },
+    {
+      "id": "EX-02",
+      "register": "execution-research",
+      "fid": "execution-research:EX-02",
+      "repository": "cloudflare/mcp",
+      "upstream": "https://github.com/cloudflare/mcp",
+      "commit": "4fcda295372bafd01d275789751e1036dc55a3f8",
+      "role": "Inspect the MCP package and tool definitions for schema, adapter and tool registration patterns. Useful for designing a small MCP surface without importing the generated API catalog.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/cloudflare/mcp/blob/4fcda295372bafd01d275789751e1036dc55a3f8/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/cloudflare/mcp",
+      "tree": "895ff7cedbf00464e09eca9067314d33c9b87b6f",
+      "upstream_tree": "44fa233c46fda96e36c5b4b0847b80b5a7a913db",
+      "files": 26,
+      "bytes": 216080,
+      "compiled_library": "library/compiled/agent-engineering/cloudflare/mcp",
+      "compiled_commit": "d27457aecc5f0e93f5fda9e6c6eeb023a1032731",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/cloudflare/mcp",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/cloudflare/mcp"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/cloudflare/mcp",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/cloudflare/mcp/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/cloudflare/mcp/index.json"
+        },
+        "upstream": "https://github.com/cloudflare/mcp/tree/4fcda295372bafd01d275789751e1036dc55a3f8"
+      }
+    },
+    {
+      "id": "EX-03",
+      "register": "execution-research",
+      "fid": "execution-research:EX-03",
+      "repository": "cloudflare/sandbox-sdk",
+      "upstream": "https://github.com/cloudflare/sandbox-sdk",
+      "commit": "61cac81b53334b314e4a4daf04486b9cee9b65c2",
+      "role": "Compare workspace lifecycle, process boundaries and checkpoint semantics in the Sandbox SDK. Use it to specify a reproducible job boundary, not as an instruction to deploy a new service.",
+      "license": "Apache-2.0 (root)",
+      "evidence": "https://github.com/cloudflare/sandbox-sdk/blob/61cac81b53334b314e4a4daf04486b9cee9b65c2/packages/sandbox/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/cloudflare/sandbox-sdk",
+      "tree": "fe0b8851f6a777c57a2de6a1cdc89c09c6ea2bb4",
+      "upstream_tree": "5b0447f1c4219051a225f8c2ea1ac340f9f0c196",
+      "files": 40,
+      "bytes": 213478,
+      "compiled_library": "library/compiled/agent-engineering/cloudflare/sandbox-sdk",
+      "compiled_commit": "20a9a051cf18699dbcb621da55ebf269f28cdcb3",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/cloudflare/sandbox-sdk",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/cloudflare/sandbox-sdk"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/cloudflare/sandbox-sdk",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/cloudflare/sandbox-sdk/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/cloudflare/sandbox-sdk/index.json"
+        },
+        "upstream": "https://github.com/cloudflare/sandbox-sdk/tree/61cac81b53334b314e4a4daf04486b9cee9b65c2"
+      }
+    },
+    {
+      "id": "EX-04",
+      "register": "execution-research",
+      "fid": "execution-research:EX-04",
+      "repository": "github/gh-aw",
+      "upstream": "https://github.com/github/gh-aw",
+      "commit": "852765c4acf8f1341fe5d410d0a4dde65f345c6a",
+      "role": "Compare repository-native agent workflows with explicit permissions and approved output channels. The architecture and compilation notes help distinguish authoring a workflow from granting it authority.",
+      "license": "MIT",
+      "evidence": "https://github.com/github/gh-aw/blob/852765c4acf8f1341fe5d410d0a4dde65f345c6a/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/github/gh-aw",
+      "tree": "5eeb9dca0eb28e4deb2fd90a249f207d2dc04cf2",
+      "upstream_tree": "46b213d8c22b5af700efd5250567c9bbd53cac76",
+      "files": 18,
+      "bytes": 1682728,
+      "compiled_library": "library/compiled/agent-engineering/github/gh-aw",
+      "compiled_commit": "4d9a141316c13093e78a433b20fcb1720ac85655",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/github/gh-aw",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/github/gh-aw"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/github/gh-aw",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/github/gh-aw/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/github/gh-aw/index.json"
+        },
+        "upstream": "https://github.com/github/gh-aw/tree/852765c4acf8f1341fe5d410d0a4dde65f345c6a"
+      }
+    },
+    {
+      "id": "EX-05",
+      "register": "execution-research",
+      "fid": "execution-research:EX-05",
+      "repository": "openai/codex-action",
+      "upstream": "https://github.com/openai/codex-action",
+      "commit": "7c536bb5d85a1862fb9196883f1e73ac7f857114",
+      "role": "Use the action source and security notes to separate workflow inputs, actor checks and runner privilege. The checked-in generated distribution is not part of this acquisition.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/openai/codex-action/blob/7c536bb5d85a1862fb9196883f1e73ac7f857114/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/openai/codex-action",
+      "tree": "bfc70e4f784d9e151c85d9e5a4a41581a6a28335",
+      "upstream_tree": "5bd9ece64b772db4279d80a685dfeed9eed115fa",
+      "files": 14,
+      "bytes": 133582,
+      "compiled_library": "library/compiled/agent-engineering/openai/codex-action",
+      "compiled_commit": "d033e0e5a873a4b71bb178e43f7af5087cc6e415",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/codex-action",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/codex-action"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/openai/codex-action",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/codex-action/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/openai/codex-action/index.json"
+        },
+        "upstream": "https://github.com/openai/codex-action/tree/7c536bb5d85a1862fb9196883f1e73ac7f857114"
+      }
+    },
+    {
+      "id": "EX-06",
+      "register": "execution-research",
+      "fid": "execution-research:EX-06",
+      "repository": "anthropics/claude-code-action",
+      "upstream": "https://github.com/anthropics/claude-code-action",
+      "commit": "ea94c5a800710a9cf760c5eb9ba06f3a3d36851b",
+      "role": "Compare the base action and orchestration layers with Codex Action. Useful for reviewing who authorizes a workflow, what triggers it and what results it returns.",
+      "license": "MIT",
+      "evidence": "https://github.com/anthropics/claude-code-action/blob/ea94c5a800710a9cf760c5eb9ba06f3a3d36851b/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/anthropics/claude-code-action",
+      "tree": "6245729819a70e0dd1828b15f59d6eca6b94e390",
+      "upstream_tree": "62fa9cf073436eb353fcad363356f819c119c11a",
+      "files": 41,
+      "bytes": 332363,
+      "compiled_library": "library/compiled/agent-engineering/anthropics/claude-code-action",
+      "compiled_commit": "525223019186d1e5e7b6f919eb1422090bb7cca8",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/anthropics/claude-code-action",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/claude-code-action"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/anthropics/claude-code-action",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/anthropics/claude-code-action/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/anthropics/claude-code-action/index.json"
+        },
+        "upstream": "https://github.com/anthropics/claude-code-action/tree/ea94c5a800710a9cf760c5eb9ba06f3a3d36851b"
+      }
+    },
+    {
+      "id": "EX-07",
+      "register": "execution-research",
+      "fid": "execution-research:EX-07",
+      "repository": "oraios/serena",
+      "upstream": "https://github.com/oraios/serena",
+      "commit": "15c49a362957deeb31adacabe482ec1e32b1667c",
+      "role": "Use the standalone SolidLSP subset to study language-server connections and editor-independent code navigation. Serena application code is not included.",
+      "license": "MIT (SolidLSP subset; GPL application omitted)",
+      "evidence": "https://github.com/oraios/serena/blob/15c49a362957deeb31adacabe482ec1e32b1667c/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/oraios/serena",
+      "tree": "89d2fb539192bbc30533f4431fd9260b04a94038",
+      "upstream_tree": "fd9d94425a2a6a88bfd0899bd38f09b99b9b7f93",
+      "files": 14,
+      "bytes": 405403,
+      "compiled_library": "library/compiled/agent-engineering/oraios/serena",
+      "compiled_commit": "fb49796a6878be33f9539aef7338a2c5283394ab",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/oraios/serena",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/oraios/serena"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/oraios/serena",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/oraios/serena/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/oraios/serena/index.json"
+        },
+        "upstream": "https://github.com/oraios/serena/tree/15c49a362957deeb31adacabe482ec1e32b1667c"
+      }
+    },
+    {
+      "id": "EX-08",
+      "register": "execution-research",
+      "fid": "execution-research:EX-08",
+      "repository": "SWE-agent/SWE-agent",
+      "upstream": "https://github.com/SWE-agent/SWE-agent",
+      "commit": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+      "role": "Use agent and environment code to understand the interface between task state and an isolated workspace. Benchmark trajectories and fixtures stay upstream.",
+      "license": "MIT",
+      "evidence": "https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/SWE-agent/SWE-agent",
+      "tree": "9f6e1896be5de13cdd6f48c49d3b452039aa7713",
+      "upstream_tree": "6cb89148f6a6cc5c4da670a5cec7707f50bb3591",
+      "files": 32,
+      "bytes": 265380,
+      "compiled_library": "library/compiled/agent-engineering/SWE-agent/SWE-agent",
+      "compiled_commit": "e72bc8e3df97f846a5a77e4a1e32de42562cc849",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/SWE-agent/SWE-agent",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/SWE-agent/SWE-agent"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/SWE-agent/SWE-agent",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/SWE-agent/SWE-agent/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/SWE-agent/SWE-agent/index.json"
+        },
+        "upstream": "https://github.com/SWE-agent/SWE-agent/tree/3ea751c087f32b16e039a2233dd6eefecef325d5"
+      }
+    },
+    {
+      "id": "EX-09",
+      "register": "execution-research",
+      "fid": "execution-research:EX-09",
+      "repository": "SWE-agent/mini-swe-agent",
+      "upstream": "https://github.com/SWE-agent/mini-swe-agent",
+      "commit": "04d809ceab9df28f9adaed044884180159172930",
+      "role": "Use this smaller reference to see what an agent loop and an environment adapter need at minimum. Compare it with SWE-agent before borrowing a more elaborate architecture.",
+      "license": "MIT",
+      "evidence": "https://github.com/SWE-agent/mini-swe-agent/blob/04d809ceab9df28f9adaed044884180159172930/LICENSE.md",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/SWE-agent/mini-swe-agent",
+      "tree": "92582377acadec833626bf5703f2b70c0a366b76",
+      "upstream_tree": "05aef37afee93a52cea7d571b00d435f28c81bd6",
+      "files": 22,
+      "bytes": 83212,
+      "compiled_library": "library/compiled/agent-engineering/SWE-agent/mini-swe-agent",
+      "compiled_commit": "3be1959ccd92f18450ef09c590546d0aa3fce528",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/SWE-agent/mini-swe-agent",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/SWE-agent/mini-swe-agent"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/SWE-agent/mini-swe-agent",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/SWE-agent/mini-swe-agent/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/SWE-agent/mini-swe-agent/index.json"
+        },
+        "upstream": "https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930"
+      }
+    },
+    {
+      "id": "EX-10",
+      "register": "execution-research",
+      "fid": "execution-research:EX-10",
+      "repository": "Aider-AI/aider",
+      "upstream": "https://github.com/Aider-AI/aider",
+      "commit": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "role": "Read repomap.py for a concrete example of ranking and budgeting structural repository context. Pair it with Tree-sitter for syntax structure and SCIP for stable semantic symbols.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/Aider-AI/aider",
+      "tree": "b05ed4c074bcee1f091e90510f43d145047739a3",
+      "upstream_tree": "3a8257195db51e5c5cd3680dfd2022027f9c7904",
+      "files": 4,
+      "bytes": 51723,
+      "compiled_library": "library/compiled/agent-engineering/Aider-AI/aider",
+      "compiled_commit": "ea2b4390ca588eb64503a4f0346ecc1f0bd2235a",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/Aider-AI/aider",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/Aider-AI/aider"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/Aider-AI/aider",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/Aider-AI/aider/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/Aider-AI/aider/index.json"
+        },
+        "upstream": "https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c"
+      }
+    },
+    {
+      "id": "EX-11",
+      "register": "execution-research",
+      "fid": "execution-research:EX-11",
+      "repository": "tree-sitter/tree-sitter",
+      "upstream": "https://github.com/tree-sitter/tree-sitter",
+      "commit": "4f55ce652eca7bffe6239e3eb0cfc48940748796",
+      "role": "Use the C query API, parser-use guides and tags/highlighting examples for syntax and symbol extraction. Nested Unicode tables and embedded libc are outside this snapshot.",
+      "license": "MIT (root)",
+      "evidence": "https://github.com/tree-sitter/tree-sitter/blob/4f55ce652eca7bffe6239e3eb0cfc48940748796/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/tree-sitter/tree-sitter",
+      "tree": "9d6aaf8760248d3c5f335ddaf5c2498e00378936",
+      "upstream_tree": "630503c68b169848bb9579f1114c88e65849f2f8",
+      "files": 14,
+      "bytes": 254798,
+      "compiled_library": "library/compiled/agent-engineering/tree-sitter/tree-sitter",
+      "compiled_commit": "268ebb8ddc37c0548bb5942debab779152db9fdb",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/tree-sitter/tree-sitter",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/tree-sitter/tree-sitter"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/tree-sitter/tree-sitter",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/tree-sitter/tree-sitter/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/tree-sitter/tree-sitter/index.json"
+        },
+        "upstream": "https://github.com/tree-sitter/tree-sitter/tree/4f55ce652eca7bffe6239e3eb0cfc48940748796"
+      }
+    },
+    {
+      "id": "EX-12",
+      "register": "execution-research",
+      "fid": "execution-research:EX-12",
+      "repository": "scip-code/scip",
+      "upstream": "https://github.com/scip-code/scip",
+      "commit": "c3a4ab4db743a9bbd5a056edb79b5a0aa2394246",
+      "role": "Use the SCIP schema and design docs for portable symbol and occurrence metadata. This is a stronger reference for cross-file navigation than relying on directory listings alone.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/scip-code/scip/blob/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/scip-code/scip",
+      "tree": "cf58c30d234e53fd7d9052c56aacd41e1922e33d",
+      "upstream_tree": "55ebfb1871e14fbded27e433d6a560c88ec9611c",
+      "files": 10,
+      "bytes": 73298,
+      "compiled_library": "library/compiled/agent-engineering/scip-code/scip",
+      "compiled_commit": "5f63cce454cf6646958b2df43c0fde30875a8670",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/scip-code/scip",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/scip-code/scip"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/scip-code/scip",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/scip-code/scip/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/scip-code/scip/index.json"
+        },
+        "upstream": "https://github.com/scip-code/scip/tree/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246"
+      }
+    },
+    {
+      "id": "EX-13",
+      "register": "execution-research",
+      "fid": "execution-research:EX-13",
+      "repository": "temporalio/temporal",
+      "upstream": "https://github.com/temporalio/temporal",
+      "commit": "d79f955886cd59b4dd5591698141fff3e60eaff6",
+      "role": "Use Temporal design notes and selected quota code to reason about retries, queue boundaries and work that must survive a disconnected client. Runtime setup and the linked submodule stay upstream.",
+      "license": "MIT (root)",
+      "evidence": "https://github.com/temporalio/temporal/blob/d79f955886cd59b4dd5591698141fff3e60eaff6/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/temporalio/temporal",
+      "tree": "d4e85365ca123bb62f31a6e529fdd1ece5b8f4bc",
+      "upstream_tree": "a936440ca96f410d13077f0dcc7f798c000601d6",
+      "files": 56,
+      "bytes": 286900,
+      "compiled_library": "library/compiled/agent-engineering/temporalio/temporal",
+      "compiled_commit": "afaf848629885b532c4a0047bfc1ff03b8f473dc",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/temporalio/temporal",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/temporalio/temporal"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/temporalio/temporal",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/temporalio/temporal/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/temporalio/temporal/index.json"
+        },
+        "upstream": "https://github.com/temporalio/temporal/tree/d79f955886cd59b4dd5591698141fff3e60eaff6"
+      }
+    },
+    {
+      "id": "EX-14",
+      "register": "execution-research",
+      "fid": "execution-research:EX-14",
+      "repository": "modelcontextprotocol/ext-tasks",
+      "upstream": "https://github.com/modelcontextprotocol/ext-tasks",
+      "commit": "09781e83a0ff0367b7df591ceb21ad9562d0e229",
+      "role": "Use task handles and result retrieval to distinguish an MCP tool call from durable work. The earlier pilot established compiler behavior; this delivery omits the logo and rebuilds the index for the smaller tree.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/modelcontextprotocol/ext-tasks/blob/09781e83a0ff0367b7df591ceb21ad9562d0e229/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/modelcontextprotocol/ext-tasks",
+      "tree": "41146e567fd33020fb0d267e257994ce25bf6c53",
+      "upstream_tree": "10720810135de4b9efc2157aac77170b39c23f2d",
+      "files": 92,
+      "bytes": 2211748,
+      "compiled_library": "library/compiled/agent-engineering/modelcontextprotocol/ext-tasks",
+      "compiled_commit": "59032306144c1ff08f62f8d7d697bbfc8e28ba9f",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/modelcontextprotocol/ext-tasks",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/ext-tasks"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/modelcontextprotocol/ext-tasks",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/ext-tasks/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/ext-tasks/index.json"
+        },
+        "upstream": "https://github.com/modelcontextprotocol/ext-tasks/tree/09781e83a0ff0367b7df591ceb21ad9562d0e229"
+      }
+    },
+    {
+      "id": "EX-15",
+      "register": "execution-research",
+      "fid": "execution-research:EX-15",
+      "repository": "agentclientprotocol/agent-client-protocol",
+      "upstream": "https://github.com/agentclientprotocol/agent-client-protocol",
+      "commit": "2624ef67b53d50f4802a8a41b303b93501d45ed5",
+      "role": "Use protocol docs and versioned schemas to compare session, message and client capabilities. Useful for designing interoperability without assuming that ACP and MCP serve the same role.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/agentclientprotocol/agent-client-protocol/blob/2624ef67b53d50f4802a8a41b303b93501d45ed5/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/agentclientprotocol/agent-client-protocol",
+      "tree": "69a148cc21aa4b222b9fa6b74656c627e717ec61",
+      "upstream_tree": "6513c9f55758e115f4eb0160ca167beb4352fe8e",
+      "files": 63,
+      "bytes": 3456785,
+      "compiled_library": "library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol",
+      "compiled_commit": "ae0bb3cba85a11e845ef15ec77f4d8177597421a",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/agentclientprotocol/agent-client-protocol",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/agentclientprotocol/agent-client-protocol"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol/index.json"
+        },
+        "upstream": "https://github.com/agentclientprotocol/agent-client-protocol/tree/2624ef67b53d50f4802a8a41b303b93501d45ed5"
+      }
+    },
+    {
+      "id": "EX-16",
+      "register": "execution-research",
+      "fid": "execution-research:EX-16",
+      "repository": "agentclientprotocol/codex-acp",
+      "upstream": "https://github.com/agentclientprotocol/codex-acp",
+      "commit": "1e3de7b654dba706d141ffb364b58dc25fa311ed",
+      "role": "Study permission handling, async tasks and recovery at the Codex-to-ACP translation boundary. The large generated app-server surface and tests stay upstream.",
+      "license": "Apache-2.0 (root)",
+      "evidence": "https://github.com/agentclientprotocol/codex-acp/blob/1e3de7b654dba706d141ffb364b58dc25fa311ed/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/agentclientprotocol/codex-acp",
+      "tree": "49e7838033cc6dfad909b9e60863a110180c6426",
+      "upstream_tree": "4768c6e47e9a22126c5b60264e229103d5b81b4c",
+      "files": 46,
+      "bytes": 381873,
+      "compiled_library": "library/compiled/agent-engineering/agentclientprotocol/codex-acp",
+      "compiled_commit": "338fd877f0c814e227f4c6d60b56b353bb715241",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/agentclientprotocol/codex-acp",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/agentclientprotocol/codex-acp"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/agentclientprotocol/codex-acp",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentclientprotocol/codex-acp/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentclientprotocol/codex-acp/index.json"
+        },
+        "upstream": "https://github.com/agentclientprotocol/codex-acp/tree/1e3de7b654dba706d141ffb364b58dc25fa311ed"
+      }
+    },
+    {
+      "id": "EX-17",
+      "register": "execution-research",
+      "fid": "execution-research:EX-17",
+      "repository": "agentclientprotocol/claude-agent-acp",
+      "upstream": "https://github.com/agentclientprotocol/claude-agent-acp",
+      "commit": "4443eb471401a3669f69da85730a3e5da8800524",
+      "role": "Study session indexing and permission handling in a second ACP adapter. Compare how each adapter represents recovery and user intervention without assuming behavior transfers between them.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/agentclientprotocol/claude-agent-acp/blob/4443eb471401a3669f69da85730a3e5da8800524/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/agentclientprotocol/claude-agent-acp",
+      "tree": "71725eeeff13c1434ddb9c4dc9416bc8796be67e",
+      "upstream_tree": "b30a371c5936eb9a6374b0679d0a79d0a90d0d65",
+      "files": 79,
+      "bytes": 1734216,
+      "compiled_library": "library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp",
+      "compiled_commit": "47e607cfe8313038d3bec33fd592abe88627bdec",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/agentclientprotocol/claude-agent-acp",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/agentclientprotocol/claude-agent-acp"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp/index.json"
+        },
+        "upstream": "https://github.com/agentclientprotocol/claude-agent-acp/tree/4443eb471401a3669f69da85730a3e5da8800524"
+      }
+    },
+    {
+      "id": "EX-18",
+      "register": "execution-research",
+      "fid": "execution-research:EX-18",
+      "repository": "e2b-dev/E2B",
+      "upstream": "https://github.com/e2b-dev/E2B",
+      "commit": "9012acf1c7816512a677ce4deb9b99c4f4acdf7f",
+      "role": "Use the SDK guides and protocol material to compare remote sandbox APIs across Python and JavaScript. Hosted availability and pricing are outside the acquisition.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/e2b-dev/E2B/blob/9012acf1c7816512a677ce4deb9b99c4f4acdf7f/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/e2b-dev/E2B",
+      "tree": "787b95924c7ed5c97b7b52b63d0ac372389cf3de",
+      "upstream_tree": "39375320dfd523ff7f8fb593758a5d10ca11b63d",
+      "files": 15,
+      "bytes": 60819,
+      "compiled_library": "library/compiled/agent-engineering/e2b-dev/E2B",
+      "compiled_commit": "5afb00236b93ac6113859c0fc0edb2ea27ba6232",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/e2b-dev/E2B",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/e2b-dev/E2B"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/e2b-dev/E2B",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/e2b-dev/E2B/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/e2b-dev/E2B/index.json"
+        },
+        "upstream": "https://github.com/e2b-dev/E2B/tree/9012acf1c7816512a677ce4deb9b99c4f4acdf7f"
+      }
+    },
+    {
+      "id": "EX-19",
+      "register": "execution-research",
+      "fid": "execution-research:EX-19",
+      "repository": "e2b-dev/runtime",
+      "upstream": "https://github.com/e2b-dev/runtime",
+      "commit": "d99bd4ed307e002c960d935778957426ac90f25f",
+      "role": "Use runtime design and typed interfaces to distinguish orchestration, sandbox metadata and the in-sandbox daemon. No infrastructure or samples were deployed.",
+      "license": "Apache-2.0",
+      "evidence": "https://github.com/e2b-dev/runtime/blob/d99bd4ed307e002c960d935778957426ac90f25f/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/e2b-dev/runtime",
+      "tree": "f1896ac674b8267563f0db6704bb188276b7d647",
+      "upstream_tree": "452e4e09141a32c778d26e2a1648bedf710e9037",
+      "files": 19,
+      "bytes": 103309,
+      "compiled_library": "library/compiled/agent-engineering/e2b-dev/runtime",
+      "compiled_commit": "b039e741ce9c8431fb9a8cdb66bb98f57eb07620",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/e2b-dev/runtime",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/e2b-dev/runtime"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/e2b-dev/runtime",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/e2b-dev/runtime/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/e2b-dev/runtime/index.json"
+        },
+        "upstream": "https://github.com/e2b-dev/runtime/tree/d99bd4ed307e002c960d935778957426ac90f25f"
+      }
+    },
+    {
+      "id": "EX-20",
+      "register": "execution-research",
+      "fid": "execution-research:EX-20",
+      "repository": "harbor-framework/terminal-bench",
+      "upstream": "https://github.com/harbor-framework/terminal-bench",
+      "commit": "8d13a232511b6eb7ce4e2b68ec0decd53df72cc5",
+      "role": "Use the project-level review guidance to design completion criteria and independent verification. Task data, leaderboard submissions, legacy experiments and result datasets stay upstream.",
+      "license": "Apache-2.0 (root)",
+      "evidence": "https://github.com/harbor-framework/terminal-bench/blob/8d13a232511b6eb7ce4e2b68ec0decd53df72cc5/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/harbor-framework/terminal-bench",
+      "tree": "06898847860245e26f6e0dc9362e191a1cfa6a93",
+      "upstream_tree": "2095f8a444af15c2bb1ca0c4039d74f06e60a00e",
+      "files": 8,
+      "bytes": 117828,
+      "compiled_library": "library/compiled/agent-engineering/harbor-framework/terminal-bench",
+      "compiled_commit": "6de8a6e8fbff8758649ef3f17f0dddd63a5795e9",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/harbor-framework/terminal-bench",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/harbor-framework/terminal-bench"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/harbor-framework/terminal-bench",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/harbor-framework/terminal-bench/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/harbor-framework/terminal-bench/index.json"
+        },
+        "upstream": "https://github.com/harbor-framework/terminal-bench/tree/8d13a232511b6eb7ce4e2b68ec0decd53df72cc5"
+      }
+    },
+    {
+      "id": "EX-21",
+      "register": "execution-research",
+      "fid": "execution-research:EX-21",
+      "repository": "facebookresearch/TUA-Bench",
+      "upstream": "https://github.com/facebookresearch/TUA-Bench",
+      "commit": "ab71bf8c88f09e98323b47b3980189bf88bc2eba",
+      "role": "External reference for reviewing tool-use task and scoring design. Noncommercial license and use-specific rights need separate review; no benchmark files or excerpts acquired.",
+      "license": "CC-BY-NC-4.0",
+      "evidence": "https://github.com/facebookresearch/TUA-Bench/blob/ab71bf8c88f09e98323b47b3980189bf88bc2eba/LICENSE",
+      "status": "index-only",
+      "acquisition_status": "REFERENCE_ONLY",
+      "notes": "The pinned intake governs this external reference; no source fetch, file copy, excerpts or compilation performed by this batch.",
+      "locations": {
+        "upstream": "https://github.com/facebookresearch/TUA-Bench/tree/ab71bf8c88f09e98323b47b3980189bf88bc2eba"
+      }
+    },
+    {
+      "id": "EX-22",
+      "register": "execution-research",
+      "fid": "execution-research:EX-22",
+      "repository": "promptfoo/promptfoo",
+      "upstream": "https://github.com/promptfoo/promptfoo",
+      "commit": "fe106340735f72245690793f6125a087002f72d2",
+      "role": "Use evaluator runtime and assertions to plan repeatable quality checks. Offensive/red-team material, fixtures, site assets and vendor code are outside this acquisition.",
+      "license": "MIT (root)",
+      "evidence": "https://github.com/promptfoo/promptfoo/blob/fe106340735f72245690793f6125a087002f72d2/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/promptfoo/promptfoo",
+      "tree": "cdfd2a86fe623d6b407f8103f6512a4b39f4a5e8",
+      "upstream_tree": "2739827ff0fbe9a150101085e00984b4daba934b",
+      "files": 23,
+      "bytes": 298364,
+      "compiled_library": "library/compiled/agent-engineering/promptfoo/promptfoo",
+      "compiled_commit": "1c481c91e892f5e7ef432468676d66e675acb83f",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/promptfoo/promptfoo",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/promptfoo/promptfoo"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/promptfoo/promptfoo",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/promptfoo/promptfoo/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/promptfoo/promptfoo/index.json"
+        },
+        "upstream": "https://github.com/promptfoo/promptfoo/tree/fe106340735f72245690793f6125a087002f72d2"
+      }
+    },
+    {
+      "id": "EX-23",
+      "register": "execution-research",
+      "fid": "execution-research:EX-23",
+      "repository": "langfuse/langfuse",
+      "upstream": "https://github.com/langfuse/langfuse",
+      "commit": "b113ad6592ede65ae8b206669edac98e7907db3f",
+      "role": "Use the selected open-source documentation to design trace, score and event boundaries. Enterprise directories and implementation remain outside this snapshot.",
+      "license": "MIT outside specified enterprise paths; ee/LICENSE inside",
+      "evidence": "https://github.com/langfuse/langfuse/blob/b113ad6592ede65ae8b206669edac98e7907db3f/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/langfuse/langfuse",
+      "tree": "6ef944fad927e9afbf3ef077dbbd1ee6c30c0bbe",
+      "upstream_tree": "7a88be8b3a7e2056258e1fd73376e1064b3eab3c",
+      "files": 8,
+      "bytes": 206029,
+      "compiled_library": "library/compiled/agent-engineering/langfuse/langfuse",
+      "compiled_commit": "0fbd95611bf483f2bc45f9bcc8aafe662d7bb86f",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/langfuse/langfuse",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/langfuse/langfuse"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/langfuse/langfuse",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/langfuse/langfuse/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/langfuse/langfuse/index.json"
+        },
+        "upstream": "https://github.com/langfuse/langfuse/tree/b113ad6592ede65ae8b206669edac98e7907db3f"
+      }
+    },
+    {
+      "id": "EX-24",
+      "register": "execution-research",
+      "fid": "execution-research:EX-24",
+      "repository": "modelcontextprotocol/inspector",
+      "upstream": "https://github.com/modelcontextprotocol/inspector",
+      "commit": "e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a",
+      "role": "Use the Inspector\u2019s client interface and diagnostics to plan MCP discovery and error checks. Treat the project\u2019s Apache/MIT transition and documentation attribution separately.",
+      "license": "Apache-2.0 / legacy MIT / docs CC-BY-4.0",
+      "evidence": "https://github.com/modelcontextprotocol/inspector/blob/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/modelcontextprotocol/inspector",
+      "tree": "835f7e94f05374ac909580fc470a9be172353006",
+      "upstream_tree": "5eb0ddc5598bc0bfb0ae26f3cebb6d433332541f",
+      "files": 10,
+      "bytes": 302933,
+      "compiled_library": "library/compiled/agent-engineering/modelcontextprotocol/inspector",
+      "compiled_commit": "1f0e883c231b34b88829adf9c1a0e760e9c736ba",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/modelcontextprotocol/inspector",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/inspector"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/modelcontextprotocol/inspector",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/inspector/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/modelcontextprotocol/inspector/index.json"
+        },
+        "upstream": "https://github.com/modelcontextprotocol/inspector/tree/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a"
+      }
+    },
+    {
+      "id": "EX-25",
+      "register": "execution-research",
+      "fid": "execution-research:EX-25",
+      "repository": "open-policy-agent/opa",
+      "upstream": "https://github.com/open-policy-agent/opa",
+      "commit": "5774d2ab488d48f11f66dc1fa680ee19f1df4861",
+      "role": "Use the selected Rego and storage interfaces to separate policy decisions from the code that performs an action. This is a policy-engine reference, not a new enforcement system.",
+      "license": "Apache-2.0 (root)",
+      "evidence": "https://github.com/open-policy-agent/opa/blob/5774d2ab488d48f11f66dc1fa680ee19f1df4861/LICENSE",
+      "status": "scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "path": "extracted/agent-engineering/open-policy-agent/opa",
+      "tree": "41fdd6b045f9256799b0b32c3c7f8ec20052c8ec",
+      "upstream_tree": "0a7a54ab44a48238cc49771d5b7f40d8194dc641",
+      "files": 12,
+      "bytes": 365677,
+      "compiled_library": "library/compiled/agent-engineering/open-policy-agent/opa",
+      "compiled_commit": "dcbe443b1b1f59e1f2c839258a36ad26f3be4013",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/open-policy-agent/opa",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/open-policy-agent/opa"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/open-policy-agent/opa",
+          "ref": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/open-policy-agent/opa/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering/open-policy-agent/opa/index.json"
+        },
+        "upstream": "https://github.com/open-policy-agent/opa/tree/5774d2ab488d48f11f66dc1fa680ee19f1df4861"
       }
     }
   ]

@@ -52,7 +52,7 @@
       "repository": "https://github.com/sonomaserena/acp-agent-engineering",
       "visibility": "public",
       "status": "active",
-      "pinned_commit": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "pinned_commit": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
       "descriptor": "satellite.json",
       "entrypoints": {
         "human": "README.md",
@@ -62,7 +62,8 @@
         "libraries": "library/compiled/agent-engineering/"
       },
       "collections": [
-        "agent-engineering"
+        "agent-engineering",
+        "execution-research"
       ],
       "registers": [
         {
@@ -87,6 +88,35 @@
             "R20",
             "R21",
             "R03"
+          ]
+        },
+        {
+          "id": "execution-research",
+          "entries": [
+            "EX-01",
+            "EX-02",
+            "EX-03",
+            "EX-04",
+            "EX-05",
+            "EX-06",
+            "EX-07",
+            "EX-08",
+            "EX-09",
+            "EX-10",
+            "EX-11",
+            "EX-12",
+            "EX-13",
+            "EX-14",
+            "EX-15",
+            "EX-16",
+            "EX-17",
+            "EX-18",
+            "EX-19",
+            "EX-20",
+            "EX-22",
+            "EX-23",
+            "EX-24",
+            "EX-25"
           ]
         }
       ],
@@ -122,7 +152,15 @@
         "Deep Agents",
         "Agents SDK",
         "ECC",
-        "planning discipline"
+        "planning discipline",
+        "execution research",
+        "sandboxes",
+        "durable execution",
+        "Agent Client Protocol",
+        "code intelligence",
+        "agent benchmarks",
+        "policy engines",
+        "observability"
       ],
       "hub_records": {
         "collection_shard": "catalog/index/collections/agent-engineering.json",
@@ -146,7 +184,14 @@
           "res-c1a1ee612b4a3edf06f2",
           "res-c2e02c47cb82844c9300",
           "res-c8ec5b0aae47fa157076"
-        ]
+        ],
+        "execution_research": {
+          "register": "catalog/execution-research/acquisition-register.json (in the satellite)",
+          "human_index": "catalog/execution-research/START.md",
+          "machine_index": "catalog/execution-research/discovery.json",
+          "intake": "catalog/federation/EXECUTION-RESEARCH-INTAKE.json",
+          "collection_page_section": "catalog/AGENT-ENGINEERING.md#execution-research"
+        }
       },
       "owned_paths": [
         "extracted/agent-engineering/affaan-m/ECC/",
@@ -185,7 +230,56 @@
         "library/compiled/agent-engineering/modelcontextprotocol/servers/",
         "library/compiled/agent-engineering/modelcontextprotocol/registry/",
         "library/compiled/agent-engineering/BerriAI/litellm/",
-        "library/compiled/agent-engineering/obra/superpowers/"
+        "library/compiled/agent-engineering/obra/superpowers/",
+        "catalog/execution-research/",
+        "extracted/agent-engineering/cloudflare/agents/",
+        "library/compiled/agent-engineering/cloudflare/agents/",
+        "extracted/agent-engineering/cloudflare/mcp/",
+        "library/compiled/agent-engineering/cloudflare/mcp/",
+        "extracted/agent-engineering/cloudflare/sandbox-sdk/",
+        "library/compiled/agent-engineering/cloudflare/sandbox-sdk/",
+        "extracted/agent-engineering/github/gh-aw/",
+        "library/compiled/agent-engineering/github/gh-aw/",
+        "extracted/agent-engineering/openai/codex-action/",
+        "library/compiled/agent-engineering/openai/codex-action/",
+        "extracted/agent-engineering/anthropics/claude-code-action/",
+        "library/compiled/agent-engineering/anthropics/claude-code-action/",
+        "extracted/agent-engineering/oraios/serena/",
+        "library/compiled/agent-engineering/oraios/serena/",
+        "extracted/agent-engineering/SWE-agent/SWE-agent/",
+        "library/compiled/agent-engineering/SWE-agent/SWE-agent/",
+        "extracted/agent-engineering/SWE-agent/mini-swe-agent/",
+        "library/compiled/agent-engineering/SWE-agent/mini-swe-agent/",
+        "extracted/agent-engineering/Aider-AI/aider/",
+        "library/compiled/agent-engineering/Aider-AI/aider/",
+        "extracted/agent-engineering/tree-sitter/tree-sitter/",
+        "library/compiled/agent-engineering/tree-sitter/tree-sitter/",
+        "extracted/agent-engineering/scip-code/scip/",
+        "library/compiled/agent-engineering/scip-code/scip/",
+        "extracted/agent-engineering/temporalio/temporal/",
+        "library/compiled/agent-engineering/temporalio/temporal/",
+        "extracted/agent-engineering/modelcontextprotocol/ext-tasks/",
+        "library/compiled/agent-engineering/modelcontextprotocol/ext-tasks/",
+        "extracted/agent-engineering/agentclientprotocol/agent-client-protocol/",
+        "library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol/",
+        "extracted/agent-engineering/agentclientprotocol/codex-acp/",
+        "library/compiled/agent-engineering/agentclientprotocol/codex-acp/",
+        "extracted/agent-engineering/agentclientprotocol/claude-agent-acp/",
+        "library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp/",
+        "extracted/agent-engineering/e2b-dev/E2B/",
+        "library/compiled/agent-engineering/e2b-dev/E2B/",
+        "extracted/agent-engineering/e2b-dev/runtime/",
+        "library/compiled/agent-engineering/e2b-dev/runtime/",
+        "extracted/agent-engineering/harbor-framework/terminal-bench/",
+        "library/compiled/agent-engineering/harbor-framework/terminal-bench/",
+        "extracted/agent-engineering/promptfoo/promptfoo/",
+        "library/compiled/agent-engineering/promptfoo/promptfoo/",
+        "extracted/agent-engineering/langfuse/langfuse/",
+        "library/compiled/agent-engineering/langfuse/langfuse/",
+        "extracted/agent-engineering/modelcontextprotocol/inspector/",
+        "library/compiled/agent-engineering/modelcontextprotocol/inspector/",
+        "extracted/agent-engineering/open-policy-agent/opa/",
+        "library/compiled/agent-engineering/open-policy-agent/opa/"
       ],
       "mirrored_paths": [
         {
@@ -395,6 +489,318 @@
           "acquisition_status": "RESTRICTED_SUBTREE_OMITTED",
           "license": "MIT outside litellm/enterprise",
           "compiled_library": "library/compiled/agent-engineering/BerriAI/litellm/"
+        },
+        {
+          "register_id": "EX-01",
+          "qualified_register_id": "execution-research:EX-01",
+          "name": "cloudflare/agents",
+          "path": "extracted/agent-engineering/cloudflare/agents/",
+          "tree": "33ea85556454d9c9143653e15b405d41fcc8bd81",
+          "upstream": "https://github.com/cloudflare/agents",
+          "resolved_commit": "c0b41c0c2c0b839eb3232860bf87afc0134960d6",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT",
+          "compiled_library": "library/compiled/agent-engineering/cloudflare/agents/",
+          "evidence": "catalog/execution-research/evidence/EX-01.paths.json"
+        },
+        {
+          "register_id": "EX-02",
+          "qualified_register_id": "execution-research:EX-02",
+          "name": "cloudflare/mcp",
+          "path": "extracted/agent-engineering/cloudflare/mcp/",
+          "tree": "895ff7cedbf00464e09eca9067314d33c9b87b6f",
+          "upstream": "https://github.com/cloudflare/mcp",
+          "resolved_commit": "4fcda295372bafd01d275789751e1036dc55a3f8",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/cloudflare/mcp/",
+          "evidence": "catalog/execution-research/evidence/EX-02.paths.json"
+        },
+        {
+          "register_id": "EX-03",
+          "qualified_register_id": "execution-research:EX-03",
+          "name": "cloudflare/sandbox-sdk",
+          "path": "extracted/agent-engineering/cloudflare/sandbox-sdk/",
+          "tree": "fe0b8851f6a777c57a2de6a1cdc89c09c6ea2bb4",
+          "upstream": "https://github.com/cloudflare/sandbox-sdk",
+          "resolved_commit": "61cac81b53334b314e4a4daf04486b9cee9b65c2",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0 (root)",
+          "compiled_library": "library/compiled/agent-engineering/cloudflare/sandbox-sdk/",
+          "evidence": "catalog/execution-research/evidence/EX-03.paths.json"
+        },
+        {
+          "register_id": "EX-04",
+          "qualified_register_id": "execution-research:EX-04",
+          "name": "github/gh-aw",
+          "path": "extracted/agent-engineering/github/gh-aw/",
+          "tree": "5eeb9dca0eb28e4deb2fd90a249f207d2dc04cf2",
+          "upstream": "https://github.com/github/gh-aw",
+          "resolved_commit": "852765c4acf8f1341fe5d410d0a4dde65f345c6a",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT",
+          "compiled_library": "library/compiled/agent-engineering/github/gh-aw/",
+          "evidence": "catalog/execution-research/evidence/EX-04.paths.json"
+        },
+        {
+          "register_id": "EX-05",
+          "qualified_register_id": "execution-research:EX-05",
+          "name": "openai/codex-action",
+          "path": "extracted/agent-engineering/openai/codex-action/",
+          "tree": "bfc70e4f784d9e151c85d9e5a4a41581a6a28335",
+          "upstream": "https://github.com/openai/codex-action",
+          "resolved_commit": "7c536bb5d85a1862fb9196883f1e73ac7f857114",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/openai/codex-action/",
+          "evidence": "catalog/execution-research/evidence/EX-05.paths.json"
+        },
+        {
+          "register_id": "EX-06",
+          "qualified_register_id": "execution-research:EX-06",
+          "name": "anthropics/claude-code-action",
+          "path": "extracted/agent-engineering/anthropics/claude-code-action/",
+          "tree": "6245729819a70e0dd1828b15f59d6eca6b94e390",
+          "upstream": "https://github.com/anthropics/claude-code-action",
+          "resolved_commit": "ea94c5a800710a9cf760c5eb9ba06f3a3d36851b",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT",
+          "compiled_library": "library/compiled/agent-engineering/anthropics/claude-code-action/",
+          "evidence": "catalog/execution-research/evidence/EX-06.paths.json"
+        },
+        {
+          "register_id": "EX-07",
+          "qualified_register_id": "execution-research:EX-07",
+          "name": "oraios/serena",
+          "path": "extracted/agent-engineering/oraios/serena/",
+          "tree": "89d2fb539192bbc30533f4431fd9260b04a94038",
+          "upstream": "https://github.com/oraios/serena",
+          "resolved_commit": "15c49a362957deeb31adacabe482ec1e32b1667c",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT (SolidLSP subset; GPL application omitted)",
+          "compiled_library": "library/compiled/agent-engineering/oraios/serena/",
+          "evidence": "catalog/execution-research/evidence/EX-07.paths.json"
+        },
+        {
+          "register_id": "EX-08",
+          "qualified_register_id": "execution-research:EX-08",
+          "name": "SWE-agent/SWE-agent",
+          "path": "extracted/agent-engineering/SWE-agent/SWE-agent/",
+          "tree": "9f6e1896be5de13cdd6f48c49d3b452039aa7713",
+          "upstream": "https://github.com/SWE-agent/SWE-agent",
+          "resolved_commit": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT",
+          "compiled_library": "library/compiled/agent-engineering/SWE-agent/SWE-agent/",
+          "evidence": "catalog/execution-research/evidence/EX-08.paths.json"
+        },
+        {
+          "register_id": "EX-09",
+          "qualified_register_id": "execution-research:EX-09",
+          "name": "SWE-agent/mini-swe-agent",
+          "path": "extracted/agent-engineering/SWE-agent/mini-swe-agent/",
+          "tree": "92582377acadec833626bf5703f2b70c0a366b76",
+          "upstream": "https://github.com/SWE-agent/mini-swe-agent",
+          "resolved_commit": "04d809ceab9df28f9adaed044884180159172930",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT",
+          "compiled_library": "library/compiled/agent-engineering/SWE-agent/mini-swe-agent/",
+          "evidence": "catalog/execution-research/evidence/EX-09.paths.json"
+        },
+        {
+          "register_id": "EX-10",
+          "qualified_register_id": "execution-research:EX-10",
+          "name": "Aider-AI/aider",
+          "path": "extracted/agent-engineering/Aider-AI/aider/",
+          "tree": "b05ed4c074bcee1f091e90510f43d145047739a3",
+          "upstream": "https://github.com/Aider-AI/aider",
+          "resolved_commit": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/Aider-AI/aider/",
+          "evidence": "catalog/execution-research/evidence/EX-10.paths.json"
+        },
+        {
+          "register_id": "EX-11",
+          "qualified_register_id": "execution-research:EX-11",
+          "name": "tree-sitter/tree-sitter",
+          "path": "extracted/agent-engineering/tree-sitter/tree-sitter/",
+          "tree": "9d6aaf8760248d3c5f335ddaf5c2498e00378936",
+          "upstream": "https://github.com/tree-sitter/tree-sitter",
+          "resolved_commit": "4f55ce652eca7bffe6239e3eb0cfc48940748796",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT (root)",
+          "compiled_library": "library/compiled/agent-engineering/tree-sitter/tree-sitter/",
+          "evidence": "catalog/execution-research/evidence/EX-11.paths.json"
+        },
+        {
+          "register_id": "EX-12",
+          "qualified_register_id": "execution-research:EX-12",
+          "name": "scip-code/scip",
+          "path": "extracted/agent-engineering/scip-code/scip/",
+          "tree": "cf58c30d234e53fd7d9052c56aacd41e1922e33d",
+          "upstream": "https://github.com/scip-code/scip",
+          "resolved_commit": "c3a4ab4db743a9bbd5a056edb79b5a0aa2394246",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/scip-code/scip/",
+          "evidence": "catalog/execution-research/evidence/EX-12.paths.json"
+        },
+        {
+          "register_id": "EX-13",
+          "qualified_register_id": "execution-research:EX-13",
+          "name": "temporalio/temporal",
+          "path": "extracted/agent-engineering/temporalio/temporal/",
+          "tree": "d4e85365ca123bb62f31a6e529fdd1ece5b8f4bc",
+          "upstream": "https://github.com/temporalio/temporal",
+          "resolved_commit": "d79f955886cd59b4dd5591698141fff3e60eaff6",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT (root)",
+          "compiled_library": "library/compiled/agent-engineering/temporalio/temporal/",
+          "evidence": "catalog/execution-research/evidence/EX-13.paths.json"
+        },
+        {
+          "register_id": "EX-14",
+          "qualified_register_id": "execution-research:EX-14",
+          "name": "modelcontextprotocol/ext-tasks",
+          "path": "extracted/agent-engineering/modelcontextprotocol/ext-tasks/",
+          "tree": "41146e567fd33020fb0d267e257994ce25bf6c53",
+          "upstream": "https://github.com/modelcontextprotocol/ext-tasks",
+          "resolved_commit": "09781e83a0ff0367b7df591ceb21ad9562d0e229",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/modelcontextprotocol/ext-tasks/",
+          "evidence": "catalog/execution-research/evidence/EX-14.paths.json"
+        },
+        {
+          "register_id": "EX-15",
+          "qualified_register_id": "execution-research:EX-15",
+          "name": "agentclientprotocol/agent-client-protocol",
+          "path": "extracted/agent-engineering/agentclientprotocol/agent-client-protocol/",
+          "tree": "69a148cc21aa4b222b9fa6b74656c627e717ec61",
+          "upstream": "https://github.com/agentclientprotocol/agent-client-protocol",
+          "resolved_commit": "2624ef67b53d50f4802a8a41b303b93501d45ed5",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol/",
+          "evidence": "catalog/execution-research/evidence/EX-15.paths.json"
+        },
+        {
+          "register_id": "EX-16",
+          "qualified_register_id": "execution-research:EX-16",
+          "name": "agentclientprotocol/codex-acp",
+          "path": "extracted/agent-engineering/agentclientprotocol/codex-acp/",
+          "tree": "49e7838033cc6dfad909b9e60863a110180c6426",
+          "upstream": "https://github.com/agentclientprotocol/codex-acp",
+          "resolved_commit": "1e3de7b654dba706d141ffb364b58dc25fa311ed",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0 (root)",
+          "compiled_library": "library/compiled/agent-engineering/agentclientprotocol/codex-acp/",
+          "evidence": "catalog/execution-research/evidence/EX-16.paths.json"
+        },
+        {
+          "register_id": "EX-17",
+          "qualified_register_id": "execution-research:EX-17",
+          "name": "agentclientprotocol/claude-agent-acp",
+          "path": "extracted/agent-engineering/agentclientprotocol/claude-agent-acp/",
+          "tree": "71725eeeff13c1434ddb9c4dc9416bc8796be67e",
+          "upstream": "https://github.com/agentclientprotocol/claude-agent-acp",
+          "resolved_commit": "4443eb471401a3669f69da85730a3e5da8800524",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp/",
+          "evidence": "catalog/execution-research/evidence/EX-17.paths.json"
+        },
+        {
+          "register_id": "EX-18",
+          "qualified_register_id": "execution-research:EX-18",
+          "name": "e2b-dev/E2B",
+          "path": "extracted/agent-engineering/e2b-dev/E2B/",
+          "tree": "787b95924c7ed5c97b7b52b63d0ac372389cf3de",
+          "upstream": "https://github.com/e2b-dev/E2B",
+          "resolved_commit": "9012acf1c7816512a677ce4deb9b99c4f4acdf7f",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/e2b-dev/E2B/",
+          "evidence": "catalog/execution-research/evidence/EX-18.paths.json"
+        },
+        {
+          "register_id": "EX-19",
+          "qualified_register_id": "execution-research:EX-19",
+          "name": "e2b-dev/runtime",
+          "path": "extracted/agent-engineering/e2b-dev/runtime/",
+          "tree": "f1896ac674b8267563f0db6704bb188276b7d647",
+          "upstream": "https://github.com/e2b-dev/runtime",
+          "resolved_commit": "d99bd4ed307e002c960d935778957426ac90f25f",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0",
+          "compiled_library": "library/compiled/agent-engineering/e2b-dev/runtime/",
+          "evidence": "catalog/execution-research/evidence/EX-19.paths.json"
+        },
+        {
+          "register_id": "EX-20",
+          "qualified_register_id": "execution-research:EX-20",
+          "name": "harbor-framework/terminal-bench",
+          "path": "extracted/agent-engineering/harbor-framework/terminal-bench/",
+          "tree": "06898847860245e26f6e0dc9362e191a1cfa6a93",
+          "upstream": "https://github.com/harbor-framework/terminal-bench",
+          "resolved_commit": "8d13a232511b6eb7ce4e2b68ec0decd53df72cc5",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0 (root)",
+          "compiled_library": "library/compiled/agent-engineering/harbor-framework/terminal-bench/",
+          "evidence": "catalog/execution-research/evidence/EX-20.paths.json"
+        },
+        {
+          "register_id": "EX-22",
+          "qualified_register_id": "execution-research:EX-22",
+          "name": "promptfoo/promptfoo",
+          "path": "extracted/agent-engineering/promptfoo/promptfoo/",
+          "tree": "cdfd2a86fe623d6b407f8103f6512a4b39f4a5e8",
+          "upstream": "https://github.com/promptfoo/promptfoo",
+          "resolved_commit": "fe106340735f72245690793f6125a087002f72d2",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT (root)",
+          "compiled_library": "library/compiled/agent-engineering/promptfoo/promptfoo/",
+          "evidence": "catalog/execution-research/evidence/EX-22.paths.json"
+        },
+        {
+          "register_id": "EX-23",
+          "qualified_register_id": "execution-research:EX-23",
+          "name": "langfuse/langfuse",
+          "path": "extracted/agent-engineering/langfuse/langfuse/",
+          "tree": "6ef944fad927e9afbf3ef077dbbd1ee6c30c0bbe",
+          "upstream": "https://github.com/langfuse/langfuse",
+          "resolved_commit": "b113ad6592ede65ae8b206669edac98e7907db3f",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "MIT outside specified enterprise paths; ee/LICENSE inside",
+          "compiled_library": "library/compiled/agent-engineering/langfuse/langfuse/",
+          "evidence": "catalog/execution-research/evidence/EX-23.paths.json"
+        },
+        {
+          "register_id": "EX-24",
+          "qualified_register_id": "execution-research:EX-24",
+          "name": "modelcontextprotocol/inspector",
+          "path": "extracted/agent-engineering/modelcontextprotocol/inspector/",
+          "tree": "835f7e94f05374ac909580fc470a9be172353006",
+          "upstream": "https://github.com/modelcontextprotocol/inspector",
+          "resolved_commit": "e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0 / legacy MIT / docs CC-BY-4.0",
+          "compiled_library": "library/compiled/agent-engineering/modelcontextprotocol/inspector/",
+          "evidence": "catalog/execution-research/evidence/EX-24.paths.json"
+        },
+        {
+          "register_id": "EX-25",
+          "qualified_register_id": "execution-research:EX-25",
+          "name": "open-policy-agent/opa",
+          "path": "extracted/agent-engineering/open-policy-agent/opa/",
+          "tree": "41fdd6b045f9256799b0b32c3c7f8ec20052c8ec",
+          "upstream": "https://github.com/open-policy-agent/opa",
+          "resolved_commit": "5774d2ab488d48f11f66dc1fa680ee19f1df4861",
+          "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+          "license": "Apache-2.0 (root)",
+          "compiled_library": "library/compiled/agent-engineering/open-policy-agent/opa/",
+          "evidence": "catalog/execution-research/evidence/EX-25.paths.json"
         }
       ],
       "libraries_for_sources_held_elsewhere": [
@@ -405,9 +811,10 @@
         }
       ],
       "storage": {
-        "files": 44829,
-        "raw_bytes": 1004584905,
-        "packed_kib_local": 415144
+        "files": 46166,
+        "raw_bytes": 1030056331,
+        "packed_kib_local": null,
+        "note": "All tracked files at the pinned commit. Packed size not re-measured at 45b47b84 (partial local clone); it was 415144 KiB at 9925f632."
       },
       "rights": {
         "notes": "RIGHTS.md",
@@ -417,17 +824,26 @@
         "date": "2026-12-16",
         "snapshot_trees_match_ledger": true,
         "libraries_rechecked": {
-          "passed": 19,
+          "passed": 43,
           "failed": []
         },
-        "method": "Git tree identity against the provenance ledger; Repository Compiler compile and check of the satellite and of each library against its source"
+        "method": "Git tree identity against the provenance ledger; Repository Compiler compile and check of the satellite and of each library against its source",
+        "execution_research": "Batch archive SHA-256, base commit and patched tree 990abb3b verified; every snapshot file matches the upstream blob ID in its evidence file; each of the 24 libraries recompiled with engine 80c9ac6 from a commit of its subset tree, identical to the held library apart from the local commit SHA.",
+        "earlier": {
+          "date": "2026-12-16",
+          "pinned_commit": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "libraries_rechecked": {
+            "passed": 19,
+            "failed": []
+          }
+        }
       },
       "member_index": "catalog/index/members/acp-agent-engineering.json",
       "url_patterns": {
-        "blob": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/{path}",
-        "tree": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/{path}",
-        "raw": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/9925f632ee144082699c78abb30a19e57f6cd65b/{path}",
-        "api": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/{path}?ref=9925f632ee144082699c78abb30a19e57f6cd65b"
+        "blob": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/{path}",
+        "tree": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/{path}",
+        "raw": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/45b47b84ee62c60c5a409a396c3c35c4363e9331/{path}",
+        "api": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/{path}?ref=45b47b84ee62c60c5a409a396c3c35c4363e9331"
       },
       "visibility_verified": {
         "date": "2026-12-16",
@@ -617,6 +1033,14 @@
       "upstream": "https://github.com/Picrew/awesome-agent-harness",
       "commit": "e7e8f8d268f7ac5311b778832327e4be2f555507",
       "pinned_commit_in": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv (acquisition branch; copies in each satellite)"
+    },
+    {
+      "id": "execution-research:EX-21",
+      "name": "facebookresearch/TUA-Bench",
+      "reason": "Noncommercial restriction; public upstream reference only pending use-specific review",
+      "upstream": "https://github.com/facebookresearch/TUA-Bench",
+      "commit": "ab71bf8c88f09e98323b47b3980189bf88bc2eba",
+      "pinned_commit_in": "catalog/execution-research/acquisition-register.json in acp-agent-engineering"
     }
   ],
   "intake": {

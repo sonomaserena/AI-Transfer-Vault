@@ -28,7 +28,7 @@ A Common Place brings together resources from different disciplines and makes th
 
 | Find | Open |
 |---|---|
-| Study agent harnesses, skills, plugins and MCP tools | [Agent engineering](catalog/AGENT-ENGINEERING.md) · [compiled libraries](https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering) |
+| Study agent harnesses, skills, plugins and MCP tools | [Agent engineering](catalog/AGENT-ENGINEERING.md) · [compiled libraries](https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering) |
 | Find anything held in a satellite repository | [Federation guide](catalog/FEDERATION.md) · [machine-readable manifest](catalog/index/federation.json) |
 | Audit or make another repository machine-ready | [Repository Compiler](resources/repository-compiler/README.md) · [source tool](https://github.com/sonomaserena/Repository-Compiler) |
 | What is here, what it does and why it matters | [Collection directory](catalog/COLLECTIONS.md) |

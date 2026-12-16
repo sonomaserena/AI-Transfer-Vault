@@ -181,9 +181,20 @@ def main():
         mine = [r for s, r in records if s == sid]
         missing = [r["path"] for r in mine if rows.get(r["path"], ("",))[0] != "blob"]
         check(f"{sid}: every skill record's file exists at the pinned commit", not missing, str(missing[:3]))
+        # Registers whose JSON ledger the satellite keeps itself (such as execution-research), read at the pin.
+        own_rows = {}
+        desc = git(clone, "show", f"{m['pinned_commit']}:{m.get('descriptor', 'satellite.json')}")
+        for reg in (json.loads(desc.stdout).get("registers", []) if not desc.returncode else []):
+            if reg.get("ledger", "").endswith(".json"):
+                out = git(clone, "show", f"{m['pinned_commit']}:{reg['ledger']}")
+                for row in (json.loads(out.stdout).get("records", []) if not out.returncode else []):
+                    if row.get("subset_tree"):
+                        own_rows[row["id"]] = {"imported_tree": row["subset_tree"]}
         for h in m["holdings"]:
             got = rows.get(h["path"].rstrip("/"), ("", ""))
-            want = ledger_rows.get(h["register_id"], {}).get("imported_tree")
+            want = (ledger_rows.get(h["register_id"]) or own_rows.get(h["register_id"], {})).get("imported_tree")
+            check(f"{sid}: {h['register_id']} manifest tree matches the ledger", h["tree"] == want,
+                  f"{h['tree']} != {want}")
             check(f"{sid}: {h['register_id']} snapshot tree matches the ledger", got[0] == "tree" and got[1] == want,
                   f"{got[1]} != {want}")
             lib = h.get("compiled_library")
