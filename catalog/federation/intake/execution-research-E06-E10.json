@@ -1,0 +1,91 @@
+{
+  "schema": "acp-intake/preflight@1",
+  "note": "GitHub repository size KB is not packed snapshot size. Root license header is preliminary evidence only. No source copied, full tree, nested licensing, exact size and compilation unverified.",
+  "records": [
+    {
+      "id": "E06",
+      "repo": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "purpose": "Claude Code repository workflows",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "anthropics/claude-code-action",
+      "size_kb": 4059,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "ea94c5a800710a9cf760c5eb9ba06f3a3d36851b",
+      "license": {
+        "path": "LICENSE",
+        "sha": "3fa6a64e52f30d3ad836f98b3f0da6f4b6263bb8",
+        "header": "MIT License\n\nCopyright (c) 2025 Anthropic, PBC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including ",
+        "url": "https://github.com/anthropics/claude-code-action/blob/ea94c5a800710a9cf760c5eb9ba06f3a3d36851b/LICENSE"
+      }
+    },
+    {
+      "id": "E07",
+      "repo": "oraios/serena",
+      "url": "https://github.com/oraios/serena",
+      "purpose": "Semantic code retrieval and editing",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "oraios/serena",
+      "size_kb": 13429,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "15c49a362957deeb31adacabe482ec1e32b1667c",
+      "license": {
+        "path": "LICENSE",
+        "sha": "c738366dedbd850de1fc01a0d4d2777b23370e84",
+        "header": "Serena Licensing Overview\n=========================\n\nThis repository is licensed per component: SolidLSP under the MIT License and\nthe Serena application under GPL-3.0-or-later.\n\nBecause MIT is compatible with the GPL, any distribution that combines ",
+        "url": "https://github.com/oraios/serena/blob/15c49a362957deeb31adacabe482ec1e32b1667c/LICENSE"
+      }
+    },
+    {
+      "id": "E08",
+      "repo": "SWE-agent/SWE-agent",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "purpose": "Agent-computer interface",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "SWE-agent/SWE-agent",
+      "size_kb": 72013,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+      "license": {
+        "path": "LICENSE",
+        "sha": "e702436e21844c5c519de31ab68277a6d3b427d9",
+        "header": "MIT License\n\nCopyright (c) 2024 John Yang, Carlos E. Jimenez, Alexander Wettig, Shunyu Yao, Karthik Narasimhan, Ofir Press\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation fil",
+        "url": "https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/LICENSE"
+      }
+    },
+    {
+      "id": "E09",
+      "repo": "SWE-agent/mini-swe-agent",
+      "url": "https://github.com/SWE-agent/mini-swe-agent",
+      "purpose": "Compact engineering agent loop",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "SWE-agent/mini-swe-agent",
+      "size_kb": 20306,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "04d809ceab9df28f9adaed044884180159172930",
+      "license_probe": "LICENSE not retrieved; alternate paths and scope pending"
+    },
+    {
+      "id": "E10",
+      "repo": "Aider-AI/aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "purpose": "Compact repository mapping",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "Aider-AI/aider",
+      "size_kb": 140356,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "license_probe": "LICENSE not retrieved; alternate paths and scope pending"
+    }
+  ]
+}
