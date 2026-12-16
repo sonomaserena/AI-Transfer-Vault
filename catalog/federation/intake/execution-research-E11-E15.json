@@ -1,0 +1,101 @@
+{
+  "schema": "acp-intake/preflight@1",
+  "note": "GitHub repository size KB is not packed snapshot size. Root license header is preliminary evidence only. No source copied, full tree, nested licensing, exact size and compilation unverified.",
+  "records": [
+    {
+      "id": "E11",
+      "repo": "tree-sitter/tree-sitter",
+      "url": "https://github.com/tree-sitter/tree-sitter",
+      "purpose": "Structural code parsing",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "tree-sitter/tree-sitter",
+      "size_kb": 25096,
+      "branch": "master",
+      "visibility": "public",
+      "pin": "4f55ce652eca7bffe6239e3eb0cfc48940748796",
+      "license": {
+        "path": "LICENSE",
+        "sha": "971b81f9a86c0c91827e225aeac9159a13bfd3c1",
+        "header": "The MIT License (MIT)\n\nCopyright (c) 2018 Max Brunsfeld\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, i",
+        "url": "https://github.com/tree-sitter/tree-sitter/blob/4f55ce652eca7bffe6239e3eb0cfc48940748796/LICENSE"
+      }
+    },
+    {
+      "id": "E12",
+      "repo": "sourcegraph/scip",
+      "url": "https://github.com/sourcegraph/scip",
+      "purpose": "Symbol indexing and relationships",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "scip-code/scip",
+      "size_kb": 3242,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "c3a4ab4db743a9bbd5a056edb79b5a0aa2394246",
+      "license": {
+        "path": "LICENSE",
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
+        "url": "https://github.com/scip-code/scip/blob/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246/LICENSE"
+      }
+    },
+    {
+      "id": "E13",
+      "repo": "temporalio/temporal",
+      "url": "https://github.com/temporalio/temporal",
+      "purpose": "Durable workflow recovery",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "temporalio/temporal",
+      "size_kb": 187375,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "d79f955886cd59b4dd5591698141fff3e60eaff6",
+      "license": {
+        "path": "LICENSE",
+        "sha": "3349f76795f4409cba6ae18ea56adf9fbd8346f3",
+        "header": "The MIT License\n\nCopyright (c) 2025 Temporal Technologies Inc.  All rights reserved.\n\nCopyright (c) 2020 Uber Technologies, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentati",
+        "url": "https://github.com/temporalio/temporal/blob/d79f955886cd59b4dd5591698141fff3e60eaff6/LICENSE"
+      }
+    },
+    {
+      "id": "E14",
+      "repo": "modelcontextprotocol/ext-tasks",
+      "url": "https://github.com/modelcontextprotocol/ext-tasks",
+      "purpose": "MCP long-running task handles",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "modelcontextprotocol/ext-tasks",
+      "size_kb": 487,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "09781e83a0ff0367b7df591ceb21ad9562d0e229",
+      "license": {
+        "path": "LICENSE",
+        "sha": "83721348b21415bc1cda345305f21d17b9de95e2",
+        "header": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      ",
+        "url": "https://github.com/modelcontextprotocol/ext-tasks/blob/09781e83a0ff0367b7df591ceb21ad9562d0e229/LICENSE"
+      }
+    },
+    {
+      "id": "E15",
+      "repo": "agentclientprotocol/agent-client-protocol",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol",
+      "purpose": "Agent/client communication",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "agentclientprotocol/agent-client-protocol",
+      "size_kb": 44144,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "2624ef67b53d50f4802a8a41b303b93501d45ed5",
+      "license": {
+        "path": "LICENSE",
+        "sha": "1de02305f81f6dc087b6229a1d86a31774d2fa31",
+        "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
+        "url": "https://github.com/agentclientprotocol/agent-client-protocol/blob/2624ef67b53d50f4802a8a41b303b93501d45ed5/LICENSE"
+      }
+    }
+  ]
+}
