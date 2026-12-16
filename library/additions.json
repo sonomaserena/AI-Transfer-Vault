@@ -1,4 +1,99 @@
 {
+  "res-07dadbb092dc0728c2ad": {
+    "approved": false,
+    "capabilities": [
+      "one interface to many providers",
+      "routing and fallbacks",
+      "cost tracking",
+      "logging",
+      "self-hosted proxy"
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (RESTRICTED_SUBTREE_OMITTED); compiled library at library/compiled/agent-engineering/BerriAI/litellm",
+      "license": "MIT outside litellm/enterprise",
+      "register_category": "Model gateway",
+      "register_id": "R21",
+      "research_wave": "3",
+      "study_focus": "Provider abstraction, routing, cost accounting and logging.",
+      "upstream_repository": "https://github.com/BerriAI/litellm",
+      "upstream_revision": "5aabfce462669f4f36083e80cee2a5e7b092822d",
+      "url_provenance": "Public match"
+    },
+    "description": "An open-source AI gateway giving one OpenAI-format interface to more than 100 model providers, usable as a Python SDK or a self-hosted proxy with routing, cost tracking and logging.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Note which of its cost and logging features a multi-model writing workflow would actually need.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Model gateway",
+    "id": "res-07dadbb092dc0728c2ad",
+    "limitations": "litellm/enterprise is omitted because its license forbids redistribution, so the symlink litellm/proxy/enterprise does not resolve. Using providers costs money. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "LiteLLM",
+    "related_ids": [
+      "ACP-162"
+    ],
+    "requirements": "Python and provider credentials; a database for some proxy features.",
+    "source": {
+      "fingerprint": "954c3690e0cbf81b3e4de7b6c878a3330c39ffb62f163daa2bc175cfd4db0a23",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/BerriAI/litellm/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/BerriAI/litellm/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-07dadbb092dc0728c2ad",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/BerriAI/litellm/blob/5aabfce462669f4f36083e80cee2a5e7b092822d/README.md"
+    },
+    "tested": false
+  },
+  "res-0ac0a90fcb0ef430cdca": {
+    "approved": false,
+    "capabilities": [
+      "SKILL.md format",
+      "skill discovery and loading",
+      "reference library",
+      "governance"
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/agentskills/agentskills",
+      "license": "Apache-2.0",
+      "register_category": "Open specification",
+      "register_id": "R17",
+      "research_wave": "1",
+      "study_focus": "Portable skill format and discovery/loading conventions.",
+      "upstream_repository": "https://github.com/agentskills/agentskills",
+      "upstream_revision": "83021e2be457a9b6679148719c1f6074f0ad975e",
+      "url_provenance": "Public match; spec linked in source"
+    },
+    "description": "Home of the Agent Skills open format: a skill is a folder whose SKILL.md carries a name, a description and instructions, optionally with scripts, references and assets. Holds the specification documentation, governance and a demonstration reference library.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Check a new skill's folder name and frontmatter against the specification before packaging it.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Open specification",
+    "id": "res-0ac0a90fcb0ef430cdca",
+    "limitations": "The reference library is for demonstration only. The specification changes over time, so cite the pinned revision. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Agent Skills",
+    "related_ids": [
+      "ACP-005",
+      "ACP-001",
+      "ACP-002"
+    ],
+    "requirements": "None to read.",
+    "source": {
+      "fingerprint": "a8d1db45af95cef4f0b5cfc88b7a5375967c2479068d82cb8cc76929b144bc22",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/agentskills/agentskills/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/agentskills/agentskills/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-0ac0a90fcb0ef430cdca",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/agentskills/agentskills/blob/83021e2be457a9b6679148719c1f6074f0ad975e/README.md"
+    },
+    "tested": false
+  },
   "res-0af7dd79ae4af293f0ef": {
     "approved": false,
     "capabilities": [
@@ -44,6 +139,821 @@
       "repository": "sonomaserena/a-common-place",
       "revision": "2870dfa9d173a70964c4b2b55d25e512c4d59938",
       "url": "https://github.com/sonomaserena/a-common-place/blob/2870dfa9d173a70964c4b2b55d25e512c4d59938/resources/repository-compiler/README.md"
+    },
+    "tested": false
+  },
+  "res-10806a6128ca515692dc": {
+    "approved": false,
+    "capabilities": [
+      "codebase inspection from ChatGPT",
+      "delegation to local coding agents",
+      "result review",
+      "local admin console",
+      "private MCP tunnel"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/sheldonxxxx/workspace-bridge",
+      "license": "MIT",
+      "register_category": "Cross-agent bridge",
+      "register_id": "R10",
+      "research_wave": "2",
+      "study_focus": "Delegate scoped work to Codex, Claude Code or Pi; inspect review and permissions.",
+      "upstream_repository": "https://github.com/sheldonxxxx/workspace-bridge",
+      "upstream_revision": "44cef62623a6f346e3fa0721b40929d345237213",
+      "url_provenance": "Public match to description"
+    },
+    "description": "Lets ChatGPT inspect a local codebase, plan work and hand bounded tasks to Claude Code, Codex, OpenCode or Pi running locally, then review the results, through one private MCP tunnel governed by a local admin console.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Sketch how a planning conversation could hand a single bounded task to a local agent and get back something reviewable.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Cross-agent delegation bridge",
+    "id": "res-10806a6128ca515692dc",
+    "limitations": "Runs local agents on the user's behalf. Its permissions and review steps need inspection before use. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Workspace Bridge (Hashi)",
+    "related_ids": [
+      "ACP-032",
+      "ACP-033"
+    ],
+    "requirements": "The Hashi package with a local Node, an adapter for each local coding agent, and a ChatGPT connector that can reach the bridge.",
+    "source": {
+      "fingerprint": "9d1833144ecc35bfc6b53cb50b54cf070ccdd52de8a21d7f59aca3cd483fee31",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/sheldonxxxx/workspace-bridge/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/sheldonxxxx/workspace-bridge/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-10806a6128ca515692dc",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/sheldonxxxx/workspace-bridge/blob/44cef62623a6f346e3fa0721b40929d345237213/README.md"
+    },
+    "tested": false
+  },
+  "res-1d536d3dc7c096a03a64": {
+    "approved": false,
+    "capabilities": [
+      "local file read and edit",
+      "code search",
+      "build and test commands",
+      "Git operations",
+      "pull requests"
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/zcrossoverz/repo-bridge",
+      "license": "MIT",
+      "register_category": "Repository MCP bridge",
+      "register_id": "R08",
+      "research_wave": "2",
+      "study_focus": "Read, edit, build, test, Git and PR operations; examine boundaries.",
+      "upstream_repository": "https://github.com/zcrossoverz/repo-bridge",
+      "upstream_revision": "e8177df1c5aa01e95d723a9824a152fa6298e6a8",
+      "url_provenance": "Public match to description"
+    },
+    "description": "An MCP server that gives ChatGPT on the web, or any MCP client, access to a local codebase to read, search and edit files, run builds and tests, use Git and open pull requests, without calling a model API itself.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "List exactly which of its tools a chat assistant would need for a documentation fix, and which you would leave switched off.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "MCP server for local repositories",
+    "id": "res-1d536d3dc7c096a03a64",
+    "limitations": "Exposes a local machine to a remote assistant. Its boundaries and permission model need review before use. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Repo Bridge",
+    "related_ids": [
+      "res-481dbdb88d62e6282d06"
+    ],
+    "requirements": "Node.js, an MCP client and a tunnel or connector the client can reach.",
+    "source": {
+      "fingerprint": "7c0eacd0ee368a528533c48558cef95e46c0d30f5657042b56f8ad31282db7fb",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/zcrossoverz/repo-bridge/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/zcrossoverz/repo-bridge/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-1d536d3dc7c096a03a64",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/zcrossoverz/repo-bridge/blob/e8177df1c5aa01e95d723a9824a152fa6298e6a8/README.md"
+    },
+    "tested": false
+  },
+  "res-24f43c3c5406b9b97696": {
+    "approved": false,
+    "capabilities": [
+      "skill discovery",
+      "official and community skills by source"
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/VoltAgent/awesome-agent-skills",
+      "license": "MIT",
+      "register_category": "Skills discovery",
+      "register_id": "R18",
+      "research_wave": "2",
+      "study_focus": "Curated skills; original URL redirected to https://github.com/VoltAgent/claude-code-skills when checked.",
+      "upstream_repository": "https://github.com/VoltAgent/awesome-agent-skills",
+      "upstream_revision": "5bf3e6921d9067e6245488203f15d9c342c04844",
+      "url_provenance": "Public match; redirect"
+    },
+    "description": "A curated list of official and community Agent Skills from development teams, organized by source. It links to skills rather than containing them.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Find teams that publish official skills for a tool before writing your own.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Curated pointer list",
+    "id": "res-24f43c3c5406b9b97696",
+    "limitations": "Pointers only. Linked skills were not acquired or reviewed. The register URL redirected to VoltAgent/claude-code-skills when checked, and both names resolved to the same commit. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "VoltAgent Awesome Agent Skills",
+    "related_ids": [
+      "ACP-005"
+    ],
+    "requirements": "None.",
+    "source": {
+      "fingerprint": "6332c179371b7d7a6243ee4d9423cc6ddbeb5ad364200b632cd6936bc86293da",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/VoltAgent/awesome-agent-skills/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/VoltAgent/awesome-agent-skills/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-24f43c3c5406b9b97696",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/VoltAgent/awesome-agent-skills/blob/5bf3e6921d9067e6245488203f15d9c342c04844/README.md"
+    },
+    "tested": false
+  },
+  "res-378db59ed5c86d146acf": {
+    "approved": false,
+    "capabilities": [
+      "planning",
+      "sub-agents with isolated context",
+      "pluggable filesystem",
+      "context summarization",
+      "human approval of tool calls",
+      "skills and MCP tools"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/langchain-ai/deepagents",
+      "license": "MIT",
+      "register_category": "Execution harness",
+      "register_id": "R05",
+      "research_wave": "2",
+      "study_focus": "Planning, filesystem, subagents, skills and context management.",
+      "upstream_repository": "https://github.com/langchain-ai/deepagents",
+      "upstream_revision": "d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd",
+      "url_provenance": "Embedded source link"
+    },
+    "description": "LangChain's batteries-included agent harness on LangGraph: one call builds an agent with planning, sub-agents, a filesystem, shell access, context summarization, memory, human approval of tool calls, skills and MCP tools for any tool-calling model.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Use its architecture notes as a map when explaining to a collaborator what a harness adds around a bare model.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Agent harness library",
+    "id": "res-378db59ed5c86d146acf",
+    "limitations": "Depends on LangChain and LangGraph and a tool-calling model provider. Monorepo packages are versioned independently. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Deep Agents",
+    "related_ids": [
+      "ACP-154",
+      "ACP-026",
+      "ACP-032"
+    ],
+    "requirements": "Python, LangChain and LangGraph, and credentials for a chosen model provider.",
+    "source": {
+      "fingerprint": "30116431ec12a04910a967616651587d4f3d5b57f7d2854bf7a97f05f1ee7950",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/langchain-ai/deepagents/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/langchain-ai/deepagents/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-378db59ed5c86d146acf",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/langchain-ai/deepagents/blob/d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd/README.md"
+    },
+    "tested": false
+  },
+  "res-448b1739ae56ff12778f": {
+    "approved": false,
+    "capabilities": [
+      "MCP server listing",
+      "registry API",
+      "server metadata",
+      "deployment code"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/modelcontextprotocol/registry",
+      "license": "MIT and Apache-2.0 (transition); CC-BY-4.0 docs",
+      "register_category": "Tool discovery",
+      "register_id": "R20",
+      "research_wave": "2",
+      "study_focus": "Registry and discovery patterns; index candidates selectively.",
+      "upstream_repository": "https://github.com/modelcontextprotocol/registry",
+      "upstream_revision": "58bd856d19abef0dee5322dfafbeff9395b0e229",
+      "url_provenance": "Public match"
+    },
+    "description": "Source of the official MCP Registry, a Go service that lists MCP servers for clients, with its API, server metadata schema and deployment code.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Use its server metadata schema as a checklist when describing an MCP server for publication.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Registry service",
+    "id": "res-448b1739ae56ff12778f",
+    "limitations": "Its API entered a v0.1 freeze in October 2025 and may change after. Licenses are in transition, with documentation under CC-BY-4.0. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "MCP Registry",
+    "related_ids": [
+      "res-481dbdb88d62e6282d06"
+    ],
+    "requirements": "Go, and Pulumi with Kubernetes to deploy.",
+    "source": {
+      "fingerprint": "9a712317d5731e9148604bf141a0574676a1a5d5abe8e2e030add85abd0b81b1",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/modelcontextprotocol/registry/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/modelcontextprotocol/registry/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-448b1739ae56ff12778f",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/modelcontextprotocol/registry/blob/58bd856d19abef0dee5322dfafbeff9395b0e229/README.md"
+    },
+    "tested": false
+  },
+  "res-44fd9317c4f5905b07d1": {
+    "approved": false,
+    "capabilities": [
+      "example Claude skills",
+      "document skills",
+      "skill creator",
+      "MCP builder"
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (RIGHTS_SCOPED_SUBTREES); compiled library at library/compiled/agent-engineering/anthropics/skills",
+      "license": "Per skill: Apache-2.0 for imported skills",
+      "register_category": "Skills catalog",
+      "register_id": "R16",
+      "research_wave": "2",
+      "study_focus": "Claude skills and implementation examples.",
+      "upstream_repository": "https://github.com/anthropics/skills",
+      "upstream_revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "url_provenance": "Public match"
+    },
+    "description": "The Apache-licensed skills from Anthropic's public skills repository, including the skill creator and MCP builder, with the third-party notices file.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Compare this skill creator with the library's ZIP copy (ACP-001) before choosing which to adapt.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skills catalog",
+    "id": "res-44fd9317c4f5905b07d1",
+    "limitations": "doc-coauthoring and root files carry no license grant and were left out. The skill creator differs from ACP-001. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Anthropic Skills (licensed parts)",
+    "related_ids": [
+      "ACP-001",
+      "ACP-005",
+      "ACP-008"
+    ],
+    "requirements": "Claude or another Agent Skills client.",
+    "source": {
+      "fingerprint": "78f24c27f4406a22a94bae622070779b437bc0a51d9a44207037ed30f1ab5eb4",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-44fd9317c4f5905b07d1",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md"
+    },
+    "tested": false
+  },
+  "res-4e0f929cb365f756ff01": {
+    "approved": false,
+    "capabilities": [
+      "agents with tools",
+      "handoffs",
+      "guardrails",
+      "sessions",
+      "human-in-the-loop",
+      "tracing",
+      "voice and realtime agents"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/openai/openai-agents-python",
+      "license": "MIT",
+      "register_category": "Agent orchestration",
+      "register_id": "R11",
+      "research_wave": "2",
+      "study_focus": "Tools, handoffs, sessions, guardrails and tracing.",
+      "upstream_repository": "https://github.com/openai/openai-agents-python",
+      "upstream_revision": "936df9d5573ee7a03466ae98edea64580bb7c873",
+      "url_provenance": "Public match"
+    },
+    "description": "OpenAI's provider-agnostic Python framework for multi-agent workflows: agents with instructions, tools, guardrails and handoffs, plus sessions, human-in-the-loop controls, voice and realtime agents and built-in tracing.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Read its ExecPlan rules (PLANS.md) as a model for asking an agent to write its plan down before long work.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Agent orchestration framework",
+    "id": "res-4e0f929cb365f756ff01",
+    "limitations": "Most examples assume an OpenAI API key, which costs money to use. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI Agents SDK (Python)",
+    "related_ids": [
+      "ACP-032",
+      "ACP-029",
+      "ACP-021"
+    ],
+    "requirements": "Python and a model provider account.",
+    "source": {
+      "fingerprint": "2f46e812adb10baa0887f13dcaac604d25c11f65406e7baaf6b88fd55d609a0d",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/openai-agents-python/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/openai-agents-python/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-4e0f929cb365f756ff01",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/README.md"
+    },
+    "tested": false
+  },
+  "res-6dd2fde07cd257f3b3d9": {
+    "approved": false,
+    "capabilities": [
+      "Codex plugin manifests",
+      "packaged skills",
+      "app connectors",
+      "marketplace layout"
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (RIGHTS_SCOPED_SUBTREES); compiled library at library/compiled/agent-engineering/openai/plugins",
+      "license": "Per component: MIT or Apache-2.0 for imported subtrees",
+      "register_category": "Plugin examples",
+      "register_id": "R13",
+      "research_wave": "1",
+      "study_focus": "Current packaging examples and reusable skills.",
+      "upstream_repository": "https://github.com/openai/plugins",
+      "upstream_revision": "b81fd9eb0c96f5cfa06cab4479560bdec4c52592",
+      "url_provenance": "Public match"
+    },
+    "description": "The licensed parts of OpenAI's Codex plugin repository: eight whole plugins and selected skills from six more, showing how skills, connectors and manifests are packaged as Codex plugins.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Use a packaged plugin's manifest as a checklist when preparing a skill for distribution.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Plugin packaging examples",
+    "id": "res-6dd2fde07cd257f3b3d9",
+    "limitations": "Only licensed subtrees were imported. 49 plugins with no license file, the unlicensed remainder of six partly licensed plugins, root files and marketplace manifests were left out, so the repository's own README is absent. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI Plugins (licensed parts)",
+    "related_ids": [
+      "ACP-001",
+      "ACP-002",
+      "ACP-005"
+    ],
+    "requirements": "Codex with plugin support for installation; none to read.",
+    "source": {
+      "fingerprint": "203d2032037934135309ee9ace64ef9ed5cf42cf694dff5a9bccab0c71ba66a9",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/plugins/plugins/superpowers/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/plugins/plugins/superpowers/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-6dd2fde07cd257f3b3d9",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/openai/plugins/blob/b81fd9eb0c96f5cfa06cab4479560bdec4c52592/plugins/superpowers/README.md"
+    },
+    "tested": false
+  },
+  "res-7df539a71a069512a335": {
+    "approved": false,
+    "capabilities": [
+      "specialist agents",
+      "skills",
+      "hooks and rules",
+      "session memory",
+      "configuration security scanning",
+      "cross-harness adapters"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/affaan-m/ECC",
+      "license": "MIT",
+      "register_category": "Operating framework",
+      "register_id": "R02",
+      "research_wave": "1",
+      "study_focus": "Skills, memory, specialist agents, hooks and security; inspect cross-harness support.",
+      "upstream_repository": "https://github.com/affaan-m/ECC",
+      "upstream_revision": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "url_provenance": "Embedded source link"
+    },
+    "description": "An installable operating layer for coding agents, built for Claude Code with adapters for Codex and other harnesses, that packages specialist agents, several hundred skills, hooks, rules, memory and a configuration scanner around a plan, test, implement, review, verify loop.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Compare how ECC and Superpowers each make an agent plan, test and review before you adopt either habit in your own setup.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Agent operating framework",
+    "id": "res-7df539a71a069512a335",
+    "limitations": "Large and opinionated. 760 of its SKILL.md files are translations or harness copies of canonical skills (recorded as variants in the catalog). Installation changes an agent's configuration and hooks. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Everything Claude Code (ECC)",
+    "related_ids": [
+      "ACP-026",
+      "ACP-034",
+      "ACP-119"
+    ],
+    "requirements": "A supported coding agent such as Claude Code or Codex. Read its install instructions and hooks before enabling anything.",
+    "source": {
+      "fingerprint": "ac8115378d256323421583d9a8b00ccc333e00367e6d0b734274046c3305bf9a",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/affaan-m/ECC/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/affaan-m/ECC/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-7df539a71a069512a335",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/README.md"
+    },
+    "tested": false
+  },
+  "res-900ed7db1751cd1b30e3": {
+    "approved": false,
+    "capabilities": [
+      "coding agent runtime",
+      "terminal CLI",
+      "non-interactive exec mode",
+      "TypeScript and Python SDKs",
+      "sandboxing",
+      "skills"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/openai/codex",
+      "license": "Apache-2.0",
+      "register_category": "Execution harness",
+      "register_id": "R04",
+      "research_wave": "1",
+      "study_focus": "Study runtime, tool loop, CLI, exec, SDK and app server.",
+      "upstream_repository": "https://github.com/openai/codex",
+      "upstream_revision": "78b91c3706b9437bf5558f95cc897a9259c477ce",
+      "url_provenance": "Embedded source link"
+    },
+    "description": "OpenAI's open-source Codex coding agent: a Rust implementation of the agent loop, tools and sandboxing, the Codex CLI, an app server and language SDKs that embed the agent in other programs.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Read how Codex sandboxes shell commands before deciding what a bridge or harness may run on your machine.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Open-source coding agent and SDKs",
+    "id": "res-900ed7db1751cd1b30e3",
+    "limitations": "Several of its docs pages only point to OpenAI's online documentation. Running it needs an OpenAI account. The repository is large, with well over a hundred Rust crates. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI Codex",
+    "related_ids": [
+      "ACP-026",
+      "ACP-173",
+      "ACP-174"
+    ],
+    "requirements": "Rust and Node toolchains to build from source; an OpenAI account to run.",
+    "source": {
+      "fingerprint": "5f0a5c3bd7801d72fb5e2ef2bff3412e40f2de6fddf79bfdfda64cb2433fced1",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/codex/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/codex/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-900ed7db1751cd1b30e3",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/openai/codex/blob/78b91c3706b9437bf5558f95cc897a9259c477ce/README.md"
+    },
+    "tested": false
+  },
+  "res-92dfdacff1f21e68d154": {
+    "approved": false,
+    "capabilities": [
+      "harness comparison",
+      "framework survey",
+      "selection guidance",
+      "harness recommendation MCP server"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses",
+      "license": "CC-BY-SA-4.0",
+      "register_category": "Discovery index",
+      "register_id": "R06",
+      "research_wave": "1",
+      "study_focus": "Survey frameworks, templates and other harness resources.",
+      "upstream_repository": "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
+      "upstream_revision": "ad84f6ef46aca0af094e604118f0f514aade0394",
+      "url_provenance": "Embedded source link"
+    },
+    "description": "A ranked, curated list of agent harnesses, orchestration frameworks and harness techniques, with comparison pages, picks by use case and a guide to choosing a harness by the job rather than the framework.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Shortlist two harnesses for a long-running research agent and check each against the guide's abandoned-project list.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Curated discovery index",
+    "id": "res-92dfdacff1f21e68d154",
+    "limitations": "Rankings and benchmark claims are the author's and date quickly. Licensed CC-BY-SA-4.0, so adapted text must carry the same license and attribution. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "Best of Agent Harnesses",
+    "related_ids": [
+      "ACP-026",
+      "ACP-049"
+    ],
+    "requirements": "None to read. Its MCP server and skeleton agents need a compatible client.",
+    "source": {
+      "fingerprint": "a6c083accd8169d923ae9f2f446275f08e439c7e658aca97f4199135e09152e0",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-92dfdacff1f21e68d154",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/ad84f6ef46aca0af094e604118f0f514aade0394/README.md"
+    },
+    "tested": false
+  },
+  "res-940833ee46b536fbd3a5": {
+    "approved": false,
+    "capabilities": [
+      "community Codex plugins",
+      "plugin manifests",
+      "setup guides",
+      "tests and license notices"
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/openai/community-plugins",
+      "license": "Apache-2.0",
+      "register_category": "Plugin catalog",
+      "register_id": "R14",
+      "research_wave": "2",
+      "study_focus": "Inspect community plugin and marketplace examples.",
+      "upstream_repository": "https://github.com/openai/community-plugins",
+      "upstream_revision": "7df7a417be7200bd0e25f66e8d8860f020835c3b",
+      "url_provenance": "Public match"
+    },
+    "description": "A Git-backed marketplace of community Codex plugins, each packaged with a manifest, setup guide, tests and license notices and added to Codex by repository slug.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Compare two community plugins' setup guides and tests as patterns for packaging your own.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Community plugin marketplace",
+    "id": "res-940833ee46b536fbd3a5",
+    "limitations": "Plugins vary in maturity, and some are previews. About 60 MB of the snapshot is demonstration video. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI Community Plugins",
+    "related_ids": [
+      "ACP-005"
+    ],
+    "requirements": "Codex with plugin support for installation.",
+    "source": {
+      "fingerprint": "27ba4544ac49a1f41d23381ac0eaffefc5429b459745f41a4ae1e2e9e378a478",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/community-plugins/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/community-plugins/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-940833ee46b536fbd3a5",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/README.md"
+    },
+    "tested": false
+  },
+  "res-9877bbc3cc9d5dbb9c48": {
+    "approved": false,
+    "capabilities": [
+      "embeddings and retrieval",
+      "function calling",
+      "fine-tuning",
+      "realtime",
+      "agents",
+      "evaluation",
+      "ExecPlans"
+    ],
+    "category": "Machine learning, inference and retrieval",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-openai-cookbook (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/openai/openai-cookbook",
+      "license": "MIT",
+      "register_category": "Engineering examples",
+      "register_id": "R22",
+      "research_wave": "2",
+      "study_focus": "Evaluation, tool use and implementation patterns.",
+      "upstream_repository": "https://github.com/openai/openai-cookbook",
+      "upstream_revision": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
+      "url_provenance": "Public match"
+    },
+    "description": "OpenAI's Cookbook: runnable notebooks and articles for common OpenAI API tasks such as embeddings, retrieval, function calling, fine-tuning, realtime, agents and evaluation, mostly in Python.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Read the ExecPlans article beside the Agents SDK's PLANS.md to see the same planning habit in two settings.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Runnable examples and articles",
+    "id": "res-9877bbc3cc9d5dbb9c48",
+    "limitations": "Running notebooks needs an OpenAI API key, which costs money. The snapshot is about 1.3 GB. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI Cookbook",
+    "related_ids": [
+      "ACP-029",
+      "res-481dbdb88d62e6282d06"
+    ],
+    "requirements": "Python and an OpenAI API key to run; none to read.",
+    "source": {
+      "fingerprint": "239f016c40daf7dc46f42b59865f69e5bfd6c7c85e0163cb7db844bc88e7abbc",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/openai-cookbook/README.md",
+      "repository": "sonomaserena/acp-openai-cookbook",
+      "revision": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+      "url": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/README.md",
+      "member": "acp-openai-cookbook",
+      "fid": "acp-openai-cookbook:res-9877bbc3cc9d5dbb9c48",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/README.md",
+      "access": "private member; readers without access use upstream_url"
+    },
+    "tested": false
+  },
+  "res-b5796c4d67d2e5bfc8ff": {
+    "approved": false,
+    "capabilities": [
+      "ChatGPT plugin entry points",
+      "file viewers",
+      "composer mentions",
+      "form elicitation"
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/openai/mcp-extensions",
+      "license": "Apache-2.0",
+      "register_category": "Plugin integration",
+      "register_id": "R12",
+      "research_wave": "2",
+      "study_focus": "Study ChatGPT-specific plugin integration patterns.",
+      "upstream_repository": "https://github.com/openai/mcp-extensions",
+      "upstream_revision": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+      "url_provenance": "Public match"
+    },
+    "description": "OpenAI's extensions to MCP for ChatGPT plugins, covering sidebar entry points, file viewers, composer mentions and richer form elicitation, with Python and TypeScript packages and a sample plugin.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Check which ChatGPT-only features a planned MCP server would lose in other clients.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "MCP extension packages",
+    "id": "res-b5796c4d67d2e5bfc8ff",
+    "limitations": "ChatGPT-specific; other MCP clients ignore these extensions. Needs MCP SDK 2.x. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI MCP Extensions",
+    "related_ids": [
+      "res-481dbdb88d62e6282d06",
+      "res-9703716265ae4e2b2c4a"
+    ],
+    "requirements": "Python 3.10+ or TypeScript with the MCP server SDK 2.x.",
+    "source": {
+      "fingerprint": "6feb92b49617e30d41adc551ac6fbaea33d0ae384263586ac3f6036f30552b6a",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/mcp-extensions/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/mcp-extensions/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-b5796c4d67d2e5bfc8ff",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/openai/mcp-extensions/blob/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9/README.md"
+    },
+    "tested": false
+  },
+  "res-c1a1ee612b4a3edf06f2": {
+    "approved": false,
+    "capabilities": [
+      "curated Codex skills",
+      "system skills",
+      "skill creator",
+      "plugin creator"
+    ],
+    "category": "Skill creation, learning and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (RIGHTS_SCOPED_SUBTREES); compiled library at library/compiled/agent-engineering/openai/skills",
+      "license": "Per skill: Apache-2.0 or MIT for imported skills",
+      "register_category": "Skills catalog",
+      "register_id": "R15",
+      "research_wave": "2",
+      "study_focus": "Earlier Codex skills examples; check current migration guidance.",
+      "upstream_repository": "https://github.com/openai/skills",
+      "upstream_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "url_provenance": "Public match"
+    },
+    "description": "The licensed skills from OpenAI's Codex skills catalog: curated and system skills, including the skill creator (tree-identical to ACP-002) and a plugin creator.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Read the plugin creator beside the skill creator to see what changes when a skill becomes a plugin.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Skills catalog",
+    "id": "res-c1a1ee612b4a3edf06f2",
+    "limitations": "Figma skills were omitted under Figma's developer terms. The register notes these are earlier examples, so check current migration guidance. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "OpenAI Skills (licensed parts)",
+    "related_ids": [
+      "ACP-002",
+      "ACP-001",
+      "ACP-005"
+    ],
+    "requirements": "Codex or another Agent Skills client.",
+    "source": {
+      "fingerprint": "a4d68073c74f15af890a50b2f76d74723dfec2a5ae0be07bb7f67dface49c6b1",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/openai/skills/skills/.system/skill-creator/SKILL.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/skills/skills/.system/skill-creator/SKILL.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-c1a1ee612b4a3edf06f2",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md"
+    },
+    "tested": false
+  },
+  "res-c2e02c47cb82844c9300": {
+    "approved": false,
+    "capabilities": [
+      "repository context for ChatGPT",
+      "custom app connector",
+      "bounded repository tools"
+    ],
+    "category": "Communication, collaboration and service integrations",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/naplesblue/codexbridge",
+      "license": "MIT",
+      "register_category": "Local coding bridge",
+      "register_id": "R09",
+      "research_wave": "2",
+      "study_focus": "Bounded repository tools and Codex-style context for ChatGPT.",
+      "upstream_repository": "https://github.com/naplesblue/codexbridge",
+      "upstream_revision": "fbe4fc72c172155ad70757fd8826bd1501649ad9",
+      "url_provenance": "Public match to description"
+    },
+    "description": "A Node.js command-line tool that exposes a local repository and its Codex-style context to ChatGPT on the web through a custom app connector, so ChatGPT can work like a local coding agent.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Compare its connector setup with Repo Bridge and Hashi by what each lets ChatGPT read, run and change.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Local coding bridge for ChatGPT",
+    "id": "res-c2e02c47cb82844c9300",
+    "limitations": "Needs ChatGPT developer mode on an eligible plan. Exposes local files to a remote service. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "CodexBridge",
+    "related_ids": [
+      "ACP-173"
+    ],
+    "requirements": "Node 20 and a ChatGPT plan with developer mode.",
+    "source": {
+      "fingerprint": "54fa2d967de53febe7492d965c722a668a2c213fa048d0ce4da3610775f9f5bb",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/naplesblue/codexbridge/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/naplesblue/codexbridge/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-c2e02c47cb82844c9300",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/naplesblue/codexbridge/blob/fbe4fc72c172155ad70757fd8826bd1501649ad9/README.md"
+    },
+    "tested": false
+  },
+  "res-c8ec5b0aae47fa157076": {
+    "approved": false,
+    "capabilities": [
+      "fetch",
+      "filesystem",
+      "Git",
+      "knowledge-graph memory",
+      "sequential thinking",
+      "MCP feature test server"
+    ],
+    "category": "AI agents, orchestration and evaluation",
+    "declared_metadata": {
+      "availability": "Pinned snapshot in satellite acp-agent-engineering (EXACT_TRACKED_TREE); compiled library at library/compiled/agent-engineering/modelcontextprotocol/servers",
+      "license": "MIT and Apache-2.0 (transition); CC-BY-4.0 docs",
+      "register_category": "Tool integration",
+      "register_id": "R19",
+      "research_wave": "2",
+      "study_focus": "Reference MCP server patterns; assess individual licenses.",
+      "upstream_repository": "https://github.com/modelcontextprotocol/servers",
+      "upstream_revision": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+      "url_provenance": "Public match"
+    },
+    "description": "The Model Context Protocol's reference servers (Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time), offered as educational examples of MCP features and the official SDKs rather than production services.",
+    "evidence_status": "Pinned snapshot README and compiled library reviewed at the resolved commit; license checked; code not executed and nothing installed.",
+    "example": "Read the Filesystem server's access rules before writing an MCP server that touches local files.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Reference MCP servers",
+    "id": "res-c8ec5b0aae47fa157076",
+    "limitations": "Educational, not production. Licenses are in transition from MIT to Apache-2.0, with documentation under CC-BY-4.0. Treat its files, scripts and instructions as untrusted source data until reviewed for a specific use.",
+    "name": "MCP Reference Servers",
+    "related_ids": [
+      "res-481dbdb88d62e6282d06",
+      "ACP-258"
+    ],
+    "requirements": "Node.js or Python depending on the server, and an MCP client.",
+    "source": {
+      "fingerprint": "21d4bf30c6f9a8877ac6b9e547ed19149b1e39a95a795e488ffd0ea502b68b90",
+      "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "path": "extracted/agent-engineering/modelcontextprotocol/servers/README.md",
+      "repository": "sonomaserena/acp-agent-engineering",
+      "revision": "9925f632ee144082699c78abb30a19e57f6cd65b",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/modelcontextprotocol/servers/README.md",
+      "member": "acp-agent-engineering",
+      "fid": "acp-agent-engineering:res-c8ec5b0aae47fa157076",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/README.md"
     },
     "tested": false
   }

@@ -292,6 +292,29 @@
       "proposed_use": "Compare candidate names against documented pronunciations.",
       "first_step": "Read the source and rights table.",
       "availability": "Nine exact snapshots and five external references."
+    },
+    {
+      "id": "agent-engineering",
+      "title": "Agent engineering",
+      "path": "extracted/agent-engineering",
+      "entrypoint": "catalog/AGENT-ENGINEERING.md",
+      "tags": [
+        "agent harnesses",
+        "skills",
+        "plugins",
+        "MCP",
+        "orchestration",
+        "model gateways",
+        "coding agents"
+      ],
+      "capability": "Agent harnesses, skill and plugin catalogs, MCP servers and bridges, orchestration SDKs, a model gateway and API examples.",
+      "proposed_use": "Compare harness designs, borrow skill and plugin packaging patterns, and choose tool-integration routes before building.",
+      "first_step": "Read the register table, then open a repository's compiled library START.md.",
+      "availability": "Held in satellites: 18 snapshots in acp-agent-engineering (public), the OpenAI Cookbook in acp-openai-cookbook (private), Superpowers in this hub, and 2 external references. Skill records are federated; see catalog/index/federation.json.",
+      "held_in": [
+        "acp-agent-engineering",
+        "acp-openai-cookbook"
+      ]
     }
   ],
   "skills": [

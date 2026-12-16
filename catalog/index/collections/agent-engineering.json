@@ -1,0 +1,967 @@
+{
+  "schema_version": 1,
+  "source_catalog_commit": "920575c9eb93efac7998df9503d766b1ea7e1ed6",
+  "collection": {
+    "id": "agent-engineering",
+    "title": "Agent engineering",
+    "path": "extracted/agent-engineering",
+    "entrypoint": "catalog/AGENT-ENGINEERING.md",
+    "tags": [
+      "agent harnesses",
+      "skills",
+      "plugins",
+      "MCP",
+      "orchestration",
+      "model gateways",
+      "coding agents"
+    ],
+    "capability": "Agent harnesses, skill and plugin catalogs, MCP servers and bridges, orchestration SDKs, a model gateway and API examples.",
+    "proposed_use": "Compare harness designs, borrow skill and plugin packaging patterns, and choose tool-integration routes before building.",
+    "first_step": "Read the register table, then open a repository's compiled library START.md.",
+    "availability": "Held in satellites: 18 snapshots in acp-agent-engineering (public), the OpenAI Cookbook in acp-openai-cookbook (private), Superpowers in this hub, and 2 external references. Skill records are federated; see catalog/index/federation.json.",
+    "held_in": [
+      "acp-agent-engineering",
+      "acp-openai-cookbook"
+    ]
+  },
+  "skills": [],
+  "federated_skills": {
+    "count": 1396,
+    "federation": "catalog/index/federation.json",
+    "members": {
+      "acp-agent-engineering": "catalog/index/members/acp-agent-engineering.json",
+      "acp-openai-cookbook": "catalog/index/members/acp-openai-cookbook.json"
+    },
+    "note": "Skill files for this collection live in satellite repositories, so their records are kept in the member indexes, not in this hub-only list."
+  },
+  "repositories": [
+    {
+      "id": "R01",
+      "repository": "mrtooher/fable-mode",
+      "upstream": "https://github.com/mrtooher/fable-mode",
+      "commit": "26756a9e0252593f95a340fd3d987bcd9c0890ae",
+      "role": "Staged execution discipline for large tasks: stage map, named delegation, failable checks and a cold double-check before delivery.",
+      "status": "index-only",
+      "acquisition_status": "INDEX_ONLY_NO_LICENSE",
+      "license": "none found",
+      "evidence": "-",
+      "notes": "No license file or grant in the tracked tree (SKILL.md frontmatter, README and package files checked). Recorded as an external reference pinned by commit; not redistributed or compiled.",
+      "register": {
+        "name": "Fable Mode",
+        "category": "Behavioral protocol",
+        "study_focus": "Stage planning, decision locking, delegation and verification; inspect reported benchmarks.",
+        "research_wave": 1,
+        "url_provenance": "Related chat; public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "fid": "agent-engineering:R01",
+      "locations": {
+        "upstream": "https://github.com/mrtooher/fable-mode/tree/26756a9e0252593f95a340fd3d987bcd9c0890ae"
+      }
+    },
+    {
+      "id": "R02",
+      "repository": "affaan-m/ECC",
+      "upstream": "https://github.com/affaan-m/ECC",
+      "commit": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "role": "Installable agent operating layer: 72 agents, 328 skills, hooks, rules, memory and AgentShield security scanning.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "Everything Claude Code (ECC)",
+        "category": "Operating framework",
+        "study_focus": "Skills, memory, specialist agents, hooks and security; inspect cross-harness support.",
+        "research_wave": 1,
+        "url_provenance": "Embedded source link",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/affaan-m/ECC",
+      "tree": "8720e3107dab6b2865dd4cef6e44bcb2f5e6b9c4",
+      "upstream_tree": "8720e3107dab6b2865dd4cef6e44bcb2f5e6b9c4",
+      "files": 4994,
+      "bytes": 66161210,
+      "compiled_library": "library/compiled/agent-engineering/affaan-m/ECC",
+      "compiled_commit": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "fid": "agent-engineering:R02",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/affaan-m/ECC",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/affaan-m/ECC"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/affaan-m/ECC",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/affaan-m/ECC/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/affaan-m/ECC/index.json"
+        },
+        "upstream": "https://github.com/affaan-m/ECC/tree/bf100d562a6643406a67a0ec3c63a6b68058112f"
+      }
+    },
+    {
+      "id": "R03",
+      "repository": "obra/superpowers",
+      "upstream": "https://github.com/obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "role": "Composable skills methodology for brainstorming, planning, test-driven development, debugging and review.",
+      "status": "existing copy",
+      "acquisition_status": "EXISTING_CONTENT_IDENTICAL",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "Not re-imported. extracted/superpowers--13500a9df3ae/contents/superpowers (from superpowers.zip) matches this upstream tree blob for blob; the ZIP lost 61 executable bits, so its tree hash is 53ee87ea. Compiled from upstream.",
+      "register": {
+        "name": "Superpowers",
+        "category": "Procedural skills",
+        "study_focus": "Planning, implementation, debugging, testing and review.",
+        "research_wave": 1,
+        "url_provenance": "Embedded source link",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/superpowers--13500a9df3ae/contents/superpowers",
+      "tree": "53ee87eae87086d29276a3df4006061ab5e0af28",
+      "upstream_tree": "b8e2f53fa53e93aa5e7c6372770a9ad97ec6cf33",
+      "files": 239,
+      "bytes": 1765502,
+      "compiled_library": "library/compiled/agent-engineering/obra/superpowers",
+      "compiled_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "fid": "agent-engineering:R03",
+      "locations": {
+        "snapshot": {
+          "member": "a-common-place",
+          "path": "extracted/superpowers--13500a9df3ae/contents/superpowers",
+          "ref": "main",
+          "url": "https://github.com/sonomaserena/a-common-place/tree/main/extracted/superpowers--13500a9df3ae/contents/superpowers"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/obra/superpowers",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/obra/superpowers/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/obra/superpowers/index.json"
+        },
+        "upstream": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195"
+      }
+    },
+    {
+      "id": "R04",
+      "repository": "openai/codex",
+      "upstream": "https://github.com/openai/codex",
+      "commit": "78b91c3706b9437bf5558f95cc897a9259c477ce",
+      "role": "OpenAI's open-source coding agent: CLI, Rust runtime, exec mode, app server and SDKs.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "Apache-2.0",
+      "evidence": "LICENSE; NOTICE",
+      "notes": "One internal symlink (codex-rs/vendor/bubblewrap/LICENSE -> COPYING, LGPL).",
+      "register": {
+        "name": "OpenAI Codex",
+        "category": "Execution harness",
+        "study_focus": "Study runtime, tool loop, CLI, exec, SDK and app server.",
+        "research_wave": 1,
+        "url_provenance": "Embedded source link",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/openai/codex",
+      "tree": "c1f0d5cde4f76039520a96a8a0c81decf8f0ff2d",
+      "upstream_tree": "c1f0d5cde4f76039520a96a8a0c81decf8f0ff2d",
+      "files": 11271,
+      "bytes": 121142837,
+      "compiled_library": "library/compiled/agent-engineering/openai/codex",
+      "compiled_commit": "78b91c3706b9437bf5558f95cc897a9259c477ce",
+      "fid": "agent-engineering:R04",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/codex",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/codex"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/openai/codex",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/codex/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/codex/index.json"
+        },
+        "upstream": "https://github.com/openai/codex/tree/78b91c3706b9437bf5558f95cc897a9259c477ce"
+      }
+    },
+    {
+      "id": "R05",
+      "repository": "langchain-ai/deepagents",
+      "upstream": "https://github.com/langchain-ai/deepagents",
+      "commit": "d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd",
+      "role": "LangChain's batteries-included agent harness: planning, sub-agents, filesystem, context management and skills.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "Deep Agents",
+        "category": "Execution harness",
+        "study_focus": "Planning, filesystem, subagents, skills and context management.",
+        "research_wave": 2,
+        "url_provenance": "Embedded source link",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/langchain-ai/deepagents",
+      "tree": "eec061a783ef1ee3c592e64e6487380bfd900912",
+      "upstream_tree": "eec061a783ef1ee3c592e64e6487380bfd900912",
+      "files": 1928,
+      "bytes": 65194016,
+      "compiled_library": "library/compiled/agent-engineering/langchain-ai/deepagents",
+      "compiled_commit": "d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd",
+      "fid": "agent-engineering:R05",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/langchain-ai/deepagents",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/langchain-ai/deepagents"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/langchain-ai/deepagents",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/langchain-ai/deepagents/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/langchain-ai/deepagents/index.json"
+        },
+        "upstream": "https://github.com/langchain-ai/deepagents/tree/d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd"
+      }
+    },
+    {
+      "id": "R06",
+      "repository": "RyanAlberts/best-of-Agent-Harnesses",
+      "upstream": "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
+      "commit": "ad84f6ef46aca0af094e604118f0f514aade0394",
+      "role": "Ranked list of agent harnesses with comparison guides, skeleton agents, skills and a harness-recommending MCP server.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "CC-BY-SA-4.0",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "Best of Agent Harnesses",
+        "category": "Discovery index",
+        "study_focus": "Survey frameworks, templates and other harness resources.",
+        "research_wave": 1,
+        "url_provenance": "Embedded source link",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses",
+      "tree": "8a3ab3730bd4510f58aa2fdaf25abf7efa9d6a4a",
+      "upstream_tree": "8a3ab3730bd4510f58aa2fdaf25abf7efa9d6a4a",
+      "files": 347,
+      "bytes": 5784230,
+      "compiled_library": "library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses",
+      "compiled_commit": "ad84f6ef46aca0af094e604118f0f514aade0394",
+      "fid": "agent-engineering:R06",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/index.json"
+        },
+        "upstream": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/tree/ad84f6ef46aca0af094e604118f0f514aade0394"
+      }
+    },
+    {
+      "id": "R07",
+      "repository": "Picrew/awesome-agent-harness",
+      "upstream": "https://github.com/Picrew/awesome-agent-harness",
+      "commit": "e7e8f8d268f7ac5311b778832327e4be2f555507",
+      "role": "Implementation-first list of 375 agent harness engineering resources, verified on a schedule.",
+      "status": "index-only",
+      "acquisition_status": "INDEX_ONLY_NO_LICENSE",
+      "license": "none found",
+      "evidence": "-",
+      "notes": "No license file or grant in the tracked tree. Recorded as an external reference pinned by commit; not redistributed or compiled.",
+      "register": {
+        "name": "Awesome Agent Harness",
+        "category": "Discovery index",
+        "study_focus": "Find harness engineering tools, benchmarks and guides.",
+        "research_wave": 1,
+        "url_provenance": "Public match to description",
+        "intake_status": "candidate; not acquired"
+      },
+      "fid": "agent-engineering:R07",
+      "locations": {
+        "upstream": "https://github.com/Picrew/awesome-agent-harness/tree/e7e8f8d268f7ac5311b778832327e4be2f555507"
+      }
+    },
+    {
+      "id": "R08",
+      "repository": "zcrossoverz/repo-bridge",
+      "upstream": "https://github.com/zcrossoverz/repo-bridge",
+      "commit": "e8177df1c5aa01e95d723a9824a152fa6298e6a8",
+      "role": "MCP server giving ChatGPT or any MCP client read, edit, build, test, Git and pull-request access to local repositories.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "Repo Bridge",
+        "category": "Repository MCP bridge",
+        "study_focus": "Read, edit, build, test, Git and PR operations; examine boundaries.",
+        "research_wave": 2,
+        "url_provenance": "Public match to description",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/zcrossoverz/repo-bridge",
+      "tree": "9a949cb7fb61beeee5b77390dd29bf376c8ff530",
+      "upstream_tree": "9a949cb7fb61beeee5b77390dd29bf376c8ff530",
+      "files": 66,
+      "bytes": 530882,
+      "compiled_library": "library/compiled/agent-engineering/zcrossoverz/repo-bridge",
+      "compiled_commit": "e8177df1c5aa01e95d723a9824a152fa6298e6a8",
+      "fid": "agent-engineering:R08",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/zcrossoverz/repo-bridge",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/zcrossoverz/repo-bridge"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/zcrossoverz/repo-bridge",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/zcrossoverz/repo-bridge/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/zcrossoverz/repo-bridge/index.json"
+        },
+        "upstream": "https://github.com/zcrossoverz/repo-bridge/tree/e8177df1c5aa01e95d723a9824a152fa6298e6a8"
+      }
+    },
+    {
+      "id": "R09",
+      "repository": "naplesblue/codexbridge",
+      "upstream": "https://github.com/naplesblue/codexbridge",
+      "commit": "fbe4fc72c172155ad70757fd8826bd1501649ad9",
+      "role": "CLI that exposes a local repository and Codex-style context to ChatGPT on the web.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "CodexBridge",
+        "category": "Local coding bridge",
+        "study_focus": "Bounded repository tools and Codex-style context for ChatGPT.",
+        "research_wave": 2,
+        "url_provenance": "Public match to description",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/naplesblue/codexbridge",
+      "tree": "64132548c7598ae24ebc8ce46b94cb5827dc0d29",
+      "upstream_tree": "64132548c7598ae24ebc8ce46b94cb5827dc0d29",
+      "files": 64,
+      "bytes": 891528,
+      "compiled_library": "library/compiled/agent-engineering/naplesblue/codexbridge",
+      "compiled_commit": "fbe4fc72c172155ad70757fd8826bd1501649ad9",
+      "fid": "agent-engineering:R09",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/naplesblue/codexbridge",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/naplesblue/codexbridge"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/naplesblue/codexbridge",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/naplesblue/codexbridge/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/naplesblue/codexbridge/index.json"
+        },
+        "upstream": "https://github.com/naplesblue/codexbridge/tree/fbe4fc72c172155ad70757fd8826bd1501649ad9"
+      }
+    },
+    {
+      "id": "R10",
+      "repository": "sheldonxxxx/workspace-bridge",
+      "upstream": "https://github.com/sheldonxxxx/workspace-bridge",
+      "commit": "44cef62623a6f346e3fa0721b40929d345237213",
+      "role": "Hashi: ChatGPT plans and reviews while local Claude Code, Codex, OpenCode or Pi agents do bounded work.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "Workspace Bridge",
+        "category": "Cross-agent bridge",
+        "study_focus": "Delegate scoped work to Codex, Claude Code or Pi; inspect review and permissions.",
+        "research_wave": 2,
+        "url_provenance": "Public match to description",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/sheldonxxxx/workspace-bridge",
+      "tree": "6f66507f3dc6143da59ee34887ec66f72bce70b9",
+      "upstream_tree": "6f66507f3dc6143da59ee34887ec66f72bce70b9",
+      "files": 296,
+      "bytes": 7538197,
+      "compiled_library": "library/compiled/agent-engineering/sheldonxxxx/workspace-bridge",
+      "compiled_commit": "44cef62623a6f346e3fa0721b40929d345237213",
+      "fid": "agent-engineering:R10",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/sheldonxxxx/workspace-bridge",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/sheldonxxxx/workspace-bridge"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/sheldonxxxx/workspace-bridge",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/sheldonxxxx/workspace-bridge/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/sheldonxxxx/workspace-bridge/index.json"
+        },
+        "upstream": "https://github.com/sheldonxxxx/workspace-bridge/tree/44cef62623a6f346e3fa0721b40929d345237213"
+      }
+    },
+    {
+      "id": "R11",
+      "repository": "openai/openai-agents-python",
+      "upstream": "https://github.com/openai/openai-agents-python",
+      "commit": "936df9d5573ee7a03466ae98edea64580bb7c873",
+      "role": "OpenAI's Python framework for multi-agent workflows: tools, handoffs, guardrails, sessions and tracing.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "OpenAI Agents SDK (Python)",
+        "category": "Agent orchestration",
+        "study_focus": "Tools, handoffs, sessions, guardrails and tracing.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/openai/openai-agents-python",
+      "tree": "f2f4ca4b513e3cb4eb6e01ba3e5fccfc901f41db",
+      "upstream_tree": "f2f4ca4b513e3cb4eb6e01ba3e5fccfc901f41db",
+      "files": 1763,
+      "bytes": 28869733,
+      "compiled_library": "library/compiled/agent-engineering/openai/openai-agents-python",
+      "compiled_commit": "936df9d5573ee7a03466ae98edea64580bb7c873",
+      "fid": "agent-engineering:R11",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/openai-agents-python",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/openai-agents-python"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/openai/openai-agents-python",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/openai-agents-python/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/openai-agents-python/index.json"
+        },
+        "upstream": "https://github.com/openai/openai-agents-python/tree/936df9d5573ee7a03466ae98edea64580bb7c873"
+      }
+    },
+    {
+      "id": "R12",
+      "repository": "openai/mcp-extensions",
+      "upstream": "https://github.com/openai/mcp-extensions",
+      "commit": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+      "role": "ChatGPT-specific MCP extensions for plugin entry points, file viewers, mentions and forms.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "Apache-2.0",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "OpenAI MCP Extensions",
+        "category": "Plugin integration",
+        "study_focus": "Study ChatGPT-specific plugin integration patterns.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/openai/mcp-extensions",
+      "tree": "807e62094969f05fe29672da02bbae46754b71ed",
+      "upstream_tree": "807e62094969f05fe29672da02bbae46754b71ed",
+      "files": 322,
+      "bytes": 114694703,
+      "compiled_library": "library/compiled/agent-engineering/openai/mcp-extensions",
+      "compiled_commit": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+      "fid": "agent-engineering:R12",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/mcp-extensions",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/mcp-extensions"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/openai/mcp-extensions",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/mcp-extensions/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/mcp-extensions/index.json"
+        },
+        "upstream": "https://github.com/openai/mcp-extensions/tree/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9"
+      }
+    },
+    {
+      "id": "R13",
+      "repository": "openai/plugins",
+      "upstream": "https://github.com/openai/plugins",
+      "commit": "b81fd9eb0c96f5cfa06cab4479560bdec4c52592",
+      "role": "OpenAI's Codex plugin packages; the licensed plugins and skills only.",
+      "status": "rights-scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "license": "Per component: MIT or Apache-2.0 for imported subtrees",
+      "evidence": "<subtree>/LICENSE or LICENSE.txt",
+      "notes": "20 licensed subtrees imported: 8 whole plugins with plugin-level MIT/Apache-2.0 and 12 skills with skill-level grants. Not imported: 49 plugins with no license file, the unlicensed remainder of 6 partly licensed plugins, root files and marketplace manifests (no grant), plugins/figma (Figma Developer Terms) and plugins/public-equity-investing/skills/earnings-preview (proprietary, internal use only).",
+      "register": {
+        "name": "OpenAI Plugins",
+        "category": "Plugin examples",
+        "study_focus": "Current packaging examples and reusable skills.",
+        "research_wave": 1,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/openai/plugins",
+      "tree": "b94f91093e6ab1f4af58cb04cbdcda4cff9c301b",
+      "upstream_tree": "62b6d4b89406e2732def6310ffab389754b60c37",
+      "files": 1830,
+      "bytes": 13335318,
+      "compiled_library": "library/compiled/agent-engineering/openai/plugins",
+      "compiled_commit": "f1e9f247fde289ff8b320112856b0e2dc3f24921",
+      "fid": "agent-engineering:R13",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/plugins",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/plugins"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/openai/plugins",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/plugins/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/plugins/index.json"
+        },
+        "upstream": "https://github.com/openai/plugins/tree/b81fd9eb0c96f5cfa06cab4479560bdec4c52592"
+      }
+    },
+    {
+      "id": "R14",
+      "repository": "openai/community-plugins",
+      "upstream": "https://github.com/openai/community-plugins",
+      "commit": "7df7a417be7200bd0e25f66e8d8860f020835c3b",
+      "role": "Git-backed marketplace of community Codex plugins with manifests, setup guides and tests.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "Apache-2.0",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "OpenAI Community Plugins",
+        "category": "Plugin catalog",
+        "study_focus": "Inspect community plugin and marketplace examples.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/openai/community-plugins",
+      "tree": "2c0d9b7feed56aaa30b466b4038b5f4ed48fdf76",
+      "upstream_tree": "2c0d9b7feed56aaa30b466b4038b5f4ed48fdf76",
+      "files": 1035,
+      "bytes": 151131983,
+      "compiled_library": "library/compiled/agent-engineering/openai/community-plugins",
+      "compiled_commit": "7df7a417be7200bd0e25f66e8d8860f020835c3b",
+      "fid": "agent-engineering:R14",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/community-plugins",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/community-plugins"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/openai/community-plugins",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/community-plugins/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/community-plugins/index.json"
+        },
+        "upstream": "https://github.com/openai/community-plugins/tree/7df7a417be7200bd0e25f66e8d8860f020835c3b"
+      }
+    },
+    {
+      "id": "R15",
+      "repository": "openai/skills",
+      "upstream": "https://github.com/openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "role": "OpenAI's catalog of Codex skills; the licensed skills only.",
+      "status": "rights-scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "license": "Per skill: Apache-2.0 or MIT for imported skills",
+      "evidence": "skills/<tier>/<skill>/LICENSE.txt",
+      "notes": "36 licensed skills imported. Not imported: 8 Figma skills (Figma Developer Terms) and root README, contributing.md and .gitignore (no grant). skills/.system/skill-creator is tree-identical to the existing OpenAI Skill Creator extraction.",
+      "register": {
+        "name": "OpenAI Skills",
+        "category": "Skills catalog",
+        "study_focus": "Earlier Codex skills examples; check current migration guidance.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/openai/skills",
+      "tree": "4db872e910791a314f6e626991b76014a51e47cb",
+      "upstream_tree": "224b363928698e143876aef008232ed73d8e6f81",
+      "files": 684,
+      "bytes": 3608315,
+      "compiled_library": "library/compiled/agent-engineering/openai/skills",
+      "compiled_commit": "c5c210cfad1c438fc9874df457d1d545b6737538",
+      "fid": "agent-engineering:R15",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/openai/skills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/skills"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/openai/skills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/skills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/openai/skills/index.json"
+        },
+        "upstream": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+      }
+    },
+    {
+      "id": "R16",
+      "repository": "anthropics/skills",
+      "upstream": "https://github.com/anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "role": "Anthropic's catalog of Claude skills; the seventeen Apache-2.0 skills.",
+      "status": "rights-scoped snapshot",
+      "acquisition_status": "RIGHTS_SCOPED_SUBTREES",
+      "license": "Per skill: Apache-2.0 for imported skills",
+      "evidence": "skills/<skill>/LICENSE.txt; THIRD_PARTY_NOTICES.md",
+      "notes": "17 Apache-2.0 skills and THIRD_PARTY_NOTICES.md imported. Not imported: skills/doc-coauthoring and root README, spec, template and .claude-plugin (no grant). Same commit as PI-002 in the phonesthetic review.",
+      "register": {
+        "name": "Anthropic Skills",
+        "category": "Skills catalog",
+        "study_focus": "Claude skills and implementation examples.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/anthropics/skills",
+      "tree": "73544834b4d484aff40eb7d647af264b20655250",
+      "upstream_tree": "8362535156441f6c6a533c8549daffd80b24cae1",
+      "files": 463,
+      "bytes": 12702265,
+      "compiled_library": "library/compiled/agent-engineering/anthropics/skills",
+      "compiled_commit": "eab359a9dfb38b84a179fe0c2b9c77bdb64918cb",
+      "fid": "agent-engineering:R16",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/anthropics/skills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/anthropics/skills"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/anthropics/skills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/anthropics/skills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/anthropics/skills/index.json"
+        },
+        "upstream": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0"
+      }
+    },
+    {
+      "id": "R17",
+      "repository": "agentskills/agentskills",
+      "upstream": "https://github.com/agentskills/agentskills",
+      "commit": "83021e2be457a9b6679148719c1f6074f0ad975e",
+      "role": "The Agent Skills open specification for portable SKILL.md packages, with a reference library.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "Apache-2.0",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "Agent Skills",
+        "category": "Open specification",
+        "study_focus": "Portable skill format and discovery/loading conventions.",
+        "research_wave": 1,
+        "url_provenance": "Public match; spec linked in source",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/agentskills/agentskills",
+      "tree": "4887e8fa23c1fc0aaf43343b2016c182e1238c52",
+      "upstream_tree": "4887e8fa23c1fc0aaf43343b2016c182e1238c52",
+      "files": 142,
+      "bytes": 1688649,
+      "compiled_library": "library/compiled/agent-engineering/agentskills/agentskills",
+      "compiled_commit": "83021e2be457a9b6679148719c1f6074f0ad975e",
+      "fid": "agent-engineering:R17",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/agentskills/agentskills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/agentskills/agentskills"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/agentskills/agentskills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/agentskills/agentskills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/agentskills/agentskills/index.json"
+        },
+        "upstream": "https://github.com/agentskills/agentskills/tree/83021e2be457a9b6679148719c1f6074f0ad975e"
+      }
+    },
+    {
+      "id": "R18",
+      "repository": "VoltAgent/awesome-agent-skills",
+      "upstream": "https://github.com/VoltAgent/awesome-agent-skills",
+      "commit": "5bf3e6921d9067e6245488203f15d9c342c04844",
+      "role": "Pointer list of official and community Agent Skills.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "Register notes that the URL redirected to VoltAgent/claude-code-skills; both names resolved to the same commit when acquired. Kept under the register URL.",
+      "register": {
+        "name": "VoltAgent Skills",
+        "category": "Skills discovery",
+        "study_focus": "Curated skills; original URL redirected to https://github.com/VoltAgent/claude-code-skills when checked.",
+        "research_wave": 2,
+        "url_provenance": "Public match; redirect",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/VoltAgent/awesome-agent-skills",
+      "tree": "5708b69284ebda86ad93b6259c95040514af0f96",
+      "upstream_tree": "5708b69284ebda86ad93b6259c95040514af0f96",
+      "files": 4,
+      "bytes": 270077,
+      "compiled_library": "library/compiled/agent-engineering/VoltAgent/awesome-agent-skills",
+      "compiled_commit": "5bf3e6921d9067e6245488203f15d9c342c04844",
+      "fid": "agent-engineering:R18",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/VoltAgent/awesome-agent-skills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/VoltAgent/awesome-agent-skills"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/VoltAgent/awesome-agent-skills",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/VoltAgent/awesome-agent-skills/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/VoltAgent/awesome-agent-skills/index.json"
+        },
+        "upstream": "https://github.com/VoltAgent/awesome-agent-skills/tree/5bf3e6921d9067e6245488203f15d9c342c04844"
+      }
+    },
+    {
+      "id": "R19",
+      "repository": "modelcontextprotocol/servers",
+      "upstream": "https://github.com/modelcontextprotocol/servers",
+      "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+      "role": "Reference MCP servers: Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking and Time.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT and Apache-2.0 (transition); CC-BY-4.0 docs",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "MCP Servers",
+        "category": "Tool integration",
+        "study_focus": "Reference MCP server patterns; assess individual licenses.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/modelcontextprotocol/servers",
+      "tree": "fd71024647509f99ef31d3e900ad2909c69df741",
+      "upstream_tree": "fd71024647509f99ef31d3e900ad2909c69df741",
+      "files": 495,
+      "bytes": 6528684,
+      "compiled_library": "library/compiled/agent-engineering/modelcontextprotocol/servers",
+      "compiled_commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+      "fid": "agent-engineering:R19",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/modelcontextprotocol/servers",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/modelcontextprotocol/servers"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/modelcontextprotocol/servers",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/servers/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/servers/index.json"
+        },
+        "upstream": "https://github.com/modelcontextprotocol/servers/tree/172e0d52ae4add9ce7bbade3bfa842fce34157ce"
+      }
+    },
+    {
+      "id": "R20",
+      "repository": "modelcontextprotocol/registry",
+      "upstream": "https://github.com/modelcontextprotocol/registry",
+      "commit": "58bd856d19abef0dee5322dfafbeff9395b0e229",
+      "role": "The official MCP Registry service, API and deployment code.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT and Apache-2.0 (transition); CC-BY-4.0 docs",
+      "evidence": "LICENSE",
+      "notes": "",
+      "register": {
+        "name": "MCP Registry",
+        "category": "Tool discovery",
+        "study_focus": "Registry and discovery patterns; index candidates selectively.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/modelcontextprotocol/registry",
+      "tree": "ec1b03447318457f6fcb1ef42b8bb1b9a839d181",
+      "upstream_tree": "ec1b03447318457f6fcb1ef42b8bb1b9a839d181",
+      "files": 757,
+      "bytes": 40343033,
+      "compiled_library": "library/compiled/agent-engineering/modelcontextprotocol/registry",
+      "compiled_commit": "58bd856d19abef0dee5322dfafbeff9395b0e229",
+      "fid": "agent-engineering:R20",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/modelcontextprotocol/registry",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/modelcontextprotocol/registry"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/modelcontextprotocol/registry",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/registry/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/modelcontextprotocol/registry/index.json"
+        },
+        "upstream": "https://github.com/modelcontextprotocol/registry/tree/58bd856d19abef0dee5322dfafbeff9395b0e229"
+      }
+    },
+    {
+      "id": "R21",
+      "repository": "BerriAI/litellm",
+      "upstream": "https://github.com/BerriAI/litellm",
+      "commit": "5aabfce462669f4f36083e80cee2a5e7b092822d",
+      "role": "AI gateway and Python SDK for 100+ model providers with routing, cost tracking and logging; enterprise code omitted.",
+      "status": "snapshot, restricted subtree omitted",
+      "acquisition_status": "RESTRICTED_SUBTREE_OMITTED",
+      "license": "MIT outside litellm/enterprise",
+      "evidence": "LICENSE; litellm/enterprise/LICENSE.md (not imported)",
+      "notes": "litellm/enterprise omitted (210 files; BerriAI Enterprise License forbids copying and distribution). The symlink litellm/proxy/enterprise now points at the omitted directory.",
+      "register": {
+        "name": "LiteLLM",
+        "category": "Model gateway",
+        "study_focus": "Provider abstraction, routing, cost accounting and logging.",
+        "research_wave": 3,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/BerriAI/litellm",
+      "tree": "0394fc2a9a843ac8bf46f099403b9d2140234c42",
+      "upstream_tree": "04a8bf36673723007f2299947aeae51dab0474f7",
+      "files": 17750,
+      "bytes": 308952759,
+      "compiled_library": "library/compiled/agent-engineering/BerriAI/litellm",
+      "compiled_commit": "f37055093a7a2d3fb635641438c45058ae05f847",
+      "fid": "agent-engineering:R21",
+      "locations": {
+        "snapshot": {
+          "member": "acp-agent-engineering",
+          "path": "extracted/agent-engineering/BerriAI/litellm",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "url": "https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/BerriAI/litellm"
+        },
+        "library": {
+          "member": "acp-agent-engineering",
+          "path": "library/compiled/agent-engineering/BerriAI/litellm",
+          "ref": "9925f632ee144082699c78abb30a19e57f6cd65b",
+          "start": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/BerriAI/litellm/START.md",
+          "index": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering/BerriAI/litellm/index.json"
+        },
+        "upstream": "https://github.com/BerriAI/litellm/tree/5aabfce462669f4f36083e80cee2a5e7b092822d"
+      }
+    },
+    {
+      "id": "R22",
+      "repository": "openai/openai-cookbook",
+      "upstream": "https://github.com/openai/openai-cookbook",
+      "commit": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
+      "role": "OpenAI's example notebooks and articles for the OpenAI API.",
+      "status": "snapshot",
+      "acquisition_status": "EXACT_TRACKED_TREE",
+      "license": "MIT",
+      "evidence": "LICENSE",
+      "notes": "Committed separately because of its size: 1.2 GB, including four data files of 50 to 70 MB.",
+      "register": {
+        "name": "OpenAI Cookbook",
+        "category": "Engineering examples",
+        "study_focus": "Evaluation, tool use and implementation patterns.",
+        "research_wave": 2,
+        "url_provenance": "Public match",
+        "intake_status": "candidate; not acquired"
+      },
+      "path": "extracted/agent-engineering/openai/openai-cookbook",
+      "tree": "6959ce50278183513dc679ccbb287275a856a525",
+      "upstream_tree": "6959ce50278183513dc679ccbb287275a856a525",
+      "files": 3922,
+      "bytes": 1295276103,
+      "compiled_library": "library/compiled/agent-engineering/openai/openai-cookbook",
+      "compiled_commit": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
+      "fid": "agent-engineering:R22",
+      "locations": {
+        "snapshot": {
+          "member": "acp-openai-cookbook",
+          "path": "extracted/agent-engineering/openai/openai-cookbook",
+          "ref": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "url": "https://github.com/sonomaserena/acp-openai-cookbook/tree/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook"
+        },
+        "library": {
+          "member": "acp-openai-cookbook",
+          "path": "library/compiled/agent-engineering/openai/openai-cookbook",
+          "ref": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "start": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/library/compiled/agent-engineering/openai/openai-cookbook/START.md",
+          "index": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/library/compiled/agent-engineering/openai/openai-cookbook/index.json"
+        },
+        "upstream": "https://github.com/openai/openai-cookbook/tree/70ddb44b10ae224e8ae03e4c8a046c41957a7462"
+      }
+    }
+  ]
+}

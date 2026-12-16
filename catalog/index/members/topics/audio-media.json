@@ -1,0 +1,229 @@
+{
+  "schema": "acp-federation/topic@1",
+  "tag": "audio-media",
+  "count": 35,
+  "note": "Federated skill records for this tag, canonical copies only; variants counts translations and adapter copies listed in the holding's variants shard. Hub skills for the same tag are in catalog/index/topics/.",
+  "skills": [
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/skills/runaway-guard/SKILL.md",
+      "name": "runaway-guard",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R06.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/pi/core/skills/ecc-council/SKILL.md",
+      "name": "ecc-council",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 4
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 3
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/connections-optimizer/SKILL.md",
+      "name": "connections-optimizer",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/council/SKILL.md",
+      "name": "council",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/fal-ai-media/SKILL.md",
+      "name": "fal-ai-media",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 3
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/lead-intelligence/SKILL.md",
+      "name": "lead-intelligence",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/manim-video/SKILL.md",
+      "name": "manim-video",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
+      "name": "remotion-video-creation",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/short-video-distribution/SKILL.md",
+      "name": "short-video-distribution",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/taste-application/SKILL.md",
+      "name": "taste-application",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/taste-distillation/SKILL.md",
+      "name": "taste-distillation",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/taste/SKILL.md",
+      "name": "taste",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/tasteforge-video/SKILL.md",
+      "name": "tasteforge-video",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/ui-demo/SKILL.md",
+      "name": "ui-demo",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 3
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/videodb/SKILL.md",
+      "name": "videodb",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/android/SKILL.md",
+      "name": "zoom-contact-center-android",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/ios/SKILL.md",
+      "name": "zoom-contact-center-ios",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/contact-center/web/SKILL.md",
+      "name": "zoom-contact-center-web",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/meeting-sdk/linux/SKILL.md",
+      "name": "zoom-meeting-sdk-linux",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/meeting-sdk/windows/SKILL.md",
+      "name": "zoom-meeting-sdk-windows",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/SKILL.md",
+      "name": "build-zoom-video-sdk-app",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/android/SKILL.md",
+      "name": "zoom-video-sdk-android",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/flutter/SKILL.md",
+      "name": "zoom-video-sdk-flutter",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/ios/SKILL.md",
+      "name": "zoom-video-sdk-ios",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/linux/SKILL.md",
+      "name": "zoom-video-sdk-linux",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/macos/SKILL.md",
+      "name": "zoom-video-sdk-macos",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/react-native/SKILL.md",
+      "name": "zoom-video-sdk-react-native",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/unity/SKILL.md",
+      "name": "zoom-video-sdk-unity",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/web/SKILL.md",
+      "name": "zoom-video-sdk-web",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/plugins/plugins/zoom/skills/video-sdk/windows/SKILL.md",
+      "name": "zoom-video-sdk-windows",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R13.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/speech/SKILL.md",
+      "name": "speech",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R15.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/transcribe/SKILL.md",
+      "name": "transcribe",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R15.json"
+    }
+  ]
+}

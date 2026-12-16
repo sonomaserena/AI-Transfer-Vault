@@ -7,9 +7,9 @@
   "coverage": {
     "tracked_blobs": 9340,
     "skill_paths": 292,
-    "collection_records": 17,
+    "collection_records": 18,
     "relationship_hypotheses": 22,
-    "intent_routes": 10,
+    "intent_routes": 12,
     "indexed_skill_records": 294
   },
   "collections": [
@@ -264,6 +264,62 @@
       ],
       "record": "catalog/index/collections/phonesthetic.json",
       "skill_records": 2
+    },
+    {
+      "id": "agent-engineering",
+      "title": "Agent engineering",
+      "path": "extracted/agent-engineering",
+      "entrypoint": "catalog/AGENT-ENGINEERING.md",
+      "tags": [
+        "agent harnesses",
+        "skills",
+        "plugins",
+        "MCP",
+        "orchestration",
+        "model gateways",
+        "coding agents"
+      ],
+      "record": "catalog/index/collections/agent-engineering.json",
+      "skill_records": 0,
+      "federated_skill_records": 1396,
+      "topics": {
+        "agent-systems": {
+          "path": "catalog/index/members/topics/agent-systems.json",
+          "count": 189
+        },
+        "audio-media": {
+          "path": "catalog/index/members/topics/audio-media.json",
+          "count": 35
+        },
+        "creative-design": {
+          "path": "catalog/index/members/topics/creative-design.json",
+          "count": 92
+        },
+        "engineering": {
+          "path": "catalog/index/members/topics/engineering.json",
+          "count": 329
+        },
+        "knowledge-analysis": {
+          "path": "catalog/index/members/topics/knowledge-analysis.json",
+          "count": 141
+        },
+        "operations": {
+          "path": "catalog/index/members/topics/operations.json",
+          "count": 66
+        },
+        "specialist": {
+          "path": "catalog/index/members/topics/specialist.json",
+          "count": 82
+        },
+        "writing-publishing": {
+          "path": "catalog/index/members/topics/writing-publishing.json",
+          "count": 25
+        }
+      },
+      "held_in": [
+        "acp-agent-engineering",
+        "acp-openai-cookbook"
+      ]
     }
   ],
   "topics": [
@@ -322,5 +378,45 @@
       "snapshots": 9,
       "index_only": 5
     }
-  ]
+  ],
+  "federation": {
+    "manifest": "catalog/index/federation.json",
+    "members": "catalog/index/members/",
+    "federated_skill_records": 1396,
+    "topics": {
+      "agent-systems": {
+        "path": "catalog/index/members/topics/agent-systems.json",
+        "count": 189
+      },
+      "audio-media": {
+        "path": "catalog/index/members/topics/audio-media.json",
+        "count": 35
+      },
+      "creative-design": {
+        "path": "catalog/index/members/topics/creative-design.json",
+        "count": 92
+      },
+      "engineering": {
+        "path": "catalog/index/members/topics/engineering.json",
+        "count": 329
+      },
+      "knowledge-analysis": {
+        "path": "catalog/index/members/topics/knowledge-analysis.json",
+        "count": 141
+      },
+      "operations": {
+        "path": "catalog/index/members/topics/operations.json",
+        "count": 66
+      },
+      "specialist": {
+        "path": "catalog/index/members/topics/specialist.json",
+        "count": 82
+      },
+      "writing-publishing": {
+        "path": "catalog/index/members/topics/writing-publishing.json",
+        "count": 25
+      }
+    },
+    "note": "Hub coverage counts above are hub-only. Satellite records are listed in the federation manifest."
+  }
 }

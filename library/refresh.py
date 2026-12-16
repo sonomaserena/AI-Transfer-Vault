@@ -47,7 +47,27 @@ def compile_snapshot(out):
     return {r["id"]: r for r in load(out / "registry.json")["resources"]}
 
 
-def build(registry):
+def load_members(pairs):
+    """Satellite compiler outputs, checked against the pinned commits in the federation manifest."""
+    manifest = ROOT / "catalog/index/federation.json"
+    pins = {}
+    if manifest.exists():
+        pins = {m["id"]: m.get("pinned_commit") for m in load(manifest)["members"] if m["role"] == "satellite"}
+    members = {}
+    for pair in pairs:
+        name, _, folder = pair.partition("=")
+        if name not in pins:
+            sys.exit(f"{name} is not a satellite in catalog/index/federation.json")
+        reg = load(Path(folder) / "registry.json")
+        if reg["source"]["commit"] != pins[name]:
+            sys.exit(f"{name}: compile is of {reg['source']['commit']}, manifest pins {pins[name]}")
+        members[name] = {r["id"]: r for r in reg["resources"]}
+    return pins, members
+
+
+def build(registry, pins=None, members=None):
+    pins, members = pins or {}, members or {}
+    federated = {}
     edition = load(V1 / "unified-book-records.json")
     baseline = load(V1 / "enrichment.json")
     books = edition["records"].copy()
@@ -61,8 +81,23 @@ def build(registry):
     groups = defaultdict(list)
     queue = {}
     for key, record in sorted(books.items()):
-        row = registry.get(key)
         source = record["source"]
+        member = source.get("member")
+        if member:  # held in a satellite: verify against that satellite's own compile
+            if member not in pins:
+                sys.exit(f"{key}: unknown member {member}")
+            if member not in members:
+                federated[key] = dict(member=member, state="not-checked")
+            else:
+                row = members[member].get(key)
+                state = "verified" if row and row["fingerprint"] == source["fingerprint"] else (
+                    "changed" if row else "missing")
+                federated[key] = dict(member=member, state=state)
+                if state != "verified":
+                    queue[key] = state
+            groups[record["category"]].append(record)
+            continue
+        row = registry.get(key)
         if not row or row["fingerprint"] != source["fingerprint"]:
             queue[key] = "changed" if row else "missing"
         groups[record["category"]].append(record)
@@ -95,12 +130,21 @@ def build(registry):
         subjects[name] = dict(file=path, ids=[x["id"] for x in rows])
         lines.append(f"| [{name}]({path}) | {candidates} | {resources} | {appendix} |")
     files["README.md"] = ("\n".join(lines) + "\n").encode()
-    files["changes.json"] = encode({
-        k: dict(state=v, path=registry[k]["path"] if k in registry else None,
-                issues=registry[k]["issues"] if k in registry else [])
-        for k, v in queue.items()})
+    def where(k):
+        member = federated.get(k, {}).get("member")
+        if member:
+            row = members.get(member, {}).get(k)
+            return dict(member=member, path=books[k]["source"]["path"], issues=row["issues"] if row else [])
+        return dict(path=registry[k]["path"] if k in registry else None,
+                    issues=registry[k]["issues"] if k in registry else [])
+    files["changes.json"] = encode({k: dict(state=v, **where(k)) for k, v in queue.items()})
+    files["federation.json"] = encode(dict(
+        note="Reviewed records whose files are held in satellite repositories, checked against each satellite's "
+             "own compile at its pinned commit. not-checked means refresh ran without that satellite's output.",
+        members={m: dict(pinned_commit=pins[m], checked=m in members) for m in sorted(pins)},
+        records=federated))
     files["index.json"] = encode(dict(edition_revision=edition["source_revision"],
-                                      changes="changes.json", subjects=subjects))
+                                      changes="changes.json", federation="federation.json", subjects=subjects))
     # A separate exclusion list for derived views only. Never modify the compiler output.
     files[MARK] = encode(dict(generator="repository-compiler", producer="library/refresh.py",
                               files={p: hashlib.sha256(b).hexdigest() for p, b in files.items()}))
@@ -108,11 +152,15 @@ def build(registry):
 
 
 def main():
-    if len(sys.argv) != 2:
-        sys.exit("Usage: python library/refresh.py ../compiled")
+    if len(sys.argv) < 2 or any(not a.startswith("--member=") for a in sys.argv[2:]):
+        sys.exit("Usage: python library/refresh.py ../compiled [--member=<satellite>=<its compiler output> ...]")
+    pins, members = load_members(a[len("--member="):] for a in sys.argv[2:])
     if subprocess.check_output(["git", "status", "--porcelain", "--", "library"], cwd=ROOT):
         sys.exit("Review and commit pending library changes first.")
-    files = build(compile_snapshot(Path(sys.argv[1]).absolute()))
+    files = build(compile_snapshot(Path(sys.argv[1]).absolute()), pins, members)
+    missing = sorted(pins.keys() - members.keys())
+    if missing:
+        print("Not checked (no compiler output given): " + ", ".join(missing))
     old = load(VIEWS / MARK)["files"] if (VIEWS / MARK).exists() else {}
     for name in old.keys() - files.keys():
         if not re.fullmatch(r"subjects/[a-z0-9-]+\.json", name):

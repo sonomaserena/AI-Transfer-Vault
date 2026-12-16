@@ -4,6 +4,10 @@
 
 Snapshot: a46fcd5484507b1a3846c466e6ab3e733f3e465a. Primary documentation was inspected for the acquired collections; descriptions are summaries, applications are proposed uses. No upstream code was executed. Collection tags include capabilities and broad project associations only. This is a public repository; keep confidential project context elsewhere.
 
+## [Agent engineering](AGENT-ENGINEERING.md)
+
+Twenty-two register entries on agent harnesses, skill and plugin formats, MCP servers and bridges, orchestration SDKs, a model gateway and API examples: 19 pinned snapshots (three limited to their licensed parts), one existing copy and two external references, each with a compiled library. The files are held in two satellite repositories, acp-agent-engineering (public) and acp-openai-cookbook (private); records and routes stay here. [Machine-readable records](index/collections/agent-engineering.json) · [Satellite skill records](index/members/acp-agent-engineering.json) · [Federation guide](FEDERATION.md) · [Provenance](../extracted/AGENT-ENGINEERING.PROVENANCE.tsv)
+
 ## [Phonesthetic intelligence](PHONESTHETIC.md)
 
 Nine pinned source trees and five external references for naming, phonetics and sound symbolism. [Machine-readable records](index/collections/phonesthetic.json)

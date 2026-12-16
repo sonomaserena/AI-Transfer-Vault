@@ -1,0 +1,1521 @@
+{
+  "schema": "acp-federation/library-summary@1",
+  "member": "acp-openai-cookbook",
+  "visibility": "private",
+  "pinned_commit": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+  "library": "library/compiled/agent-engineering/openai/openai-cookbook/",
+  "records": 151,
+  "note": "Hub-side summary of the private satellite's compiled Cookbook library, so discovery works without access. Paths are relative to the upstream repository root; upstream_url opens the public copy at the pinned commit. The full records live in the satellite.",
+  "resources": [
+    {
+      "id": "res-2500beee7f0918da5ba5",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2500beee7f0918da5ba5",
+      "title": "docs-editor",
+      "kind": "skill",
+      "category": "skill",
+      "path": ".codex/skills/docs-editor/SKILL.md",
+      "summary": "Review and edit OpenAI Cookbook notebooks, Markdown, and MDX for technical accuracy, clarity, grammar, consistency, runnable examples, and repository publication requirements. Use for editorial reviews, pre-merge documentation checks, or notebook Markdown-cell sweeps in…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.codex/skills/docs-editor/SKILL.md"
+    },
+    {
+      "id": "res-dbee63d83d3fce3bd787",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-dbee63d83d3fce3bd787",
+      "title": ".github",
+      "kind": "support-set",
+      "category": "support-set",
+      "path": ".github/",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/"
+    },
+    {
+      "id": "res-148870715557a1312728",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-148870715557a1312728",
+      "title": "Feature request",
+      "kind": "document",
+      "category": "document",
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/ISSUE_TEMPLATE/feature_request.md"
+    },
+    {
+      "id": "res-cd3cd83e328129e04ca6",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-cd3cd83e328129e04ca6",
+      "title": "Get help",
+      "kind": "document",
+      "category": "document",
+      "path": ".github/ISSUE_TEMPLATE/get-help.md",
+      "summary": "Feel free to report problems with code examples, suggest new code examples, or ask narrow questions about specific code examples.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/ISSUE_TEMPLATE/get-help.md"
+    },
+    {
+      "id": "res-a7e5921cebb3c25d0715",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a7e5921cebb3c25d0715",
+      "title": "Problem report",
+      "kind": "document",
+      "category": "document",
+      "path": ".github/ISSUE_TEMPLATE/problem-report.md",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/ISSUE_TEMPLATE/problem-report.md"
+    },
+    {
+      "id": "res-b2496e80299b8c3150b1",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b2496e80299b8c3150b1",
+      "title": "pull_request_template.md",
+      "kind": "document",
+      "category": "document",
+      "path": ".github/pull_request_template.md",
+      "summary": "Briefly describe the changes and the goal of this PR. Make sure the PR title summarizes the changes effectively.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/pull_request_template.md"
+    },
+    {
+      "id": "res-b2fc2572eff3a60fb076",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b2fc2572eff3a60fb076",
+      "title": "check_notebooks.py",
+      "kind": "code",
+      "category": "code",
+      "path": ".github/scripts/check_notebooks.py",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/scripts/check_notebooks.py"
+    },
+    {
+      "id": "res-b5e0854ed0838024d5cc",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b5e0854ed0838024d5cc",
+      "title": "stale.yaml",
+      "kind": "configuration",
+      "category": "configuration",
+      "path": ".github/workflows/stale.yaml",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/workflows/stale.yaml"
+    },
+    {
+      "id": "res-3e7c65de87908b6c897a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-3e7c65de87908b6c897a",
+      "title": "validate-notebooks.yaml",
+      "kind": "configuration",
+      "category": "configuration",
+      "path": ".github/workflows/validate-notebooks.yaml",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/workflows/validate-notebooks.yaml"
+    },
+    {
+      "id": "res-d98449d1d8401ed07b4a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-d98449d1d8401ed07b4a",
+      "title": "validate-usage-budget.yml",
+      "kind": "configuration",
+      "category": "configuration",
+      "path": ".github/workflows/validate-usage-budget.yml",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/.github/workflows/validate-usage-budget.yml"
+    },
+    {
+      "id": "res-b335630551682c19a781",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b335630551682c19a781",
+      "title": "README.md",
+      "kind": "guide",
+      "category": "guide",
+      "path": "README.md",
+      "summary": "OpenAI's Cookbook: runnable notebooks and articles for common OpenAI API tasks such as embeddings, retrieval, function calling, fine-tuning, realtime, agents and evaluation, mostly in Python; running them needs an API key.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/README.md"
+    },
+    {
+      "id": "res-a54ff182c7e8acf56acf",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a54ff182c7e8acf56acf",
+      "title": "Repository Guidelines",
+      "kind": "document",
+      "category": "document",
+      "path": "AGENTS.md",
+      "summary": "Contributor conventions for the Cookbook: notebooks and scripts go under examples/<topic>/, with an isolated virtual environment for dependencies.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/AGENTS.md"
+    },
+    {
+      "id": "res-814a5d1f8532b13c3e7d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-814a5d1f8532b13c3e7d",
+      "title": "Contributing to the Cookbook",
+      "kind": "document",
+      "category": "document",
+      "path": "CONTRIBUTING.md",
+      "summary": "The OpenAI Cookbook is a community resource for practical patterns, runnable examples, and guides for building with OpenAI technologies. Contributions that fix an existing example or explain a useful workflow are welcome.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/CONTRIBUTING.md"
+    },
+    {
+      "id": "res-2997286a7a446ae8d020",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2997286a7a446ae8d020",
+      "title": "Building workspace agents in ChatGPT to complete repeatable, end-to-end work",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/chatgpt-agents-sales-meeting-prep.md",
+      "summary": "This cookbook shows how to build a ChatGPT workspace agent that prepares sales meeting briefs using your calendar and your team's customer documents.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/chatgpt-agents-sales-meeting-prep.md"
+    },
+    {
+      "id": "res-42c719056684b76a091e",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-42c719056684b76a091e",
+      "title": "Using PLANS.md for multi-hour problem solving",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/codex_exec_plans.md",
+      "summary": "Article on ExecPlans: a PLANS.md living design document, referenced from AGENTS.md, that lets Codex carry out long research, design and implementation tasks.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/codex_exec_plans.md"
+    },
+    {
+      "id": "res-9afbb30e889bae55d5bc",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-9afbb30e889bae55d5bc",
+      "title": "User guide for gpt-oss-safeguard",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/gpt-oss-safeguard-guide.md",
+      "summary": "ROOST and OpenAI have prepared a guide that explains how to write policy prompts that maximize [gpt-oss-safeguard's](https://github.com/openai/gpt-oss-safeguard) reasoning power, choose the right policy length for deep analysis, and integrate oss-safeguard's reasoning outputs…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/gpt-oss-safeguard-guide.md"
+    },
+    {
+      "id": "res-7b43de4408b432caa6c0",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-7b43de4408b432caa6c0",
+      "title": "articles",
+      "kind": "support-set",
+      "category": "code",
+      "path": "articles/",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/"
+    },
+    {
+      "id": "res-c4b18738980f010f0b29",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-c4b18738980f010f0b29",
+      "title": "How to handle the raw chain of thought in gpt-oss",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/gpt-oss/handle-raw-cot.md",
+      "summary": "The [gpt-oss models](https://openai.com/open-models) provide access to a raw chain of thought (CoT) meant for analysis and safety research by model implementors, but it’s also crucial for the performance of tool calling, as tool calls can be performed as part of the CoT. At the…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/gpt-oss/handle-raw-cot.md"
+    },
+    {
+      "id": "res-ee0f37934e2c65c73a65",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-ee0f37934e2c65c73a65",
+      "title": "How to run gpt-oss locally with LM Studio",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/gpt-oss/run-locally-lmstudio.md",
+      "summary": "Note that this guide is meant for consumer hardware, like running gpt-oss on a PC or Mac. For server applications with dedicated GPUs like NVIDIA's H100s, [check out our vLLM guide](https://cookbook.openai.com/articles/gpt-oss/run-vllm).",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/gpt-oss/run-locally-lmstudio.md"
+    },
+    {
+      "id": "res-fec737f3e04f8b82bbab",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-fec737f3e04f8b82bbab",
+      "title": "How to run gpt-oss locally with Ollama",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/gpt-oss/run-locally-ollama.md",
+      "summary": "Want to get [**OpenAI gpt-oss**](https://openai.com/open-models) running on your own hardware? This guide will walk you through how to use [Ollama](https://ollama.ai) to set up **gpt-oss-20b** or **gpt-oss-120b** locally, to chat with it offline, use it through an API, and even…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/gpt-oss/run-locally-ollama.md"
+    },
+    {
+      "id": "res-60579b065f3963e39fde",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-60579b065f3963e39fde",
+      "title": "How to run gpt-oss with Hugging Face Transformers",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/gpt-oss/run-transformers.md",
+      "summary": "The Transformers library by Hugging Face provides a flexible way to load and run large language models locally or on a server. This guide will walk you through running [OpenAI gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) or [OpenAI…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/gpt-oss/run-transformers.md"
+    },
+    {
+      "id": "res-65fc0f4a56e0238c2c0e",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-65fc0f4a56e0238c2c0e",
+      "title": "How to run gpt-oss with vLLM",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/gpt-oss/run-vllm.md",
+      "summary": "Note that this guide is meant for server applications with dedicated GPUs like NVIDIA’s H100s. For local inference on consumer GPUs, check out our [Ollama](https://cookbook.openai.com/articles/gpt-oss/run-locally-ollama) or [LM…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/gpt-oss/run-vllm.md"
+    },
+    {
+      "id": "res-a105d382826e38f2258b",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a105d382826e38f2258b",
+      "title": "Verifying gpt-oss implementations",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/gpt-oss/verifying-implementations.md",
+      "summary": "The [OpenAI gpt-oss models](https://openai.com/open-models) are introducing a lot of new concepts to the open-model ecosystem and [getting them to perform as expected might take some time](https://x.com/ClementDelangue/status/1953119901649891367). This guide is meant to help…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/gpt-oss/verifying-implementations.md"
+    },
+    {
+      "id": "res-a6b5a03d57b2f0ad093a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a6b5a03d57b2f0ad093a",
+      "title": "How to work with large language models",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/how_to_work_with_large_language_models.md",
+      "summary": "The magic of large language models is that by being trained to minimize this prediction error over vast quantities of text, the models end up learning concepts useful for these predictions. For example, they learn:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/how_to_work_with_large_language_models.md"
+    },
+    {
+      "id": "res-6e94b072c976a49e33ff",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-6e94b072c976a49e33ff",
+      "title": "OpenAI harmony response format",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/openai-harmony.md",
+      "summary": "The [`gpt-oss` models](https://openai.com/open-models) were trained on the harmony response format for defining conversation structures, generating reasoning output and structuring function calls. If you are not using `gpt-oss` directly but through an API or a provider like…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/openai-harmony.md"
+    },
+    {
+      "id": "res-4a48e5119c2d53d36b43",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-4a48e5119c2d53d36b43",
+      "title": "Build a per-run spending controller with the Responses API",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/per_run_spending_controller_responses_api.md",
+      "summary": "An agent using the Responses API may call a model several times to finish one task. Organization and project spending limits cover overall usage, but they cannot tell you whether that task can afford its next request.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/per_run_spending_controller_responses_api.md"
+    },
+    {
+      "id": "res-da981eed3c49284d8b6b",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-da981eed3c49284d8b6b",
+      "title": "Related resources from around the web",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/related_resources.md",
+      "summary": "People are writing great tools and papers for improving outputs from GPT. Here are some cool ones we've seen:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/related_resources.md"
+    },
+    {
+      "id": "res-3c013df5e4f48091d952",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-3c013df5e4f48091d952",
+      "title": "Build a voice agent that follows an SOP",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/sop_to_voice_agent_builder.md",
+      "summary": "GPT-Live makes it possible to build voice agents that respond with low latency, handle interruptions, and carry on natural conversations. But many applications also need to follow a detailed procedure, SOP, or structured workflow.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/sop_to_voice_agent_builder.md"
+    },
+    {
+      "id": "res-b0560c3b8dc7c957ffb3",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b0560c3b8dc7c957ffb3",
+      "title": "Techniques to improve reliability",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/techniques_to_improve_reliability.md",
+      "summary": "When GPT-3 fails on a task, what should you do?",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/techniques_to_improve_reliability.md"
+    },
+    {
+      "id": "res-e4651259774cfa309ff7",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e4651259774cfa309ff7",
+      "title": "Text comparison examples",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/text_comparison_examples.md",
+      "summary": "The [OpenAI API embeddings endpoint](https://beta.openai.com/docs/guides/embeddings) can be used to measure relatedness or similarity between pieces of text.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/text_comparison_examples.md"
+    },
+    {
+      "id": "res-6ce8647898312b0e5ccd",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-6ce8647898312b0e5ccd",
+      "title": "What’s new with DALL·E-3?",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/what_is_new_with_dalle_3.mdx",
+      "summary": "DALL·E-3 is the latest version of our DALL-E text-to-image generation models. As the current state of the art in text-to-image generation, DALL·E is capable of generating high-quality images across a wide variety of domains. If you're interested in more technical details of how…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/what_is_new_with_dalle_3.mdx"
+    },
+    {
+      "id": "res-5ae57d5e0f910046cf41",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-5ae57d5e0f910046cf41",
+      "title": "What makes documentation good",
+      "kind": "document",
+      "category": "document",
+      "path": "articles/what_makes_documentation_good.md",
+      "summary": "Documentation puts useful information inside other people’s heads. Follow these tips to write better documentation.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/articles/what_makes_documentation_good.md"
+    },
+    {
+      "id": "res-e763e76efa556abe41b8",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e763e76efa556abe41b8",
+      "title": "examples",
+      "kind": "support-set",
+      "category": "test-material",
+      "path": "examples/",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/"
+    },
+    {
+      "id": "res-00846ad88fddf2d9d33a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-00846ad88fddf2d9d33a",
+      "title": "Agents API examples",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/README.md",
+      "summary": "Complete applications and sandbox integrations for the Agents API. Each application README walks through the implementation and explains how to run it.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/README.md"
+    },
+    {
+      "id": "res-6f9e826bc5e9fcb6c0d9",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-6f9e826bc5e9fcb6c0d9",
+      "title": "Build a data analyst with the Agents API",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/apps/data_analyst/README.md",
+      "summary": "Ask questions about your own business data. The agent finds relevant warehouse tables, checks metric definitions and past analyses, runs read-only SQL, and remembers useful corrections for future investigations.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/apps/data_analyst/README.md"
+    },
+    {
+      "id": "res-e98f9afdcb6a57d4ecde",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e98f9afdcb6a57d4ecde",
+      "title": "Bulk invoice and contract review",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/apps/document_review/README.md",
+      "summary": "Mount a folder of invoices and contracts alongside a reusable accounts-payable policy skill. A `gpt-5.6-luna` agent delegates each document to a specialist subagent, applies the discovered skill, writes individual reports plus a consolidated summary, and leaves every approval…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/apps/document_review/README.md"
+    },
+    {
+      "id": "res-25d8f15b4e22b25dff5c",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-25d8f15b4e22b25dff5c",
+      "title": "expense-review-policy",
+      "kind": "skill",
+      "category": "example",
+      "path": "examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md",
+      "summary": "Review invoices and contracts against accounts-payable policy before human approval.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md"
+    },
+    {
+      "id": "res-1a3217686ebb25978538",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-1a3217686ebb25978538",
+      "title": "Turn a new GitHub issue into an investigation",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/apps/github_issues/README.md",
+      "summary": "Someone opens an issue. Your agent checks out the repository, reproduces the problem in an isolated sandbox, and posts a useful investigation back to GitHub.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/apps/github_issues/README.md"
+    },
+    {
+      "id": "res-74414a0c9ffd3e581f2c",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-74414a0c9ffd3e581f2c",
+      "title": "Build an SRE agent for incident response",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/apps/sev_bot/README.md",
+      "summary": "An incident alert opens a Slack thread in `#oncall`. The agent investigates production telemetry, GitHub pull requests and commits, AWS infrastructure, and similar past incidents. It posts its findings and asks a responder to approve any rollback.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/apps/sev_bot/README.md"
+    },
+    {
+      "id": "res-03887d846a712e5c56e2",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-03887d846a712e5c56e2",
+      "title": "Build a Slack bot with the Agents API",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/apps/slack_bot/README.md",
+      "summary": "Tag your bot in Slack to search conversations, investigate projects, analyze data, or prepare a GitHub pull request. Each Slack thread gets its own Agents API session and isolated workspace.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/apps/slack_bot/README.md"
+    },
+    {
+      "id": "res-5b833a2d5824035b34cd",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-5b833a2d5824035b34cd",
+      "title": "Self-hosted sandbox examples",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/README.md",
+      "summary": "Choose how your application starts sandbox compute. Both modes run the agent in OpenAI's cloud and connect the sandbox through `codex exec-server`.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/README.md"
+    },
+    {
+      "id": "res-390860cd732ac71c01dd",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-390860cd732ac71c01dd",
+      "title": "AWS Lambda MicroVMs",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/aws/README.md",
+      "summary": "Use [AWS Lambda MicroVMs](https://docs.aws.amazon.com/lambda/latest/dg/microvms-getting-started.html) to run your agent's tools in your AWS account. OpenAI runs the agent harness; each MicroVM runs `codex exec-server` and holds the session's workspace files.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/aws/README.md"
+    },
+    {
+      "id": "res-0fb998944a7cf2238db1",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-0fb998944a7cf2238db1",
+      "title": "Application-managed AWS Lambda MicroVM",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/aws/application_managed/README.md",
+      "summary": "You need Python 3.11+, `uv`, AWS credentials with Lambda MicroVMs access, and an `OPENAI_API_KEY` with Agents API access. Run these commands from the repository root:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/aws/application_managed/README.md"
+    },
+    {
+      "id": "res-da1ab5503730bf80279b",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-da1ab5503730bf80279b",
+      "title": "Webhook-managed AWS Lambda MicroVM",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/aws/webhook_managed/README.md",
+      "summary": "An OpenAI webhook starts a MicroVM through API Gateway and Lambda. [main.py](main.py) asks the agent to write `hello.txt`, then downloads and checks it. It terminates the VM and deletes the session. See the [AWS guide](../README.md) for the architecture.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/aws/webhook_managed/README.md"
+    },
+    {
+      "id": "res-03306f85c5830ff1598b",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-03306f85c5830ff1598b",
+      "title": "Blaxel sandboxes",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/blaxel/README.md",
+      "summary": "Run Agents API tasks with `codex exec-server` in Blaxel sandboxes:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/blaxel/README.md"
+    },
+    {
+      "id": "res-74de9e3aa679450c8c09",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-74de9e3aa679450c8c09",
+      "title": "Application-managed Blaxel sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/blaxel/application_managed/README.md",
+      "summary": "The application creates an Agents API session and a Blaxel sandbox, starts `codex exec-server`, and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, deletes the sandbox, and deletes the session.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/blaxel/application_managed/README.md"
+    },
+    {
+      "id": "res-73bf5c39218d79f216cf",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-73bf5c39218d79f216cf",
+      "title": "Blaxel webhook-managed sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/blaxel/webhook_managed/README.md",
+      "summary": "A controller sandbox exposes a signature-verified FastAPI endpoint. It saves work to SQLite before returning `200`; one background worker starts session sandboxes. The queue survives controller process restarts, but not deletion of the controller.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/blaxel/webhook_managed/README.md"
+    },
+    {
+      "id": "res-5d733ef2ad2302bb967b",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-5d733ef2ad2302bb967b",
+      "title": "agents-api-cloudflare",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/cloudflare/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/cloudflare/package.json"
+    },
+    {
+      "id": "res-c4ee3dcfece77a923a35",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-c4ee3dcfece77a923a35",
+      "title": "Cloudflare sandboxes",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/cloudflare/README.md",
+      "summary": "Choose who starts and reconnects the executor:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/cloudflare/README.md"
+    },
+    {
+      "id": "res-3d247ca99f0771cdcfe2",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-3d247ca99f0771cdcfe2",
+      "title": "Application-managed Cloudflare sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/cloudflare/application_managed/README.md",
+      "summary": "The Python application creates an Agents API session and calls your Cloudflare Worker to start a sandbox. The Worker runs `codex exec-server` and returns the agent's generated `plan.md`. The application then destroys the sandbox and deletes the session. Provisioning is driven…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/cloudflare/application_managed/README.md"
+    },
+    {
+      "id": "res-65b98de544d1a4ce002b",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-65b98de544d1a4ce002b",
+      "title": "Cloudflare webhook-managed sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/cloudflare/webhook_managed/README.md",
+      "summary": "The Worker verifies the signature and persists a wakeup in a per-session Durable Object. Its alarm starts the Sandbox executor. Durable storage handles retries; the session ID identifies the sandbox, and an OS lock prevents duplicate executors.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/cloudflare/webhook_managed/README.md"
+    },
+    {
+      "id": "res-0c7eb41eca52fe56bdda",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-0c7eb41eca52fe56bdda",
+      "title": "Running OpenAI agents using a Databricks Sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/databricks/README.md",
+      "summary": "With this integration, OpenAI handles agent orchestration while Databricks Sandbox provides on-demand compute for executing code and interacting with tools and enterprise resources. Developers can control network connectivity and file access, bringing agent execution into an…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/databricks/README.md"
+    },
+    {
+      "id": "res-49385871ffa8f681daf9",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-49385871ffa8f681daf9",
+      "title": "Application-managed Databricks Sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/databricks/application_managed/README.md",
+      "summary": "Your application creates an Agents API session and a Databricks sandbox, starts `codex exec-server` in the sandbox, and runs one turn in which the agent writes a greeting file. The example reads the file back to verify, then stops the executor, deletes the session, and deletes…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/databricks/application_managed/README.md"
+    },
+    {
+      "id": "res-b0f9e26515f94c9367c5",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b0f9e26515f94c9367c5",
+      "title": "Daytona sandboxes",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/daytona/README.md",
+      "summary": "Run Agents API tasks with `codex exec-server` in Daytona sandboxes:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/daytona/README.md"
+    },
+    {
+      "id": "res-5f96e81b65c980bd4920",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-5f96e81b65c980bd4920",
+      "title": "Application-managed Daytona sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/daytona/application_managed/README.md",
+      "summary": "The application creates an Agents API session and a Daytona sandbox, starts `codex exec-server`, and asks the agent to turn `brief.txt` into `plan.md`. It downloads the plan, deletes the sandbox, and deletes the session.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/daytona/application_managed/README.md"
+    },
+    {
+      "id": "res-5e7344e3eefd18205a3f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-5e7344e3eefd18205a3f",
+      "title": "Daytona webhook-managed sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/daytona/webhook_managed/README.md",
+      "summary": "A controller in a dedicated Daytona sandbox receives OpenAI webhooks and queues work in SQLite. It starts or reconnects a separate worker sandbox for each API session. Agent commands run only in the worker sandbox.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/daytona/webhook_managed/README.md"
+    },
+    {
+      "id": "res-b077cff10992f63e7660",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b077cff10992f63e7660",
+      "title": "DigitalOcean sandboxes",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/digitalocean/README.md",
+      "summary": "Both modes use [environment.yaml](environment.yaml). The `codex-agentapi` template starts the executor, and only the restricted executor key is supplied to the sandbox. The webhook controller is separate from sandbox compute and can run locally or on App Platform.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/digitalocean/README.md"
+    },
+    {
+      "id": "res-449989c7ede2b8610068",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-449989c7ede2b8610068",
+      "title": "Application-managed DigitalOcean sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/digitalocean/application_managed/README.md",
+      "summary": "The application creates an Agents API session and starts a DigitalOcean sandbox using the `codex-agentapi` template. The template runs `codex exec-server`; OpenAI runs the agent. The application downloads the generated `plan.md`, destroys the sandbox, and deletes the session.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/digitalocean/application_managed/README.md"
+    },
+    {
+      "id": "res-0dcf71b4bc1a54c50bb7",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-0dcf71b4bc1a54c50bb7",
+      "title": "DigitalOcean webhook-managed sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/digitalocean/webhook_managed/README.md",
+      "summary": "The endpoint verifies the signature and provisions a DigitalOcean Managed Agents Runtime Service (MARS) sandbox for the session that needs one. MARS boots a Firecracker microVM from a published image that already contains the Codex CLI and starts the executor itself, so this…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/digitalocean/webhook_managed/README.md"
+    },
+    {
+      "id": "res-f57a1597410166b837a0",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-f57a1597410166b837a0",
+      "title": "Docker sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/docker/README.md",
+      "summary": "This example requires Docker. It does not include a webhook controller.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/docker/README.md"
+    },
+    {
+      "id": "res-e9152d2b3b7d1a7d3122",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e9152d2b3b7d1a7d3122",
+      "title": "Application-managed Docker sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/docker/application_managed/README.md",
+      "summary": "The application builds a local image, starts the executor, runs the agent against `sample_report.txt`, and cleans up the container and API session.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/docker/application_managed/README.md"
+    },
+    {
+      "id": "res-05aaab5ca1744f7f4bcc",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-05aaab5ca1744f7f4bcc",
+      "title": "E2B sandboxes",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/e2b/README.md",
+      "summary": "Run Agents API tasks with `codex exec-server` in E2B sandboxes:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/e2b/README.md"
+    },
+    {
+      "id": "res-fb36216716d5b03b762c",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-fb36216716d5b03b762c",
+      "title": "Application-managed E2B sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/e2b/application_managed/README.md",
+      "summary": "The application creates an Agents API session and an E2B sandbox, starts `codex exec-server`, and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, kills the sandbox, and deletes the session.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/e2b/application_managed/README.md"
+    },
+    {
+      "id": "res-e960d136d29b50e410d8",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e960d136d29b50e410d8",
+      "title": "E2B webhook-managed sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/e2b/webhook_managed/README.md",
+      "summary": "A controller in a dedicated E2B sandbox receives OpenAI webhooks and queues work in SQLite. It starts or reconnects a separate worker sandbox for each API session. Agent commands run only in the worker sandbox.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/e2b/webhook_managed/README.md"
+    },
+    {
+      "id": "res-d257949fbadc8331c22e",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-d257949fbadc8331c22e",
+      "title": "Modal sandboxes",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/modal/README.md",
+      "summary": "Choose who provisions and cleans up the sandbox:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/modal/README.md"
+    },
+    {
+      "id": "res-19bf62c1e09da3735278",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-19bf62c1e09da3735278",
+      "title": "Application-managed Modal sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/modal/application_managed/README.md",
+      "summary": "The application builds an image remotely, starts a Modal sandbox, connects the executor, runs the agent against `sample_report.txt`, and cleans up both resources.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/modal/application_managed/README.md"
+    },
+    {
+      "id": "res-755d5c21a31e50752f85",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-755d5c21a31e50752f85",
+      "title": "Modal webhook-managed sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/modal/webhook_managed/README.md",
+      "summary": "The endpoint verifies OpenAI signatures and queues work for a Modal function. One provisioning worker processes requests in order and reuses named sandboxes.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/modal/webhook_managed/README.md"
+    },
+    {
+      "id": "res-01b1a5c6e80e1025d15f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-01b1a5c6e80e1025d15f",
+      "title": "OCI sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/oci/README.md",
+      "summary": "This example does not include a webhook controller.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/oci/README.md"
+    },
+    {
+      "id": "res-a3e28a659564f15a8b57",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a3e28a659564f15a8b57",
+      "title": "Application-managed OCI GenAI Sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/oci/application_managed/README.md",
+      "summary": "Your application creates an Agents API session and an OCI GenAI Sandbox, starts `codex exec-server`, and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, stops and deletes the sandbox, and deletes the session.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/oci/application_managed/README.md"
+    },
+    {
+      "id": "res-b492288376db9c56202c",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b492288376db9c56202c",
+      "title": "Vercel sandboxes",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/vercel/README.md",
+      "summary": "Choose who starts and reconnects the executor:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/vercel/README.md"
+    },
+    {
+      "id": "res-cf62ee506a2ba84b302a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-cf62ee506a2ba84b302a",
+      "title": "Application-managed Vercel sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/vercel/application_managed/README.md",
+      "summary": "The application creates an Agents API session and a Vercel sandbox, starts `codex exec-server`, and asks the agent to turn `brief.txt` into `plan.md`. It prints the plan, destroys the sandbox, and deletes the session.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/vercel/application_managed/README.md"
+    },
+    {
+      "id": "res-bd2d84988a3eb2f822f7",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-bd2d84988a3eb2f822f7",
+      "title": "Vercel webhook-managed sandbox",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/vercel/webhook_managed/README.md",
+      "summary": "The endpoint verifies the signature and sends the session ID to Vercel Queues. The consumer retrieves current session state and starts a named sandbox. OS locks prevent concurrent jobs from installing twice or starting duplicate executors.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/vercel/webhook_managed/README.md"
+    },
+    {
+      "id": "res-76523c17353a43ca95dc",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-76523c17353a43ca95dc",
+      "title": "agents-api-webhook-vercel",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/agents_api/sandboxes/vercel/webhook_managed/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_api/sandboxes/vercel/webhook_managed/package.json"
+    },
+    {
+      "id": "res-300a0e6fefa50479d10a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-300a0e6fefa50479d10a",
+      "title": "agents-sdk-deployment-manager-ui",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/agents_sdk/deployment_manager/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_sdk/deployment_manager/package.json"
+    },
+    {
+      "id": "res-cc8ec068d075ef989457",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-cc8ec068d075ef989457",
+      "title": "Agents SDK Deployment Manager",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_sdk/deployment_manager/README.md",
+      "summary": "Local control-plane app for running and observing Agents SDK demo projects.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_sdk/deployment_manager/README.md"
+    },
+    {
+      "id": "res-71aa700f6c9d444c3613",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-71aa700f6c9d444c3613",
+      "title": "agents-sdk-deployment-manager",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/agents_sdk/deployment_manager/pyproject.toml",
+      "summary": "Local deployment manager for Agents SDK demos",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_sdk/deployment_manager/pyproject.toml"
+    },
+    {
+      "id": "res-3b18e456c8424022cbc0",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-3b18e456c8424022cbc0",
+      "title": "Migrate from the Claude Agent SDK to the OpenAI Agents SDK",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_sdk/migrate-from-claude-agent-sdk/README.md",
+      "summary": "The updated [OpenAI Agents SDK](https://developers.openai.com/api/docs/guides/agents) gives teams a model-native harness for building agents that can coordinate across tools, files, memory, approvals, and sandbox compute. It's open source, so teams can inspect and customize…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_sdk/migrate-from-claude-agent-sdk/README.md"
+    },
+    {
+      "id": "res-05e26e3d053dd893cf94",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-05e26e3d053dd893cf94",
+      "title": "Case summary service",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_sdk/sandboxed-code-migration/repo_fixtures/case_summary_service/README.md",
+      "summary": "Small offline fixture for the sandboxed migration cookbook.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_sdk/sandboxed-code-migration/repo_fixtures/case_summary_service/README.md"
+    },
+    {
+      "id": "res-c29c28fcd0de7f1fe455",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-c29c28fcd0de7f1fe455",
+      "title": "Customer Support Reply Bot",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/agents_sdk/sandboxed-code-migration/repo_fixtures/support_reply_service/README.md",
+      "summary": "This tiny package drafts a support-agent reply with the OpenAI Python client.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/agents_sdk/sandboxed-code-migration/repo_fixtures/support_reply_service/README.md"
+    },
+    {
+      "id": "res-94feeab0b10c4b76e85d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-94feeab0b10c4b76e85d",
+      "title": "Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/audio_understanding_voice_tuning/README.md",
+      "summary": "Use audio understanding to evaluate recorded conversations, improve GPT-Live system instructions and prompt-to-voice descriptions, and compare each candidate with a baseline.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/audio_understanding_voice_tuning/README.md"
+    },
+    {
+      "id": "res-e78f4de28bfcc94c0d7d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e78f4de28bfcc94c0d7d",
+      "title": "Audio understanding diarization sample",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/diarization/sample/README.md",
+      "summary": "Send a recording to an audio understanding model, save its first transcript, and let it review uncertain passages with audio tools. The output contains words, anonymous speaker labels, and timestamps. Longer recordings run in consecutive windows, carrying voice examples forward…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/diarization/sample/README.md"
+    },
+    {
+      "id": "res-cee9eabca042eb253f6d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-cee9eabca042eb253f6d",
+      "title": "Bundled AMI recordings",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/diarization/sample/samples/ami/README.md",
+      "summary": "These are the four eight-minute excerpts used by the cookbook, plus its 16-second worked-example clip. All files are mono, 16 kHz, 16-bit PCM WAV. Every WAV has a `.reference.json` file with the same stem.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/diarization/sample/samples/ami/README.md"
+    },
+    {
+      "id": "res-ab0633e8676c2cc587e7",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-ab0633e8676c2cc587e7",
+      "title": "gpt-live-evals",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/pyproject.toml",
+      "summary": "Modular single-turn and full-duplex voice-agent evaluation toolkit",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/pyproject.toml"
+    },
+    {
+      "id": "res-3f46e70934c28f27b255",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-3f46e70934c28f27b255",
+      "title": "Evaluating full-duplex voice agents",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/README.md",
+      "summary": "This repository contains three independently usable evaluation harnesses for the same GPT Live voice assistant: 1. CRAWL: synthetic single-turn requests. 2. WALK: recorded single-turn requests. 3. RUN: simulated multi-turn conversations.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/README.md"
+    },
+    {
+      "id": "res-e0bdd002350ab9c2dbfd",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e0bdd002350ab9c2dbfd",
+      "title": "Evaluated assistant",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/assistants/README.md",
+      "summary": "One GPT Live voice frontend supports two backend-delegation architectures. Both use the same evaluation scenarios, application state, and grading. Commands below assume the harness directory; see [setup](../README.md#3-set-up-and-run) for setup and installed-wheel usage. Live…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/assistants/README.md"
+    },
+    {
+      "id": "res-ea7f733d64e528e1872f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-ea7f733d64e528e1872f",
+      "title": "Application-managed client delegation",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/assistants/client/README.md",
+      "summary": "Configures GPT Live with `session.delegation.type: \"client\"`. This assistant owns transcript handoffs, backend conversation memory, application-tool execution, and `session.commentary.append` result injection.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/assistants/client/README.md"
+    },
+    {
+      "id": "res-e7275cda1018d25cdeb3",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-e7275cda1018d25cdeb3",
+      "title": "Shared GPT Live frontend",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/assistants/frontend/README.md",
+      "summary": "Edit `prompts/voice.txt` to change the assistant's spoken behavior. Configure the GPT Live model, voice, endpoint, and credentials in the selected `.env` file or shell. See [environment-file selection](../../README.md#environment-file-selection) and [security and artifact…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/assistants/frontend/README.md"
+    },
+    {
+      "id": "res-87a0317915ecddecea9f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-87a0317915ecddecea9f",
+      "title": "OpenAI-managed Responses delegation",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/assistants/responses/README.md",
+      "summary": "Configures GPT Live with `session.delegation.type: \"responses\"`. GPT Live owns backend conversation continuity and result injection; application tool calls execute inside the assistant against isolated application-owned state. Evaluators only observe tool events and final state.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/assistants/responses/README.md"
+    },
+    {
+      "id": "res-4aeb71b6fae2134baa55",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-4aeb71b6fae2134baa55",
+      "title": "Crawl harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/crawl_harness/README.md",
+      "summary": "CRAWL is a repeatable single-turn evaluation harness for GPT Live voice agents. It turns scenario text into reusable caller audio, sends one spoken request to the assistant, and grades the spoken response, delegation and tool behavior, and final application state.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/crawl_harness/README.md"
+    },
+    {
+      "id": "res-d9d23464f76c9137cd57",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-d9d23464f76c9137cd57",
+      "title": "Run harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/run_harness/README.md",
+      "summary": "RUN evaluates a GPT Live voice agent through a complete, continuously paced conversation. A simulated caller follows a private goal and agenda while the assistant answers, delegates, uses tools, and changes application state. The bundled restaurant scenarios are examples, not a…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/run_harness/README.md"
+    },
+    {
+      "id": "res-6df01a205a3eea02d682",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-6df01a205a3eea02d682",
+      "title": "Shared evaluation infrastructure",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/shared/README.md",
+      "summary": "Each evaluation session receives an isolated tool executor and application state. The phase-specific runner and graders decide how to create the caller, execute the scenario, and interpret the result. RUN keeps its two GPT Live participant sessions, caller agenda, audio relay,…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/shared/README.md"
+    },
+    {
+      "id": "res-d3f77f5d54a93a5e4daa",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-d3f77f5d54a93a5e4daa",
+      "title": "Walk harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/duplex_voice_agent_evaluation/walk_harness/README.md",
+      "summary": "WALK evaluates a GPT Live voice agent using reusable caller recordings. Approved human recordings are strongly preferred because they capture real voices, pronunciation, microphones, and environments. When human audio is unavailable, separately generated synthetic WAVs can…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/duplex_voice_agent_evaluation/walk_harness/README.md"
+    },
+    {
+      "id": "res-7e9fd95f79fefaf2869b",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-7e9fd95f79fefaf2869b",
+      "title": "Voice agents that follow an SOP",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/audio/sop_voice_workflows/README.md",
+      "summary": "Use one of these apps to try the pattern from the [Cookbook article](../../../articles/sop_to_voice_agent_builder.md). Blossom Store follows an order-support procedure. The availability interviewer gets its questions from a local applicant tracking system (ATS). Both apps let…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/audio/sop_voice_workflows/README.md"
+    },
+    {
+      "id": "res-5d3d1ee158cfdfb99943",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-5d3d1ee158cfdfb99943",
+      "title": "chatgpt-interval-usage-limits",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/chatgpt/daily_usage_limits/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/chatgpt/daily_usage_limits/package.json"
+    },
+    {
+      "id": "res-bf3bd0d8b2516bfcf34c",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-bf3bd0d8b2516bfcf34c",
+      "title": "Release ChatGPT usage budgets hourly, daily, or weekly",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/chatgpt/daily_usage_limits/README.md",
+      "summary": "This runnable example automates ChatGPT Enterprise and Edu usage-limit updates with the [ChatGPT Admin API](https://chatgpt.com/public/admin/api-reference). It includes a Node.js program you can try locally, then configure for your workspace.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/chatgpt/daily_usage_limits/README.md"
+    },
+    {
+      "id": "res-63e79b8a6fc59542b0db",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-63e79b8a6fc59542b0db",
+      "title": "chatgpt-usage-budget-starter.zip",
+      "kind": "archive",
+      "category": "archive",
+      "path": "examples/chatgpt/daily_usage_limits/assets/chatgpt-usage-budget-starter.zip",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/chatgpt/daily_usage_limits/assets/chatgpt-usage-budget-starter.zip"
+    },
+    {
+      "id": "res-467c1bf119731db0ef23",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-467c1bf119731db0ef23",
+      "title": "cookbook-daily-usage-limits-aws",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/chatgpt/daily_usage_limits/aws/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/chatgpt/daily_usage_limits/aws/package.json"
+    },
+    {
+      "id": "res-800b6c2d3e83b522a6bc",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-800b6c2d3e83b522a6bc",
+      "title": "Hotel invoice sample data",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/data/hotel_invoices/README.md",
+      "summary": "Sample data for [`Data_extraction_transformation.ipynb`](../../Data_extraction_transformation.ipynb):",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/data/hotel_invoices/README.md"
+    },
+    {
+      "id": "res-2992c9c4b2069db9bef0",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2992c9c4b2069db9bef0",
+      "title": "Decisions API examples",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/decisions/README.md",
+      "summary": "The [Decisions API](https://developers.openai.com/api/docs/guides/decisions) answers focused questions about text, images, and JSON. These examples show how to use its answers in application workflows.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/decisions/README.md"
+    },
+    {
+      "id": "res-96efff03c487701691e1",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-96efff03c487701691e1",
+      "title": "Review product listings and campaigns with the Decisions API",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/decisions/product_content_review/README.md",
+      "summary": "The [Decisions API](https://developers.openai.com/api/docs/guides/decisions) answers focused questions about text, images, and JSON. You provide evidence and checks; the API returns typed answers. This notebook uses choice questions with three outcomes: `match`, `mismatch`, and…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/decisions/product_content_review/README.md"
+    },
+    {
+      "id": "res-ea1031a360b0d27b638d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-ea1031a360b0d27b638d",
+      "title": "MCP for Deep Research",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/deep_research_api/how_to_build_a_deep_research_mcp_server/README.md",
+      "summary": "This is a minimal example of a Deep Research style MCP server for searching and fetching files from the OpenAI file storage service.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/deep_research_api/how_to_build_a_deep_research_mcp_server/README.md"
+    },
+    {
+      "id": "res-2eefc8ea75ff89c0eca0",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2eefc8ea75ff89c0eca0",
+      "title": "Image Generation + Editing Evals",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/imagegen_evals/README.md",
+      "summary": "This folder contains a lightweight vision eval harness plus example runners for image generation and image editing. The code mirrors the structure of `examples/evals/realtime_evals/` so you can adapt it quickly.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/imagegen_evals/README.md"
+    },
+    {
+      "id": "res-c87d00cf3a402f719235",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-c87d00cf3a402f719235",
+      "title": "Editing Harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/imagegen_evals/editing_harness/README.md",
+      "summary": "This harness runs two example cases:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/imagegen_evals/editing_harness/README.md"
+    },
+    {
+      "id": "res-50a4aaeeeb5977cff827",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-50a4aaeeeb5977cff827",
+      "title": "Generation Harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/imagegen_evals/generation_harness/README.md",
+      "summary": "This harness runs two example cases:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/imagegen_evals/generation_harness/README.md"
+    },
+    {
+      "id": "res-bd2074f44bc4226d402a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-bd2074f44bc4226d402a",
+      "title": "realtime-evals",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/evals/realtime_evals/pyproject.toml",
+      "summary": "Real-time evaluation examples using the OpenAI Realtime API",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/pyproject.toml"
+    },
+    {
+      "id": "res-35301e754d3535a827aa",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-35301e754d3535a827aa",
+      "title": "Realtime Evals",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/realtime_evals/README.md",
+      "summary": "This folder contains three evaluation harnesses for the Realtime API that increase in complexity: **crawl → walk → run**.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/README.md"
+    },
+    {
+      "id": "res-bcdd17ed502ec2118792",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-bcdd17ed502ec2118792",
+      "title": "Crawl Harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/realtime_evals/crawl_harness/README.md",
+      "summary": "Deterministic single-turn replay for Realtime evals. This harness feeds fixed audio inputs to a Realtime session so you can compare runs with minimal variance. It is best for quick iteration and controlled comparisons.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/crawl_harness/README.md"
+    },
+    {
+      "id": "res-39d06d99f5538ea64953",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-39d06d99f5538ea64953",
+      "title": "Results Viewer",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/realtime_evals/results_viewer/README.md",
+      "summary": "This directory contains a [Streamlit](https://streamlit.io/) app for exploring saved realtime eval runs from the crawl, walk, and run harnesses, plus bootstrap-generated eval folders created under `examples/evals/realtime_evals/`.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/results_viewer/README.md"
+    },
+    {
+      "id": "res-71810435c28932f874a6",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-71810435c28932f874a6",
+      "title": "Run Harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/realtime_evals/run_harness/README.md",
+      "summary": "Model-simulated multi-turn eval harness for the Realtime API. This harness uses one realtime model as the user simulator (audio-only) and another realtime model as the assistant under test. It replays fixed chunking (VAD off), mocks tools from the simulation JSON, and records…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/run_harness/README.md"
+    },
+    {
+      "id": "res-ed96d3ed39a61a6093fd",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-ed96d3ed39a61a6093fd",
+      "title": "bootstrap-realtime-eval",
+      "kind": "skill",
+      "category": "example",
+      "path": "examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+      "summary": "Bootstrap a new realtime eval folder inside this cookbook repo by choosing the right harness from examples/evals/realtime_evals, scaffolding prompt/tools/data files, generating a useful README, and validating it with smoke, full eval, and test runs. Use when a user wants to…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md"
+    },
+    {
+      "id": "res-f23011b2b6b220cb328c",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-f23011b2b6b220cb328c",
+      "title": "Walk Harness",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/evals/realtime_evals/walk_harness/README.md",
+      "summary": "The walk harness replays saved audio to make realtime eval runs comparable. It streams G.711 mu-law WAV files in fixed-size chunks, commits the user turn manually (VAD off), and records responses, tool calls, and latency metrics.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/evals/realtime_evals/walk_harness/README.md"
+    },
+    {
+      "id": "res-6698b0d915fc864910a4",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-6698b0d915fc864910a4",
+      "title": "Databricks MCP Assistant (with React UI)",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/README.md",
+      "summary": "A full-stack, Databricks-themed conversational assistant for supply chain queries, powered by OpenAI Agents and Databricks MCP servers. Includes a React chat UI and a FastAPI backend that streams agent responses.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/README.md"
+    },
+    {
+      "id": "res-d7d7b5c5789e89e4babf",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-d7d7b5c5789e89e4babf",
+      "title": "ui",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/ui/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/ui/package.json"
+    },
+    {
+      "id": "res-1993a3b452fdb3b8b967",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-1993a3b452fdb3b8b967",
+      "title": "React + Vite",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/ui/README.md",
+      "summary": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/mcp/building-a-supply-chain-copilot-with-agent-sdk-and-databricks-mcp/ui/README.md"
+    },
+    {
+      "id": "res-04bce99d0e8c7973fd2f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-04bce99d0e8c7973fd2f",
+      "title": "Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/README.md",
+      "summary": "In this cookbook, you'll build a private flight assistant for a fictional airline and learn how to connect ChatGPT to an OpenAI Agents SDK workflow backed by Amazon Bedrock. The sample **Eliza Airlines** flights use `ELZ` identifiers and sample data; the tools can search and…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/README.md"
+    },
+    {
+      "id": "res-7fd8dc7c37603eeccc2e",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-7fd8dc7c37603eeccc2e",
+      "title": "chatgpt-agents-sdk-aws-agentcore-mcp-adapter",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/mcp-adapter/package.json",
+      "summary": "Typed MCP server backed by a local Agents SDK workflow with AWS-default tracing",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/mcp-adapter/package.json"
+    },
+    {
+      "id": "res-57e822acfa3afcde9c1f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-57e822acfa3afcde9c1f",
+      "title": "chatgpt-agents-sdk-aws-agentcore-runtime",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/runtime-agent/package.json",
+      "summary": "Local Agents SDK sample with AWS-default tracing and optional AgentCore evaluation",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/runtime-agent/package.json"
+    },
+    {
+      "id": "res-a46e2192df37d405d82a",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a46e2192df37d405d82a",
+      "title": "chatgpt-agents-sdk-aws-agentcore-runtime",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/runtime-agent/pyproject.toml",
+      "summary": "OpenAI Agents SDK sample using Amazon Bedrock with AWS-default tracing",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/runtime-agent/pyproject.toml"
+    },
+    {
+      "id": "res-cbe245dfe0313cdcf54d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-cbe245dfe0313cdcf54d",
+      "title": "agentic-commerce-openai-agentcore-payments",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/pyproject.toml",
+      "summary": "Synthetic agentic-commerce Cookbook using the OpenAI Agents SDK and AgentCore Payments",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/pyproject.toml"
+    },
+    {
+      "id": "res-a493ea9b2f818a1c301f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a493ea9b2f818a1c301f",
+      "title": "Build an AI agent that can pay for APIs using AgentCore Payments",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/README.md",
+      "summary": "An agent researching a supplier may need a paid risk report, a sanctions check, or current search results. The application must decide which services the agent can use, how much it can spend, and when a person must approve a purchase.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/README.md"
+    },
+    {
+      "id": "res-8d71cd16c9d0d3c93ca8",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-8d71cd16c9d0d3c93ca8",
+      "title": "Prior authorization AgentCore support code",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/partners/AWS/prior_authorization_agentcore/README.md",
+      "summary": "The adjacent Cookbook notebook imports this package to keep the walkthrough concise. The `knowledge_base.py` module defines the Bedrock Managed Knowledge Base, S3 connector, and service-managed embedding configuration. The `runtime_source` directory contains the complete Python…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/prior_authorization_agentcore/README.md"
+    },
+    {
+      "id": "res-60f4c2646e47cd327bad",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-60f4c2646e47cd327bad",
+      "title": "policy-to-review-agent",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/AWS/prior_authorization_agentcore/runtime_source/pyproject.toml",
+      "summary": "Prior authorization review with managed hybrid retrieval",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/AWS/prior_authorization_agentcore/runtime_source/pyproject.toml"
+    },
+    {
+      "id": "res-5720e36eabad852ebdb3",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-5720e36eabad852ebdb3",
+      "title": "standalone-bls-mcp-eval",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/harness_aware_plugin_evals/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/harness_aware_plugin_evals/package.json"
+    },
+    {
+      "id": "res-425af1f87653df792880",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-425af1f87653df792880",
+      "title": "BLS",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/harness_aware_plugin_evals/.codex-home/marketplaces/cookbook-plugins/plugins/bls/.codex-plugin/plugin.json",
+      "summary": "BLS - Bureau of Labor Statistics plugin.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/harness_aware_plugin_evals/.codex-home/marketplaces/cookbook-plugins/plugins/bls/.codex-plugin/plugin.json"
+    },
+    {
+      "id": "res-3268ea37ffe861c4443d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-3268ea37ffe861c4443d",
+      "title": "BLS Plugin",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/partners/harness_aware_plugin_evals/.codex-home/marketplaces/cookbook-plugins/plugins/bls/README.md",
+      "summary": "Connects Codex to the cookbook's BLS evaluation MCP server in `.mcp.json`.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/harness_aware_plugin_evals/.codex-home/marketplaces/cookbook-plugins/plugins/bls/README.md"
+    },
+    {
+      "id": "res-d931c2f7d3022233c325",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-d931c2f7d3022233c325",
+      "title": "Harness-aware eval example",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/partners/harness_aware_plugin_evals/README.md",
+      "summary": "Companion to the [Harness-aware evaluation of plugins](harness_aware_plugin_evals.ipynb) cookbook. Refer to the cookbook for the purpose and tradeoffs of each evaluation approach. This README walks through the steps required to run the example.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/harness_aware_plugin_evals/README.md"
+    },
+    {
+      "id": "res-b4813d67d3ef9e273e06",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-b4813d67d3ef9e273e06",
+      "title": "standalone-bls-mcp-eval",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/partners/harness_aware_plugin_evals/pyproject.toml",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/harness_aware_plugin_evals/pyproject.toml"
+    },
+    {
+      "id": "res-66a827191d3486a0066f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-66a827191d3486a0066f",
+      "title": "Macro Evals for Agentic Systems",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/partners/macro_evals_for_agentic_systems/README.md",
+      "summary": "This example is a self-contained OpenAI Cookbook notebook for macro-level evaluation of a traced multi-agent system. It starts from synthetic exported trace bundles plus saved lower-level eval labels, turns each run into compact analysis documents, discovers recurring behavior…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/macro_evals_for_agentic_systems/README.md"
+    },
+    {
+      "id": "res-a3d64c61d3998adb3863",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a3d64c61d3998adb3863",
+      "title": "trace_bundles.zip",
+      "kind": "archive",
+      "category": "archive",
+      "path": "examples/partners/macro_evals_for_agentic_systems/data/trace_bundles.zip",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/partners/macro_evals_for_agentic_systems/data/trace_bundles.zip"
+    },
+    {
+      "id": "res-a0d8388b2d46e7974d2d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a0d8388b2d46e7974d2d",
+      "title": "Vector Databases",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/README.md",
+      "summary": "This section of the OpenAI Cookbook showcases many of the vector databases available to support your semantic search use cases.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/README.md"
+    },
+    {
+      "id": "res-2f238fc3655b50e786a2",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2f238fc3655b50e786a2",
+      "title": "README.md",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/SingleStoreDB/README.md",
+      "summary": "SingleStoreDB supports vectors and vector similarity search using dot_product (for cosine similarity) and euclidean_distance functions. These functions are used by our customers for applications including face recognition, visual product photo search and text-based semantic…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/SingleStoreDB/README.md"
+    },
+    {
+      "id": "res-3d6662d0ea46bf7132d1",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-3d6662d0ea46bf7132d1",
+      "title": "RAG with Astra DB and Cassandra",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/cassandra_astradb/README.md",
+      "summary": "The demos in this directory show how to use the Vector Search capabilities available today in **DataStax Astra DB**, a serverless Database-as-a-Service built on Apache Cassandra®.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/cassandra_astradb/README.md"
+    },
+    {
+      "id": "res-d191a8cb8c1115a44098",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-d191a8cb8c1115a44098",
+      "title": "Elasticsearch",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/elasticsearch/README.md",
+      "summary": "Elasticsearch is a popular search/analytics engine and [vector database](https://www.elastic.co/elasticsearch/vector-database). Elasticsearch offers an efficient way to create, store, and search vector embeddings at scale.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/elasticsearch/README.md"
+    },
+    {
+      "id": "res-6ed1050efeec96eeec3f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-6ed1050efeec96eeec3f",
+      "title": "Kusto as a Vector database",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/kusto/README.md",
+      "summary": "Kusto supports a special data type called dynamic, which can store unstructured data such as arrays and properties bag. [Dynamic data type](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/scalar-data-types/dynamic) is perfect for storing vector values. You can…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/kusto/README.md"
+    },
+    {
+      "id": "res-975c352dfe459d1bd5d6",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-975c352dfe459d1bd5d6",
+      "title": "MongoDB Atlas Vector Search",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/mongodb_atlas/README.md",
+      "summary": "Documentation - [link](https://www.mongodb.com/docs/atlas/atlas-vector-search/vector-search-overview/)",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/mongodb_atlas/README.md"
+    },
+    {
+      "id": "res-c61ea73306e639a1f67d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-c61ea73306e639a1f67d",
+      "title": "What is Neon?",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/neon/README.md",
+      "summary": "Neon supports vector search using the [pgvector](https://neon.tech/docs/extensions/pgvector) open-source PostgreSQL extension, which enables Postgres as a vector database for storing and querying embeddings.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/neon/README.md"
+    },
+    {
+      "id": "res-1719c55beae7508da017",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-1719c55beae7508da017",
+      "title": "OpenAI and Oracle AI Database examples",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/oracle_db/README.md",
+      "summary": "This folder contains OpenAI examples that use Oracle AI Database for vector search and durable agent memory.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/oracle_db/README.md"
+    },
+    {
+      "id": "res-46b1135788ecdfb6baee",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-46b1135788ecdfb6baee",
+      "title": "Pinecone Vector Database",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/pinecone/README.md",
+      "summary": "This folder contains examples of using Pinecone and OpenAI together. More will be added over time so check back for updates!",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/pinecone/README.md"
+    },
+    {
+      "id": "res-00c44c05adcde23967d2",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-00c44c05adcde23967d2",
+      "title": "Redis",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/redis/README.md",
+      "summary": "Most developers from a web services background are probably familiar with Redis. At it's core, Redis is an open-source key-value store that can be used as a cache, message broker, and database. Developers choice Redis because it is fast, has a large ecosystem of client…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/redis/README.md"
+    },
+    {
+      "id": "res-a7a2d0adba685787614e",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-a7a2d0adba685787614e",
+      "title": "Supabase Vector Database",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/supabase/README.md",
+      "summary": "Supabase adds an ecosystem of services and tools on top of Postgres that makes app development as quick as possible, including:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/supabase/README.md"
+    },
+    {
+      "id": "res-1f051dc774ffae850f53",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-1f051dc774ffae850f53",
+      "title": "Typesense",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/typesense/README.md",
+      "summary": "Typesense is an open source, in-memory search engine, that you can either [self-host](https://typesense.org/docs/guide/install-typesense.html#option-2-local-machine-self-hosting) or run on [Typesense Cloud](https://cloud.typesense.org/).",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/typesense/README.md"
+    },
+    {
+      "id": "res-2cdb5ed4a455c32c1715",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2cdb5ed4a455c32c1715",
+      "title": "Weaviate <> OpenAI",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/vector_databases/weaviate/README.md",
+      "summary": "You can run Weaviate (including the OpenAI modules if desired) in three ways:",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/vector_databases/weaviate/README.md"
+    },
+    {
+      "id": "res-9f02ee741aa2322ab06f",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-9f02ee741aa2322ab06f",
+      "title": "openai-realtime-console",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/voice_solutions/one_way_translation_using_realtime_api/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/one_way_translation_using_realtime_api/package.json"
+    },
+    {
+      "id": "res-9b8a471fda913f8259f8",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-9b8a471fda913f8259f8",
+      "title": "Translation Demo",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/voice_solutions/one_way_translation_using_realtime_api/README.md",
+      "summary": "This project demonstrates how to use the [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime) to build a one-way translation application with WebSockets. It is implemented using the [Realtime + Websockets…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/one_way_translation_using_realtime_api/README.md"
+    },
+    {
+      "id": "res-262bbac36e7d999a4353",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-262bbac36e7d999a4353",
+      "title": "browser-realtime-translation-demo",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/voice_solutions/realtime_translation_guide/browser-translation-demo/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/realtime_translation_guide/browser-translation-demo/package.json"
+    },
+    {
+      "id": "res-2bebb7cc497437f26a5d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2bebb7cc497437f26a5d",
+      "title": "Browser Realtime Translation Demo",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/voice_solutions/realtime_translation_guide/browser-translation-demo/README.md",
+      "summary": "This is a small browser demo for one-way live translation from tab audio. The server creates a short-lived OpenAI Realtime Translation client secret, and the browser uses WebRTC to send captured tab audio and play translated speech with captions.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/realtime_translation_guide/browser-translation-demo/README.md"
+    },
+    {
+      "id": "res-cf84a2dffa4e0cad8497",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-cf84a2dffa4e0cad8497",
+      "title": "livekit-translation-demo",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/voice_solutions/realtime_translation_guide/livekit-translation-demo/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/realtime_translation_guide/livekit-translation-demo/package.json"
+    },
+    {
+      "id": "res-c91cdd9d3e958495b5bb",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-c91cdd9d3e958495b5bb",
+      "title": "LiveKit Realtime Translation Demo",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/voice_solutions/realtime_translation_guide/livekit-translation-demo/README.md",
+      "summary": "Local Next.js 16 demo for a LiveKit video room with per-listener OpenAI Realtime Translation. LiveKit carries browser-to-browser camera and microphone media. Each browser translates subscribed remote microphone tracks through an OpenAI WebRTC connection and keeps…",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/realtime_translation_guide/livekit-translation-demo/README.md"
+    },
+    {
+      "id": "res-73e5071f78c56231abb9",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-73e5071f78c56231abb9",
+      "title": "twilio-realtime-translation-demo",
+      "kind": "package",
+      "category": "example",
+      "path": "examples/voice_solutions/realtime_translation_guide/twilio-translation-demo/package.json",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/realtime_translation_guide/twilio-translation-demo/package.json"
+    },
+    {
+      "id": "res-f366739456c65e6fb04d",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-f366739456c65e6fb04d",
+      "title": "Twilio Realtime Translation Demo",
+      "kind": "guide",
+      "category": "example",
+      "path": "examples/voice_solutions/realtime_translation_guide/twilio-translation-demo/README.md",
+      "summary": "This is a server-side demo for two-person phone translation with Twilio Media Streams and `gpt-realtime-translate`.",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/examples/voice_solutions/realtime_translation_guide/twilio-translation-demo/README.md"
+    },
+    {
+      "id": "res-2dc6d307c9b13da01f15",
+      "fid": "acp-openai-cookbook:library/compiled/agent-engineering/openai/openai-cookbook/#res-2dc6d307c9b13da01f15",
+      "title": "images",
+      "kind": "support-set",
+      "category": "support-set",
+      "path": "images/",
+      "summary": "",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/images/"
+    }
+  ]
+}

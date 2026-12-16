@@ -1,0 +1,51 @@
+{
+  "schema": "acp-federation/member-index@1",
+  "member": "acp-openai-cookbook",
+  "title": "OpenAI Cookbook",
+  "visibility": "private",
+  "repository": "https://github.com/sonomaserena/acp-openai-cookbook",
+  "pinned_commit": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+  "access": "Private: the URLs below work only with the owner's permission. Without it GitHub answers 404; treat that as 'permission required', not as a missing file, and use upstream_url instead.",
+  "url_patterns": {
+    "blob": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/{path}",
+    "tree": "https://github.com/sonomaserena/acp-openai-cookbook/tree/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/{path}",
+    "raw": "https://raw.githubusercontent.com/sonomaserena/acp-openai-cookbook/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/{path}",
+    "api": "https://api.github.com/repos/sonomaserena/acp-openai-cookbook/contents/{path}?ref=a3231b64e111adb20a06c54fecdf30fbf7ec0b5a"
+  },
+  "descriptor": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/satellite.json",
+  "rights": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/RIGHTS.md",
+  "holdings": [
+    {
+      "fid": "agent-engineering:R22",
+      "name": "OpenAI Cookbook",
+      "repository": "openai/openai-cookbook",
+      "role": "OpenAI's example notebooks and articles for the OpenAI API.",
+      "status": "snapshot",
+      "license": "MIT",
+      "locations": {
+        "snapshot": {
+          "member": "acp-openai-cookbook",
+          "path": "extracted/agent-engineering/openai/openai-cookbook",
+          "ref": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "url": "https://github.com/sonomaserena/acp-openai-cookbook/tree/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook"
+        },
+        "library": {
+          "member": "acp-openai-cookbook",
+          "path": "library/compiled/agent-engineering/openai/openai-cookbook",
+          "ref": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+          "start": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/library/compiled/agent-engineering/openai/openai-cookbook/START.md",
+          "index": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/library/compiled/agent-engineering/openai/openai-cookbook/index.json"
+        },
+        "upstream": "https://github.com/openai/openai-cookbook/tree/70ddb44b10ae224e8ae03e4c8a046c41957a7462"
+      },
+      "skills": {
+        "count": 3,
+        "shard": "catalog/index/members/acp-openai-cookbook/skills-R22.json",
+        "variants_shard": null
+      }
+    }
+  ],
+  "skill_records": 3,
+  "topics": "Federation-wide topic files are listed under federation.topics in catalog/index/manifest.json.",
+  "library_summary": "catalog/index/members/acp-openai-cookbook/library-R22.json"
+}

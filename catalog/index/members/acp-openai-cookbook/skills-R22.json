@@ -1,0 +1,55 @@
+{
+  "schema": "acp-federation/skills@1",
+  "member": "acp-openai-cookbook",
+  "pinned_commit": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
+  "register": "agent-engineering:R22",
+  "repository": "openai/openai-cookbook",
+  "count": 3,
+  "skills": [
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/.codex/skills/docs-editor/SKILL.md",
+      "fid": "acp-openai-cookbook:skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/.codex/skills/docs-editor/SKILL.md",
+      "repository": "acp-openai-cookbook",
+      "register": "agent-engineering:R22",
+      "name": "docs-editor",
+      "path": "extracted/agent-engineering/openai/openai-cookbook/.codex/skills/docs-editor/SKILL.md",
+      "kind": "candidate",
+      "tags": "writing-publishing, knowledge-analysis",
+      "description": "Review and edit OpenAI Cookbook notebooks, Markdown, and MDX for technical accuracy, clarity, grammar, consistency, runnable examples, and repository publication requirements. Use for editorial reviews, pre-merge documentation checks, or notebook Markdown-cell sweeps in openai-cookbook.",
+      "basis": "SKILL.md front matter",
+      "resource": "acp-openai-cookbook:res-0fd92400f9b4cf76749e",
+      "url": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/.codex/skills/docs-editor/SKILL.md",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462//.codex/skills/docs-editor/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md",
+      "fid": "acp-openai-cookbook:skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md",
+      "repository": "acp-openai-cookbook",
+      "register": "agent-engineering:R22",
+      "name": "expense-review-policy",
+      "path": "extracted/agent-engineering/openai/openai-cookbook/examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md",
+      "kind": "example",
+      "tags": "specialist",
+      "description": "Review invoices and contracts against accounts-payable policy before human approval.",
+      "basis": "SKILL.md front matter",
+      "resource": "acp-openai-cookbook:res-bff2bea7151bae0b0f9e",
+      "url": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462//examples/agents_api/apps/document_review/skills/expense-review-policy/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+      "fid": "acp-openai-cookbook:skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+      "repository": "acp-openai-cookbook",
+      "register": "agent-engineering:R22",
+      "name": "bootstrap-realtime-eval",
+      "path": "extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+      "kind": "example",
+      "tags": "agent-systems, engineering",
+      "description": "Bootstrap a new realtime eval folder inside this cookbook repo by choosing the right harness from examples/evals/realtime_evals, scaffolding prompt/tools/data files, generating a useful README, and validating it with smoke, full eval, and test runs. Use when a user wants to start a new crawl,…",
+      "basis": "SKILL.md front matter",
+      "resource": "acp-openai-cookbook:res-628843872da020877b80",
+      "url": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+      "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462//examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md"
+    }
+  ]
+}

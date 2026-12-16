@@ -1,0 +1,164 @@
+{
+  "schema": "acp-federation/topic@1",
+  "tag": "writing-publishing",
+  "count": 25,
+  "note": "Federated skill records for this tag, canonical copies only; variants counts translations and adapter copies listed in the holding's variants shard. Hub skills for the same tag are in catalog/index/topics/.",
+  "skills": [
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/article-writing/SKILL.md",
+      "name": "article-writing",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 4
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/brand-voice/SKILL.md",
+      "name": "brand-voice",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 3
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/content-engine/SKILL.md",
+      "name": "content-engine",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 4
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/i18n-sync/SKILL.md",
+      "name": "i18n-sync",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/marketing-campaign/SKILL.md",
+      "name": "marketing-campaign",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/product-capability/SKILL.md",
+      "name": "product-capability",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 4
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/seo/SKILL.md",
+      "name": "seo",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 2
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/short-video-distribution/SKILL.md",
+      "name": "short-video-distribution",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/social-publisher/SKILL.md",
+      "name": "social-publisher",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/story-lifecycle/SKILL.md",
+      "name": "story-lifecycle",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/uncloud/SKILL.md",
+      "name": "uncloud",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/affaan-m/ECC/skills/video-editing/SKILL.md",
+      "name": "video-editing",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R02.json",
+      "variants": 3
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/content-builder-agent/skills/blog-post/SKILL.md",
+      "name": "blog-post",
+      "kind": "example",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R05.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/content-builder-agent/skills/social-media/SKILL.md",
+      "name": "social-media",
+      "kind": "example",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R05.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/deploy-content-writer/skills/blog-post/SKILL.md",
+      "name": "blog-post",
+      "kind": "example",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R05.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/examples/deploy-content-writer/skills/social-media/SKILL.md",
+      "name": "social-media",
+      "kind": "example",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R05.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/langchain-ai/deepagents/libs/code/examples/skills/arxiv-search/SKILL.md",
+      "name": "arxiv-search",
+      "kind": "example",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R05.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/board-ops/SKILL.md",
+      "name": "board-ops",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R19.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/codex/codex-rs/skills/src/assets/samples/imagegen/SKILL.md",
+      "name": "imagegen",
+      "kind": "example",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R04.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/inspect-fusion-design/SKILL.md",
+      "name": "inspect-fusion-design",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R14.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/community-plugins/plugins/local-review-workbench/skills/review-local-changes/SKILL.md",
+      "name": "review-local-changes",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R14.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/cloudflare-deploy/SKILL.md",
+      "name": "cloudflare-deploy",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R15.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.curated/netlify-deploy/SKILL.md",
+      "name": "netlify-deploy",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R15.json"
+    },
+    {
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/skills/skills/.system/imagegen/SKILL.md",
+      "name": "imagegen",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-agent-engineering/skills-R15.json"
+    },
+    {
+      "fid": "acp-openai-cookbook:skill:agent-engineering:extracted/agent-engineering/openai/openai-cookbook/.codex/skills/docs-editor/SKILL.md",
+      "name": "docs-editor",
+      "kind": "candidate",
+      "shard": "catalog/index/members/acp-openai-cookbook/skills-R22.json"
+    }
+  ]
+}

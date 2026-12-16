@@ -17,6 +17,8 @@
 
 For repository auditing, documentation, knowledge-library generation or machine-readiness, see [Repository Compiler](../resources/repository-compiler/README.md), a first-party linked CLI. Its implementation remains in [its own repository](https://github.com/sonomaserena/Repository-Compiler). Consult [reviewed machine-readable additions](additions.json) alongside the subject directory; these are authoritative post-v1 editorial records and may precede the next generated-view refresh. Historical edition counts remain unchanged.
 
+The [agent-engineering register](../catalog/AGENT-ENGINEERING.md) adds one Repository Compiler library per acquired repository under `library/compiled/agent-engineering/`, held in the satellite repositories ([acp-agent-engineering](https://github.com/sonomaserena/acp-agent-engineering/tree/9925f632ee144082699c78abb30a19e57f6cd65b/library/compiled/agent-engineering), and [acp-openai-cookbook](https://github.com/sonomaserena/acp-openai-cookbook/tree/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/library/compiled/agent-engineering) for the Cookbook, which is private). Each covers a single upstream repository at its pinned commit, with that commit's reviewed notes, and opens at its own START.md. They are generated output: rebuild one outside the repository with the recipe on the collection page and replace its folder whole. The rule below about keeping output outside Git applies to the compile of A Common Place itself. The reviewed additions for those repositories name the satellite that holds their files in `source.repository` and `source.member`, with a qualified ID in `source.fid`.
+
 ## Editions and evidence
 
 At [29571584](https://github.com/sonomaserena/a-common-place/commit/29571584b54366346cf1ad39a97b8e6c46bdc676), [The Skills Book](../catalog/skills-book/The_Skills_Book_v1.0.md) covers 258 candidates and 36 appendix entries. [The Resource Book](v1/The_Resource_Book_v1.0.md) adds 34 independent resources. The [Master Resource Inventory](v1/Master_Resource_Inventory_v1.0.md) explains all 2,504 structural records, including support material and external references.
@@ -46,6 +48,17 @@ Use a full Git history, Python 3.11+ and [Repository Compiler](https://github.co
 PYTHONPATH=../Repository-Compiler python3 library/refresh.py ../acp-compiled
 git diff -- library/views
 ```
+
+Reviewed records whose files are held in satellite repositories are checked against each satellite's own compile at the commit the [federation manifest](../catalog/index/federation.json) pins. Compile the satellite clone at that commit into its own external folder, then pass it:
+
+```sh
+PYTHONPATH=../Repository-Compiler python3 -m compiler compile ../acp-agent-engineering --ref <pinned commit> -o ../sat-compiled/acp-agent-engineering
+PYTHONPATH=../Repository-Compiler python3 library/refresh.py ../acp-compiled \
+  --member=acp-agent-engineering=../sat-compiled/acp-agent-engineering \
+  --member=acp-openai-cookbook=../sat-compiled/acp-openai-cookbook
+```
+
+Without a `--member` the refresh still runs, but marks those records not-checked in [views/federation.json](views/federation.json) rather than queueing them. Commit views produced with every satellite checked. The Cookbook satellite is private, so checking it needs a clone made with access.
 
 The command updates and independently checks HEAD. Reuse the same external output for incremental builds. Open its START.md, review.json, audit-delta.json and inventory.json for full coverage. Keep the entire output outside Git. Only derived subject files, routing, change notices and their exclusion manifest belong in [views](views/). Never edit them by hand.
 

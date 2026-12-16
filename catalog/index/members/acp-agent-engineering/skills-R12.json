@@ -1,0 +1,40 @@
+{
+  "schema": "acp-federation/skills@1",
+  "member": "acp-agent-engineering",
+  "pinned_commit": "9925f632ee144082699c78abb30a19e57f6cd65b",
+  "register": "agent-engineering:R12",
+  "repository": "openai/mcp-extensions",
+  "count": 2,
+  "skills": [
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
+      "repository": "acp-agent-engineering",
+      "register": "agent-engineering:R12",
+      "name": "bits-and-bolts",
+      "path": "extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
+      "kind": "candidate",
+      "tags": "agent-systems",
+      "description": "Browse, inspect, and pick reusable CAD parts with the Bits & Bolts plugin.",
+      "basis": "SKILL.md front matter",
+      "resource": "acp-agent-engineering:res-f444e31933cb7a6a91b9",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
+      "upstream_url": "https://github.com/openai/mcp-extensions/blob/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9//plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md"
+    },
+    {
+      "id": "skill:agent-engineering:extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/onboarding/SKILL.md",
+      "fid": "acp-agent-engineering:skill:agent-engineering:extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/onboarding/SKILL.md",
+      "repository": "acp-agent-engineering",
+      "register": "agent-engineering:R12",
+      "name": "onboarding",
+      "path": "extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/onboarding/SKILL.md",
+      "kind": "candidate",
+      "tags": "specialist",
+      "description": "Set measurement units and grid preferences, then open the Parts Library when the user chooses Set up for Bits & Bolts or asks for onboarding.",
+      "basis": "SKILL.md front matter",
+      "resource": "acp-agent-engineering:res-a2b09018d7f9923702f1",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/9925f632ee144082699c78abb30a19e57f6cd65b/extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/onboarding/SKILL.md",
+      "upstream_url": "https://github.com/openai/mcp-extensions/blob/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9//plugins/bits-and-bolts/skills/onboarding/SKILL.md"
+    }
+  ]
+}
