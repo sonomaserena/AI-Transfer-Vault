@@ -37,3 +37,5 @@ Use the owner's original acquisition list, verify its exact entries and deduplic
 - Incomplete and blocked items remain explicitly marked; no fabricated measurements or passing tests.
 
 Phase 3 recovery and rights exposure remain separately gated; this proposed process does not authorize retirement of the old acquisition branch.
+
+**First application:** [25-repository intake assessment](EXECUTION-RESEARCH-INTAKE.md) and [machine-readable register](EXECUTION-RESEARCH-INTAKE.json). This records candidate evidence, not acquired holdings or blanket rights clearance.
