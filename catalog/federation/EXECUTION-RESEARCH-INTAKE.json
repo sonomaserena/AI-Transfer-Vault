@@ -1,0 +1,1019 @@
+{
+  "schema": "acp-intake/assessment@1",
+  "date": "2026-12-15",
+  "source": "Owner's AI_Execution_Research_Repositories(1).csv (25 rows, original order)",
+  "hub_revision": "7659993e57f38b7ec977f2aa1ee3c08ea5c6d185",
+  "scope": "Initial intake assessment; no source copies or full rights clearance.",
+  "totals": {
+    "files": 68987,
+    "bytes": 2006502367,
+    "dispositions": {
+      "pilot": 6,
+      "review": 11,
+      "selective": 7,
+      "reference": 1
+    }
+  },
+  "records": [
+    {
+      "candidate_id": "EX-01",
+      "csv_index": 0,
+      "original_repository": "cloudflare/agents",
+      "upstream_repository": "cloudflare/agents",
+      "upstream_url": "https://github.com/cloudflare/agents",
+      "upstream_commit": "c0b41c0c2c0b839eb3232860bf87afc0134960d6",
+      "upstream_tree": "acd4493d8aa335044d3814dc6033922fcc2952fb",
+      "source_tree_url": "https://github.com/cloudflare/agents/tree/c0b41c0c2c0b839eb3232860bf87afc0134960d6",
+      "focus": "Programmatic execution and persistent agents",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 68810,
+        "file_count": 3492,
+        "raw_bytes": 36331192,
+        "largest_file_bytes": 983458,
+        "gitlinks": 0,
+        "media_like_paths": 9,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT",
+        "path": "LICENSE",
+        "blob_sha": "61cc9d46253c84da017eb24752d0264b433d8d7a",
+        "evidence": "https://github.com/cloudflare/agents/blob/c0b41c0c2c0b839eb3232860bf87afc0134960d6/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "NOTICE; third-party notices; embedded Codex harness and media",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-02",
+      "csv_index": 1,
+      "original_repository": "cloudflare/mcp",
+      "upstream_repository": "cloudflare/mcp",
+      "upstream_url": "https://github.com/cloudflare/mcp",
+      "upstream_commit": "4fcda295372bafd01d275789751e1036dc55a3f8",
+      "upstream_tree": "44fa233c46fda96e36c5b4b0847b80b5a7a913db",
+      "source_tree_url": "https://github.com/cloudflare/mcp/tree/4fcda295372bafd01d275789751e1036dc55a3f8",
+      "focus": "MCP tool architecture",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 20839,
+        "file_count": 2549,
+        "raw_bytes": 57651106,
+        "largest_file_bytes": 26862614,
+        "gitlinks": 0,
+        "media_like_paths": 1,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "evidence": "https://github.com/cloudflare/mcp/blob/4fcda295372bafd01d275789751e1036dc55a3f8/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "Large generated/source file; inspect purpose and assets",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-03",
+      "csv_index": 2,
+      "original_repository": "cloudflare/sandbox-sdk",
+      "upstream_repository": "cloudflare/sandbox-sdk",
+      "upstream_url": "https://github.com/cloudflare/sandbox-sdk",
+      "upstream_commit": "61cac81b53334b314e4a4daf04486b9cee9b65c2",
+      "upstream_tree": "5b0447f1c4219051a225f8c2ea1ac340f9f0c196",
+      "source_tree_url": "https://github.com/cloudflare/sandbox-sdk/tree/61cac81b53334b314e4a4daf04486b9cee9b65c2",
+      "focus": "Sandbox execution",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 77908,
+        "file_count": 298,
+        "raw_bytes": 2193325,
+        "largest_file_bytes": 628998,
+        "gitlinks": 0,
+        "media_like_paths": 0,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0 (root)",
+        "path": "LICENSE",
+        "blob_sha": "0d59321c73e9ee856b510280bf741c7a328d1299",
+        "evidence": "https://github.com/cloudflare/sandbox-sdk/blob/61cac81b53334b314e4a4daf04486b9cee9b65c2/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "pilot",
+      "rights_review_required": "Verify nested packages/sandbox/LICENSE and any additions to root terms",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-04",
+      "csv_index": 3,
+      "original_repository": "github/gh-aw",
+      "upstream_repository": "github/gh-aw",
+      "upstream_url": "https://github.com/github/gh-aw",
+      "upstream_commit": "852765c4acf8f1341fe5d410d0a4dde65f345c6a",
+      "upstream_tree": "46b213d8c22b5af700efd5250567c9bbd53cac76",
+      "source_tree_url": "https://github.com/github/gh-aw/tree/852765c4acf8f1341fe5d410d0a4dde65f345c6a",
+      "focus": "Repository-native workflows",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 4138278,
+        "file_count": 13855,
+        "raw_bytes": 506372975,
+        "largest_file_bytes": 71773974,
+        "gitlinks": 0,
+        "media_like_paths": 54,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT",
+        "path": "LICENSE",
+        "blob_sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
+        "evidence": "https://github.com/github/gh-aw/blob/852765c4acf8f1341fe5d410d0a4dde65f345c6a/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "selective",
+      "rights_review_required": "Review 71.8 MB file, generated artifacts, vendored license/notice files and fixture rights; avoid full mirror initially",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-05",
+      "csv_index": 4,
+      "original_repository": "openai/codex-action",
+      "upstream_repository": "openai/codex-action",
+      "upstream_url": "https://github.com/openai/codex-action",
+      "upstream_commit": "7c536bb5d85a1862fb9196883f1e73ac7f857114",
+      "upstream_tree": "5bd9ece64b772db4279d80a685dfeed9eed115fa",
+      "source_tree_url": "https://github.com/openai/codex-action/tree/7c536bb5d85a1862fb9196883f1e73ac7f857114",
+      "focus": "Codex workflow execution",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 16434,
+        "file_count": 33,
+        "raw_bytes": 3964161,
+        "largest_file_bytes": 3698346,
+        "gitlinks": 0,
+        "media_like_paths": 0,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "4606e72e042564097e8780d66c1d4dcb611869bd",
+        "evidence": "https://github.com/openai/codex-action/blob/7c536bb5d85a1862fb9196883f1e73ac7f857114/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "pilot",
+      "rights_review_required": "Read NOTICE and check bundled dependencies in large generated file",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-06",
+      "csv_index": 5,
+      "original_repository": "anthropics/claude-code-action",
+      "upstream_repository": "anthropics/claude-code-action",
+      "upstream_url": "https://github.com/anthropics/claude-code-action",
+      "upstream_commit": "ea94c5a800710a9cf760c5eb9ba06f3a3d36851b",
+      "upstream_tree": "62fa9cf073436eb353fcad363356f819c119c11a",
+      "source_tree_url": "https://github.com/anthropics/claude-code-action/tree/ea94c5a800710a9cf760c5eb9ba06f3a3d36851b",
+      "focus": "Claude workflow execution",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 4059,
+        "file_count": 270,
+        "raw_bytes": 2073186,
+        "largest_file_bytes": 68417,
+        "gitlinks": 0,
+        "media_like_paths": 0,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT",
+        "path": "LICENSE",
+        "blob_sha": "3fa6a64e52f30d3ad836f98b3f0da6f4b6263bb8",
+        "evidence": "https://github.com/anthropics/claude-code-action/blob/ea94c5a800710a9cf760c5eb9ba06f3a3d36851b/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "pilot",
+      "rights_review_required": "Review base-action/LICENSE and source scope",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-07",
+      "csv_index": 6,
+      "original_repository": "oraios/serena",
+      "upstream_repository": "oraios/serena",
+      "upstream_url": "https://github.com/oraios/serena",
+      "upstream_commit": "15c49a362957deeb31adacabe482ec1e32b1667c",
+      "upstream_tree": "fd9d94425a2a6a88bfd0899bd38f09b99b9b7f93",
+      "source_tree_url": "https://github.com/oraios/serena/tree/15c49a362957deeb31adacabe482ec1e32b1667c",
+      "focus": "Semantic code navigation and editing",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 13429,
+        "file_count": 1224,
+        "raw_bytes": 9729363,
+        "largest_file_bytes": 527401,
+        "gitlinks": 0,
+        "media_like_paths": 12,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT (SolidLSP); GPL-3.0-or-later (Serena and combined distribution)",
+        "path": "LICENSE",
+        "blob_sha": "c738366dedbd850de1fc01a0d4d2777b23370e84",
+        "evidence": "https://github.com/oraios/serena/blob/15c49a362957deeb31adacabe482ec1e32b1667c/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "Per-component terms and GPL obligations; preserve LICENSES/ and assess media",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-08",
+      "csv_index": 7,
+      "original_repository": "SWE-agent/SWE-agent",
+      "upstream_repository": "SWE-agent/SWE-agent",
+      "upstream_url": "https://github.com/SWE-agent/SWE-agent",
+      "upstream_commit": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+      "upstream_tree": "6cb89148f6a6cc5c4da670a5cec7707f50bb3591",
+      "source_tree_url": "https://github.com/SWE-agent/SWE-agent/tree/3ea751c087f32b16e039a2233dd6eefecef325d5",
+      "focus": "Agent-computer interface",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 72013,
+        "file_count": 409,
+        "raw_bytes": 36068366,
+        "largest_file_bytes": 21260965,
+        "gitlinks": 0,
+        "media_like_paths": 18,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT",
+        "path": "LICENSE",
+        "blob_sha": "e702436e21844c5c519de31ab68277a6d3b427d9",
+        "evidence": "https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "Large files, benchmarks/assets and test fixtures need review",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-09",
+      "csv_index": 8,
+      "original_repository": "SWE-agent/mini-swe-agent",
+      "upstream_repository": "SWE-agent/mini-swe-agent",
+      "upstream_url": "https://github.com/SWE-agent/mini-swe-agent",
+      "upstream_commit": "04d809ceab9df28f9adaed044884180159172930",
+      "upstream_tree": "05aef37afee93a52cea7d571b00d435f28c81bd6",
+      "source_tree_url": "https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930",
+      "focus": "Minimal agent loop",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 20306,
+        "file_count": 221,
+        "raw_bytes": 1527762,
+        "largest_file_bytes": 342650,
+        "gitlinks": 0,
+        "media_like_paths": 2,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT",
+        "path": "LICENSE.md",
+        "blob_sha": "503821c9dbe06f13a48e54088eb6cd203adb407f",
+        "evidence": "https://github.com/SWE-agent/mini-swe-agent/blob/04d809ceab9df28f9adaed044884180159172930/LICENSE.md",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "pilot",
+      "rights_review_required": "Inspect two media-like paths and test data",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-10",
+      "csv_index": 9,
+      "original_repository": "Aider-AI/aider",
+      "upstream_repository": "Aider-AI/aider",
+      "upstream_url": "https://github.com/Aider-AI/aider",
+      "upstream_commit": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "upstream_tree": "3a8257195db51e5c5cd3680dfd2022027f9c7904",
+      "source_tree_url": "https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "focus": "Repository mapping and coding interface",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 140356,
+        "file_count": 691,
+        "raw_bytes": 77744649,
+        "largest_file_bytes": 13679407,
+        "gitlinks": 0,
+        "media_like_paths": 56,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE.txt",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "selective",
+      "rights_review_required": "Review large media, fixtures and generated artifacts; prioritize repo-map implementation",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-11",
+      "csv_index": 10,
+      "original_repository": "tree-sitter/tree-sitter",
+      "upstream_repository": "tree-sitter/tree-sitter",
+      "upstream_url": "https://github.com/tree-sitter/tree-sitter",
+      "upstream_commit": "4f55ce652eca7bffe6239e3eb0cfc48940748796",
+      "upstream_tree": "630503c68b169848bb9579f1114c88e65849f2f8",
+      "source_tree_url": "https://github.com/tree-sitter/tree-sitter/tree/4f55ce652eca7bffe6239e3eb0cfc48940748796",
+      "focus": "Structural code parsing",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 25096,
+        "file_count": 705,
+        "raw_bytes": 4739878,
+        "largest_file_bytes": 208177,
+        "gitlinks": 0,
+        "media_like_paths": 4,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT (root)",
+        "path": "LICENSE",
+        "blob_sha": "971b81f9a86c0c91827e225aeac9159a13bfd3c1",
+        "evidence": "https://github.com/tree-sitter/tree-sitter/blob/4f55ce652eca7bffe6239e3eb0cfc48940748796/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "Nested crate, Unicode and libc terms",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-12",
+      "csv_index": 11,
+      "original_repository": "sourcegraph/scip",
+      "upstream_repository": "scip-code/scip",
+      "upstream_url": "https://github.com/scip-code/scip",
+      "upstream_commit": "c3a4ab4db743a9bbd5a056edb79b5a0aa2394246",
+      "upstream_tree": "55ebfb1871e14fbded27e433d6a560c88ec9611c",
+      "source_tree_url": "https://github.com/scip-code/scip/tree/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246",
+      "focus": "Code intelligence protocol",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 3242,
+        "file_count": 226,
+        "raw_bytes": 2812061,
+        "largest_file_bytes": 461002,
+        "gitlinks": 0,
+        "media_like_paths": 0,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "evidence": "https://github.com/scip-code/scip/blob/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "pilot",
+      "rights_review_required": "Original CSV sourcegraph/scip redirects; inspect binding license files",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-13",
+      "csv_index": 12,
+      "original_repository": "temporalio/temporal",
+      "upstream_repository": "temporalio/temporal",
+      "upstream_url": "https://github.com/temporalio/temporal",
+      "upstream_commit": "d79f955886cd59b4dd5591698141fff3e60eaff6",
+      "upstream_tree": "a936440ca96f410d13077f0dcc7f798c000601d6",
+      "source_tree_url": "https://github.com/temporalio/temporal/tree/d79f955886cd59b4dd5591698141fff3e60eaff6",
+      "focus": "Durable workflow execution",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 187375,
+        "file_count": 4561,
+        "raw_bytes": 49051350,
+        "largest_file_bytes": 661580,
+        "gitlinks": 1,
+        "media_like_paths": 0,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT (root)",
+        "path": "LICENSE",
+        "blob_sha": "3349f76795f4409cba6ae18ea56adf9fbd8346f3",
+        "evidence": "https://github.com/temporalio/temporal/blob/d79f955886cd59b4dd5591698141fff3e60eaff6/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "selective",
+      "rights_review_required": "One gitlink; nested licenses; do not silently fetch or claim submodule content",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-14",
+      "csv_index": 13,
+      "original_repository": "modelcontextprotocol/ext-tasks",
+      "upstream_repository": "modelcontextprotocol/ext-tasks",
+      "upstream_url": "https://github.com/modelcontextprotocol/ext-tasks",
+      "upstream_commit": "09781e83a0ff0367b7df591ceb21ad9562d0e229",
+      "upstream_tree": "10720810135de4b9efc2157aac77170b39c23f2d",
+      "source_tree_url": "https://github.com/modelcontextprotocol/ext-tasks/tree/09781e83a0ff0367b7df591ceb21ad9562d0e229",
+      "focus": "Asynchronous MCP task handling",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 487,
+        "file_count": 93,
+        "raw_bytes": 2252755,
+        "largest_file_bytes": 287601,
+        "gitlinks": 0,
+        "media_like_paths": 1,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "83721348b21415bc1cda345305f21d17b9de95e2",
+        "evidence": "https://github.com/modelcontextprotocol/ext-tasks/blob/09781e83a0ff0367b7df591ceb21ad9562d0e229/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "pilot",
+      "rights_review_required": "Nested LICENSE identical blob; review public/mcp.png branding and generated schemas",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-15",
+      "csv_index": 14,
+      "original_repository": "agentclientprotocol/agent-client-protocol",
+      "upstream_repository": "agentclientprotocol/agent-client-protocol",
+      "upstream_url": "https://github.com/agentclientprotocol/agent-client-protocol",
+      "upstream_commit": "2624ef67b53d50f4802a8a41b303b93501d45ed5",
+      "upstream_tree": "6513c9f55758e115f4eb0160ca167beb4352fe8e",
+      "source_tree_url": "https://github.com/agentclientprotocol/agent-client-protocol/tree/2624ef67b53d50f4802a8a41b303b93501d45ed5",
+      "focus": "Agent-client interoperability",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 44144,
+        "file_count": 326,
+        "raw_bytes": 46169842,
+        "largest_file_bytes": 15731559,
+        "gitlinks": 0,
+        "media_like_paths": 14,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "1de02305f81f6dc087b6229a1d86a31774d2fa31",
+        "evidence": "https://github.com/agentclientprotocol/agent-client-protocol/blob/2624ef67b53d50f4802a8a41b303b93501d45ed5/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "Large media/fixtures and branding review",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-16",
+      "csv_index": 15,
+      "original_repository": "agentclientprotocol/codex-acp",
+      "upstream_repository": "agentclientprotocol/codex-acp",
+      "upstream_url": "https://github.com/agentclientprotocol/codex-acp",
+      "upstream_commit": "1e3de7b654dba706d141ffb364b58dc25fa311ed",
+      "upstream_tree": "4768c6e47e9a22126c5b60264e229103d5b81b4c",
+      "source_tree_url": "https://github.com/agentclientprotocol/codex-acp/tree/1e3de7b654dba706d141ffb364b58dc25fa311ed",
+      "focus": "Codex ACP adapter",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 6103,
+        "file_count": 2020,
+        "raw_bytes": 6984779,
+        "largest_file_bytes": 353747,
+        "gitlinks": 0,
+        "media_like_paths": 0,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0 (root)",
+        "path": "LICENSE",
+        "blob_sha": "e4cb53bab52706dee36dc2de34e202e8a917a2a5",
+        "evidence": "https://github.com/agentclientprotocol/codex-acp/blob/1e3de7b654dba706d141ffb364b58dc25fa311ed/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "File-count trigger; inspect generated/vendored paths and notices",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-17",
+      "csv_index": 16,
+      "original_repository": "agentclientprotocol/claude-agent-acp",
+      "upstream_repository": "agentclientprotocol/claude-agent-acp",
+      "upstream_url": "https://github.com/agentclientprotocol/claude-agent-acp",
+      "upstream_commit": "4443eb471401a3669f69da85730a3e5da8800524",
+      "upstream_tree": "b30a371c5936eb9a6374b0679d0a79d0a90d0d65",
+      "source_tree_url": "https://github.com/agentclientprotocol/claude-agent-acp/tree/4443eb471401a3669f69da85730a3e5da8800524",
+      "focus": "Claude ACP adapter",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 11577,
+        "file_count": 467,
+        "raw_bytes": 8708144,
+        "largest_file_bytes": 1187221,
+        "gitlinks": 0,
+        "media_like_paths": null,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "c24b053560354d8261d5132edaa3d30b2d1cb1f3",
+        "evidence": "https://github.com/agentclientprotocol/claude-agent-acp/blob/4443eb471401a3669f69da85730a3e5da8800524/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "Inspect third-party/fixture scope; media count not measured in successful tree request",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-18",
+      "csv_index": 17,
+      "original_repository": "e2b-dev/E2B",
+      "upstream_repository": "e2b-dev/E2B",
+      "upstream_url": "https://github.com/e2b-dev/E2B",
+      "upstream_commit": "9012acf1c7816512a677ce4deb9b99c4f4acdf7f",
+      "upstream_tree": "39375320dfd523ff7f8fb593758a5d10ca11b63d",
+      "source_tree_url": "https://github.com/e2b-dev/E2B/tree/9012acf1c7816512a677ce4deb9b99c4f4acdf7f",
+      "focus": "AI execution sandboxes",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 134706,
+        "file_count": 1311,
+        "raw_bytes": 9176296,
+        "largest_file_bytes": 843278,
+        "gitlinks": 0,
+        "media_like_paths": 7,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+        "evidence": "https://github.com/e2b-dev/E2B/blob/9012acf1c7816512a677ce4deb9b99c4f4acdf7f/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "SDK-specific LICENSE and NOTICE files; media and hosted-cost distinction",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-19",
+      "csv_index": 18,
+      "original_repository": "e2b-dev/runtime",
+      "upstream_repository": "e2b-dev/runtime",
+      "upstream_url": "https://github.com/e2b-dev/runtime",
+      "upstream_commit": "d99bd4ed307e002c960d935778957426ac90f25f",
+      "upstream_tree": "452e4e09141a32c778d26e2a1648bedf710e9037",
+      "source_tree_url": "https://github.com/e2b-dev/runtime/tree/d99bd4ed307e002c960d935778957426ac90f25f",
+      "focus": "Sandbox runtime",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 108106,
+        "file_count": 3619,
+        "raw_bytes": 30166453,
+        "largest_file_bytes": 1718285,
+        "gitlinks": 0,
+        "media_like_paths": 6,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+        "evidence": "https://github.com/e2b-dev/runtime/blob/d99bd4ed307e002c960d935778957426ac90f25f/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "File-count trigger; inspect infrastructure fixtures; no service deployment",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-20",
+      "csv_index": 19,
+      "original_repository": "harbor-framework/terminal-bench",
+      "upstream_repository": "harbor-framework/terminal-bench",
+      "upstream_url": "https://github.com/harbor-framework/terminal-bench",
+      "upstream_commit": "8d13a232511b6eb7ce4e2b68ec0decd53df72cc5",
+      "upstream_tree": "2095f8a444af15c2bb1ca0c4039d74f06e60a00e",
+      "source_tree_url": "https://github.com/harbor-framework/terminal-bench/tree/8d13a232511b6eb7ce4e2b68ec0decd53df72cc5",
+      "focus": "Terminal evaluation",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 522139,
+        "file_count": 4759,
+        "raw_bytes": 604098519,
+        "largest_file_bytes": 99277085,
+        "gitlinks": 0,
+        "media_like_paths": 484,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0 (root)",
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "evidence": "https://github.com/harbor-framework/terminal-bench/blob/8d13a232511b6eb7ce4e2b68ec0decd53df72cc5/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "selective",
+      "rights_review_required": "99.3 MB file, many task-level data licenses, third-party datasets/fixtures; no bulk public mirror",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-21",
+      "csv_index": 20,
+      "original_repository": "facebookresearch/TUA-Bench",
+      "upstream_repository": "facebookresearch/TUA-Bench",
+      "upstream_url": "https://github.com/facebookresearch/TUA-Bench",
+      "upstream_commit": "ab71bf8c88f09e98323b47b3980189bf88bc2eba",
+      "upstream_tree": "636a3e79c5f5a430aefece9d77795ebb5ed8cfc4",
+      "source_tree_url": "https://github.com/facebookresearch/TUA-Bench/tree/ab71bf8c88f09e98323b47b3980189bf88bc2eba",
+      "focus": "General-purpose terminal evaluation",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 5857,
+        "file_count": 1981,
+        "raw_bytes": 97781682,
+        "largest_file_bytes": 4419661,
+        "gitlinks": 0,
+        "media_like_paths": 13,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "CC-BY-NC-4.0",
+        "path": "LICENSE",
+        "blob_sha": "c657cab45c850057a63b3605897f5195f3c4ac02",
+        "evidence": "https://github.com/facebookresearch/TUA-Bench/blob/ab71bf8c88f09e98323b47b3980189bf88bc2eba/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "reference",
+      "rights_review_required": "Noncommercial restriction; public upstream reference only pending use-specific review",
+      "placement_candidate": "pinned external reference",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-22",
+      "csv_index": 21,
+      "original_repository": "promptfoo/promptfoo",
+      "upstream_repository": "promptfoo/promptfoo",
+      "upstream_url": "https://github.com/promptfoo/promptfoo",
+      "upstream_commit": "fe106340735f72245690793f6125a087002f72d2",
+      "upstream_tree": "2739827ff0fbe9a150101085e00984b4daba934b",
+      "source_tree_url": "https://github.com/promptfoo/promptfoo/tree/fe106340735f72245690793f6125a087002f72d2",
+      "focus": "Evaluation and security testing",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 862626,
+        "file_count": 5890,
+        "raw_bytes": 232698156,
+        "largest_file_bytes": 7566474,
+        "gitlinks": 0,
+        "media_like_paths": 527,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT (root)",
+        "path": "LICENSE",
+        "blob_sha": "af3fa111d9303b3041d225fb851534e50a4bbec2",
+        "evidence": "https://github.com/promptfoo/promptfoo/blob/fe106340735f72245690793f6125a087002f72d2/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "selective",
+      "rights_review_required": "Many media/fixtures, vendored licenses; prioritize evaluation and policy code/docs",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-23",
+      "csv_index": 22,
+      "original_repository": "langfuse/langfuse",
+      "upstream_repository": "langfuse/langfuse",
+      "upstream_url": "https://github.com/langfuse/langfuse",
+      "upstream_commit": "b113ad6592ede65ae8b206669edac98e7907db3f",
+      "upstream_tree": "7a88be8b3a7e2056258e1fd73376e1064b3eab3c",
+      "source_tree_url": "https://github.com/langfuse/langfuse/tree/b113ad6592ede65ae8b206669edac98e7907db3f",
+      "focus": "Observability and traces",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 316158,
+        "file_count": 9758,
+        "raw_bytes": 74799319,
+        "largest_file_bytes": 1768410,
+        "gitlinks": 0,
+        "media_like_paths": 32,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "MIT outside specified enterprise paths; ee/LICENSE inside",
+        "path": "LICENSE",
+        "blob_sha": "eaa2e5e444c8634f35b2a1137f7ea06e8353f475",
+        "evidence": "https://github.com/langfuse/langfuse/blob/b113ad6592ede65ae8b206669edac98e7907db3f/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "selective",
+      "rights_review_required": "Exclude or independently clear ee/, web/src/ee/, worker/src/ee/, packages/shared/src/server/ee/; inspect vendor notices",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-24",
+      "csv_index": 23,
+      "original_repository": "modelcontextprotocol/inspector",
+      "upstream_repository": "modelcontextprotocol/inspector",
+      "upstream_url": "https://github.com/modelcontextprotocol/inspector",
+      "upstream_commit": "e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a",
+      "upstream_tree": "5eb0ddc5598bc0bfb0ae26f3cebb6d433332541f",
+      "source_tree_url": "https://github.com/modelcontextprotocol/inspector/tree/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a",
+      "focus": "MCP debugging and validation",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 43614,
+        "file_count": 2074,
+        "raw_bytes": 25846900,
+        "largest_file_bytes": 486100,
+        "gitlinks": 0,
+        "media_like_paths": 40,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0 / legacy MIT / docs CC-BY-4.0",
+        "path": "LICENSE",
+        "blob_sha": "4a93985763241755401a10678395303de4e720ba",
+        "evidence": "https://github.com/modelcontextprotocol/inspector/blob/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "review",
+      "rights_review_required": "Preserve license transition and attribution; inspect media",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    },
+    {
+      "candidate_id": "EX-25",
+      "csv_index": 24,
+      "original_repository": "open-policy-agent/opa",
+      "upstream_repository": "open-policy-agent/opa",
+      "upstream_url": "https://github.com/open-policy-agent/opa",
+      "upstream_commit": "5774d2ab488d48f11f66dc1fa680ee19f1df4861",
+      "upstream_tree": "0a7a54ab44a48238cc49771d5b7f40d8194dc641",
+      "source_tree_url": "https://github.com/open-policy-agent/opa/tree/5774d2ab488d48f11f66dc1fa680ee19f1df4861",
+      "focus": "Policy and authorization",
+      "duplicate_check": {
+        "exact_federation_holding_or_external_reference": false,
+        "scope": "live federation manifest; full hub legacy and indirect-resource duplicate review pending"
+      },
+      "metrics": {
+        "git_repository_size_kib": 3762229,
+        "file_count": 8155,
+        "raw_bytes": 77560148,
+        "largest_file_bytes": 5088914,
+        "gitlinks": 0,
+        "media_like_paths": 307,
+        "packed_snapshot_bytes": null,
+        "measurement_method": "GitHub repository metadata and complete recursive tree at the observed revision; sum of blob sizes including repeated paths, not packed storage; gitlinks excluded from blob count"
+      },
+      "root_license": {
+        "classification": "Apache-2.0 (root)",
+        "path": "LICENSE",
+        "blob_sha": "8f71f43fee3f78649d238238cbde51e6d7055c82",
+        "evidence": "https://github.com/open-policy-agent/opa/blob/5774d2ab488d48f11f66dc1fa680ee19f1df4861/LICENSE",
+        "review_scope": "opening license text read; component and third-party review still open"
+      },
+      "recommended_disposition": "selective",
+      "rights_review_required": "Large file count; nested third-party licenses; prioritize policy engine and documentation",
+      "placement_candidate": "acp-agent-engineering, subject to rights and scope review",
+      "scope_and_omissions": null,
+      "cost_authorization": "zero additional cost; no paid infrastructure",
+      "decision_status": "assessment-only; not acquired",
+      "compiler_status": "not run",
+      "verification": "upstream metadata, commit/tree, tree metrics and root-license opening verified; no destination snapshot"
+    }
+  ]
+}
