@@ -56,7 +56,7 @@ The batch was acquired outside this repository and staged as a Git patch in [acp
 - Every snapshot file matches the upstream Git blob recorded in its evidence file. Each library was recompiled independently with engine `80c9ac6` from a commit of its selected files, and came out identical to the held library apart from the local commit SHA.
 - The satellite copy of this register (`catalog/execution-research/pinned-intake.json`) is byte-identical to [EXECUTION-RESEARCH-INTAKE.json](EXECUTION-RESEARCH-INTAKE.json).
 
-The hub records the batch in the [federation manifest](../index/federation.json), the [member index](../index/members/acp-agent-engineering.json), the [collection shard](../index/collections/agent-engineering.json) and the [collection page](../AGENT-ENGINEERING.md#execution-research). acp-agent-engineering is pinned at `45b47b84ee62c60c5a409a396c3c35c4363e9331`, the head of PR #2. If that PR is merged other than by fast-forward, re-pin to the merge commit.
+The hub records the batch in the [federation manifest](../index/federation.json), the [member index](../index/members/acp-agent-engineering.json), the [collection shard](../index/collections/agent-engineering.json) and the [collection page](../AGENT-ENGINEERING.md#execution-research). acp-agent-engineering is pinned at `45b47b84ee62c60c5a409a396c3c35c4363e9331`. PR #2 was merged by fast-forward, so that commit is the satellite's `main`.
 
-Still open: no entry has a semantic review or a use-specific rights review, and EX-21 needs one before any use. The Cookbook stayed frozen and A Place of Inquiry inactive throughout.
+Still open: the semantic reviews and EX-21's rights review are listed in the [editorial backlog](EDITORIAL-BACKLOG.md). The Cookbook stayed frozen and A Place of Inquiry inactive throughout.
 
