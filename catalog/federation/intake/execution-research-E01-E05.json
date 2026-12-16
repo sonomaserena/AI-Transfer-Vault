@@ -1,0 +1,101 @@
+{
+  "schema": "acp-intake/preflight@1",
+  "note": "GitHub repository size KB is not packed snapshot size. Root license header is preliminary evidence only. No source copied, full tree, nested licensing, exact size and compilation unverified.",
+  "records": [
+    {
+      "id": "E01",
+      "repo": "cloudflare/agents",
+      "url": "https://github.com/cloudflare/agents",
+      "purpose": "Programmatic tools and persistent agent harness",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "cloudflare/agents",
+      "size_kb": 68810,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "c0b41c0c2c0b839eb3232860bf87afc0134960d6",
+      "license": {
+        "path": "LICENSE",
+        "sha": "61cc9d46253c84da017eb24752d0264b433d8d7a",
+        "header": "MIT License Copyright (c) 2025 Cloudflare, Inc.\n\nPermission is hereby granted, free of\ncharge, to any person obtaining a copy of this software and associated\ndocumentation files (the \"Software\"), to deal in the Software without\nrestriction, including",
+        "url": "https://github.com/cloudflare/agents/blob/c0b41c0c2c0b839eb3232860bf87afc0134960d6/LICENSE"
+      }
+    },
+    {
+      "id": "E02",
+      "repo": "cloudflare/mcp",
+      "url": "https://github.com/cloudflare/mcp",
+      "purpose": "MCP search and execution",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "cloudflare/mcp",
+      "size_kb": 20839,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "4fcda295372bafd01d275789751e1036dc55a3f8",
+      "license": {
+        "path": "LICENSE",
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
+        "url": "https://github.com/cloudflare/mcp/blob/4fcda295372bafd01d275789751e1036dc55a3f8/LICENSE"
+      }
+    },
+    {
+      "id": "E03",
+      "repo": "cloudflare/sandbox-sdk",
+      "url": "https://github.com/cloudflare/sandbox-sdk",
+      "purpose": "Sandboxed command execution",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "cloudflare/sandbox-sdk",
+      "size_kb": 77908,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "61cac81b53334b314e4a4daf04486b9cee9b65c2",
+      "license": {
+        "path": "LICENSE",
+        "sha": "0d59321c73e9ee856b510280bf741c7a328d1299",
+        "header": "                              Apache License\n                        Version 2.0, January 2004\n                     http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n   \"License\" shall mea",
+        "url": "https://github.com/cloudflare/sandbox-sdk/blob/61cac81b53334b314e4a4daf04486b9cee9b65c2/LICENSE"
+      }
+    },
+    {
+      "id": "E04",
+      "repo": "github/gh-aw",
+      "url": "https://github.com/github/gh-aw",
+      "purpose": "Repository agent workflows",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "github/gh-aw",
+      "size_kb": 4138278,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "852765c4acf8f1341fe5d410d0a4dde65f345c6a",
+      "license": {
+        "path": "LICENSE",
+        "sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
+        "header": "MIT License\n\nCopyright GitHub, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without lim",
+        "url": "https://github.com/github/gh-aw/blob/852765c4acf8f1341fe5d410d0a4dde65f345c6a/LICENSE"
+      }
+    },
+    {
+      "id": "E05",
+      "repo": "openai/codex-action",
+      "url": "https://github.com/openai/codex-action",
+      "purpose": "Codex repository workflows",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "openai/codex-action",
+      "size_kb": 16434,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "7c536bb5d85a1862fb9196883f1e73ac7f857114",
+      "license": {
+        "path": "LICENSE",
+        "sha": "4606e72e042564097e8780d66c1d4dcb611869bd",
+        "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1.  Definitions.\n\n    \"License",
+        "url": "https://github.com/openai/codex-action/blob/7c536bb5d85a1862fb9196883f1e73ac7f857114/LICENSE"
+      }
+    }
+  ]
+}
