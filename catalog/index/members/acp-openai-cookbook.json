@@ -5,7 +5,7 @@
   "visibility": "private",
   "repository": "https://github.com/sonomaserena/acp-openai-cookbook",
   "pinned_commit": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
-  "access": "Private: the URLs below work only with the owner's permission. Without it GitHub answers 404; treat that as 'permission required', not as a missing file, and use upstream_url instead.",
+  "access": "Owner-directed pause; private preserved snapshot. Do not route routine discovery here. Explicit owner-directed Cookbook research only, subject to GitHub permissions. Historical references retained.",
   "url_patterns": {
     "blob": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/{path}",
     "tree": "https://github.com/sonomaserena/acp-openai-cookbook/tree/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/{path}",
@@ -47,5 +47,7 @@
   ],
   "skill_records": 3,
   "topics": "Federation-wide topic files are listed under federation.topics in catalog/index/manifest.json.",
-  "library_summary": "catalog/index/members/acp-openai-cookbook/library-R22.json"
+  "library_summary": "catalog/index/members/acp-openai-cookbook/library-R22.json",
+  "status": "frozen",
+  "operational": false
 }
