@@ -1,6 +1,6 @@
 # The library network
 
-**Operating notice — Cookbook paused:** The private OpenAI Cookbook satellite is frozen (`operational: false`) by owner decision. Preserve its records, pins and provenance, but exclude it from routine discovery, acquisition, refresh and retrieval. This applies to legacy topic, library and collection routes as well as member indexes. Explicit owner-directed Cookbook work and reactivation require separate authorization. A Place of Inquiry remains planned and inactive. See [federation operating decision](federation/COOKBOOK-PAUSE.md).
+**Operating notice — Cookbook paused:** The private OpenAI Cookbook satellite is frozen (`operational: false`) by owner decision. Preserve its records, pins and provenance, but exclude it from routine discovery, acquisition, refresh and retrieval. This applies to legacy topic, library and collection routes as well as member indexes. Explicit owner-directed Cookbook work and reactivation require separate authorization. A Place of Inquiry is an active research affiliate (owner decision, 2026-12-16). See [federation operating decision](federation/COOKBOOK-PAUSE.md).
 
 [Start](START.md) · [Federation manifest](index/federation.json) · [Schema](index/federation.schema.json) · [Member indexes](index/members/) · [Agent engineering](AGENT-ENGINEERING.md)
 
@@ -15,9 +15,9 @@ A Common Place is the one place to start. Some holdings are too large to keep in
 | a-common-place | Hub | Every index and record; the collections kept here, including Superpowers (R03) | Public | Active | the branch you are reading |
 | [acp-agent-engineering](https://github.com/sonomaserena/acp-agent-engineering) | Satellite | Snapshots R02 and R04 to R21, 19 compiled libraries (R03's included), and 24 rights-scoped execution research snapshots (EX-01 to EX-25, except EX-21) with their libraries | Public | Active | `b947f5adb780d756762db1495e9102d02042b90b` |
 | [acp-openai-cookbook](https://github.com/sonomaserena/acp-openai-cookbook) | Satellite | The complete OpenAI Cookbook snapshot (R22), datasets and media included, and its library | Private | Frozen | `a3231b64e111adb20a06c54fecdf30fbf7ec0b5a` |
-| A Place of Inquiry | Research affiliate | Nothing yet | Private (stated by owner) | Planned, not in use | none |
+| [A Place of Inquiry](https://github.com/sonomaserena/A-Place-of-Inquiry) | Research affiliate | 21 full repository copies (ACC-0001 to ACC-0021) on Dots, cross-agent bridges, persistent agents and coordination, plus Serena's inquiries | Public | Active | `9ada9da3ffd459ce23f70bd4f97b510e904f3ce9` |
 
-Visibility was read from GitHub on 2026-12-16, except for A Place of Inquiry, which was not inspected.
+Visibility was read from GitHub on 2026-12-16.
 
 ## Finding something
 
@@ -28,6 +28,8 @@ For agent harnesses, skills, plugins and MCP tooling, the chain is short:
 1. [Agent engineering](AGENT-ENGINEERING.md) for people, or the [member index](index/members/acp-agent-engineering.json) for machines. Each holding lists its snapshot, its compiled library and its upstream repository, all at pinned commits.
 2. A federated topic file such as [agent-systems](index/members/topics/agent-systems.json) or [engineering](index/members/topics/engineering.json) for skills by subject. These are small and list canonical skills only.
 3. One skills shard, such as [skills-R16.json](index/members/acp-agent-engineering/skills-R16.json), for full descriptions and exact URLs.
+
+For Dots, cross-agent bridges and messaging, persistent agents and multi-agent coordination, go to A Place of Inquiry's [member index](index/members/a-place-of-inquiry.json). Each holding there gives its copy and its catalog card at the pinned commit, plus the upstream repository.
 4. The file itself, from the record's `url`.
 
 For explicit owner-directed Cookbook research only, the preserved historical route works the same way through its [member index](index/members/acp-openai-cookbook.json). Because that satellite is private, a [summary of its compiled library](index/members/acp-openai-cookbook/library-R22.json) is kept here, with every record's title, kind, path and a public upstream link, so it can be searched without access.
@@ -82,9 +84,9 @@ The compiler's A Common Place profile requires every skill path in [registry.jso
 
 ## Research affiliates
 
-An affiliate is a related library that keeps its own repository and its own catalog, rather than a satellite holding files for the hub. A Place of Inquiry, a private research repository, is listed as a planned affiliate. The aim is discovery in both directions, so its records can be found from here and these from there, with citations across repositories in the same `<member>:<local-id>` form, all subject to each reader's permissions.
+An affiliate is a related library that keeps its own repository and its own catalog, rather than a satellite holding files for the hub. A Place of Inquiry is Serena's research library and an active affiliate since 2026-12-16. Discovery runs in both directions: its holdings can be found from here through its member index, and its [descriptor](https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/affiliate.json) points back to this hub. Citations across repositories use the same `<member>:<local-id>` form, such as `a-place-of-inquiry:ACC-0016`.
 
-For now it is a placeholder and nothing more. It isn't a knowledge source: route no discovery to it and cite nothing in it. A Common Place hasn't populated, changed or inspected it. Activating it needs the owner's approval, then a descriptor at its root, a member index here, owned paths that don't overlap, and a rights and visibility review. The manifest's schema enforces the placeholder: a planned member can't be marked operational, and an affiliate can't claim paths.
+The affiliate's own card catalog is authoritative; the member index here is a routing copy pinned to one commit. When A Place of Inquiry changes, re-pin it as you would a satellite: rebuild the member index from its `card-catalog/holdings.json` at the new commit, update `pinned_commit` and `url_patterns`, and rerun the checks. The hub doesn't acquire into it or change it. The schema still forbids an affiliate from claiming paths, and `check_federation.py` verifies the pin, the index and, with clones, every holding at the pinned commit. The [activation record](federation/A-PLACE-OF-INQUIRY-ACTIVATION.md) lists what was checked.
 
 ## Adding holdings
 

@@ -2,6 +2,8 @@
 
 **Continuation note:** See [COOKBOOK-PAUSE.md](COOKBOOK-PAUSE.md) for the later owner-directed pause and independent ChatGPT connector smoke test. Historical Phase 2 evidence below is retained unchanged.
 
+**Continuation note, 2026-12-16 (later):** A Place of Inquiry is now an active research affiliate, pinned at `9ada9da3`. See [its activation record](A-PLACE-OF-INQUIRY-ACTIVATION.md). The boundary below about not populating it is superseded.
+
 **Continuation note, 2026-12-16:** The execution research batch is integrated into acp-agent-engineering, and that satellite is re-pinned to `45b47b84`. See [the intake page](EXECUTION-RESEARCH-INTAKE.md#integration-2026-12-16). The pins in the table below are historical.
 
 Written 2026-12-16 at the close of Phase 2, for continuing in ChatGPT or Claude Chat. Read [FEDERATION.md](../FEDERATION.md) for how the network works and [federation.json](../index/federation.json) for the machine-readable manifest.
@@ -67,7 +69,7 @@ Adopt a standing rule that any acquisition over about 25 MB packed or 1,000 file
 - No changes to repository visibility, no new repositories, no deletions or history rewrites, and no changes to verified snapshots without the owner's authorization.
 - No paid infrastructure, LFS, storage or metered inference.
 - Repository Compiler is unmodified (engine `80c9ac6`), and changing it needs separate authorization.
-- A Place of Inquiry is not to be populated, modified or initialized.
+- A Place of Inquiry is an active affiliate (2026-12-16). The hub doesn't populate, modify or re-pin it without the owner's authorization.
 
 ## How to verify, if a terminal is available
 

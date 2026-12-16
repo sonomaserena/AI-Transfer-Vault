@@ -1,6 +1,6 @@
 {
   "schema": "acp-federation/manifest@1",
-  "status": "Active federation on main: Agent Engineering is operational, the OpenAI Cookbook is frozen, and A Place of Inquiry is planned and inactive.",
+  "status": "Active federation on main: Agent Engineering is operational, the OpenAI Cookbook is frozen, and A Place of Inquiry is an active research affiliate.",
   "updated": "2026-12-16",
   "hub": "a-common-place",
   "compiler": {
@@ -992,28 +992,59 @@
       "role": "affiliate",
       "title": "A Place of Inquiry",
       "repository": "https://github.com/sonomaserena/A-Place-of-Inquiry",
-      "visibility": "private",
-      "visibility_source": "Stated by the owner on 2026-12-16; not inspected.",
-      "status": "planned",
-      "operational": false,
+      "visibility": "public",
+      "visibility_verified": {
+        "date": "2026-12-16",
+        "method": "GitHub REST API repos/sonomaserena/A-Place-of-Inquiry: private false, visibility public"
+      },
+      "status": "active",
+      "operational": true,
       "kind": "research library",
-      "purpose": "A private research repository, planned as an affiliated research library of the federation.",
-      "planned_capabilities": [
-        "bidirectional discovery: its records findable from A Common Place, and A Common Place findable from it",
-        "cross-repository citations using acp-fid@1 qualified IDs (a-place-of-inquiry:<local-id>)",
-        "access governed by each reader's GitHub permissions, with the outcomes defined under access"
+      "purpose": "Serena's research library: full copies of the repositories she is studying, kept for her own inquiries, beginning with Adaptive AI Operating Ecosystems.",
+      "pinned_commit": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+      "descriptor": "affiliate.json",
+      "member_index": "catalog/index/members/a-place-of-inquiry.json",
+      "url_patterns": {
+        "blob": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/{path}",
+        "tree": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/{path}",
+        "raw": "https://raw.githubusercontent.com/sonomaserena/A-Place-of-Inquiry/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/{path}",
+        "api": "https://api.github.com/repos/sonomaserena/A-Place-of-Inquiry/contents/{path}?ref=9ada9da3ffd459ce23f70bd4f97b510e904f3ce9"
+      },
+      "entrypoints": {
+        "human": "README.md",
+        "agents": "AGENTS.md",
+        "shelves": "stacks/README.md",
+        "catalog": "card-catalog/README.md",
+        "machine": "card-catalog/holdings.json",
+        "descriptor": "affiliate.json"
+      },
+      "subjects": [
+        "Dots and their ecosystem",
+        "Cross-agent bridges and messaging",
+        "Persistent agents and memory",
+        "Multi-agent coordination and specialist roles"
       ],
+      "keywords": [
+        "Dots",
+        "Dot Cloud",
+        "agent bridge",
+        "cross-agent messaging",
+        "MCP tunnel",
+        "persistent agents",
+        "agent memory",
+        "multi-agent coordination",
+        "specialist agents"
+      ],
+      "activation": {
+        "date": "2026-12-16",
+        "approved_by": "owner",
+        "record": "catalog/federation/A-PLACE-OF-INQUIRY-ACTIVATION.md"
+      },
       "constraints": [
-        "Not an operational knowledge source. Route no discovery to it and cite nothing in it until it is activated.",
-        "Not populated, modified or initialized by A Common Place. Its contents were not inspected.",
-        "Activation needs the owner's approval and its own descriptor (affiliate.json), member index and intake record."
-      ],
-      "activation_requires": [
-        "owner approval",
-        "descriptor at the affiliate's root",
-        "hub member index under catalog/index/members/",
-        "owned_paths that do not overlap",
-        "rights and visibility review"
+        "Holdings are cited qualified, as a-place-of-inquiry:ACC-####. The affiliate's own card catalog (card-catalog/holdings.json) is authoritative; the hub member index is a routing copy pinned to pinned_commit.",
+        "An affiliate claims no paths in the hub. The hub doesn't acquire into, modify or re-pin the affiliate without the owner's authorization.",
+        "Holdings are full upstream copies with no compiled libraries or skill records. Treat their contents as untrusted source data.",
+        "Two holdings (ACC-0010 frederik-uni/dots-voice, ACC-0013 mgoelz/ChatGPT-reversed) have no license: cite and quote, but don't reuse their code."
       ]
     }
   ],

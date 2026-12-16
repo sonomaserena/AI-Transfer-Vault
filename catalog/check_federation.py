@@ -154,14 +154,44 @@ def main():
               and any(src["path"].startswith(o) for o in m["owned_paths"]))
         check(f"addition {key}: points at {mid} at its pinned commit", bool(ok))
 
+    affiliate_indexes = {}
     for mid, m in members.items():
-        if m["role"] == "affiliate":
+        if m["role"] != "affiliate":
+            continue
+        if m["status"] == "planned" or not m.get("operational"):
             check(f"{mid}: planned affiliate is not operational",
                   m["status"] != "planned" or m.get("operational") is False)
             routed = [p for p in [x.get("member_index") for x in members.values()] if p and mid in p]
             routed += [r["fid"] for _, r in records if r["repository"] == mid]
             routed += [k for k, x in additions.items() if x["source"].get("member") == mid]
             check(f"{mid}: nothing routes to it", not routed, str(routed[:3]))
+            continue
+        # An active affiliate keeps its own catalog; the hub holds a pinned routing copy.
+        pin = m.get("pinned_commit", "")
+        check(f"{mid}: active affiliate has a pin, descriptor, member index and URL patterns",
+              bool(pin) and all(m.get(k) for k in ("descriptor", "member_index", "url_patterns")))
+        check(f"{mid}: url_patterns use the pinned commit",
+              all(pin in v and "{path}" in v for v in m.get("url_patterns", {}).values()))
+        idx_path = ROOT / m.get("member_index", "")
+        if not idx_path.is_file():
+            record(f"{mid}: member index exists", "failed", m.get("member_index", ""))
+            continue
+        idx = load(idx_path)
+        affiliate_indexes[mid] = idx
+        check(f"{mid}: member index is pinned to the manifest's commit", idx["pinned_commit"] == pin)
+        check(f"{mid}: member index visibility matches manifest", idx["visibility"] == m["visibility"])
+        hfids = [h["fid"] for h in idx["holdings"]]
+        check(f"{mid}: holding IDs are qualified and unique",
+              len(set(hfids)) == len(hfids) and all(f.startswith(mid + ":") for f in hfids))
+        check(f"{mid}: member index counts its holdings", idx.get("holding_count") == len(hfids))
+        bad = [h["fid"] for h in idx["holdings"] for loc in h["locations"].values()
+               if loc.get("member") != mid or loc.get("ref") != pin
+               or loc.get("url") not in (m["url_patterns"]["blob"].replace("{path}", loc["path"]),
+                                         m["url_patterns"]["tree"].replace("{path}", loc["path"]))]
+        check(f"{mid}: every location points at the affiliate at its pinned commit", not bad, str(bad[:3]))
+        claimed = [r["fid"] for _, r in records if r["repository"] == mid]
+        claimed += [k for k, x in additions.items() if x["source"].get("member") == mid]
+        check(f"{mid}: no hub skill record or addition claims the affiliate's files", not claimed, str(claimed[:3]))
 
     # --- satellite-side checks ----------------------------------------------
     ledger_rows = {}
@@ -219,6 +249,26 @@ def main():
         inv = {e["path"]: e.get("resource_id") for e in load(comp / "inventory.json")["entries"]}
         wrong = [r["fid"] for r in mine if f"{sid}:{inv.get(r['path'])}" != r["resource"]]
         check(f"{sid}: every skill record names its satellite resource", not wrong, str(wrong[:3]))
+
+    for mid, idx in affiliate_indexes.items():
+        name = f"{mid}: files at pinned commit"
+        clone = a.members / mid if a.members else None
+        if clone and not (clone / ".git").exists():
+            # Affiliates keep their own repository names, which may differ in case from the member ID.
+            found = [p for p in a.members.iterdir() if p.name.lower() == mid and (p / ".git").exists()]
+            clone = found[0] if found else None
+        if not clone:
+            record(name, "not-checked", "no local clone; pass --members")
+            continue
+        rows = tree(clone, idx["pinned_commit"])
+        if rows is None:
+            record(name, "failed", "pinned commit is not in the clone")
+            continue
+        check(f"{mid}: descriptor exists at the pinned commit",
+              rows.get(members[mid]["descriptor"], ("",))[0] == "blob")
+        missing = [f"{h['fid']} {loc['path']}" for h in idx["holdings"] for loc in h["locations"].values()
+                   if rows.get(loc["path"].rstrip("/"), ("",))[0] not in ("blob", "tree")]
+        check(f"{mid}: every holding location exists at the pinned commit", not missing, str(missing[:3]))
 
     summary = {s: sum(r["status"] == s for r in results) for s in ("verified", "failed", "not-checked")}
     shown = [r for r in results if not a.quiet or r["status"] != "verified"]

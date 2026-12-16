@@ -9,6 +9,8 @@ Decision: 2026-12-15 (Pacific). Owner requested that the Cookbook be handled as 
 - `acp-openai-cookbook`: private frozen satellite; operational false.
 - `a-place-of-inquiry`: planned private affiliate; not operational.
 
+Later, on 2026-12-16, the owner activated A Place of Inquiry as a public research affiliate. See [its activation record](A-PLACE-OF-INQUIRY-ACTIVATION.md). The Cookbook pause is unchanged.
+
 Preserve all pinned commits, source paths, IDs, fingerprints, public upstream references, historical evidence and private source material. Do not search, refresh, import into or retrieve from the frozen member as part of routine active-library work, including via legacy topic and addition records. Explicit owner-directed research may use historical references with appropriate access. Reactivation is a separate decision. This is a routing policy, not an access-control mechanism or a purge of existing catalog records.
 
 ## Independent connector smoke test

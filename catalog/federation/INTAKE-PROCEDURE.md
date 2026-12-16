@@ -4,7 +4,7 @@ Status: proposed for owner review, 2026-12-15 Pacific. No new repository acquisi
 
 ## Scope
 
-Use the hub for discovery, provenance, editorial knowledge and small appropriate holdings. Use active satellites for coherent larger source collections. The private frozen Cookbook is out of routine intake; A Place of Inquiry is planned and out of scope. Preserve existing hub holdings; no history rewrite.
+Use the hub for discovery, provenance, editorial knowledge and small appropriate holdings. Use active satellites for coherent larger source collections. The private frozen Cookbook is out of routine intake; A Place of Inquiry is an active affiliate with its own intake: the hub records its holdings in the member index but doesn't acquire into it. Preserve existing hub holdings; no history rewrite.
 
 ## Per-resource workflow
 

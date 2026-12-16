@@ -1,0 +1,569 @@
+{
+ "schema": "acp-federation/member-index@1",
+ "member": "a-place-of-inquiry",
+ "title": "A Place of Inquiry",
+ "role": "affiliate",
+ "visibility": "public",
+ "repository": "https://github.com/sonomaserena/A-Place-of-Inquiry",
+ "pinned_commit": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+ "access": "Public: any reader can open the URLs below.",
+ "url_patterns": {
+  "blob": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/{path}",
+  "tree": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/{path}",
+  "raw": "https://raw.githubusercontent.com/sonomaserena/A-Place-of-Inquiry/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/{path}",
+  "api": "https://api.github.com/repos/sonomaserena/A-Place-of-Inquiry/contents/{path}?ref=9ada9da3ffd459ce23f70bd4f97b510e904f3ce9"
+ },
+ "descriptor": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/affiliate.json",
+ "catalog": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/holdings.json",
+ "rights": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/README.md#licenses",
+ "note": "Built from the affiliate's own card catalog at the pinned commit. The affiliate's catalog is authoritative; this index is a routing copy. Holdings are full upstream copies, not compiled libraries, and carry no skill records.",
+ "holdings": [
+  {
+   "fid": "a-place-of-inquiry:ACC-0001",
+   "name": "0x-Shashi/awesome-dots",
+   "repository": "0x-Shashi/awesome-dots",
+   "role": "Curated skills, tools, architectures, workflows and policies for Dot-powered specialist capabilities.",
+   "category": "Dot ecosystem discovery",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/0x-Shashi--awesome-dots",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/0x-Shashi--awesome-dots"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/0x-Shashi--awesome-dots.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/0x-Shashi--awesome-dots.md"
+    }
+   },
+   "upstream": "https://github.com/0x-Shashi/awesome-dots/tree/d9ad081f3fec3e124859bf355a68f46a6012d6a8",
+   "upstream_commit": "d9ad081f3fec3e124859bf355a68f46a6012d6a8"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0002",
+   "name": "aakarim/OpenLore",
+   "repository": "aakarim/OpenLore",
+   "role": "Shared persistent agent knowledge and context via MCP and other interfaces; virtual filesystem patterns.",
+   "category": "Agent knowledge infrastructure",
+   "shelf": "Persistent Agents & Memory",
+   "status": "snapshot",
+   "license": "Apache-2.0",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/persistent-agents-and-memory/aakarim--OpenLore",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/persistent-agents-and-memory/aakarim--OpenLore"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/aakarim--OpenLore.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/aakarim--OpenLore.md"
+    }
+   },
+   "upstream": "https://github.com/aakarim/OpenLore/tree/51eb5747c8714159626716a61a9eb275e10221a2",
+   "upstream_commit": "51eb5747c8714159626716a61a9eb275e10221a2"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0003",
+   "name": "abird-ai/dotlink",
+   "repository": "abird-ai/dotlink",
+   "role": "Tunneled MCP connection to user-controlled computers for shell access, file operations and development tasks from ChatGPT or Dots.",
+   "category": "External computer integration",
+   "shelf": "Bridges & Messaging",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/bridges-and-messaging/abird-ai--dotlink",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/bridges-and-messaging/abird-ai--dotlink"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/abird-ai--dotlink.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/abird-ai--dotlink.md"
+    }
+   },
+   "upstream": "https://github.com/abird-ai/dotlink/tree/c054bccf1b515eeb6c4d172c574c570fac01285f",
+   "upstream_commit": "c054bccf1b515eeb6c4d172c574c570fac01285f"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0004",
+   "name": "abruption/dots-tailscale",
+   "repository": "abruption/dots-tailscale",
+   "role": "Investigates Dot Cloud networking, Tailscale/SSH connectivity, execution namespaces, filesystem persistence and VM lifecycle.",
+   "category": "Dot runtime research",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/abruption--dots-tailscale",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/abruption--dots-tailscale"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/abruption--dots-tailscale.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/abruption--dots-tailscale.md"
+    }
+   },
+   "upstream": "https://github.com/abruption/dots-tailscale/tree/3f8380b910f5ccb1a24f2d7cb8b57cc8963080cb",
+   "upstream_commit": "3f8380b910f5ccb1a24f2d7cb8b57cc8963080cb"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0005",
+   "name": "ahpah-dev/dots-desktop",
+   "repository": "ahpah-dev/dots-desktop",
+   "role": "Autonomous agents with persistent workspaces, memory, desktop-style environments and Codex integration.",
+   "category": "Persistent agent infrastructure",
+   "shelf": "Persistent Agents & Memory",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/persistent-agents-and-memory/ahpah-dev--dots-desktop",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/persistent-agents-and-memory/ahpah-dev--dots-desktop"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/ahpah-dev--dots-desktop.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/ahpah-dev--dots-desktop.md"
+    }
+   },
+   "upstream": "https://github.com/ahpah-dev/dots-desktop/tree/cb51464ac3ec8ef31b60b4b6582e14ae8d0618fc",
+   "upstream_commit": "cb51464ac3ec8ef31b60b4b6582e14ae8d0618fc"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0006",
+   "name": "ChesterRa/cccc",
+   "repository": "ChesterRa/cccc",
+   "role": "Coordination kernel for agent messaging, delivery tracking, remote operations and durable collaborative task records.",
+   "category": "Multi-agent coordination",
+   "shelf": "Coordination & Specialists",
+   "status": "snapshot",
+   "license": "Apache-2.0",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/coordination-and-specialists/ChesterRa--cccc",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/coordination-and-specialists/ChesterRa--cccc"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/ChesterRa--cccc.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/ChesterRa--cccc.md"
+    }
+   },
+   "upstream": "https://github.com/ChesterRa/cccc/tree/2458b3671d1371726f4def895f7266aed8dbd18b",
+   "upstream_commit": "2458b3671d1371726f4def895f7266aed8dbd18b"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0007",
+   "name": "CopilotKit/OpenDots",
+   "repository": "CopilotKit/OpenDots",
+   "role": "Standalone open-source persistent agents with dedicated computers, browsers, terminals, workspaces, voice, Slack and MCP integration.",
+   "category": "Persistent agent infrastructure",
+   "shelf": "Persistent Agents & Memory",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/persistent-agents-and-memory/CopilotKit--OpenDots",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/persistent-agents-and-memory/CopilotKit--OpenDots"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/CopilotKit--OpenDots.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/CopilotKit--OpenDots.md"
+    }
+   },
+   "upstream": "https://github.com/CopilotKit/OpenDots/tree/238627326b1467e8a052e984628002acbff1029e",
+   "upstream_commit": "238627326b1467e8a052e984628002acbff1029e"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0008",
+   "name": "dim-pan/hammock",
+   "repository": "dim-pan/hammock",
+   "role": "Self-hosted always-on agents on virtual machines; independent hosting and persistent execution patterns.",
+   "category": "Persistent agent infrastructure",
+   "shelf": "Persistent Agents & Memory",
+   "status": "snapshot",
+   "license": "Apache-2.0",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/persistent-agents-and-memory/dim-pan--hammock",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/persistent-agents-and-memory/dim-pan--hammock"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/dim-pan--hammock.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/dim-pan--hammock.md"
+    }
+   },
+   "upstream": "https://github.com/dim-pan/hammock/tree/fb068d91b9ff9c77c0b3af603c5160b86da47220",
+   "upstream_commit": "fb068d91b9ff9c77c0b3af603c5160b86da47220"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0009",
+   "name": "evan-till/dot-os",
+   "repository": "evan-till/dot-os",
+   "role": "Experimental multi-instance Dot system with shared state, specialized roles and conflict-handling patterns.",
+   "category": "Multi-agent coordination",
+   "shelf": "Coordination & Specialists",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/coordination-and-specialists/evan-till--dot-os",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/coordination-and-specialists/evan-till--dot-os"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/evan-till--dot-os.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/evan-till--dot-os.md"
+    }
+   },
+   "upstream": "https://github.com/evan-till/dot-os/tree/10aa47557b66dbd87c942519d720eb6d6692cbe2",
+   "upstream_commit": "10aa47557b66dbd87c942519d720eb6d6692cbe2"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0010",
+   "name": "frederik-uni/dots-voice",
+   "repository": "frederik-uni/dots-voice",
+   "role": "Early-stage Rust research into Dot voice functionality and interaction interfaces.",
+   "category": "Dot voice interface",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "None found. No license file or statement at the top level, so all rights stay with the author by default; copied at the owner's direction.",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/frederik-uni--dots-voice",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/frederik-uni--dots-voice"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/frederik-uni--dots-voice.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/frederik-uni--dots-voice.md"
+    }
+   },
+   "upstream": "https://github.com/frederik-uni/dots-voice/tree/1c54964e840059e9ad153c3bd2ede34fb7640291",
+   "upstream_commit": "1c54964e840059e9ad153c3bd2ede34fb7640291"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0011",
+   "name": "G0K0U/agents-with-chatgpt",
+   "repository": "G0K0U/agents-with-chatgpt",
+   "role": "Native Dot supervision of ongoing goals; bounded worker tasks, evidence review, worker leases, delegation and recovery.",
+   "category": "Dot orchestration",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/G0K0U--agents-with-chatgpt",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/G0K0U--agents-with-chatgpt"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/G0K0U--agents-with-chatgpt.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/G0K0U--agents-with-chatgpt.md"
+    }
+   },
+   "upstream": "https://github.com/G0K0U/agents-with-chatgpt/tree/850805738ab6119c5282c63e0ce3d3d967f83113",
+   "upstream_commit": "850805738ab6119c5282c63e0ce3d3d967f83113"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0012",
+   "name": "mergisi/awesome-dots",
+   "repository": "mergisi/awesome-dots",
+   "role": "Unofficial directory of OpenAI Dot tools, guides, use cases and emerging integrations.",
+   "category": "Dot ecosystem discovery",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "CC0-1.0 (stated in README)",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/mergisi--awesome-dots",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/mergisi--awesome-dots"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/mergisi--awesome-dots.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/mergisi--awesome-dots.md"
+    }
+   },
+   "upstream": "https://github.com/mergisi/awesome-dots/tree/1a2b641b5c1aed3da1d2ce10bf26961891bb03c7",
+   "upstream_commit": "1a2b641b5c1aed3da1d2ce10bf26961891bb03c7"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0013",
+   "name": "mgoelz/ChatGPT-reversed",
+   "repository": "mgoelz/ChatGPT-reversed",
+   "role": "Investigates container architecture, services, initialization, browser-agent infrastructure and container_daemon interfaces.",
+   "category": "Runtime architecture research",
+   "shelf": "Persistent Agents & Memory",
+   "status": "snapshot",
+   "license": "None found. No license file or statement at the top level, so all rights stay with the author by default; copied at the owner's direction.",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/persistent-agents-and-memory/mgoelz--ChatGPT-reversed",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/persistent-agents-and-memory/mgoelz--ChatGPT-reversed"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/mgoelz--ChatGPT-reversed.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/mgoelz--ChatGPT-reversed.md"
+    }
+   },
+   "upstream": "https://github.com/mgoelz/ChatGPT-reversed/tree/d08ae88386a344433fac05fb3690c9c8c0e27ebf",
+   "upstream_commit": "d08ae88386a344433fac05fb3690c9c8c0e27ebf"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0014",
+   "name": "msitarzewski/agency-agents",
+   "repository": "msitarzewski/agency-agents",
+   "role": "Reusable specialist personas, processes and deliverables across engineering, design, marketing and other disciplines.",
+   "category": "Specialist agent library",
+   "shelf": "Coordination & Specialists",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/coordination-and-specialists/msitarzewski--agency-agents",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/coordination-and-specialists/msitarzewski--agency-agents"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/msitarzewski--agency-agents.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/msitarzewski--agency-agents.md"
+    }
+   },
+   "upstream": "https://github.com/msitarzewski/agency-agents/tree/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+   "upstream_commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0015",
+   "name": "mvanhorn/agent-tincan",
+   "repository": "mvanhorn/agent-tincan",
+   "role": "Cross-environment agent messaging through a relay; task submission, replies and ChatGPT interoperability.",
+   "category": "Cross-agent messaging",
+   "shelf": "Bridges & Messaging",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/bridges-and-messaging/mvanhorn--agent-tincan",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/bridges-and-messaging/mvanhorn--agent-tincan"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/mvanhorn--agent-tincan.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/mvanhorn--agent-tincan.md"
+    }
+   },
+   "upstream": "https://github.com/mvanhorn/agent-tincan/tree/e71638d20cde9e94a9c77b7dbb35cf83c23499b1",
+   "upstream_commit": "e71638d20cde9e94a9c77b7dbb35cf83c23499b1"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0016",
+   "name": "okgrit/dotline",
+   "repository": "okgrit/dotline",
+   "role": "Bidirectional communication between an existing Dot and Claude Code using an HTTPS mailbox and claim/reply workflow.",
+   "category": "Cross-agent bridge",
+   "shelf": "Bridges & Messaging",
+   "status": "snapshot",
+   "license": "Apache-2.0",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/bridges-and-messaging/okgrit--dotline",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/bridges-and-messaging/okgrit--dotline"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/okgrit--dotline.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/okgrit--dotline.md"
+    }
+   },
+   "upstream": "https://github.com/okgrit/dotline/tree/ec42408b8e476c2a27a69d662f4a288db8b4ce8a",
+   "upstream_commit": "ec42408b8e476c2a27a69d662f4a288db8b4ce8a"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0017",
+   "name": "Pluviobyte/dot2api",
+   "repository": "Pluviobyte/dot2api",
+   "role": "Exposes existing Dots through OpenAI- and Anthropic-compatible APIs; queued work, polling and event-driven integration.",
+   "category": "Dot API bridge",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/Pluviobyte--dot2api",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/Pluviobyte--dot2api"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/Pluviobyte--dot2api.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/Pluviobyte--dot2api.md"
+    }
+   },
+   "upstream": "https://github.com/Pluviobyte/dot2api/tree/66a761505ff73c5dca730260efcaeb5697db81ad",
+   "upstream_commit": "66a761505ff73c5dca730260efcaeb5697db81ad"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0018",
+   "name": "quivent/Dots",
+   "repository": "quivent/Dots",
+   "role": "Experimental CLI for discovering Dots, sending messages and accessing conversation history and delivery status.",
+   "category": "Dot command-line interface",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "None found for the project itself; the bundled qwen-code is Apache-2.0 (LICENSE-QWEN). Copied at the owner's direction.",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/quivent--Dots",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/quivent--Dots"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/quivent--Dots.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/quivent--Dots.md"
+    }
+   },
+   "upstream": "https://github.com/quivent/Dots/tree/4bf3718ee05d6d597052995e8573ef7ad4027e53",
+   "upstream_commit": "4bf3718ee05d6d597052995e8573ef7ad4027e53"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0019",
+   "name": "sorcerai/agent-bridge",
+   "repository": "sorcerai/agent-bridge",
+   "role": "Two-way messaging between local agent hosts and remote ChatGPT agents via Secure MCP Tunnel; queues, caller-pinned messages and wake hooks.",
+   "category": "Cross-agent messaging",
+   "shelf": "Bridges & Messaging",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/bridges-and-messaging/sorcerai--agent-bridge",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/bridges-and-messaging/sorcerai--agent-bridge"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/sorcerai--agent-bridge.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/sorcerai--agent-bridge.md"
+    }
+   },
+   "upstream": "https://github.com/sorcerai/agent-bridge/tree/cbcf25f55b04977d9c0c8b7c30b9624ae3d2c2af",
+   "upstream_commit": "cbcf25f55b04977d9c0c8b7c30b9624ae3d2c2af"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0020",
+   "name": "uezo/dots-bridge",
+   "repository": "uezo/dots-bridge",
+   "role": "Python, REST and WebSocket communication with existing Dots via MCP Events; OpenAI-compatible API, task delegation, progress and results.",
+   "category": "Dot API bridge",
+   "shelf": "Dots",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/dots/uezo--dots-bridge",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/dots/uezo--dots-bridge"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/uezo--dots-bridge.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/uezo--dots-bridge.md"
+    }
+   },
+   "upstream": "https://github.com/uezo/dots-bridge/tree/46010a7bd840ae673cccf432d321e53732243152",
+   "upstream_commit": "46010a7bd840ae673cccf432d321e53732243152"
+  },
+  {
+   "fid": "a-place-of-inquiry:ACC-0021",
+   "name": "WealthyV/openchatx-mcp",
+   "repository": "WealthyV/openchatx-mcp",
+   "role": "External computer tools, skills, persistent task context, model delegation and Dot integration for ordinary ChatGPT.",
+   "category": "ChatGPT execution extension",
+   "shelf": "Bridges & Messaging",
+   "status": "snapshot",
+   "license": "MIT",
+   "locations": {
+    "snapshot": {
+     "member": "a-place-of-inquiry",
+     "path": "stacks/bridges-and-messaging/WealthyV--openchatx-mcp",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/tree/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/stacks/bridges-and-messaging/WealthyV--openchatx-mcp"
+    },
+    "card": {
+     "member": "a-place-of-inquiry",
+     "path": "card-catalog/cards/WealthyV--openchatx-mcp.md",
+     "ref": "9ada9da3ffd459ce23f70bd4f97b510e904f3ce9",
+     "url": "https://github.com/sonomaserena/A-Place-of-Inquiry/blob/9ada9da3ffd459ce23f70bd4f97b510e904f3ce9/card-catalog/cards/WealthyV--openchatx-mcp.md"
+    }
+   },
+   "upstream": "https://github.com/WealthyV/openchatx-mcp/tree/b0c9ddef27375132e51556d12fd896b1ecbf03f7",
+   "upstream_commit": "b0c9ddef27375132e51556d12fd896b1ecbf03f7"
+  }
+ ],
+ "holding_count": 21
+}

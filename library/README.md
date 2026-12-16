@@ -1,6 +1,6 @@
 # Master Knowledge Library
 
-**Current federation scope:** The OpenAI Cookbook is frozen and excluded from routine discovery, even when an older index lists its resources. A Place of Inquiry is planned and not operational. Preserve historical references; consult the [operating decision](../catalog/federation/COOKBOOK-PAUSE.md) and federation manifest before routing to any member. Only explicit owner-directed Cookbook work is in scope for the frozen collection.
+**Current federation scope:** The OpenAI Cookbook is frozen and excluded from routine discovery, even when an older index lists its resources. A Place of Inquiry is an active research affiliate; its member index routes to its holdings ([activation record](../catalog/federation/A-PLACE-OF-INQUIRY-ACTIVATION.md)). Preserve historical references; consult the [operating decision](../catalog/federation/COOKBOOK-PAUSE.md) and federation manifest before routing to any member. Only explicit owner-directed Cookbook work is in scope for the frozen collection.
 
 [Browse by subject](views/README.md) · [Machine directory](views/index.json) · [Changes to review](views/changes.json)
 
