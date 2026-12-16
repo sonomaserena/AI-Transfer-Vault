@@ -1,0 +1,101 @@
+{
+  "schema": "acp-intake/preflight@1",
+  "note": "GitHub repository size KB is not packed snapshot size. Root license header is preliminary evidence only. No source copied, full tree, nested licensing, exact size and compilation unverified.",
+  "records": [
+    {
+      "id": "E16",
+      "repo": "agentclientprotocol/codex-acp",
+      "url": "https://github.com/agentclientprotocol/codex-acp",
+      "purpose": "Codex ACP adapter",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "agentclientprotocol/codex-acp",
+      "size_kb": 6103,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "1e3de7b654dba706d141ffb364b58dc25fa311ed",
+      "license": {
+        "path": "LICENSE",
+        "sha": "e4cb53bab52706dee36dc2de34e202e8a917a2a5",
+        "header": "   Copyright 2025 JetBrains s.r.o.\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licens",
+        "url": "https://github.com/agentclientprotocol/codex-acp/blob/1e3de7b654dba706d141ffb364b58dc25fa311ed/LICENSE"
+      }
+    },
+    {
+      "id": "E17",
+      "repo": "agentclientprotocol/claude-agent-acp",
+      "url": "https://github.com/agentclientprotocol/claude-agent-acp",
+      "purpose": "Claude ACP adapter",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "agentclientprotocol/claude-agent-acp",
+      "size_kb": 11577,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "4443eb471401a3669f69da85730a3e5da8800524",
+      "license": {
+        "path": "LICENSE",
+        "sha": "c24b053560354d8261d5132edaa3d30b2d1cb1f3",
+        "header": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      ",
+        "url": "https://github.com/agentclientprotocol/claude-agent-acp/blob/4443eb471401a3669f69da85730a3e5da8800524/LICENSE"
+      }
+    },
+    {
+      "id": "E18",
+      "repo": "e2b-dev/E2B",
+      "url": "https://github.com/e2b-dev/E2B",
+      "purpose": "Isolated temporary computing environments",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "e2b-dev/E2B",
+      "size_kb": 134706,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "9012acf1c7816512a677ce4deb9b99c4f4acdf7f",
+      "license": {
+        "path": "LICENSE",
+        "sha": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+        "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
+        "url": "https://github.com/e2b-dev/E2B/blob/9012acf1c7816512a677ce4deb9b99c4f4acdf7f/LICENSE"
+      }
+    },
+    {
+      "id": "E19",
+      "repo": "e2b-dev/runtime",
+      "url": "https://github.com/e2b-dev/runtime",
+      "purpose": "Sandbox execution infrastructure",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "e2b-dev/runtime",
+      "size_kb": 108106,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "d99bd4ed307e002c960d935778957426ac90f25f",
+      "license": {
+        "path": "LICENSE",
+        "sha": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+        "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
+        "url": "https://github.com/e2b-dev/runtime/blob/d99bd4ed307e002c960d935778957426ac90f25f/LICENSE"
+      }
+    },
+    {
+      "id": "E20",
+      "repo": "harbor-framework/terminal-bench",
+      "url": "https://github.com/harbor-framework/terminal-bench",
+      "purpose": "Terminal agent benchmark",
+      "status": "preflight only; not acquired",
+      "placement": "candidate: acp-agent-engineering",
+      "resolved": "harbor-framework/terminal-bench",
+      "size_kb": 522139,
+      "branch": "main",
+      "visibility": "public",
+      "pin": "8d13a232511b6eb7ce4e2b68ec0decd53df72cc5",
+      "license": {
+        "path": "LICENSE",
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
+        "url": "https://github.com/harbor-framework/terminal-bench/blob/8d13a232511b6eb7ce4e2b68ec0decd53df72cc5/LICENSE"
+      }
+    }
+  ]
+}
