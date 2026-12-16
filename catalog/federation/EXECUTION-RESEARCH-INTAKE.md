@@ -46,3 +46,17 @@ Status: assessment complete; acquisition and full rights review pending. Source:
 Direct Git access from the ChatGPT container failed (DNS resolution for github.com). Connector reads can enumerate trees but cannot clone or bulk transfer Git objects across unrelated repositories in one operation; no full compiler run was conducted. No source acquisitions, deployment, paid calls or automations have been initiated. A bounded manual GitHub Actions runner or another authorized Git-capable runtime is a potential acquisition path, subject to verifying costs, permissions, scope and workflow execution. Do not use a model API just to clone and compile sources. Start with one rights-reviewed pilot; verify source identity and compiler output before any batch.
 
 Cookbook remains frozen; A Place of Inquiry stays inactive. Phase 3 is still separately gated on verified private recovery and deletion authority.
+
+## Integration, 2026-12-16
+
+The batch was acquired outside this repository and staged as a Git patch in [acp-agent-engineering `qualification/batch-inbox/`](https://github.com/sonomaserena/acp-agent-engineering/tree/82cde771e080dc53650d03f066af5a652f45ab8a/qualification/batch-inbox). It was reviewed and integrated there through [acp-agent-engineering PR #2](https://github.com/sonomaserena/acp-agent-engineering/pull/2):
+
+- 24 entries held as rights-scoped snapshots with compiled libraries. EX-21 TUA-Bench is held as a reference only, with no files.
+- The patch added 1,333 files and changed nothing that already existed. The patched tree is `990abb3b6c4ba4c65dd70bf70b09ac1f24c2fdaa`, as the staging manifest predicted.
+- Every snapshot file matches the upstream Git blob recorded in its evidence file. Each library was recompiled independently with engine `80c9ac6` from a commit of its selected files, and came out identical to the held library apart from the local commit SHA.
+- The satellite copy of this register (`catalog/execution-research/pinned-intake.json`) is byte-identical to [EXECUTION-RESEARCH-INTAKE.json](EXECUTION-RESEARCH-INTAKE.json).
+
+The hub records the batch in the [federation manifest](../index/federation.json), the [member index](../index/members/acp-agent-engineering.json), the [collection shard](../index/collections/agent-engineering.json) and the [collection page](../AGENT-ENGINEERING.md#execution-research). acp-agent-engineering is pinned at `45b47b84ee62c60c5a409a396c3c35c4363e9331`, the head of PR #2. If that PR is merged other than by fast-forward, re-pin to the merge commit.
+
+Still open: no entry has a semantic review or a use-specific rights review, and EX-21 needs one before any use. The Cookbook stayed frozen and A Place of Inquiry inactive throughout.
+

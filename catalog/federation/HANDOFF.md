@@ -2,6 +2,8 @@
 
 **Continuation note:** See [COOKBOOK-PAUSE.md](COOKBOOK-PAUSE.md) for the later owner-directed pause and independent ChatGPT connector smoke test. Historical Phase 2 evidence below is retained unchanged.
 
+**Continuation note, 2026-12-16:** The execution research batch is integrated into acp-agent-engineering, and that satellite is re-pinned to `45b47b84`. See [the intake page](EXECUTION-RESEARCH-INTAKE.md#integration-2026-12-16). The pins in the table below are historical.
+
 Written 2026-12-16 at the close of Phase 2, for continuing in ChatGPT or Claude Chat. Read [FEDERATION.md](../FEDERATION.md) for how the network works and [federation.json](../index/federation.json) for the machine-readable manifest.
 
 ## State
