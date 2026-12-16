@@ -44,16 +44,18 @@ A Common Place brings together resources from different disciplines and makes th
 
 ### The library network
 
+**Operating notice — Cookbook paused:** The private OpenAI Cookbook satellite is frozen (`operational: false`) by owner decision. Preserve its records, pins and provenance, but exclude it from routine discovery, acquisition, refresh and retrieval. This applies to legacy topic, library and collection routes as well as member indexes. Explicit owner-directed Cookbook work and reactivation require separate authorization. A Place of Inquiry remains planned and inactive. See [federation operating decision](catalog/federation/COOKBOOK-PAUSE.md).
+
 A Common Place is the single place to start. Some collections are too large to keep here, so their files live in satellite repositories while every record, register and route stays in this one. You never need to know a satellite's name: the catalog and the [federation manifest](catalog/index/federation.json) lead you to the right file.
 
 | Repository | Role | Holds | Visibility | Status |
 |---|---|---|---|---|
 | A Common Place | Hub | Every catalog, register, provenance record and index, plus the collections kept here | Public | Active |
 | [acp-agent-engineering](https://github.com/sonomaserena/acp-agent-engineering) | Satellite | 18 agent-engineering snapshots and 19 compiled libraries | Public | Active |
-| [acp-openai-cookbook](https://github.com/sonomaserena/acp-openai-cookbook) | Satellite | The complete OpenAI Cookbook snapshot, datasets and media included | Private | Active |
+| [acp-openai-cookbook](https://github.com/sonomaserena/acp-openai-cookbook) | Satellite | The complete OpenAI Cookbook snapshot, datasets and media included | Private | Frozen — owner-directed pause |
 | A Place of Inquiry | Research affiliate | Nothing yet | Private | Planned, not in use |
 
-The Cookbook satellite is private. Readers without access get a 404 from GitHub, which means no access rather than a missing file, and can read the same files in [OpenAI's public repository at the pinned commit](https://github.com/openai/openai-cookbook/tree/70ddb44b10ae224e8ae03e4c8a046c41957a7462). A Place of Inquiry is listed so the network can make room for it; nothing routes there yet. The [federation guide](catalog/FEDERATION.md) explains routes for connectors, terminals, APIs and people.
+The Cookbook satellite is private and frozen. Routine discovery excludes it; the existing links are historical references. Readers without access get a 404 from GitHub, which means no access rather than a missing file, and can read the same files in [OpenAI's public repository at the pinned commit](https://github.com/openai/openai-cookbook/tree/70ddb44b10ae224e8ae03e4c8a046c41957a7462). A Place of Inquiry is listed so the network can make room for it; nothing routes there yet. The [federation guide](catalog/FEDERATION.md) explains routes for connectors, terminals, APIs and people.
 
 **Initial catalog baseline (historical snapshot, not a live count):** December 13, 2026 · 9,335 tracked blobs · 292 skill-file paths · six extracted ZIP packages, six acquired reverse-engineering snapshots, two audio repositories, plus index-only external references. Counts exclude the newly added catalog. Descriptions and opportunities have different evidence levels; installation and execution are not part of cataloging.
 

@@ -1,5 +1,7 @@
 # A Common Place — collaborator guide
 
+**Operating notice — Cookbook paused:** The private OpenAI Cookbook satellite is frozen (`operational: false`) by owner decision. Preserve its records, pins and provenance, but exclude it from routine discovery, acquisition, refresh and retrieval. This applies to legacy topic, library and collection routes as well as member indexes. Explicit owner-directed Cookbook work and reactivation require separate authorization. A Place of Inquiry remains planned and inactive. See [federation operating decision](catalog/federation/COOKBOOK-PAUSE.md).
+
 ## Default for AI collaborators
 
 When Serena refers you to A Common Place for brainstorming, planning, research, skill or plugin design, software development, or capability discovery, treat the reference as a request to consult the library as relevant to the task. A separate discovery prompt, bookmark, or exact file path is not required. Follow the active user's task and access permissions.

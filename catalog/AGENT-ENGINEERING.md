@@ -1,5 +1,7 @@
 # Agent engineering
 
+**Operating notice — Cookbook paused:** The private OpenAI Cookbook satellite is frozen (`operational: false`) by owner decision. Preserve its records, pins and provenance, but exclude it from routine discovery, acquisition, refresh and retrieval. This applies to legacy topic, library and collection routes as well as member indexes. Explicit owner-directed Cookbook work and reactivation require separate authorization. A Place of Inquiry remains planned and inactive. See [federation operating decision](federation/COOKBOOK-PAUSE.md).
+
 [Collection directory](COLLECTIONS.md) · [Machine-readable records](index/collections/agent-engineering.json) · [Federation guide](FEDERATION.md) · [Skill records in the satellites](index/members/acp-agent-engineering.json) · [Provenance ledger](../extracted/AGENT-ENGINEERING.PROVENANCE.tsv) · [Original register](../extracted/AGENT-ENGINEERING.REGISTER.csv)
 
 Twenty-two repositories from the acquisition register, acquired on 2026-12-15. They cover the machinery around a model rather than the model itself: the harnesses that let an agent act, the skill and plugin formats that teach it new work, the MCP servers and bridges that connect it to tools and files, a gateway that sits in front of many model providers, and a large body of worked examples.

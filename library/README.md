@@ -1,5 +1,7 @@
 # Master Knowledge Library
 
+**Current federation scope:** The OpenAI Cookbook is frozen and excluded from routine discovery, even when an older index lists its resources. A Place of Inquiry is planned and not operational. Preserve historical references; consult the [operating decision](../catalog/federation/COOKBOOK-PAUSE.md) and federation manifest before routing to any member. Only explicit owner-directed Cookbook work is in scope for the frozen collection.
+
 [Browse by subject](views/README.md) · [Machine directory](views/index.json) · [Changes to review](views/changes.json)
 
 **Choose one subject.** Open its file relative to `views/`, find a name or ID and read the description, limitations and evidence. Use `source.path` for the local original and `source.url` for the audited version. Check the changes list first. A missing or changed record remains readable as historical evidence. Verify the current source before relying on it.
