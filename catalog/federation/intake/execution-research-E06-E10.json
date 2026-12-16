@@ -19,6 +19,20 @@
         "sha": "3fa6a64e52f30d3ad836f98b3f0da6f4b6263bb8",
         "header": "MIT License\n\nCopyright (c) 2025 Anthropic, PBC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including ",
         "url": "https://github.com/anthropics/claude-code-action/blob/ea94c5a800710a9cf760c5eb9ba06f3a3d36851b/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "ea94c5a800710a9cf760c5eb9ba06f3a3d36851b",
+        "truncated": false,
+        "observed_blob_count": 270,
+        "observed_raw_bytes": 2073186,
+        "largest_observed_blob_bytes": 68417,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "base-action/LICENSE"
+        ],
+        "potential_asset_paths_count": 0,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -38,6 +52,19 @@
         "sha": "c738366dedbd850de1fc01a0d4d2777b23370e84",
         "header": "Serena Licensing Overview\n=========================\n\nThis repository is licensed per component: SolidLSP under the MIT License and\nthe Serena application under GPL-3.0-or-later.\n\nBecause MIT is compatible with the GPL, any distribution that combines ",
         "url": "https://github.com/oraios/serena/blob/15c49a362957deeb31adacabe482ec1e32b1667c/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "15c49a362957deeb31adacabe482ec1e32b1667c",
+        "truncated": false,
+        "observed_blob_count": 1224,
+        "observed_raw_bytes": 9729363,
+        "largest_observed_blob_bytes": 527401,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 17,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -57,6 +84,19 @@
         "sha": "e702436e21844c5c519de31ab68277a6d3b427d9",
         "header": "MIT License\n\nCopyright (c) 2024 John Yang, Carlos E. Jimenez, Alexander Wettig, Shunyu Yao, Karthik Narasimhan, Ofir Press\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation fil",
         "url": "https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+        "truncated": false,
+        "observed_blob_count": 409,
+        "observed_raw_bytes": 36068366,
+        "largest_observed_blob_bytes": 21260965,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 36,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -71,7 +111,25 @@
       "branch": "main",
       "visibility": "public",
       "pin": "04d809ceab9df28f9adaed044884180159172930",
-      "license_probe": "LICENSE not retrieved; alternate paths and scope pending"
+      "tree_assessment": {
+        "tree_sha": "04d809ceab9df28f9adaed044884180159172930",
+        "truncated": false,
+        "observed_blob_count": 221,
+        "observed_raw_bytes": 1527762,
+        "largest_observed_blob_bytes": 342650,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE.md"
+        ],
+        "potential_asset_paths_count": 4,
+        "scope": "tree metadata only; license scopes and assets need review"
+      },
+      "license": {
+        "path": "LICENSE.md",
+        "sha": "503821c9dbe06f13a48e54088eb6cd203adb407f",
+        "header": "MIT License\n\nCopyright (c) 2025 Kilian A. Lieret and Carlos E. Jimenez\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without",
+        "url": "https://github.com/SWE-agent/mini-swe-agent/blob/04d809ceab9df28f9adaed044884180159172930/LICENSE.md"
+      }
     },
     {
       "id": "E10",
@@ -85,7 +143,25 @@
       "branch": "main",
       "visibility": "public",
       "pin": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
-      "license_probe": "LICENSE not retrieved; alternate paths and scope pending"
+      "tree_assessment": {
+        "tree_sha": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+        "truncated": false,
+        "observed_blob_count": 691,
+        "observed_raw_bytes": 77744649,
+        "largest_observed_blob_bytes": 13679407,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE.txt"
+        ],
+        "potential_asset_paths_count": 191,
+        "scope": "tree metadata only; license scopes and assets need review"
+      },
+      "license": {
+        "path": "LICENSE.txt",
+        "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "header": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      ",
+        "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt"
+      }
     }
   ]
 }
