@@ -13,7 +13,7 @@ A Common Place is the one place to start. Some holdings are too large to keep in
 | Member | Role | Holds | Visibility | Status | Pinned commit |
 |---|---|---|---|---|---|
 | a-common-place | Hub | Every index and record; the collections kept here, including Superpowers (R03) | Public | Active | the branch you are reading |
-| [acp-agent-engineering](https://github.com/sonomaserena/acp-agent-engineering) | Satellite | Snapshots R02 and R04 to R21, 19 compiled libraries (R03's included), and 24 rights-scoped execution research snapshots (EX-01 to EX-25, except EX-21) with their libraries | Public | Active | `45b47b84ee62c60c5a409a396c3c35c4363e9331` |
+| [acp-agent-engineering](https://github.com/sonomaserena/acp-agent-engineering) | Satellite | Snapshots R02 and R04 to R21, 19 compiled libraries (R03's included), and 24 rights-scoped execution research snapshots (EX-01 to EX-25, except EX-21) with their libraries | Public | Active | `b947f5adb780d756762db1495e9102d02042b90b` |
 | [acp-openai-cookbook](https://github.com/sonomaserena/acp-openai-cookbook) | Satellite | The complete OpenAI Cookbook snapshot (R22), datasets and media included, and its library | Private | Frozen | `a3231b64e111adb20a06c54fecdf30fbf7ec0b5a` |
 | A Place of Inquiry | Research affiliate | Nothing yet | Private (stated by owner) | Planned, not in use | none |
 

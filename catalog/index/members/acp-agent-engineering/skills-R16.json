@@ -1,7 +1,7 @@
 {
   "schema": "acp-federation/skills@1",
   "member": "acp-agent-engineering",
-  "pinned_commit": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+  "pinned_commit": "b947f5adb780d756762db1495e9102d02042b90b",
   "register": "agent-engineering:R16",
   "repository": "anthropics/skills",
   "count": 18,
@@ -18,7 +18,7 @@
       "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting started with\",…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-2cc9bfd7150808d66af4",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/academy-guide/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/academy-guide/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/academy-guide/SKILL.md"
     },
     {
@@ -33,7 +33,7 @@
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-549660b76a3c9edb6910",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/algorithmic-art/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/algorithmic-art/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/SKILL.md"
     },
     {
@@ -48,7 +48,7 @@
       "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-85afcb82a2b899260189",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/brand-guidelines/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/brand-guidelines/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines/SKILL.md"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-fffdad5986e211b49352",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/canvas-design/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/canvas-design/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design/SKILL.md"
     },
     {
@@ -78,7 +78,7 @@
       "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-790aef0fa55ef7efff36",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/claude-api/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/claude-api/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/SKILL.md"
     },
     {
@@ -93,7 +93,7 @@
       "description": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-f2aa970f919850bf7200",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/discernment-nudge/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/discernment-nudge/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/discernment-nudge/SKILL.md"
     },
     {
@@ -108,7 +108,7 @@
       "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-b551a5552b74711fa950",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/docx/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/docx/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/SKILL.md"
     },
     {
@@ -123,7 +123,7 @@
       "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-0d0e4c236a27643d36f6",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/frontend-design/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/frontend-design/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md"
     },
     {
@@ -138,7 +138,7 @@
       "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-d19ce1f976dad2d8cc68",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/internal-comms/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/internal-comms/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/internal-comms/SKILL.md"
     },
     {
@@ -153,7 +153,7 @@
       "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-49aa6da6bb263b282b8b",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/mcp-builder/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/mcp-builder/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/SKILL.md"
     },
     {
@@ -168,7 +168,7 @@
       "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs,…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-dae45ec88fb725b7af87",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/pdf/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/pdf/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/SKILL.md"
     },
     {
@@ -183,7 +183,7 @@
       "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-ff8d2e4b22e29dfe4cdf",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/pptx/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/pptx/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/SKILL.md"
     },
     {
@@ -198,7 +198,7 @@
       "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-44fd9317c4f5905b07d1",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md"
     },
     {
@@ -213,7 +213,7 @@
       "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.\"",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-ecf8c6b7d5bba9ec1cd6",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/slack-gif-creator/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/slack-gif-creator/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/slack-gif-creator/SKILL.md"
     },
     {
@@ -228,7 +228,7 @@
       "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-fb3736729fbc6b4ee883",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/theme-factory/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/theme-factory/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory/SKILL.md"
     },
     {
@@ -243,7 +243,7 @@
       "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-718521e2dbde6c1ca9ef",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/web-artifacts-builder/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/web-artifacts-builder/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder/SKILL.md"
     },
     {
@@ -258,7 +258,7 @@
       "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-7c8f4461df6b33283ef7",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/webapp-testing/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/webapp-testing/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/SKILL.md"
     },
     {
@@ -273,7 +273,7 @@
       "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-c76509cd8d2b2de3080d",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/xlsx/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/anthropics/skills/skills/xlsx/SKILL.md",
       "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/SKILL.md"
     }
   ]

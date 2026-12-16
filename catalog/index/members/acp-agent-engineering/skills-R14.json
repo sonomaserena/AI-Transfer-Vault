@@ -1,7 +1,7 @@
 {
   "schema": "acp-federation/skills@1",
   "member": "acp-agent-engineering",
-  "pinned_commit": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+  "pinned_commit": "b947f5adb780d756762db1495e9102d02042b90b",
   "register": "agent-engineering:R14",
   "repository": "openai/community-plugins",
   "count": 32,
@@ -18,7 +18,7 @@
       "description": "Stage and verify Fusion exports, drawing PDFs, flat-pattern DXF, viewport images and local renders. Use for engineering deliverables, not automatic publication or release.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-06aef75a6581b42d8c58",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/create-fusion-deliverables/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/create-fusion-deliverables/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/create-fusion-deliverables/SKILL.md"
     },
     {
@@ -33,7 +33,7 @@
       "description": "Prepare, execute and verify authorized Fusion CAD changes using resolved entities, explicit units and state-bound plans. Use for reviewed parameter, sketch, feature, assembly or configuration operations.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-573df0d7451868834c8c",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/edit-fusion-design/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/edit-fusion-design/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/edit-fusion-design/SKILL.md"
     },
     {
@@ -48,7 +48,7 @@
       "description": "Prepare a traceable local Fusion engineering review draft with source identities, artifacts and unresolved assurance gates. Not for sending, publication or release approval.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-d7ae869bf7ec5d25cfe5",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/handoff-fusion-engineering/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/handoff-fusion-engineering/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/handoff-fusion-engineering/SKILL.md"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Inspect an explicit Fusion design, parameters, geometry, references, configuration and health without editing it. Use for model understanding or engineering audits.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-4fc3df3127d7e8122c41",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/inspect-fusion-design/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/inspect-fusion-design/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/inspect-fusion-design/SKILL.md"
     },
     {
@@ -78,7 +78,7 @@
       "description": "Prepare qualified Fusion CAM setups, operations, toolpaths and quarantined NC candidates using explicit manufacturing assets and authority. Never controls physical equipment.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-c67b845ab113354a96c7",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/prepare-fusion-manufacturing/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/prepare-fusion-manufacturing/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/prepare-fusion-manufacturing/SKILL.md"
     },
     {
@@ -93,7 +93,7 @@
       "description": "Inspect scoped Autodesk data, compare versioned BOMs, and prepare ownership-aware drafts or approved custom-property changes. Not for implicit PLM release, membership changes or CAD geometry editing.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-e7611549102b82b94f8e",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/reconcile-fusion-data/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/reconcile-fusion-data/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/reconcile-fusion-data/SKILL.md"
     },
     {
@@ -108,7 +108,7 @@
       "description": "Prepare, submit and reconcile reviewed Fusion Automation jobs with exact sources, scoped authorization and explicit budgets. Not for arbitrary model-generated cloud scripts.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-1eba7224d4e9b8c51a31",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/run-fusion-cloud-recipes/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/run-fusion-cloud-recipes/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/run-fusion-cloud-recipes/SKILL.md"
     },
     {
@@ -123,7 +123,7 @@
       "description": "Configure and diagnose Fusion interoperability, transport selection, scoped profiles and qualification. Use for setup or connection problems, not design edits.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-281d697cafcc8a237edf",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/setup-autodesk-fusion/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/autodesk-fusion/skills/setup-autodesk-fusion/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/autodesk-fusion/skills/setup-autodesk-fusion/SKILL.md"
     },
     {
@@ -138,7 +138,7 @@
       "description": "Analyze reviewed Grafana log evidence for event patterns, error-rate changes, and enrolled security markers. Use when a user needs bounded log analytics for an incident window, error-log comparison, anomaly triage, operational debugging, or a cautious check of approved security signals.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-8589742498880d1c060b",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/analyze-log-signals/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/analyze-log-signals/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/grafana-observability/skills/analyze-log-signals/SKILL.md"
     },
     {
@@ -153,7 +153,7 @@
       "description": "Inspect reviewed Grafana infrastructure evidence for host or fleet CPU usage, memory load, disk space, and system load. Use for server-health checks, capacity symptoms, resource saturation, disk pressure, cloud or local host comparisons, and bounded infrastructure triage.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-1f7a4d9cde35c7b4f8d5",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/inspect-infrastructure-health/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/inspect-infrastructure-health/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/grafana-observability/skills/inspect-infrastructure-health/SKILL.md"
     },
     {
@@ -168,7 +168,7 @@
       "description": "Investigate reviewed Grafana APM evidence for request rate, error rate, and operational latency. Use when an application is slow, erroring, dropping traffic, regressing against a baseline, or needs a bounded request-rate, error, and p95 latency health assessment.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-5780fd099b579fec82b8",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/investigate-application-performance/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/investigate-application-performance/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/grafana-observability/skills/investigate-application-performance/SKILL.md"
     },
     {
@@ -183,7 +183,7 @@
       "description": "Monitor reviewed Grafana telemetry and freshness evidence for IoT devices and edge fleets. Use for smart devices, home automation sensors, remote equipment, wind turbines, space hardware, device-fleet freshness, missing telemetry, and bounded edge-health comparisons.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-2ec88096af242e55f997",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/monitor-iot-edge/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/monitor-iot-edge/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/grafana-observability/skills/monitor-iot-edge/SKILL.md"
     },
     {
@@ -198,7 +198,7 @@
       "description": "Review approved Grafana business-intelligence evidence for revenue, conversion, and operational KPIs. Use for bounded KPI scorecards, financial or operational metric checks, baseline comparisons, and business-unit reviews without changing source systems.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-33546e52123bda7957cd",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/review-business-kpis/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/review-business-kpis/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/grafana-observability/skills/review-business-kpis/SKILL.md"
     },
     {
@@ -213,7 +213,7 @@
       "description": "Guide setup for and verify a reviewed, read-only Grafana Observability profile and its activated capability packs. Use when a user asks to set up Grafana access, verify profile readiness, discover available infrastructure, APM, log, IoT or business KPI packs, or troubleshoot why a Grafana pack…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-f9b96aa609d4c5a5e435",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/setup-grafana-observability/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/grafana-observability/skills/setup-grafana-observability/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/grafana-observability/skills/setup-grafana-observability/SKILL.md"
     },
     {
@@ -228,7 +228,7 @@
       "description": "Explain a local change, branch diff, patch, or pull request. Review correctness, compatibility, simplicity, and naming; validate findings without editing or posting.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-f0da0c01f37ce69e2bf6",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/local-review-workbench/skills/review-local-changes/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/local-review-workbench/skills/review-local-changes/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/local-review-workbench/skills/review-local-changes/SKILL.md"
     },
     {
@@ -243,7 +243,7 @@
       "description": "Export a consistent PCBA project into an immutable offline assembly packet and independently re-read its BOM, placements, provenance and artifact hashes before delivery.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-2f44c4bef3cefacff13e",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/pcba-engineering/skills/prepare-pcba-handoff/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/pcba-engineering/skills/prepare-pcba-handoff/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/pcba-engineering/skills/prepare-pcba-handoff/SKILL.md"
     },
     {
@@ -258,7 +258,7 @@
       "description": "Review supplied PCB assembly BOM and placement data, reconcile population and geometry evidence, and create a persistent local PCBA project with an offline visual assembly guide.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-f5c9c44f12f93229222d",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/pcba-engineering/skills/review-pcba-package/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/pcba-engineering/skills/review-pcba-package/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/pcba-engineering/skills/review-pcba-package/SKILL.md"
     },
     {
@@ -273,7 +273,7 @@
       "description": "Preview and apply a bounded, revision-bound PCBA placement or population correction using explicit authoritative geometry, then regenerate and recheck the assembly package.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-a4c0a5e1b200430b033e",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/pcba-engineering/skills/revise-pcba-assembly/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/pcba-engineering/skills/revise-pcba-assembly/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/pcba-engineering/skills/revise-pcba-assembly/SKILL.md"
     },
     {
@@ -288,7 +288,7 @@
       "description": "Design or revise mechanical parts, assemblies and PCBs. Use existing native projects, test fit and motion, and use simulation results to guide design changes.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-e8b3dea68ed6f1f39178",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/physical-engineering/skills/engineer-subsystem/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/physical-engineering/skills/engineer-subsystem/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/physical-engineering/skills/engineer-subsystem/SKILL.md"
     },
     {
@@ -303,7 +303,7 @@
       "description": "Request, receive or return work between CAD, PCB, simulation and test teams. Preserve revisions and open decisions across sessions. Rebuild deliveries, check exports and reconcile the BOM.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-bfb84bcef2183f9490b4",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/physical-engineering/skills/prepare-engineering-handoff/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/physical-engineering/skills/prepare-engineering-handoff/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/physical-engineering/skills/prepare-engineering-handoff/SKILL.md"
     },
     {
@@ -318,7 +318,7 @@
       "description": "Check part and assembly fit, CAD and PCB exports, parts lists and simulation results. Trace revision impact, run native analyses where available and independently verify requirements and rebuilds.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-378d412004d8b7a1464a",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/physical-engineering/skills/verify-engineering-design/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/physical-engineering/skills/verify-engineering-design/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/physical-engineering/skills/verify-engineering-design/SKILL.md"
     },
     {
@@ -333,7 +333,7 @@
       "description": "Run a read-only App Store-readiness preflight for a declared iOS target without claiming approval or submitting anything.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-9741c5e20e16d2325e39",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/audit-ios-readiness/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/audit-ios-readiness/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/react-native-to-swiftui/skills/audit-ios-readiness/SKILL.md"
     },
     {
@@ -348,7 +348,7 @@
       "description": "Inspect a declared React Native or Expo feature slice and produce a read-only SwiftUI behavioral parity contract before any implementation.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-c7269302db9e6efb5cbf",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/plan-react-native-port/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/plan-react-native-port/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/react-native-to-swiftui/skills/plan-react-native-port/SKILL.md"
     },
     {
@@ -363,7 +363,7 @@
       "description": "Port one explicitly approved React Native or Expo feature slice into a declared SwiftUI target while preserving its parity contract.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-06b4045f686915c0028e",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/port-react-native-slice/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/port-react-native-slice/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/react-native-to-swiftui/skills/port-react-native-slice/SKILL.md"
     },
     {
@@ -378,7 +378,7 @@
       "description": "Verify one approved SwiftUI feature slice against its behavioral parity contract with deterministic and conditional Apple-platform checks.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-497967db331f85580147",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/verify-swiftui-parity/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/react-native-to-swiftui/skills/verify-swiftui-parity/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/react-native-to-swiftui/skills/verify-swiftui-parity/SKILL.md"
     },
     {
@@ -393,7 +393,7 @@
       "description": "Audit whether a declared local review evaluation can support fair quality claims. Use only when the user explicitly asks to audit review-eval validity or use the bundled synthetic fixture.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-8d73e64ad4de009cc066",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/audit-review-eval-validity/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/audit-review-eval-validity/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/reviewops-auditor-benchmark/skills/audit-review-eval-validity/SKILL.md"
     },
     {
@@ -408,7 +408,7 @@
       "description": "Deterministically score comparable imported review-run lanes with root-cause metrics and uncertainty. Use only when the user explicitly asks to benchmark normalized local review runs or use the bundled synthetic fixture.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-6f4713fb1807a2b50184",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/benchmark-review-configs/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/benchmark-review-configs/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/reviewops-auditor-benchmark/skills/benchmark-review-configs/SKILL.md"
     },
     {
@@ -423,7 +423,7 @@
       "description": "Validate and normalize declared local review-run exports into a bounded canonical summary. Use only when the user explicitly asks to normalize review runs or use the bundled synthetic fixture.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-b506f341096c01b46647",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/normalize-review-runs/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/normalize-review-runs/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/reviewops-auditor-benchmark/skills/normalize-review-runs/SKILL.md"
     },
     {
@@ -438,7 +438,7 @@
       "description": "Recommend a conservative shadow-only review reference architecture from valid offline evidence. Use only when the user explicitly asks for a reference-architecture recommendation or uses the bundled synthetic fixture.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-e4e0fdf838a4d5b8f751",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/recommend-review-reference-architecture/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/reviewops-auditor-benchmark/skills/recommend-review-reference-architecture/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/reviewops-auditor-benchmark/skills/recommend-review-reference-architecture/SKILL.md"
     },
     {
@@ -453,7 +453,7 @@
       "description": "Plan or apply a reviewed change to one existing Siemens NX length expression on a separate native part. Check revision, dependencies, protected geometry and the reopened candidate.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-7b96fb804861852078af",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/siemens-nx/skills/modify-nx-design/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/siemens-nx/skills/modify-nx-design/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/siemens-nx/skills/modify-nx-design/SKILL.md"
     },
     {
@@ -468,7 +468,7 @@
       "description": "Inspect Siemens NX .prt files, dimensions, expressions and setup, stage a STEP export, or walk through the offline 2 mm connector shift. Use when the user means Siemens NX or NXOpen CAD.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-e46af9d20603252c267f",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/siemens-nx/skills/use-nx/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/siemens-nx/skills/use-nx/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/siemens-nx/skills/use-nx/SKILL.md"
     },
     {
@@ -483,7 +483,7 @@
       "description": "Check enclosure clearance and interference for a Siemens NX export or Port Shift example. Remeasure STEP solids locally or reconcile Physical Engineering fit reports with the original request.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-d05328085d99364f4241",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/plugins/siemens-nx/skills/verify-nx-design/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/openai/community-plugins/plugins/siemens-nx/skills/verify-nx-design/SKILL.md",
       "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/plugins/siemens-nx/skills/verify-nx-design/SKILL.md"
     }
   ]
