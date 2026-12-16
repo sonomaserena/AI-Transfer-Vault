@@ -37,7 +37,7 @@ Status: assessment complete; acquisition and full rights review pending. Source:
 ## Recommended order
 
 - Pilot: six small candidates with relatively manageable footprints. Review all nested licenses, generated code and assets before public copying. Pilot is an assessment priority, not permission.
-- Review: ten candidates require file-count, license-scope, media, or vendored-material assessment.
+- Review: eleven candidates require file-count, license-scope, media, or vendored-material assessment.
 - Selective: prioritize relevant source and documentation from large or mixed-rights repositories; document exact omissions and never claim full upstream tree identity for selective copies.
 - Reference: TUA-Bench has a noncommercial license; retain upstream citation pending use-specific rights review.
 
