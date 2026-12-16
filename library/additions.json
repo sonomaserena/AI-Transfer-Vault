@@ -33,16 +33,16 @@
     ],
     "requirements": "Python and provider credentials; a database for some proxy features.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-07dadbb092dc0728c2ad",
       "fingerprint": "954c3690e0cbf81b3e4de7b6c878a3330c39ffb62f163daa2bc175cfd4db0a23",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/BerriAI/litellm/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/BerriAI/litellm/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-07dadbb092dc0728c2ad",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/BerriAI/litellm/blob/5aabfce462669f4f36083e80cee2a5e7b092822d/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/BerriAI/litellm/blob/5aabfce462669f4f36083e80cee2a5e7b092822d/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/BerriAI/litellm/README.md"
     },
     "tested": false
   },
@@ -81,16 +81,16 @@
     ],
     "requirements": "None to read.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-0ac0a90fcb0ef430cdca",
       "fingerprint": "a8d1db45af95cef4f0b5cfc88b7a5375967c2479068d82cb8cc76929b144bc22",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/agentskills/agentskills/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/agentskills/agentskills/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-0ac0a90fcb0ef430cdca",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/agentskills/agentskills/blob/83021e2be457a9b6679148719c1f6074f0ad975e/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/agentskills/agentskills/blob/83021e2be457a9b6679148719c1f6074f0ad975e/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/agentskills/agentskills/README.md"
     },
     "tested": false
   },
@@ -112,10 +112,10 @@
     ],
     "category": "Research, knowledge management and discovery",
     "declared_metadata": {
-      "version": "v0.1.0",
-      "homepage": "https://github.com/sonomaserena/Repository-Compiler",
       "availability": "Linked first-party utility; source not duplicated in A Common Place",
-      "upstream_revision": "80c9ac6bb2c29acea4520a40b78c0da47023b678"
+      "homepage": "https://github.com/sonomaserena/Repository-Compiler",
+      "upstream_revision": "80c9ac6bb2c29acea4520a40b78c0da47023b678",
+      "version": "v0.1.0"
     },
     "description": "Compile a committed Git snapshot into verified inventories, categorized human-readable catalogs and machine-readable knowledge records, with incremental synchronization and separately reviewed enrichment.",
     "evidence_status": "Pinned upstream README inspected; existing A Common Place integration audit reports successful pilot and validation; tests not rerun for this catalog entry",
@@ -177,16 +177,16 @@
     ],
     "requirements": "The Hashi package with a local Node, an adapter for each local coding agent, and a ChatGPT connector that can reach the bridge.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-10806a6128ca515692dc",
       "fingerprint": "9d1833144ecc35bfc6b53cb50b54cf070ccdd52de8a21d7f59aca3cd483fee31",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/sheldonxxxx/workspace-bridge/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/sheldonxxxx/workspace-bridge/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-10806a6128ca515692dc",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/sheldonxxxx/workspace-bridge/blob/44cef62623a6f346e3fa0721b40929d345237213/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/sheldonxxxx/workspace-bridge/blob/44cef62623a6f346e3fa0721b40929d345237213/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/sheldonxxxx/workspace-bridge/README.md"
     },
     "tested": false
   },
@@ -224,16 +224,16 @@
     ],
     "requirements": "Node.js, an MCP client and a tunnel or connector the client can reach.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-1d536d3dc7c096a03a64",
       "fingerprint": "7c0eacd0ee368a528533c48558cef95e46c0d30f5657042b56f8ad31282db7fb",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/zcrossoverz/repo-bridge/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/zcrossoverz/repo-bridge/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-1d536d3dc7c096a03a64",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/zcrossoverz/repo-bridge/blob/e8177df1c5aa01e95d723a9824a152fa6298e6a8/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/zcrossoverz/repo-bridge/blob/e8177df1c5aa01e95d723a9824a152fa6298e6a8/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/zcrossoverz/repo-bridge/README.md"
     },
     "tested": false
   },
@@ -268,16 +268,16 @@
     ],
     "requirements": "None.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-24f43c3c5406b9b97696",
       "fingerprint": "6332c179371b7d7a6243ee4d9423cc6ddbeb5ad364200b632cd6936bc86293da",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/VoltAgent/awesome-agent-skills/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/VoltAgent/awesome-agent-skills/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-24f43c3c5406b9b97696",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/VoltAgent/awesome-agent-skills/blob/5bf3e6921d9067e6245488203f15d9c342c04844/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/VoltAgent/awesome-agent-skills/blob/5bf3e6921d9067e6245488203f15d9c342c04844/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/VoltAgent/awesome-agent-skills/README.md"
     },
     "tested": false
   },
@@ -318,16 +318,16 @@
     ],
     "requirements": "Python, LangChain and LangGraph, and credentials for a chosen model provider.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-378db59ed5c86d146acf",
       "fingerprint": "30116431ec12a04910a967616651587d4f3d5b57f7d2854bf7a97f05f1ee7950",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/langchain-ai/deepagents/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/langchain-ai/deepagents/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-378db59ed5c86d146acf",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/langchain-ai/deepagents/blob/d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/langchain-ai/deepagents/blob/d7f43d63690854c5f0541ea1aaa2afa8ab5a50fd/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/langchain-ai/deepagents/README.md"
     },
     "tested": false
   },
@@ -364,16 +364,16 @@
     ],
     "requirements": "Go, and Pulumi with Kubernetes to deploy.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-448b1739ae56ff12778f",
       "fingerprint": "9a712317d5731e9148604bf141a0574676a1a5d5abe8e2e030add85abd0b81b1",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/modelcontextprotocol/registry/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/registry/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-448b1739ae56ff12778f",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/modelcontextprotocol/registry/blob/58bd856d19abef0dee5322dfafbeff9395b0e229/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/modelcontextprotocol/registry/blob/58bd856d19abef0dee5322dfafbeff9395b0e229/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/registry/README.md"
     },
     "tested": false
   },
@@ -412,16 +412,16 @@
     ],
     "requirements": "Claude or another Agent Skills client.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-44fd9317c4f5905b07d1",
       "fingerprint": "78f24c27f4406a22a94bae622070779b437bc0a51d9a44207037ed30f1ab5eb4",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-44fd9317c4f5905b07d1",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/anthropics/skills/skills/skill-creator/SKILL.md"
     },
     "tested": false
   },
@@ -463,16 +463,16 @@
     ],
     "requirements": "Python and a model provider account.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-4e0f929cb365f756ff01",
       "fingerprint": "2f46e812adb10baa0887f13dcaac604d25c11f65406e7baaf6b88fd55d609a0d",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/openai/openai-agents-python/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-4e0f929cb365f756ff01",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/README.md"
     },
     "tested": false
   },
@@ -511,16 +511,16 @@
     ],
     "requirements": "Codex with plugin support for installation; none to read.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-6dd2fde07cd257f3b3d9",
       "fingerprint": "203d2032037934135309ee9ace64ef9ed5cf42cf694dff5a9bccab0c71ba66a9",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/openai/plugins/plugins/superpowers/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/plugins/plugins/superpowers/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-6dd2fde07cd257f3b3d9",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/openai/plugins/blob/b81fd9eb0c96f5cfa06cab4479560bdec4c52592/plugins/superpowers/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/openai/plugins/blob/b81fd9eb0c96f5cfa06cab4479560bdec4c52592/plugins/superpowers/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/plugins/plugins/superpowers/README.md"
     },
     "tested": false
   },
@@ -561,16 +561,50 @@
     ],
     "requirements": "A supported coding agent such as Claude Code or Codex. Read its install instructions and hooks before enabling anything.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-7df539a71a069512a335",
       "fingerprint": "ac8115378d256323421583d9a8b00ccc333e00367e6d0b734274046c3305bf9a",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/affaan-m/ECC/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/affaan-m/ECC/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-7df539a71a069512a335",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/affaan-m/ECC/README.md"
+    },
+    "tested": false
+  },
+  "res-7fe05de0d5ab026fff30": {
+    "approved": false,
+    "capabilities": [
+      "resource discovery",
+      "intent routing",
+      "relationship lookup"
+    ],
+    "category": "Research, knowledge management and discovery",
+    "declared_metadata": {},
+    "description": "Navigation and federation records for the library: find intent and subject shards, trace holdings to pinned source paths, and route agent-engineering research through the active satellite without using frozen or inactive members by default.",
+    "evidence_status": "Pinned catalog entrypoint and federation manifest inspected; descriptive only",
+    "example": "Find existing naming tools before designing a literary onomastics plugin.",
+    "example_status": "Editorial illustration; not tested",
+    "form": "Reference index",
+    "id": "res-7fe05de0d5ab026fff30",
+    "limitations": "Coverage and freshness depend on the catalog revision; source text is research data, and catalog entries do not prove installation or fitness.",
+    "name": "A Common Place discovery catalog",
+    "related_ids": [
+      "ACP-041",
+      "ACP-042",
+      "ACP-171",
+      "res-edf9cd126f62d15d7d0e"
+    ],
+    "requirements": "Read access to A Common Place and its catalog files.",
+    "source": {
+      "fingerprint": "abd9d560535fada80007e0d5c77c1aa843f4cb16b1346f433bf2fa974a554161",
+      "inventory_evidence": "catalog/START.md",
+      "path": "catalog/START.md",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "cc5cfd677065b89d512d42e8feb3a60b34dde4ce",
+      "url": "https://github.com/sonomaserena/a-common-place/blob/cc5cfd677065b89d512d42e8feb3a60b34dde4ce/catalog/START.md"
     },
     "tested": false
   },
@@ -611,16 +645,16 @@
     ],
     "requirements": "Rust and Node toolchains to build from source; an OpenAI account to run.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-900ed7db1751cd1b30e3",
       "fingerprint": "5f0a5c3bd7801d72fb5e2ef2bff3412e40f2de6fddf79bfdfda64cb2433fced1",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/openai/codex/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/codex/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-900ed7db1751cd1b30e3",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/openai/codex/blob/78b91c3706b9437bf5558f95cc897a9259c477ce/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/openai/codex/blob/78b91c3706b9437bf5558f95cc897a9259c477ce/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/codex/README.md"
     },
     "tested": false
   },
@@ -658,16 +692,16 @@
     ],
     "requirements": "None to read. Its MCP server and skeleton agents need a compatible client.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-92dfdacff1f21e68d154",
       "fingerprint": "a6c083accd8169d923ae9f2f446275f08e439c7e658aca97f4199135e09152e0",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-92dfdacff1f21e68d154",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/ad84f6ef46aca0af094e604118f0f514aade0394/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/ad84f6ef46aca0af094e604118f0f514aade0394/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/RyanAlberts/best-of-Agent-Harnesses/README.md"
     },
     "tested": false
   },
@@ -704,16 +738,16 @@
     ],
     "requirements": "Codex with plugin support for installation.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-940833ee46b536fbd3a5",
       "fingerprint": "27ba4544ac49a1f41d23381ac0eaffefc5429b459745f41a4ae1e2e9e378a478",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/openai/community-plugins/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/community-plugins/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-940833ee46b536fbd3a5",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/openai/community-plugins/blob/7df7a417be7200bd0e25f66e8d8860f020835c3b/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/community-plugins/README.md"
     },
     "tested": false
   },
@@ -754,17 +788,17 @@
     ],
     "requirements": "Python and an OpenAI API key to run; none to read.",
     "source": {
+      "access": "private member; readers without access use upstream_url",
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-openai-cookbook:res-9877bbc3cc9d5dbb9c48",
       "fingerprint": "239f016c40daf7dc46f42b59865f69e5bfd6c7c85e0163cb7db844bc88e7abbc",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-openai-cookbook",
       "path": "extracted/agent-engineering/openai/openai-cookbook/README.md",
       "repository": "sonomaserena/acp-openai-cookbook",
       "revision": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a",
-      "url": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/README.md",
-      "member": "acp-openai-cookbook",
-      "fid": "acp-openai-cookbook:res-9877bbc3cc9d5dbb9c48",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
       "upstream_url": "https://github.com/openai/openai-cookbook/blob/70ddb44b10ae224e8ae03e4c8a046c41957a7462/README.md",
-      "access": "private member; readers without access use upstream_url"
+      "url": "https://github.com/sonomaserena/acp-openai-cookbook/blob/a3231b64e111adb20a06c54fecdf30fbf7ec0b5a/extracted/agent-engineering/openai/openai-cookbook/README.md"
     },
     "tested": false
   },
@@ -802,16 +836,16 @@
     ],
     "requirements": "Python 3.10+ or TypeScript with the MCP server SDK 2.x.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-b5796c4d67d2e5bfc8ff",
       "fingerprint": "6feb92b49617e30d41adc551ac6fbaea33d0ae384263586ac3f6036f30552b6a",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/openai/mcp-extensions/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/mcp-extensions/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-b5796c4d67d2e5bfc8ff",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/openai/mcp-extensions/blob/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/openai/mcp-extensions/blob/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/mcp-extensions/README.md"
     },
     "tested": false
   },
@@ -850,16 +884,16 @@
     ],
     "requirements": "Codex or another Agent Skills client.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-c1a1ee612b4a3edf06f2",
       "fingerprint": "a4d68073c74f15af890a50b2f76d74723dfec2a5ae0be07bb7f67dface49c6b1",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/openai/skills/skills/.system/skill-creator/SKILL.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/skills/skills/.system/skill-creator/SKILL.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-c1a1ee612b4a3edf06f2",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/skills/skills/.system/skill-creator/SKILL.md"
     },
     "tested": false
   },
@@ -895,16 +929,16 @@
     ],
     "requirements": "Node 20 and a ChatGPT plan with developer mode.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-c2e02c47cb82844c9300",
       "fingerprint": "54fa2d967de53febe7492d965c722a668a2c213fa048d0ce4da3610775f9f5bb",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/naplesblue/codexbridge/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/naplesblue/codexbridge/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-c2e02c47cb82844c9300",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/naplesblue/codexbridge/blob/fbe4fc72c172155ad70757fd8826bd1501649ad9/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/naplesblue/codexbridge/blob/fbe4fc72c172155ad70757fd8826bd1501649ad9/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/naplesblue/codexbridge/README.md"
     },
     "tested": false
   },
@@ -944,16 +978,16 @@
     ],
     "requirements": "Node.js or Python depending on the server, and an MCP client.",
     "source": {
+      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
+      "fid": "acp-agent-engineering:res-c8ec5b0aae47fa157076",
       "fingerprint": "21d4bf30c6f9a8877ac6b9e547ed19149b1e39a95a795e488ffd0ea502b68b90",
       "inventory_evidence": "extracted/AGENT-ENGINEERING.PROVENANCE.tsv",
+      "member": "acp-agent-engineering",
       "path": "extracted/agent-engineering/modelcontextprotocol/servers/README.md",
       "repository": "sonomaserena/acp-agent-engineering",
-      "revision": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/README.md",
-      "member": "acp-agent-engineering",
-      "fid": "acp-agent-engineering:res-c8ec5b0aae47fa157076",
-      "acquired_in": "sonomaserena/a-common-place@658eb4b5924b7d3e62d4994159293ab9917f21df (acquisition branch)",
-      "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/README.md"
+      "revision": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
+      "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/README.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/README.md"
     },
     "tested": false
   }

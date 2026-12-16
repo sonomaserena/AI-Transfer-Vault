@@ -1,7 +1,7 @@
 {
   "schema": "acp-federation/skills@1",
   "member": "acp-agent-engineering",
-  "pinned_commit": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+  "pinned_commit": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
   "register": "agent-engineering:R19",
   "repository": "modelcontextprotocol/servers",
   "count": 11,
@@ -18,7 +18,7 @@
       "description": "gh recipes for the Servers V2 project board (#43): add an issue's card, move its Status, set or change its Priority, delete a card, and recover from a deleted single-select option. Use when moving a card between columns; when setting Status or Priority; when an option ID is rejected; before…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-08267fe440881c87e8fd",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/board-ops/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/board-ops/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/board-ops/SKILL.md"
     },
     {
@@ -33,7 +33,7 @@
       "description": "Drive a locally built server with a real client: the Inspector CLI (scripted), the Inspector web UI (through Playwright) and an LLM client. Use when smoke-testing a server change; when calling a tool, reading a resource or getting a prompt from the command line; when choosing a protocol era; or…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-91094ce67f1734b11bc4",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/client-smoke/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/client-smoke/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/client-smoke/SKILL.md"
     },
     {
@@ -48,7 +48,7 @@
       "description": "Create a tracked issue in this repo end to end — duplicate check, v2 label, type label, server-scope label, milestone, board card, Status and Priority. Use when asked to file, create, open or raise an issue; when picking its labels or its milestone; when checking whether one already exists; or…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-d2861405aa30055ffed8",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/issue-create/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/issue-create/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/issue-create/SKILL.md"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Triage this repo's inflow — sweep unboarded issues onto the Servers V2 board (#43) as Incoming, score Priority with the rubric and post the score, classify outside PRs and spam (server listings, new servers, duplicates, no-ops) and close them with their canned comments, and run the board audit.…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-24d2174d23b14aaa29f1",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/issue-triage/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/issue-triage/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/issue-triage/SKILL.md"
     },
     {
@@ -78,7 +78,7 @@
       "description": "Install, build and run a server from this checkout. Use when starting a server locally over stdio, SSE or Streamable HTTP; when pointing npx, uvx or an MCP client config at the local build; when a running server still shows old code, or dist is missing; when setting up a git worktree; or when…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-304040c37b281cb2d0db",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/local-dev/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/local-dev/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/local-dev/SKILL.md"
     },
     {
@@ -93,7 +93,7 @@
       "description": "Take an issue through to a PR in this repo and close it out after merge. Use when asked to open, create or submit a PR; when naming a branch; when signing off commits or repairing a missing Signed-off-by; when recording client evidence for a PR; when requesting a Copilot review, answering its…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-772bc4c05f9811177e44",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/pr-flow/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/pr-flow/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/pr-flow/SKILL.md"
     },
     {
@@ -108,7 +108,7 @@
       "description": "Run this repo's pre-push gate and fix it when it goes red. Use when npm run local:gate fails or a stage of it does (verify:install-fresh, a root guard, lint, typecheck, ruff, pyright, pytest, verify:skills:cli, the boot smoke); when the gate says it is waiting on the gate lease; or when checking…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-2d5817dd9f5b764c73c0",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/pre-push-gate/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/pre-push-gate/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/pre-push-gate/SKILL.md"
     },
     {
@@ -123,7 +123,7 @@
       "description": "Find where code lives in this repo's seven servers and decide where a new file goes. Use when choosing the file or directory for a new tool, resource, prompt, transport, helper module, command-line flag or root script; when a server's layout is unclear; or when asking whether code belongs in a…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-1f910132a6bf014e7cf1",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/project-structure/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/project-structure/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/project-structure/SKILL.md"
     },
     {
@@ -138,7 +138,7 @@
       "description": "Cut a milestone release: the release issue, the preparation PRs on v2/main (audit, changesets Version Packages, Python CalVer), the pure v2/main to main merge PR with its release ledger, then the GitHub Release a maintainer publishes.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-c981588340a97a65acf1",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/release/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/release/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/release/SKILL.md"
     },
     {
@@ -153,7 +153,7 @@
       "description": "Take a privately reported vulnerability through this repo's security advisory flow: board it as a draft card, check whether the code is this repo's server or the SDK underneath, accept or reject, fix it in the private fork, release, publish, then turn the card into public tracking. Use when a…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-8493dc4f0e90b44fdb2b",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/security-advisory/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/security-advisory/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/security-advisory/SKILL.md"
     },
     {
@@ -168,7 +168,7 @@
       "description": "Write, place and run tests for a server in this repo. Use when choosing between driving the server through an MCP client and calling its functions directly; when writing a protocol-level test for a TypeScript or Python server; when choosing the command that runs one suite or a coverage report; or…",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-f5e03ad9acd957c931f7",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/testing/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/modelcontextprotocol/servers/.claude/skills/testing/SKILL.md",
       "upstream_url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/.claude/skills/testing/SKILL.md"
     }
   ]

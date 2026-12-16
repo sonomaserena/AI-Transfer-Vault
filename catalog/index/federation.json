@@ -1,6 +1,6 @@
 {
   "schema": "acp-federation/manifest@1",
-  "status": "active on the integration branch claude/federation-phase-2; merging into main awaits the owner's approval",
+  "status": "Active federation on main: Agent Engineering is operational, the OpenAI Cookbook is frozen, and A Place of Inquiry is planned and inactive.",
   "updated": "2026-12-16",
   "hub": "a-common-place",
   "compiler": {
@@ -52,7 +52,7 @@
       "repository": "https://github.com/sonomaserena/acp-agent-engineering",
       "visibility": "public",
       "status": "active",
-      "pinned_commit": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+      "pinned_commit": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
       "descriptor": "satellite.json",
       "entrypoints": {
         "human": "README.md",
@@ -814,7 +814,7 @@
         "files": 46166,
         "raw_bytes": 1030056331,
         "packed_kib_local": null,
-        "note": "All tracked files at the pinned commit. Packed size not re-measured at 45b47b84 (partial local clone); it was 415144 KiB at 9925f632."
+        "note": "All tracked files at the pinned commit. Packed size not re-measured at 0f284d0a (editorial-only update; not re-measured); it was 415144 KiB at 9925f632."
       },
       "rights": {
         "notes": "RIGHTS.md",
@@ -840,10 +840,10 @@
       },
       "member_index": "catalog/index/members/acp-agent-engineering.json",
       "url_patterns": {
-        "blob": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/{path}",
-        "tree": "https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/{path}",
-        "raw": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/45b47b84ee62c60c5a409a396c3c35c4363e9331/{path}",
-        "api": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/{path}?ref=45b47b84ee62c60c5a409a396c3c35c4363e9331"
+        "blob": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/{path}",
+        "tree": "https://github.com/sonomaserena/acp-agent-engineering/tree/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/{path}",
+        "raw": "https://raw.githubusercontent.com/sonomaserena/acp-agent-engineering/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/{path}",
+        "api": "https://api.github.com/repos/sonomaserena/acp-agent-engineering/contents/{path}?ref=0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b"
       },
       "visibility_verified": {
         "date": "2026-12-16",

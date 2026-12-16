@@ -1,7 +1,7 @@
 {
   "schema": "acp-federation/skills@1",
   "member": "acp-agent-engineering",
-  "pinned_commit": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+  "pinned_commit": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
   "register": "agent-engineering:R11",
   "repository": "openai/openai-agents-python",
   "count": 18,
@@ -18,7 +18,7 @@
       "description": "Run the required final formatting, lint, type, and test checks after eligible SDK changes pass review.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-f67284022edac5a46fd1",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/code-change-verification/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/code-change-verification/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/code-change-verification/SKILL.md"
     },
     {
@@ -33,7 +33,7 @@
       "description": "Audit or update English SDK documentation against the requested implementation scope.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-bcfb448bc50b9efcd052",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/docs-sync/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/docs-sync/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/docs-sync/SKILL.md"
     },
     {
@@ -48,7 +48,7 @@
       "description": "Analyze logs and source from a completed manual examples run. Never execute or control examples.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-3b3f6900711919dff175",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/examples-run-analysis/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/examples-run-analysis/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/examples-run-analysis/SKILL.md"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Assess a Python SDK release candidate or release plan against the previous release and recommend ship or block.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-eec08a83c0288c155cfe",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/final-release-review/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/final-release-review/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/final-release-review/SKILL.md"
     },
     {
@@ -78,7 +78,7 @@
       "description": "Review completed implementation changes before final verification. Use when repository policy requires independent review or the user explicitly requests it.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-a959d200603cc64062a3",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/implementation-final-review/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/implementation-final-review/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/implementation-final-review/SKILL.md"
     },
     {
@@ -93,7 +93,7 @@
       "description": "Carry implementation through an isolated worktree and local handoff. Use only when this skill is explicitly invoked.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-a72c2737acf6e9b7e7db",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/implementation-kickoff/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/implementation-kickoff/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/implementation-kickoff/SKILL.md"
     },
     {
@@ -108,7 +108,7 @@
       "description": "Choose supported scope and compatibility boundaries for SDK behavior changes; revisit when feedback changes the design.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-0cfc87ae4d741c27098c",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/implementation-strategy/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/implementation-strategy/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/implementation-strategy/SKILL.md"
     },
     {
@@ -123,7 +123,7 @@
       "description": "Assess a GitHub issue or PR for demonstrated need, supported alternatives, correctness, and maintainer action. Desk review only.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-dddb7a5a13e8606a097b",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/maintainer-review/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/maintainer-review/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/maintainer-review/SKILL.md"
     },
     {
@@ -138,7 +138,7 @@
       "description": "Retrieve authoritative OpenAI API and platform documentation when an integration or claim needs current external evidence.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-1cd979a76c2cd51613af",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/openai-knowledge/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/openai-knowledge/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/openai-knowledge/SKILL.md"
     },
     {
@@ -153,7 +153,7 @@
       "description": "Prepare the required local PR title, description, and branch suggestion after eligible implementation work is complete.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-c5291a387c06ca26a387",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/pr-draft-summary/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/pr-draft-summary/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/pr-draft-summary/SKILL.md"
     },
     {
@@ -168,7 +168,7 @@
       "description": "Prepare a local Python SDK release candidate in a dedicated worktree. Use only when explicitly invoked with a version.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-e01845d4fbeaab7b5d9e",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/release-candidate-prep/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/release-candidate-prep/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/release-candidate-prep/SKILL.md"
     },
     {
@@ -183,7 +183,7 @@
       "description": "Plan controlled runtime probes when explicitly invoked; execute only after the required probe approval.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-5ae6fc5a8f9b89c1c788",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/runtime-behavior-probe/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/runtime-behavior-probe/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/runtime-behavior-probe/SKILL.md"
     },
     {
@@ -198,7 +198,7 @@
       "description": "Audit or fix sensitive-data exposure in Python SDK diagnostics, exceptions, logging, and telemetry.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-b806a36f8e514bdd7071",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/sensitive-logging-audit/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/sensitive-logging-audit/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/sensitive-logging-audit/SKILL.md"
     },
     {
@@ -213,7 +213,7 @@
       "description": "Measure Python SDK coverage or address measured coverage gaps. Use for coverage audits and metric regressions, not routine test additions.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-054893befb7b556c2886",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/test-coverage-improver/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/.agents/skills/test-coverage-improver/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/.agents/skills/test-coverage-improver/SKILL.md"
     },
     {
@@ -228,7 +228,7 @@
       "description": "Fix the tiny credit-note formatting bug and rerun the exact targeted test command.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-a5f31046b435f859b863",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/examples/sandbox/docs/skills/credit-note-fixer/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/examples/sandbox/docs/skills/credit-note-fixer/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/examples/sandbox/docs/skills/credit-note-fixer/SKILL.md"
     },
     {
@@ -243,7 +243,7 @@
       "description": "Build a concise prior authorization packet from local case files and payer policy docs.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-6fe607bf73ff9bbdc1c5",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/examples/sandbox/healthcare_support/skills/prior-auth-packet-builder/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/examples/sandbox/healthcare_support/skills/prior-auth-packet-builder/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/examples/sandbox/healthcare_support/skills/prior-auth-packet-builder/SKILL.md"
     },
     {
@@ -258,7 +258,7 @@
       "description": "Use when the task requires capturing or automating a real browser from the terminal.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-7e687b8f686469c76b53",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/examples/sandbox/tutorials/vision_website_clone/skills/playwright/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/examples/sandbox/tutorials/vision_website_clone/skills/playwright/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/examples/sandbox/tutorials/vision_website_clone/skills/playwright/SKILL.md"
     },
     {
@@ -273,7 +273,7 @@
       "description": "Analyze CSV files in /mnt/data and return concise numeric summaries.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-81a5b6db31378532ac62",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/openai-agents-python/examples/tools/skills/csv-workbench/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/openai-agents-python/examples/tools/skills/csv-workbench/SKILL.md",
       "upstream_url": "https://github.com/openai/openai-agents-python/blob/936df9d5573ee7a03466ae98edea64580bb7c873/examples/tools/skills/csv-workbench/SKILL.md"
     }
   ]
