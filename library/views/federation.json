@@ -1,0 +1,91 @@
+{
+  "members": {
+    "acp-agent-engineering": {
+      "checked": true,
+      "pinned_commit": "9925f632ee144082699c78abb30a19e57f6cd65b"
+    },
+    "acp-openai-cookbook": {
+      "checked": true,
+      "pinned_commit": "a3231b64e111adb20a06c54fecdf30fbf7ec0b5a"
+    }
+  },
+  "note": "Reviewed records whose files are held in satellite repositories, checked against each satellite's own compile at its pinned commit. not-checked means refresh ran without that satellite's output.",
+  "records": {
+    "res-07dadbb092dc0728c2ad": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-0ac0a90fcb0ef430cdca": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-10806a6128ca515692dc": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-1d536d3dc7c096a03a64": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-24f43c3c5406b9b97696": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-378db59ed5c86d146acf": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-448b1739ae56ff12778f": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-44fd9317c4f5905b07d1": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-4e0f929cb365f756ff01": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-6dd2fde07cd257f3b3d9": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-7df539a71a069512a335": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-900ed7db1751cd1b30e3": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-92dfdacff1f21e68d154": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-940833ee46b536fbd3a5": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-9877bbc3cc9d5dbb9c48": {
+      "member": "acp-openai-cookbook",
+      "state": "verified"
+    },
+    "res-b5796c4d67d2e5bfc8ff": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-c1a1ee612b4a3edf06f2": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-c2e02c47cb82844c9300": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    },
+    "res-c8ec5b0aae47fa157076": {
+      "member": "acp-agent-engineering",
+      "state": "verified"
+    }
+  }
+}
