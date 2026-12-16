@@ -2,7 +2,7 @@
 
 [Start](START.md) · [Federation manifest](index/federation.json) · [Schema](index/federation.schema.json) · [Member indexes](index/members/) · [Agent engineering](AGENT-ENGINEERING.md)
 
-Evidence: [acceptance tests](federation/ACCEPTANCE-TESTS.md) · [fingerprint reconciliation](federation/fingerprint-reconciliation.json) · [rights remediation assessment](federation/RIGHTS-REMEDIATION.md)
+Evidence: [acceptance tests](federation/ACCEPTANCE-TESTS.md) · [fingerprint reconciliation](federation/fingerprint-reconciliation.json) · [rights remediation assessment](federation/RIGHTS-REMEDIATION.md) · [handoff](federation/HANDOFF.md)
 
 A Common Place is the one place to start. Some holdings are too large to keep in a single repository, so their files live in satellite repositories, while every record that describes them stays here: the catalogs, registers, provenance ledgers, skill records and routes. Nobody has to know a satellite's name in advance. Search here, choose a resource, and the record tells you exactly where its file is.
 
