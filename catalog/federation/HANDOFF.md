@@ -1,5 +1,7 @@
 # Federation handoff
 
+**Continuation note:** See [COOKBOOK-PAUSE.md](COOKBOOK-PAUSE.md) for the later owner-directed pause and independent ChatGPT connector smoke test. Historical Phase 2 evidence below is retained unchanged.
+
 Written 2026-12-16 at the close of Phase 2, for continuing in ChatGPT or Claude Chat. Read [FEDERATION.md](../FEDERATION.md) for how the network works and [federation.json](../index/federation.json) for the machine-readable manifest.
 
 ## State
