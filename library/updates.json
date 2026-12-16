@@ -1,39 +1,4 @@
 {
-  "res-6ebdb617a8104a7756d0": {
-    "by": "Claude · federation integration review, retaining earlier summary",
-    "category": "Documentation / Research, knowledge management and discovery",
-    "evidence": "CLAUDE.md",
-    "fingerprint": "43c7a193be1c281cbf26b174e2338caa095965017ce2af37fee6fc313d4d4934",
-    "summary": "Duplicate of AGENTS.md for another agent client."
-  },
-  "res-7fe05de0d5ab026fff30": {
-    "by": "Claude · federation integration review, retaining earlier summary",
-    "category": "Independent / Research, knowledge management and discovery",
-    "evidence": "catalog/START.md",
-    "fingerprint": "418ff072d834897a7688769220cce74a0e471a2876f2696e101b7423deeae2e2",
-    "summary": "Start with the compact navigation guide, then follow a relevant intent, collection or relationship shard to the original resource."
-  },
-  "res-a54ff182c7e8acf56acf": {
-    "by": "Claude · federation integration review, retaining earlier summary",
-    "category": "Documentation / Research, knowledge management and discovery",
-    "evidence": "AGENTS.md",
-    "fingerprint": "07f58788db67cec37163fb2a0bbee8bb90b7696601f16d76e5559b54735136ca",
-    "summary": "Guides retrieval, audit and maintenance of A Common Place."
-  },
-  "res-b335630551682c19a781": {
-    "by": "Claude · federation integration review, retaining earlier summary",
-    "category": "Documentation / Research, knowledge management and discovery",
-    "evidence": "README.md",
-    "fingerprint": "c6fc0e00e8657abed01f5bb9994317ca377faaaeee7d83c065b5561b5865cef6",
-    "summary": "Documentation for A Common Place — README.md"
-  },
-  "res-c1413887e200504c90e8": {
-    "by": "Codex · Inventory Records integration",
-    "category": "Documentation / Research, knowledge management and discovery",
-    "evidence": "library/v1/A_Common_Place_The_Skills_Book_v1.0.docx",
-    "fingerprint": "1e060472b4bb789187c47af41a8f762ed7d8ebad5c76bffce835346abaf209a9",
-    "summary": "Preserved Word edition of The Skills Book v1.0 with 258 candidate IDs and 36 appendix IDs, corresponding to the Markdown foundation edition."
-  },
   "res-0af7dd79ae4af293f0ef": {
     "by": "ChatGPT · first-party resource catalog review",
     "category": "Independent / Research, knowledge management and discovery",
@@ -47,5 +12,40 @@
     "evidence": "extracted/",
     "fingerprint": "02e4b4c951341d887e26c3074229dd5846dc23a2b462acafc5b4c961400953d9",
     "summary": "Extraction manifests, the agent-engineering acquisition register and provenance ledger, Apple metadata and extracted Raleigh transit fixture files."
+  },
+  "res-6ebdb617a8104a7756d0": {
+    "by": "Momo · federation editorial review",
+    "category": "Documentation / Research, knowledge management and discovery",
+    "evidence": "CLAUDE.md",
+    "fingerprint": "0ee4c98051e19f8987de3afbf9df19854c0e685bf40af3c10b8fe381773e353e",
+    "summary": "Claude-facing collaborator guide mirroring the hub’s retrieval, source-evidence, and upkeep rules, including the Cookbook freeze and the inactive A Place of Inquiry."
+  },
+  "res-7fe05de0d5ab026fff30": {
+    "by": "Momo · federation editorial review",
+    "category": "Independent / Research, knowledge management and discovery",
+    "evidence": "catalog/START.md",
+    "fingerprint": "abd9d560535fada80007e0d5c77c1aa843f4cb16b1346f433bf2fa974a554161",
+    "summary": "Navigation and federation records for the library: find intent and subject shards, trace holdings to pinned source paths, and route agent-engineering research through the active satellite without using frozen or inactive members by default."
+  },
+  "res-a54ff182c7e8acf56acf": {
+    "by": "Momo · federation editorial review",
+    "category": "Documentation / Research, knowledge management and discovery",
+    "evidence": "AGENTS.md",
+    "fingerprint": "01c73e3bfefe834e96bc177ffe46f92e78efb31fcf5e8ff6a7c14630ce92092c",
+    "summary": "Collaborator guide for evidence-led discovery, maintenance by authorization, and federation routing: Agent Engineering is active, the OpenAI Cookbook is frozen, and A Place of Inquiry is inactive."
+  },
+  "res-b335630551682c19a781": {
+    "by": "Momo · federation editorial review",
+    "category": "Documentation / Research, knowledge management and discovery",
+    "evidence": "README.md",
+    "fingerprint": "3c4732e796b531f08dcfebf120bd21eeea4f9ee4a1d3d1cccb62b162d813d61c",
+    "summary": "Public entry point to A Common Place’s subject views, collections and federation; directs agent-engineering research to the pinned satellite and identifies the frozen Cookbook route."
+  },
+  "res-c1413887e200504c90e8": {
+    "by": "Codex · Inventory Records integration",
+    "category": "Documentation / Research, knowledge management and discovery",
+    "evidence": "library/v1/A_Common_Place_The_Skills_Book_v1.0.docx",
+    "fingerprint": "1e060472b4bb789187c47af41a8f762ed7d8ebad5c76bffce835346abaf209a9",
+    "summary": "Preserved Word edition of The Skills Book v1.0 with 258 candidate IDs and 36 appendix IDs, corresponding to the Markdown foundation edition."
   }
 }
