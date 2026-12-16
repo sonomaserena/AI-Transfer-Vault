@@ -19,6 +19,19 @@
         "sha": "e4cb53bab52706dee36dc2de34e202e8a917a2a5",
         "header": "   Copyright 2025 JetBrains s.r.o.\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licens",
         "url": "https://github.com/agentclientprotocol/codex-acp/blob/1e3de7b654dba706d141ffb364b58dc25fa311ed/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "1e3de7b654dba706d141ffb364b58dc25fa311ed",
+        "truncated": false,
+        "observed_blob_count": 2020,
+        "observed_raw_bytes": 6984779,
+        "largest_observed_blob_bytes": 353747,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 73,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -38,6 +51,19 @@
         "sha": "c24b053560354d8261d5132edaa3d30b2d1cb1f3",
         "header": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      ",
         "url": "https://github.com/agentclientprotocol/claude-agent-acp/blob/4443eb471401a3669f69da85730a3e5da8800524/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "4443eb471401a3669f69da85730a3e5da8800524",
+        "truncated": false,
+        "observed_blob_count": 467,
+        "observed_raw_bytes": 8708144,
+        "largest_observed_blob_bytes": 1187221,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 133,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -57,6 +83,32 @@
         "sha": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
         "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
         "url": "https://github.com/e2b-dev/E2B/blob/9012acf1c7816512a677ce4deb9b99c4f4acdf7f/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "9012acf1c7816512a677ce4deb9b99c4f4acdf7f",
+        "truncated": false,
+        "observed_blob_count": 1311,
+        "observed_raw_bytes": 9176296,
+        "largest_observed_blob_bytes": 843278,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "packages/acp-js/LICENSE",
+          "packages/acp-python/LICENSE",
+          "packages/cli/LICENSE",
+          "packages/code-interpreter-js/LICENSE",
+          "packages/code-interpreter-python/LICENSE",
+          "packages/desktop-js/LICENSE",
+          "packages/desktop-python/LICENSE",
+          "packages/dockerfile-utils-js/LICENSE",
+          "packages/dockerfile-utils-js/NOTICE",
+          "packages/dockerfile-utils-python/LICENSE",
+          "packages/dockerfile-utils-python/NOTICE",
+          "packages/js-sdk/LICENSE",
+          "packages/python-sdk/LICENSE"
+        ],
+        "potential_asset_paths_count": 9,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -76,6 +128,19 @@
         "sha": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
         "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
         "url": "https://github.com/e2b-dev/runtime/blob/d99bd4ed307e002c960d935778957426ac90f25f/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "d99bd4ed307e002c960d935778957426ac90f25f",
+        "truncated": false,
+        "observed_blob_count": 3619,
+        "observed_raw_bytes": 30166453,
+        "largest_observed_blob_bytes": 1718285,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "potential_asset_paths_count": 7,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     },
     {
@@ -95,6 +160,29 @@
         "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
         "header": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"",
         "url": "https://github.com/harbor-framework/terminal-bench/blob/8d13a232511b6eb7ce4e2b68ec0decd53df72cc5/LICENSE"
+      },
+      "tree_assessment": {
+        "tree_sha": "8d13a232511b6eb7ce4e2b68ec0decd53df72cc5",
+        "truncated": false,
+        "observed_blob_count": 4759,
+        "observed_raw_bytes": 604098519,
+        "largest_observed_blob_bytes": 99277085,
+        "submodule_paths": [],
+        "license_notice_paths": [
+          "LICENSE",
+          "legacy/fin-saccr-rwa/LICENSE.md",
+          "legacy/hof-topology-interpenetration/LICENSE.md",
+          "legacy/retro-console-soc/THIRD_PARTY_NOTICES",
+          "legacy/telecom-entity-resolution/LICENSE.md",
+          "tasks/atrx-vep-crispr/LICENSE.md",
+          "tasks/biped-contact-dynamics/environment/data/LICENSE_2DBiped",
+          "tasks/foodstuff-beta-activity/LICENSE.md",
+          "tasks/glycan-ms2-elucidation/LICENSE.md",
+          "tasks/gsea-proteomics/LICENSE.md",
+          "tasks/roy-polymorph-cn/LICENSE.md"
+        ],
+        "potential_asset_paths_count": 567,
+        "scope": "tree metadata only; license scopes and assets need review"
       }
     }
   ]
