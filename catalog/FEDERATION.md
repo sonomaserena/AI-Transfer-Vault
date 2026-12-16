@@ -1,5 +1,7 @@
 # The library network
 
+**Operating notice — Cookbook paused:** The private OpenAI Cookbook satellite is frozen (`operational: false`) by owner decision. Preserve its records, pins and provenance, but exclude it from routine discovery, acquisition, refresh and retrieval. This applies to legacy topic, library and collection routes as well as member indexes. Explicit owner-directed Cookbook work and reactivation require separate authorization. A Place of Inquiry remains planned and inactive. See [federation operating decision](federation/COOKBOOK-PAUSE.md).
+
 [Start](START.md) · [Federation manifest](index/federation.json) · [Schema](index/federation.schema.json) · [Member indexes](index/members/) · [Agent engineering](AGENT-ENGINEERING.md)
 
 Evidence: [acceptance tests](federation/ACCEPTANCE-TESTS.md) · [fingerprint reconciliation](federation/fingerprint-reconciliation.json) · [rights remediation assessment](federation/RIGHTS-REMEDIATION.md) · [handoff](federation/HANDOFF.md)
@@ -12,7 +14,7 @@ A Common Place is the one place to start. Some holdings are too large to keep in
 |---|---|---|---|---|---|
 | a-common-place | Hub | Every index and record; the collections kept here, including Superpowers (R03) | Public | Active | the branch you are reading |
 | [acp-agent-engineering](https://github.com/sonomaserena/acp-agent-engineering) | Satellite | Snapshots R02 and R04 to R21, and 19 compiled libraries (R03's included) | Public | Active | `9925f632ee144082699c78abb30a19e57f6cd65b` |
-| [acp-openai-cookbook](https://github.com/sonomaserena/acp-openai-cookbook) | Satellite | The complete OpenAI Cookbook snapshot (R22), datasets and media included, and its library | Private | Active | `a3231b64e111adb20a06c54fecdf30fbf7ec0b5a` |
+| [acp-openai-cookbook](https://github.com/sonomaserena/acp-openai-cookbook) | Satellite | The complete OpenAI Cookbook snapshot (R22), datasets and media included, and its library | Private | Frozen | `a3231b64e111adb20a06c54fecdf30fbf7ec0b5a` |
 | A Place of Inquiry | Research affiliate | Nothing yet | Private (stated by owner) | Planned, not in use | none |
 
 Visibility was read from GitHub on 2026-12-16, except for A Place of Inquiry, which was not inspected.
@@ -28,7 +30,7 @@ For agent harnesses, skills, plugins and MCP tooling, the chain is short:
 3. One skills shard, such as [skills-R16.json](index/members/acp-agent-engineering/skills-R16.json), for full descriptions and exact URLs.
 4. The file itself, from the record's `url`.
 
-The Cookbook works the same way through its [member index](index/members/acp-openai-cookbook.json). Because that satellite is private, a [summary of its compiled library](index/members/acp-openai-cookbook/library-R22.json) is kept here, with every record's title, kind, path and a public upstream link, so it can be searched without access.
+For explicit owner-directed Cookbook research only, the preserved historical route works the same way through its [member index](index/members/acp-openai-cookbook.json). Because that satellite is private, a [summary of its compiled library](index/members/acp-openai-cookbook/library-R22.json) is kept here, with every record's title, kind, path and a public upstream link, so it can be searched without access.
 
 ## Reaching a file
 
