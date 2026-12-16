@@ -1,7 +1,7 @@
 {
   "schema": "acp-federation/skills@1",
   "member": "acp-agent-engineering",
-  "pinned_commit": "45b47b84ee62c60c5a409a396c3c35c4363e9331",
+  "pinned_commit": "0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b",
   "register": "agent-engineering:R12",
   "repository": "openai/mcp-extensions",
   "count": 2,
@@ -18,7 +18,7 @@
       "description": "Browse, inspect, and pick reusable CAD parts with the Bits & Bolts plugin.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-f444e31933cb7a6a91b9",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md",
       "upstream_url": "https://github.com/openai/mcp-extensions/blob/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9/plugins/bits-and-bolts/skills/bits-and-bolts/SKILL.md"
     },
     {
@@ -33,7 +33,7 @@
       "description": "Set measurement units and grid preferences, then open the Parts Library when the user chooses Set up for Bits & Bolts or asks for onboarding.",
       "basis": "SKILL.md front matter",
       "resource": "acp-agent-engineering:res-a2b09018d7f9923702f1",
-      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/45b47b84ee62c60c5a409a396c3c35c4363e9331/extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/onboarding/SKILL.md",
+      "url": "https://github.com/sonomaserena/acp-agent-engineering/blob/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/extracted/agent-engineering/openai/mcp-extensions/plugins/bits-and-bolts/skills/onboarding/SKILL.md",
       "upstream_url": "https://github.com/openai/mcp-extensions/blob/8ffe0f651cf6118f666f6c3e76904b1d98a86ae9/plugins/bits-and-bolts/skills/onboarding/SKILL.md"
     }
   ]

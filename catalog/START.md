@@ -25,7 +25,7 @@ This is the compact entrypoint for ChatGPT, Claude, Codex, Claude Code and other
 | Generic quality remediation | [Qualification discovery](QUALIFICATION.md) |
 | Source metadata and all skill paths | [registry](registry.json) |
 | Names, phonetics and sound symbolism | [Phonesthetic intelligence](PHONESTHETIC.md) |
-| Agent harnesses, skills, plugins, MCP servers and bridges | [Agent engineering](AGENT-ENGINEERING.md), then a [compiled library](https://github.com/sonomaserena/acp-agent-engineering/tree/45b47b84ee62c60c5a409a396c3c35c4363e9331/library/compiled/agent-engineering) |
+| Agent harnesses, skills, plugins, MCP servers and bridges | [Agent engineering](AGENT-ENGINEERING.md), then a [compiled library](https://github.com/sonomaserena/acp-agent-engineering/tree/0f284d0ac10f4dbd7b5cb365ab8c96eb2416423b/library/compiled/agent-engineering) |
 | Anything held in a satellite repository, and how to reach it | [Federation guide](FEDERATION.md) · [federation.json](index/federation.json) · [member indexes](index/members/) |
 | Refresh after acquisition | [maintenance protocol](MAINTENANCE.md) |
 
